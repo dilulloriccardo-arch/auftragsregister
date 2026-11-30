@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35d0456f-69b6-42e1-abab-70c1ff846764-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270125T130000Z
+SUMMARY:Délai de remise : Kantonsstrasse\, Kerenzerbergstrasse\, Bushalt
+ estelle Sportzentrum Filzbach
+DESCRIPTION:Acheteur public : Abteilung Tiefbau\nDélai de remise : 25.
+ 01.2027\, 14 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/35d0456f-69b6-42e1-abab-70c1ff846764/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/35d0456f-69b6-42e1-abab-70c1ff8467
+ 64
+URL:https://auftragsregister.ch/fr/auftrag/35d0456f-69b6-42e1-abab-70c1ff84
+ 6764/
+LOCATION:Filzbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kantonsstrasse\, Kerenzerbergstrasse\, Bus
+ haltestelle Sportzentrum Filzbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

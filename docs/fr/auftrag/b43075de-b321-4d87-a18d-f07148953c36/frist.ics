@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b43075de-b321-4d87-a18d-f07148953c36-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Achat de nouveaux chariots de nettoyage
+DESCRIPTION:Acheteur public : Flughafen Zürich AG - Zentraler Einkauf\nD
+ élai de remise : 29.01.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/b43075de-b321-4d87-a18d-f07148953c36/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/b43075de-b3
+ 21-4d87-a18d-f07148953c36
+URL:https://auftragsregister.ch/fr/auftrag/b43075de-b321-4d87-a18d-f0714895
+ 3c36/
+LOCATION:Zürich-Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Achat de nouveaux chariots de nettoyage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

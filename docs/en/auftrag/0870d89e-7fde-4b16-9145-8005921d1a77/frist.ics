@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0870d89e-7fde-4b16-9145-8005921d1a77-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Submission deadline: ARA Worblental\, Neubau EMV-Stufe\, Rohrleitun
+ gen und Armaturen
+DESCRIPTION:Public buyer: Gemeindeverband ARA Worblental\nSubmission deadli
+ ne: 22 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/0870d89e-7fde-4b16-9145-8005921d1a77/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/0870d89e-7fde-4b16-9145-8005921d1a77
+URL:https://auftragsregister.ch/en/auftrag/0870d89e-7fde-4b16-9145-8005921d
+ 1a77/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ARA Worblental\, Neubau EMV-Stufe\, Rohrle
+ itungen und Armaturen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ceab648-a2d0-4906-9f3f-bce4c5df442d-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:1
+DTSTART:20270420T215900Z
+SUMMARY:Délai de remise : NESA - Nouvel Etablissement de Service à Aigl
+ e - Finalisation des études\, demande d’autorisation de construire (PAP
+ ) et réalisation en Entreprise Totale
+DESCRIPTION:Acheteur public : Ferrovie federali svizzere FFS SA - Immobil
+ i\, Finanze e Acquisti\nDélai de remise : 20.04.2027\, 23 h 59\nDan
+ s le registre : https://auftragsregister.ch/fr/auftrag/3ceab648-a2d0-490
+ 6-9f3f-bce4c5df442d/\nPublication officielle : https://www.simap.ch/fr/p
+ roject-detail/3ceab648-a2d0-4906-9f3f-bce4c5df442d
+URL:https://auftragsregister.ch/fr/auftrag/3ceab648-a2d0-4906-9f3f-bce4c5df
+ 442d/
+LOCATION:Aigle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : NESA - Nouvel Etablissement de Service à 
+ Aigle - Finalisation des études\, demande d’autorisation de construire 
+ (PAP) et réalisation en Entreprise Totale
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

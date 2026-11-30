@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:823ba662-3fbc-4041-b25b-16468f8c79f2-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Submission deadline: Brugg\, Planung Bahnhof Nord: Vorstudie Bushof
+  Nord\, Ortsdurchfahrt Aarauerstrasse\, Velotunnel\, und Überprüfung Kno
+ ten Neumarkt
+DESCRIPTION:Public buyer: Abteilung Verkehr (AVK)\nSubmission deadline: 8 
+ Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag
+ /823ba662-3fbc-4041-b25b-16468f8c79f2/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/823ba662-3fbc-4041-b25b-16468f8c79f2
+URL:https://auftragsregister.ch/en/auftrag/823ba662-3fbc-4041-b25b-16468f8c
+ 79f2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Brugg\, Planung Bahnhof Nord: Vorstudie Bu
+ shof Nord\, Ortsdurchfahrt Aarauerstrasse\, Velotunnel\, und Überprüfung
+  Knoten Neumarkt
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

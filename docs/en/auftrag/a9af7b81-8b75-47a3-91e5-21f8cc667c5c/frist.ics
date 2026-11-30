@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9af7b81-8b75-47a3-91e5-21f8cc667c5c-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270131T170000Z
+SUMMARY:Submission deadline: Call for tenders for planning services to prep
+ are the 6th-generation Agglomeration Programme of the Werdenberg-Liechtens
+ tein Agglomeration
+DESCRIPTION:Public buyer: Verein Agglomeration Werdenberg-Liechtenstein\nSu
+ bmission deadline: 31 Jan 2027\, 18:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc667c5c/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/a9af7b81-8b75-47a3-91e5-
+ 21f8cc667c5c
+URL:https://auftragsregister.ch/en/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc66
+ 7c5c/
+LOCATION:Buchs SG
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Call for tenders for planning services to 
+ prepare the 6th-generation Agglomeration Programme of the Werdenberg-Liech
+ tenstein Agglomeration
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

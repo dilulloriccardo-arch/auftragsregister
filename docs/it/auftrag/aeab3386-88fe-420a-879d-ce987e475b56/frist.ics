@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeab3386-88fe-420a-879d-ce987e475b56-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270128T110000Z
+SUMMARY:Scadenza: Délégation de prestations de sécurité
+DESCRIPTION:Ente pubblico: Transports publics fribourgeois Holding (TPF) SA
+ \nScadenza: 28.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/
+ it/auftrag/aeab3386-88fe-420a-879d-ce987e475b56/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/aeab3386-88fe-420a-879d-ce987e475b
+ 56
+URL:https://auftragsregister.ch/it/auftrag/aeab3386-88fe-420a-879d-ce987e47
+ 5b56/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Délégation de prestations de sécurité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

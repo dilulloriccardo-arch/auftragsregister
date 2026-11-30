@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51b23b4f-13d9-4886-8581-328c8e87654b-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270126T120000Z
+SUMMARY:Délai de remise : P20AA021 Anergiespeicher Rinne\, Brunnenausrü
+ stung und Verbindungsleitungen
+DESCRIPTION:Acheteur public : Flughafen Zürich AG\nDélai de remise : 
+ 26.01.2027\, 13 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/51b23b4f-13d9-4886-8581-328c8e87654b/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/51b23b4f-13d9-4886-8581-328c8e
+ 87654b
+URL:https://auftragsregister.ch/fr/auftrag/51b23b4f-13d9-4886-8581-328c8e87
+ 654b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : P20AA021 Anergiespeicher Rinne\, Brunnenau
+ srüstung und Verbindungsleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

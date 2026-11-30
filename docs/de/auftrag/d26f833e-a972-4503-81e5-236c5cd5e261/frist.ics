@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d26f833e-a972-4503-81e5-236c5cd5e261-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270114T150000Z
+SUMMARY:Eingabefrist: Planerwahlverfahren Neubau Sporthalle Mühlbach\, Gra
+ bs
+DESCRIPTION:Auftraggeber: ERR AG\nEingabefrist: 14.01.2027\, 16.00 Uhr\nIm
+  Register: https://auftragsregister.ch/de/auftrag/d26f833e-a972-4503-81e5-
+ 236c5cd5e261/\nAmtliche Publikation: https://www.simap.ch/de/project-detai
+ l/d26f833e-a972-4503-81e5-236c5cd5e261
+URL:https://auftragsregister.ch/de/auftrag/d26f833e-a972-4503-81e5-236c5cd5
+ e261/
+LOCATION:Grabs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Planerwahlverfahren Neubau Sporthalle Mühlbach\,
+  Grabs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5c1566a-7a5a-4b9e-92ca-c4e08753ee84-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270212T140000Z
+SUMMARY:Submission deadline: HUG - Suppression des sous-stations de l’eau
+  surchauffée - Sous-stations : 4\, 40\, 75\, 77\, 81 Cluse-Roseraie
+DESCRIPTION:Public buyer: Centrale d'achats et d'ingénierie biomédicale V
+ aud-Genève (CAIB)\nSubmission deadline: 12 Feb 2027\, 15:00\nIn the reg
+ ister: https://auftragsregister.ch/en/auftrag/b5c1566a-7a5a-4b9e-92ca-c4e0
+ 8753ee84/\nOfficial publication: https://www.simap.ch/en/project-detail/b5
+ c1566a-7a5a-4b9e-92ca-c4e08753ee84
+URL:https://auftragsregister.ch/en/auftrag/b5c1566a-7a5a-4b9e-92ca-c4e08753
+ ee84/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: HUG - Suppression des sous-stations de l
+ ’eau surchauffée - Sous-stations : 4\, 40\, 75\, 77\, 81 Cluse-Roseraie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

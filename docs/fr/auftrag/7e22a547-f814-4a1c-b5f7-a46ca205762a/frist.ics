@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e22a547-f814-4a1c-b5f7-a46ca205762a-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20261222T110000Z
+SUMMARY:Délai de remise : Strassensanierung und Werkleitungen Alte Lands
+ trasse West
+DESCRIPTION:Acheteur public : Einwohnergemeinde Unterägeri\nDélai de re
+ mise : 22.12.2026\, 12 h 00\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/7e22a547-f814-4a1c-b5f7-a46ca205762a/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/7e22a547-f814-4a1c-b5f
+ 7-a46ca205762a
+URL:https://auftragsregister.ch/fr/auftrag/7e22a547-f814-4a1c-b5f7-a46ca205
+ 762a/
+LOCATION:6314 Unterägeri
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Strassensanierung und Werkleitungen Alte L
+ andstrasse West
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

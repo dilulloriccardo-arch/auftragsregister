@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4e1233a-f36f-46b6-96ed-743c95190884-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Scadenza: P20AA021 Anergiespeicher RK/EP - BKP 243/244 Anergieleitu
+ ng\, Wärmeübergabestation\, Lüftungsanlage
+DESCRIPTION:Ente pubblico: Flughafen Zürich AG\nScadenza: 20.01.2027\, 12:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/d4e1233a-f36f-46b
+ 6-96ed-743c95190884/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/d4e1233a-f36f-46b6-96ed-743c95190884
+URL:https://auftragsregister.ch/it/auftrag/d4e1233a-f36f-46b6-96ed-743c9519
+ 0884/
+LOCATION:Zürich-Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: P20AA021 Anergiespeicher RK/EP - BKP 243/244 Anergiel
+ eitung\, Wärmeübergabestation\, Lüftungsanlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

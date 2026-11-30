@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:84979d8e-19d7-4160-8410-96d5f3fdada4-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: AIG ID820 - Renouvellement secteur aéroport - Appel 
+ d’offres pour des prestations d'ingénieurs civils selon les règlements
+  SIA 112\, 103 pour les phases SIA de 31 à 53
+DESCRIPTION:Auftraggeber: Services industriels de Genève (SIG) - Direction
+  Achats\nEingabefrist: 29.01.2027\, 16.00 Uhr\nIm Register: https://auftr
+ agsregister.ch/de/auftrag/84979d8e-19d7-4160-8410-96d5f3fdada4/\nAmtliche 
+ Publikation: https://www.simap.ch/de/project-detail/84979d8e-19d7-4160-841
+ 0-96d5f3fdada4
+URL:https://auftragsregister.ch/de/auftrag/84979d8e-19d7-4160-8410-96d5f3fd
+ ada4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: AIG ID820 - Renouvellement secteur aéroport - Ap
+ pel d’offres pour des prestations d'ingénieurs civils selon les règlem
+ ents SIA 112\, 103 pour les phases SIA de 31 à 53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

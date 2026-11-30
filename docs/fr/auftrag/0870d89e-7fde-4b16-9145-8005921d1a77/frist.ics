@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0870d89e-7fde-4b16-9145-8005921d1a77-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : ARA Worblental\, élimination des micropolluan
+ ts\, tuyauteries et robinetterie
+DESCRIPTION:Acheteur public : Gemeindeverband ARA Worblental\nDélai de r
+ emise : 22.01.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/0870d89e-7fde-4b16-9145-8005921d1a77/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/0870d89e-7fde-4b16-91
+ 45-8005921d1a77
+URL:https://auftragsregister.ch/fr/auftrag/0870d89e-7fde-4b16-9145-8005921d
+ 1a77/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Worblental\, élimination des micropol
+ luants\, tuyauteries et robinetterie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

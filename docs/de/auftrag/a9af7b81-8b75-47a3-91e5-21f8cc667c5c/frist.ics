@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9af7b81-8b75-47a3-91e5-21f8cc667c5c-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270131T170000Z
+SUMMARY:Eingabefrist: Ausschreibung von Planerleistungen zur Erarbeitung de
+ s Agglomerationsprogramms der 6. Generation der Agglomeration Werdenberg-L
+ iechtenstein
+DESCRIPTION:Auftraggeber: Verein Agglomeration Werdenberg-Liechtenstein\nEi
+ ngabefrist: 31.01.2027\, 18.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc667c5c/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/a9af7b81-8b75-47a3-91e5-21f8cc667
+ c5c
+URL:https://auftragsregister.ch/de/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc66
+ 7c5c/
+LOCATION:Buchs SG
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausschreibung von Planerleistungen zur Erarbeitun
+ g des Agglomerationsprogramms der 6. Generation der Agglomeration Werdenbe
+ rg-Liechtenstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

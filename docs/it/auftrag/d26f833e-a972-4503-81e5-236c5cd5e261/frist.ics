@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d26f833e-a972-4503-81e5-236c5cd5e261-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270114T150000Z
+SUMMARY:Scadenza: Planerwahlverfahren Neubau Sporthalle Mühlbach\, Grabs
+DESCRIPTION:Ente pubblico: ERR AG\nScadenza: 14.01.2027\, 16:00\nNel regist
+ ro: https://auftragsregister.ch/it/auftrag/d26f833e-a972-4503-81e5-236c5cd
+ 5e261/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/d2
+ 6f833e-a972-4503-81e5-236c5cd5e261
+URL:https://auftragsregister.ch/it/auftrag/d26f833e-a972-4503-81e5-236c5cd5
+ e261/
+LOCATION:Grabs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Planerwahlverfahren Neubau Sporthalle Mühlbach\, Gra
+ bs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

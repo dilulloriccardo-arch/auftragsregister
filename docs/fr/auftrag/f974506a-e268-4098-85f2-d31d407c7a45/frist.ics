@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f974506a-e268-4098-85f2-d31d407c7a45-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270115T160000Z
+SUMMARY:Délai de remise : Protection contre les crues de la Sinièse - D
+ épotoir de Planige
+DESCRIPTION:Acheteur public : Ville de Sierre\nDélai de remise : 15.01
+ .2027\, 17 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/f974506a-e268-4098-85f2-d31d407c7a45/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/f974506a-e268-4098-85f2-d31d407c7a45
+URL:https://auftragsregister.ch/fr/auftrag/f974506a-e268-4098-85f2-d31d407c
+ 7a45/
+LOCATION:Veyras
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Protection contre les crues de la Sinièse
+  - Dépotoir de Planige
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

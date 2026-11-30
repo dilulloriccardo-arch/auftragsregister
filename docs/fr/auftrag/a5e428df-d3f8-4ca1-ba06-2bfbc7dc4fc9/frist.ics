@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20261207T110000Z
+SUMMARY:Délai de remise : Beschaffung Flexera One Subscriptions
+DESCRIPTION:Acheteur public : LUKS Spitalbetriebe AG\nDélai de remise 
+ : 07.12.2026\, 12 h 00\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/a5e428df-d3f8-4ca1-ba06-2bfbc
+ 7dc4fc9
+URL:https://auftragsregister.ch/fr/auftrag/a5e428df-d3f8-4ca1-ba06-2bfbc7dc
+ 4fc9/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung Flexera One Subscriptions
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

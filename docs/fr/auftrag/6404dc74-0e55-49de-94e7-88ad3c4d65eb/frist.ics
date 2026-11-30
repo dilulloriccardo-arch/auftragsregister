@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6404dc74-0e55-49de-94e7-88ad3c4d65eb-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270119T225900Z
+SUMMARY:Délai de remise : Neubau Haus 07B - SKP 379 Hörsallbestuhlung
+DESCRIPTION:Acheteur public : Spitalanlagengesellschaft HOCH Health Ostsc
+ hweiz\nDélai de remise : 19.01.2027\, 23 h 59\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/6404dc74-0e55-49de-94e7-88ad3c4d65
+ eb/\nPublication officielle : https://www.simap.ch/fr/project-detail/640
+ 4dc74-0e55-49de-94e7-88ad3c4d65eb
+URL:https://auftragsregister.ch/fr/auftrag/6404dc74-0e55-49de-94e7-88ad3c4d
+ 65eb/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Haus 07B - SKP 379 Hörsallbestuhlu
+ ng
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:823ba662-3fbc-4041-b25b-16468f8c79f2-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Délai de remise : Brugg\, planification de la gare Nord : étude
+  préliminaire concernant la gare routière Nord\, le tracé de l'Aarauers
+ trasse à travers la ville\, le tunnel cyclable et l'examen du carrefour d
+ e Neumarkt
+DESCRIPTION:Acheteur public : Abteilung Verkehr (AVK)\nDélai de remise
+  : 08.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/823ba662-3fbc-4041-b25b-16468f8c79f2/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/823ba662-3fbc-4041-b25b-16
+ 468f8c79f2
+URL:https://auftragsregister.ch/fr/auftrag/823ba662-3fbc-4041-b25b-16468f8c
+ 79f2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Brugg\, planification de la gare Nord : é
+ tude préliminaire concernant la gare routière Nord\, le tracé de l'Aara
+ uerstrasse à travers la ville\, le tunnel cyclable et l'examen du carrefo
+ ur de Neumarkt
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

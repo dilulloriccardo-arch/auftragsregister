@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20261207T110000Z
+SUMMARY:Submission deadline: Beschaffung Flexera One Subscriptions
+DESCRIPTION:Public buyer: LUKS Spitalbetriebe AG\nSubmission deadline: 7 D
+ ec 2026\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/
+ a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9
+URL:https://auftragsregister.ch/en/auftrag/a5e428df-d3f8-4ca1-ba06-2bfbc7dc
+ 4fc9/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Beschaffung Flexera One Subscriptions
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:566cb075-1df6-4ca9-9eda-ff0162dfa07b-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270115T100000Z
+SUMMARY:Scadenza: TERIS SA - ESTENSIONE RETE 2027 – VIA GREINA – VALLON
+ E / COMPARTO VIA GERRETTA – VIA S. GOTTARDO
+DESCRIPTION:Ente pubblico: Teris SA - Teleriscaldamento del Bellinzonese\nS
+ cadenza: 15.01.2027\, 11:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/566cb075-1df6-4ca9-9eda-ff0162dfa07b/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/566cb075-1df6-4ca9-9eda-ff0162dfa07b
+URL:https://auftragsregister.ch/it/auftrag/566cb075-1df6-4ca9-9eda-ff0162df
+ a07b/
+LOCATION:Bellinzona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: TERIS SA - ESTENSIONE RETE 2027 – VIA GREINA – VA
+ LLONE / COMPARTO VIA GERRETTA – VIA S. GOTTARDO
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

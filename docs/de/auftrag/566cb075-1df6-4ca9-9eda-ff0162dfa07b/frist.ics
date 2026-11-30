@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:566cb075-1df6-4ca9-9eda-ff0162dfa07b-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270115T100000Z
+SUMMARY:Eingabefrist: TERIS SA – EXTENSION DU RÉSEAU 2027 – VIA GREINA
+  – VALLONE / SECTEUR VIA GERRETTA – VIA S. GOTTARDO
+DESCRIPTION:Auftraggeber: Teris SA - Teleriscaldamento del Bellinzonese\nEi
+ ngabefrist: 15.01.2027\, 11.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/566cb075-1df6-4ca9-9eda-ff0162dfa07b/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/566cb075-1df6-4ca9-9eda-ff0162dfa
+ 07b
+URL:https://auftragsregister.ch/de/auftrag/566cb075-1df6-4ca9-9eda-ff0162df
+ a07b/
+LOCATION:Bellinzona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: TERIS SA – EXTENSION DU RÉSEAU 2027 – VIA GR
+ EINA – VALLONE / SECTEUR VIA GERRETTA – VIA S. GOTTARDO
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

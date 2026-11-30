@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b43075de-b321-4d87-a18d-f07148953c36-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: Beschaffung neue Reinigungswagen
+DESCRIPTION:Auftraggeber: Flughafen Zürich AG - Zentraler Einkauf\nEingabe
+ frist: 29.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/d
+ e/auftrag/b43075de-b321-4d87-a18d-f07148953c36/\nAmtliche Publikation: htt
+ ps://www.simap.ch/de/project-detail/b43075de-b321-4d87-a18d-f07148953c36
+URL:https://auftragsregister.ch/de/auftrag/b43075de-b321-4d87-a18d-f0714895
+ 3c36/
+LOCATION:Zürich-Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung neue Reinigungswagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

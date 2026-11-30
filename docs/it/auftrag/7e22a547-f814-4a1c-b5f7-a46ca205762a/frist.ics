@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e22a547-f814-4a1c-b5f7-a46ca205762a-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20261222T110000Z
+SUMMARY:Scadenza: Strassensanierung und Werkleitungen Alte Landstrasse West
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Unterägeri\nScadenza: 22.12.2
+ 026\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/7e22a547
+ -f814-4a1c-b5f7-a46ca205762a/\nPubblicazione ufficiale: https://www.simap.
+ ch/it/project-detail/7e22a547-f814-4a1c-b5f7-a46ca205762a
+URL:https://auftragsregister.ch/it/auftrag/7e22a547-f814-4a1c-b5f7-a46ca205
+ 762a/
+LOCATION:6314 Unterägeri
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Strassensanierung und Werkleitungen Alte Landstrasse 
+ West
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

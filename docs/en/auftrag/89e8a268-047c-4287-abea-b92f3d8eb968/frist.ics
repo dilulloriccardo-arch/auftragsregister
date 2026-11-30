@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:89e8a268-047c-4287-abea-b92f3d8eb968-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Submission deadline: VEB Verdrängungen B10 / B - BKP 230 Elektroan
+ lagen
+DESCRIPTION:Public buyer: Flughafen Zürich AG\nSubmission deadline: 25 Ja
+ n 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/8
+ 9e8a268-047c-4287-abea-b92f3d8eb968/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/89e8a268-047c-4287-abea-b92f3d8eb968
+URL:https://auftragsregister.ch/en/auftrag/89e8a268-047c-4287-abea-b92f3d8e
+ b968/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: VEB Verdrängungen B10 / B - BKP 230 Elekt
+ roanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

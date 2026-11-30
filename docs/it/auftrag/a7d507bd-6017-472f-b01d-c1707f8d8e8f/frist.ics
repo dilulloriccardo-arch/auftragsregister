@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7d507bd-6017-472f-b01d-c1707f8d8e8f-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270226T110000Z
+SUMMARY:Scadenza: Acquisition d’un tour en fosse voie métrique
+DESCRIPTION:Ente pubblico: Transports publics fribourgeois Trafic (TPF TRAF
+ IC) SA\nScadenza: 26.02.2027\, 12:00\nNel registro: https://auftragsregist
+ er.ch/it/auftrag/a7d507bd-6017-472f-b01d-c1707f8d8e8f/\nPubblicazione uffi
+ ciale: https://www.simap.ch/it/project-detail/a7d507bd-6017-472f-b01d-c170
+ 7f8d8e8f
+URL:https://auftragsregister.ch/it/auftrag/a7d507bd-6017-472f-b01d-c1707f8d
+ 8e8f/
+LOCATION:Bulle-Planchy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Acquisition d’un tour en fosse voie métrique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

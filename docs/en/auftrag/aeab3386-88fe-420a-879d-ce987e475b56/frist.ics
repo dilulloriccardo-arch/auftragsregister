@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeab3386-88fe-420a-879d-ce987e475b56-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270128T110000Z
+SUMMARY:Submission deadline: Délégation de prestations de sécurité
+DESCRIPTION:Public buyer: Transports publics fribourgeois Holding (TPF) SA\
+ nSubmission deadline: 28 Jan 2027\, 12:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/aeab3386-88fe-420a-879d-ce987e475b56/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/aeab3386-88fe-420a-87
+ 9d-ce987e475b56
+URL:https://auftragsregister.ch/en/auftrag/aeab3386-88fe-420a-879d-ce987e47
+ 5b56/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Délégation de prestations de sécurité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeab3386-88fe-420a-879d-ce987e475b56-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270128T110000Z
+SUMMARY:Délai de remise : Délégation de prestations de sécurité
+DESCRIPTION:Acheteur public : Transports publics fribourgeois Holding (TP
+ F) SA\nDélai de remise : 28.01.2027\, 12 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/aeab3386-88fe-420a-879d-ce987e475b
+ 56/\nPublication officielle : https://www.simap.ch/fr/project-detail/aea
+ b3386-88fe-420a-879d-ce987e475b56
+URL:https://auftragsregister.ch/fr/auftrag/aeab3386-88fe-420a-879d-ce987e47
+ 5b56/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Délégation de prestations de sécurité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

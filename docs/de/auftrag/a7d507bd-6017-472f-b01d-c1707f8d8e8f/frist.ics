@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7d507bd-6017-472f-b01d-c1707f8d8e8f-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270226T110000Z
+SUMMARY:Eingabefrist: Acquisition d’un tour en fosse voie métrique
+DESCRIPTION:Auftraggeber: Transports publics fribourgeois Trafic (TPF TRAFI
+ C) SA\nEingabefrist: 26.02.2027\, 12.00 Uhr\nIm Register: https://auftrag
+ sregister.ch/de/auftrag/a7d507bd-6017-472f-b01d-c1707f8d8e8f/\nAmtliche Pu
+ blikation: https://www.simap.ch/de/project-detail/a7d507bd-6017-472f-b01d-
+ c1707f8d8e8f
+URL:https://auftragsregister.ch/de/auftrag/a7d507bd-6017-472f-b01d-c1707f8d
+ 8e8f/
+LOCATION:Bulle-Planchy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Acquisition d’un tour en fosse voie métrique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

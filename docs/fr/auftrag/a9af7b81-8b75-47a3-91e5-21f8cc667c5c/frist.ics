@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9af7b81-8b75-47a3-91e5-21f8cc667c5c-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270131T170000Z
+SUMMARY:Délai de remise : Ausschreibung von Planerleistungen zur Erarbei
+ tung des Agglomerationsprogramms der 6. Generation der Agglomeration Werde
+ nberg-Liechtenstein
+DESCRIPTION:Acheteur public : Verein Agglomeration Werdenberg-Liechtenste
+ in\nDélai de remise : 31.01.2027\, 18 h 00\nDans le registre : ht
+ tps://auftragsregister.ch/fr/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc667c5c/
+ \nPublication officielle : https://www.simap.ch/fr/project-detail/a9af7b
+ 81-8b75-47a3-91e5-21f8cc667c5c
+URL:https://auftragsregister.ch/fr/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc66
+ 7c5c/
+LOCATION:Buchs SG
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausschreibung von Planerleistungen zur Era
+ rbeitung des Agglomerationsprogramms der 6. Generation der Agglomeration W
+ erdenberg-Liechtenstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

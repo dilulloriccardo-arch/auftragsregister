@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a1e30e6-6537-4cad-978a-dfd0c342ce90-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Délai de remise : Kantonsstrasse Nr. 1\, Sennwald: FGS 538\, Gas
+ thaus Löwen (Agglo 28.10R)
+DESCRIPTION:Acheteur public : Kanton St.Gallen\, Tiefbauamt\, Strassen- u
+ nd Kunstbauten\nDélai de remise : 18.01.2027\, 23 h 59\nDans le reg
+ istre : https://auftragsregister.ch/fr/auftrag/2a1e30e6-6537-4cad-978a-d
+ fd0c342ce90/\nPublication officielle : https://www.simap.ch/fr/project-d
+ etail/2a1e30e6-6537-4cad-978a-dfd0c342ce90
+URL:https://auftragsregister.ch/fr/auftrag/2a1e30e6-6537-4cad-978a-dfd0c342
+ ce90/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kantonsstrasse Nr. 1\, Sennwald: FGS 538\,
+  Gasthaus Löwen (Agglo 28.10R)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:08fdbaa8-2728-4b90-8899-6be0e0acd033-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Délai de remise : Coblence-Waldshut\, nouveau pont sur le Rhin :
+  planification du trafic\, y compris les zones de raccordement et les nœu
+ ds routiers en Argovie (AP 2.1-AG)
+DESCRIPTION:Acheteur public : Departement Bau\, Verkehr und Umwelt\nDéla
+ i de remise : 25.01.2027\, 23 h 59\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/08fdbaa8-2728-4b90-8899-6be0e0acd033/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/08fdbaa8-2728-4
+ b90-8899-6be0e0acd033
+URL:https://auftragsregister.ch/fr/auftrag/08fdbaa8-2728-4b90-8899-6be0e0ac
+ d033/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Coblence-Waldshut\, nouveau pont sur le Rh
+ in : planification du trafic\, y compris les zones de raccordement et les 
+ nœuds routiers en Argovie (AP 2.1-AG)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

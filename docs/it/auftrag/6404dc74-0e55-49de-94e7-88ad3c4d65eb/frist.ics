@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6404dc74-0e55-49de-94e7-88ad3c4d65eb-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270119T225900Z
+SUMMARY:Scadenza: Neubau Haus 07B - SKP 379 Hörsallbestuhlung
+DESCRIPTION:Ente pubblico: Spitalanlagengesellschaft HOCH Health Ostschweiz
+ \nScadenza: 19.01.2027\, 23:59\nNel registro: https://auftragsregister.ch/
+ it/auftrag/6404dc74-0e55-49de-94e7-88ad3c4d65eb/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/6404dc74-0e55-49de-94e7-88ad3c4d65
+ eb
+URL:https://auftragsregister.ch/it/auftrag/6404dc74-0e55-49de-94e7-88ad3c4d
+ 65eb/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Haus 07B - SKP 379 Hörsallbestuhlung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35d0456f-69b6-42e1-abab-70c1ff846764-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270125T130000Z
+SUMMARY:Eingabefrist: Kantonsstrasse\, Kerenzerbergstrasse\, Bushaltestelle
+  Sportzentrum Filzbach
+DESCRIPTION:Auftraggeber: Abteilung Tiefbau\nEingabefrist: 25.01.2027\, 14.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/35d0456f-69b6
+ -42e1-abab-70c1ff846764/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/35d0456f-69b6-42e1-abab-70c1ff846764
+URL:https://auftragsregister.ch/de/auftrag/35d0456f-69b6-42e1-abab-70c1ff84
+ 6764/
+LOCATION:Filzbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kantonsstrasse\, Kerenzerbergstrasse\, Bushaltest
+ elle Sportzentrum Filzbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

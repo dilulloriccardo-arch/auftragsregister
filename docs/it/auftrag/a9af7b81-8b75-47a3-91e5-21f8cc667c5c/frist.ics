@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9af7b81-8b75-47a3-91e5-21f8cc667c5c-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270131T170000Z
+SUMMARY:Scadenza: Ausschreibung von Planerleistungen zur Erarbeitung des Ag
+ glomerationsprogramms der 6. Generation der Agglomeration Werdenberg-Liech
+ tenstein
+DESCRIPTION:Ente pubblico: Verein Agglomeration Werdenberg-Liechtenstein\nS
+ cadenza: 31.01.2027\, 18:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/a9af7b81-8b75-47a3-91e5-21f8cc667c5c/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/a9af7b81-8b75-47a3-91e5-21f8cc667c5c
+URL:https://auftragsregister.ch/it/auftrag/a9af7b81-8b75-47a3-91e5-21f8cc66
+ 7c5c/
+LOCATION:Buchs SG
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausschreibung von Planerleistungen zur Erarbeitung de
+ s Agglomerationsprogramms der 6. Generation der Agglomeration Werdenberg-L
+ iechtenstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

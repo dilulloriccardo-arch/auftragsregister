@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:08fdbaa8-2728-4b90-8899-6be0e0acd033-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Eingabefrist: Koblenz-Waldshut\, Ersatz Rheinbrücke: Verkehrsplanu
+ ng inkl. Anschlussbereiche und -knoten Aargau (AP 2.1-AG)
+DESCRIPTION:Auftraggeber: Departement Bau\, Verkehr und Umwelt\nEingabefris
+ t: 25.01.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/au
+ ftrag/08fdbaa8-2728-4b90-8899-6be0e0acd033/\nAmtliche Publikation: https:/
+ /www.simap.ch/de/project-detail/08fdbaa8-2728-4b90-8899-6be0e0acd033
+URL:https://auftragsregister.ch/de/auftrag/08fdbaa8-2728-4b90-8899-6be0e0ac
+ d033/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Koblenz-Waldshut\, Ersatz Rheinbrücke: Verkehrsp
+ lanung inkl. Anschlussbereiche und -knoten Aargau (AP 2.1-AG)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a1e30e6-6537-4cad-978a-dfd0c342ce90-frist@auftragsregister.ch
+DTSTAMP:20261130T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Kantonsstrasse Nr. 1\, Sennwald: FGS 538\, Gasthaus Löwe
+ n (Agglo 28.10R)
+DESCRIPTION:Ente pubblico: Kanton St.Gallen\, Tiefbauamt\, Strassen- und Ku
+ nstbauten\nScadenza: 18.01.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/2a1e30e6-6537-4cad-978a-dfd0c342ce90/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/2a1e30e6-6537-4cad-978a-d
+ fd0c342ce90
+URL:https://auftragsregister.ch/it/auftrag/2a1e30e6-6537-4cad-978a-dfd0c342
+ ce90/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kantonsstrasse Nr. 1\, Sennwald: FGS 538\, Gasthaus L
+ öwen (Agglo 28.10R)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
