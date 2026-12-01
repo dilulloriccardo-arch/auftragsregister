@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09016622-b415-4edd-aff1-14698cec7333-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270210T080000Z
+SUMMARY:Délai de remise : CFC 379 Support de contrôle des passeports 
+ – Installations fixes / P19AA522 Extension du hall de contrôle des pass
+ eports (PKH)
+DESCRIPTION:Acheteur public : Flughafen Zürich AG - Einfache Gesellschaf
+ t "Raumfachwerk"\nDélai de remise : 10.02.2027\, 9 h 00\nDans le re
+ gistre : https://auftragsregister.ch/fr/auftrag/09016622-b415-4edd-aff1-
+ 14698cec7333/\nPublication officielle : https://www.simap.ch/fr/project-
+ detail/09016622-b415-4edd-aff1-14698cec7333
+URL:https://auftragsregister.ch/fr/auftrag/09016622-b415-4edd-aff1-14698cec
+ 7333/
+LOCATION:Flughafen-Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 379 Support de contrôle des passeport
+ s – Installations fixes / P19AA522 Extension du hall de contrôle des pa
+ sseports (PKH)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

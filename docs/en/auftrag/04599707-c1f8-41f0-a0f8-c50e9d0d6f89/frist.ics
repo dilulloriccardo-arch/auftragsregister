@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:04599707-c1f8-41f0-a0f8-c50e9d0d6f89-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270111T123000Z
+SUMMARY:Submission deadline: Neubau Kraftwerk Bächital\, Luchsingen
+DESCRIPTION:Public buyer: Technische Betriebe Glarus\nSubmission deadline: 
+ 11 Jan 2027\, 13:30\nIn the register: https://auftragsregister.ch/en/auf
+ trag/04599707-c1f8-41f0-a0f8-c50e9d0d6f89/\nOfficial publication: https://
+ www.simap.ch/en/project-detail/04599707-c1f8-41f0-a0f8-c50e9d0d6f89
+URL:https://auftragsregister.ch/en/auftrag/04599707-c1f8-41f0-a0f8-c50e9d0d
+ 6f89/
+LOCATION:Luchsingen Glarus Süd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Kraftwerk Bächital\, Luchsingen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a126cbec-c898-4832-907a-331a9d21b3ed-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Submission deadline: CAP _ Centre Archives et Patrimoine\, La Chaux
+ -de-Fonds. Lot 2001 - Aménagement extérieur\, CFC 4 Aménagements extér
+ ieurs
+DESCRIPTION:Public buyer: Service des bâtiments de l'Etat de Neuchâtel - 
+ DOSP\nSubmission deadline: 27 Jan 2027\, 23:59\nIn the register: https:/
+ /auftragsregister.ch/en/auftrag/a126cbec-c898-4832-907a-331a9d21b3ed/\nOff
+ icial publication: https://www.simap.ch/en/project-detail/a126cbec-c898-48
+ 32-907a-331a9d21b3ed
+URL:https://auftragsregister.ch/en/auftrag/a126cbec-c898-4832-907a-331a9d21
+ b3ed/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CAP _ Centre Archives et Patrimoine\, La C
+ haux-de-Fonds. Lot 2001 - Aménagement extérieur\, CFC 4 Aménagements ex
+ térieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

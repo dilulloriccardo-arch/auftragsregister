@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1f7f536-4795-4dc2-a23b-2e6376233a20-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Scadenza: Beschaffung von Schutzmasken FFP ohne Ventil
+DESCRIPTION:Ente pubblico: ZüriPharm AG\nScadenza: 15.01.2027\, 23:59\nNel
+  registro: https://auftragsregister.ch/it/auftrag/b1f7f536-4795-4dc2-a23b-
+ 2e6376233a20/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/b1f7f536-4795-4dc2-a23b-2e6376233a20
+URL:https://auftragsregister.ch/it/auftrag/b1f7f536-4795-4dc2-a23b-2e637623
+ 3a20/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Beschaffung von Schutzmasken FFP ohne Ventil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

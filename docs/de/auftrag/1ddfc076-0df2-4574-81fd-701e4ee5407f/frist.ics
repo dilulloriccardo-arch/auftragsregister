@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ddfc076-0df2-4574-81fd-701e4ee5407f-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Eingabefrist: BGER HIN l 13602 l BKP 282 Wandbekleidung aus Holz
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 25.01.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/1ddfc
+ 076-0df2-4574-81fd-701e4ee5407f/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/1ddfc076-0df2-4574-81fd-701e4ee5407f
+URL:https://auftragsregister.ch/de/auftrag/1ddfc076-0df2-4574-81fd-701e4ee5
+ 407f/
+LOCATION:Hinwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BGER HIN l 13602 l BKP 282 Wandbekleidung aus Hol
+ z
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

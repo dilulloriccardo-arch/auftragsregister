@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac85d55e-e74f-4230-bd37-3243a012a9a2-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Eingabefrist: Sanierung Sonnmatt- und Längackerstrasse\, Aarburg
+DESCRIPTION:Auftraggeber: Gemeinde Aarburg - Bau Planung Umwelt\nEingabefri
+ st: 15.01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/a
+ uftrag/ac85d55e-e74f-4230-bd37-3243a012a9a2/\nAmtliche Publikation: https:
+ //www.simap.ch/de/project-detail/ac85d55e-e74f-4230-bd37-3243a012a9a2
+URL:https://auftragsregister.ch/de/auftrag/ac85d55e-e74f-4230-bd37-3243a012
+ a9a2/
+LOCATION:Aarburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Sonnmatt- und Längackerstrasse\, Aarbu
+ rg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

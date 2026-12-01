@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8c8684-f82d-4736-a810-e154ea28692b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270107T110000Z
+SUMMARY:Submission deadline: Muttenz - Berufsbildungs-Zentrum (BBZ) / Metal
+ lbaufertigteile
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 7 Jan 2027\, 12:00\nIn the register: https://au
+ ftragsregister.ch/en/auftrag/0e8c8684-f82d-4736-a810-e154ea28692b/\nOffici
+ al publication: https://www.simap.ch/en/project-detail/0e8c8684-f82d-4736-
+ a810-e154ea28692b
+URL:https://auftragsregister.ch/en/auftrag/0e8c8684-f82d-4736-a810-e154ea28
+ 692b/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Muttenz - Berufsbildungs-Zentrum (BBZ) / M
+ etallbaufertigteile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

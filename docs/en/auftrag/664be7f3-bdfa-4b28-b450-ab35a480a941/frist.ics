@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:664be7f3-bdfa-4b28-b450-ab35a480a941-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T220000Z
+SUMMARY:Submission deadline: Logistics partner for the storage\, logistical
+  management\, and—where required—order picking and delivery of protect
+ ive equipment and disinfectants
+DESCRIPTION:Public buyer: ZüriPharm AG\nSubmission deadline: 15 Jan 2027
+ \, 23:00\nIn the register: https://auftragsregister.ch/en/auftrag/664be7f3
+ -bdfa-4b28-b450-ab35a480a941/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/664be7f3-bdfa-4b28-b450-ab35a480a941
+URL:https://auftragsregister.ch/en/auftrag/664be7f3-bdfa-4b28-b450-ab35a480
+ a941/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Logistics partner for the storage\, logist
+ ical management\, and—where required—order picking and delivery of pro
+ tective equipment and disinfectants
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

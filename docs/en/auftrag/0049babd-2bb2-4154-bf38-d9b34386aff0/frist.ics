@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0049babd-2bb2-4154-bf38-d9b34386aff0-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Submission deadline: procurement of hand disinfectant
+DESCRIPTION:Public buyer: ZüriPharm AG\nSubmission deadline: 15 Jan 2027
+ \, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/0049babd
+ -2bb2-4154-bf38-d9b34386aff0/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/0049babd-2bb2-4154-bf38-d9b34386aff0
+URL:https://auftragsregister.ch/en/auftrag/0049babd-2bb2-4154-bf38-d9b34386
+ aff0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: procurement of hand disinfectant
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

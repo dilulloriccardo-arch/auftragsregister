@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13315784-d1b8-4d46-8c39-7eacc32c2838-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Submission deadline: Non-walk-in transformer substations
+DESCRIPTION:Public buyer: BKW Energie AG - Procurement Services\nSubmission
+  deadline: 8 Feb 2027\, 23:59\nIn the register: https://auftragsregister
+ .ch/en/auftrag/13315784-d1b8-4d46-8c39-7eacc32c2838/\nOfficial publication
+ : https://www.simap.ch/en/project-detail/13315784-d1b8-4d46-8c39-7eacc32c2
+ 838
+URL:https://auftragsregister.ch/en/auftrag/13315784-d1b8-4d46-8c39-7eacc32c
+ 2838/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Non-walk-in transformer substations
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

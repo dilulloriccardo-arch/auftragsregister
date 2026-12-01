@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8c8684-f82d-4736-a810-e154ea28692b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270107T110000Z
+SUMMARY:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / Metallbaufer
+ tigteile
+DESCRIPTION:Auftraggeber: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nEingabefrist: 07.01.2027\, 12.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/0e8c8684-f82d-4736-a810-e154ea28692b/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/0e8c8684-f82d-4736-a810-e15
+ 4ea28692b
+URL:https://auftragsregister.ch/de/auftrag/0e8c8684-f82d-4736-a810-e154ea28
+ 692b/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / Metallba
+ ufertigteile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

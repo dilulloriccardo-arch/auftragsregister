@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a36656de-ddeb-4722-bb64-27f8e88ca3d1-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : 25-08 Collège latin NE - Assainissement et r
+ éaffectation / CFC 273.0 Portes intérieures en bois
+DESCRIPTION:Acheteur public : Ville de Neuchâtel - Service du patrimoine
+  bâti\nDélai de remise : 22.01.2027\, 12 h 00\nDans le registre 
+ : https://auftragsregister.ch/fr/auftrag/a36656de-ddeb-4722-bb64-27f8e88ca
+ 3d1/\nPublication officielle : https://www.simap.ch/fr/project-detail/a3
+ 6656de-ddeb-4722-bb64-27f8e88ca3d1
+URL:https://auftragsregister.ch/fr/auftrag/a36656de-ddeb-4722-bb64-27f8e88c
+ a3d1/
+LOCATION:Neuchâtel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 25-08 Collège latin NE - Assainissement e
+ t réaffectation / CFC 273.0 Portes intérieures en bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

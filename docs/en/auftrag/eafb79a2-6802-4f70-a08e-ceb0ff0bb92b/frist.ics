@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eafb79a2-6802-4f70-a08e-ceb0ff0bb92b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Submission deadline: Procurement of an Occupancy Monitoring System 
+ for University Facilities (BMS-UniBE)
+DESCRIPTION:Public buyer: Unversität Bern Stab der Universitätsleitung\nS
+ ubmission deadline: 25 Jan 2027\, 23:59\nIn the register: https://auftra
+ gsregister.ch/en/auftrag/eafb79a2-6802-4f70-a08e-ceb0ff0bb92b/\nOfficial p
+ ublication: https://www.simap.ch/en/project-detail/eafb79a2-6802-4f70-a08e
+ -ceb0ff0bb92b
+URL:https://auftragsregister.ch/en/auftrag/eafb79a2-6802-4f70-a08e-ceb0ff0b
+ b92b/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Procurement of an Occupancy Monitoring Sys
+ tem for University Facilities (BMS-UniBE)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

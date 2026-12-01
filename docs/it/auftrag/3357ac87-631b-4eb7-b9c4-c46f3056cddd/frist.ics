@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3357ac87-631b-4eb7-b9c4-c46f3056cddd-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270121T100000Z
+SUMMARY:Scadenza: Appalto quadro - Fornitura sottostazioni scambio termico
+DESCRIPTION:Ente pubblico: +Calore SA\nScadenza: 21.01.2027\, 11:00\nNel re
+ gistro: https://auftragsregister.ch/it/auftrag/3357ac87-631b-4eb7-b9c4-c46
+ f3056cddd/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detai
+ l/3357ac87-631b-4eb7-b9c4-c46f3056cddd
+URL:https://auftragsregister.ch/it/auftrag/3357ac87-631b-4eb7-b9c4-c46f3056
+ cddd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Appalto quadro - Fornitura sottostazioni scambio term
+ ico
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

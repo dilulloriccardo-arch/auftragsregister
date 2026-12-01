@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:99de76e4-db21-49f4-9d82-576897f51863-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20261221T110000Z
+SUMMARY:Délai de remise : Sanierung Hallenbad Feldacker\, Mels / BKP 244
+  Lüftungsanlagen
+DESCRIPTION:Acheteur public : Politische Gemeinde Mels\nDélai de remise
+  : 21.12.2026\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/99de76e4-db21-49f4-9d82-576897f51863/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/99de76e4-db21-49f4-9d82-57
+ 6897f51863
+URL:https://auftragsregister.ch/fr/auftrag/99de76e4-db21-49f4-9d82-576897f5
+ 1863/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Hallenbad Feldacker\, Mels / BKP
+  244 Lüftungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

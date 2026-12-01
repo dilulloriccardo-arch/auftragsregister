@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:664be7f3-bdfa-4b28-b450-ab35a480a941-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T220000Z
+SUMMARY:Eingabefrist: Logistikpartner für die Lagerung\, die logistische B
+ ewirtschaftung und im Bedarfsfall die Kommissionierung und Auslieferung vo
+ n Schutzmaterialien und Desinfektionsmitteln
+DESCRIPTION:Auftraggeber: ZüriPharm AG\nEingabefrist: 15.01.2027\, 23.00 
+ Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/664be7f3-bdfa-4b2
+ 8-b450-ab35a480a941/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/664be7f3-bdfa-4b28-b450-ab35a480a941
+URL:https://auftragsregister.ch/de/auftrag/664be7f3-bdfa-4b28-b450-ab35a480
+ a941/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Logistikpartner für die Lagerung\, die logistisc
+ he Bewirtschaftung und im Bedarfsfall die Kommissionierung und Auslieferun
+ g von Schutzmaterialien und Desinfektionsmitteln
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

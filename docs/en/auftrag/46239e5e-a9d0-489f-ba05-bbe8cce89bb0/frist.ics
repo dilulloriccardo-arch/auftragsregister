@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46239e5e-a9d0-489f-ba05-bbe8cce89bb0-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Submission deadline: Turbenthal\, SABA Tösstalstrasse Rämismühle
+ \, Ac/mm
+DESCRIPTION:Public buyer: Baudirektion Kanton Zürich\, Tiefbauamt\, Abt. P
+ rojektieren und Realisieren\nSubmission deadline: 22 Jan 2027\, 10:00\nI
+ n the register: https://auftragsregister.ch/en/auftrag/46239e5e-a9d0-489f-
+ ba05-bbe8cce89bb0/\nOfficial publication: https://www.simap.ch/en/project-
+ detail/46239e5e-a9d0-489f-ba05-bbe8cce89bb0
+URL:https://auftragsregister.ch/en/auftrag/46239e5e-a9d0-489f-ba05-bbe8cce8
+ 9bb0/
+LOCATION:Zell / Turbenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Turbenthal\, SABA Tösstalstrasse Rämism
+ ühle\, Ac/mm
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

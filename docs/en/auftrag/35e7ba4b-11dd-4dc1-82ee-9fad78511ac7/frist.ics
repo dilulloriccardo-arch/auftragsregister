@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35e7ba4b-11dd-4dc1-82ee-9fad78511ac7-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Submission deadline: Smartphones 2027
+DESCRIPTION:Public buyer: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nSu
+ bmission deadline: 14 Jan 2027\, 12:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/35e7ba4b-11dd-4dc1-82ee-9fad78511ac7/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/35e7ba4b-11dd-4dc1-82ee-
+ 9fad78511ac7
+URL:https://auftragsregister.ch/en/auftrag/35e7ba4b-11dd-4dc1-82ee-9fad7851
+ 1ac7/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Smartphones 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

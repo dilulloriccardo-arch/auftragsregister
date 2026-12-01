@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82a69889-dc6c-48eb-8d26-490b377d0396-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Submission deadline: 42100 Aménagements Extérieurs Communal Mixte
+  à Veyrier
+DESCRIPTION:Public buyer: Commune de Veyrier (bureau architech )\nSubmissio
+ n deadline: 25 Jan 2027\, 12:00\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/82a69889-dc6c-48eb-8d26-490b377d0396/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/82a69889-dc6c-48eb-8d26-490b377
+ d0396
+URL:https://auftragsregister.ch/en/auftrag/82a69889-dc6c-48eb-8d26-490b377d
+ 0396/
+LOCATION:Veyrier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 42100 Aménagements Extérieurs Communal M
+ ixte à Veyrier
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

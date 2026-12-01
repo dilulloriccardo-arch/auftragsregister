@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab128a26-fa54-4b29-a579-dd3d094ee4c8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270113T140000Z
+SUMMARY:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / Betriebseinr
+ ichtungen Labor
+DESCRIPTION:Auftraggeber: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nEingabefrist: 13.01.2027\, 15.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/ab128a26-fa54-4b29-a579-dd3d094ee4c8/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/ab128a26-fa54-4b29-a579-dd3
+ d094ee4c8
+URL:https://auftragsregister.ch/de/auftrag/ab128a26-fa54-4b29-a579-dd3d094e
+ e4c8/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / Betriebs
+ einrichtungen Labor
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

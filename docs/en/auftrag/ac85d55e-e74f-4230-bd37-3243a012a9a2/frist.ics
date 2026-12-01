@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac85d55e-e74f-4230-bd37-3243a012a9a2-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Submission deadline: Sanierung Sonnmatt- und Längackerstrasse\, Aa
+ rburg
+DESCRIPTION:Public buyer: Gemeinde Aarburg - Bau Planung Umwelt\nSubmission
+  deadline: 15 Jan 2027\, 16:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/ac85d55e-e74f-4230-bd37-3243a012a9a2/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/ac85d55e-e74f-4230-bd37-3243a012
+ a9a2
+URL:https://auftragsregister.ch/en/auftrag/ac85d55e-e74f-4230-bd37-3243a012
+ a9a2/
+LOCATION:Aarburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Sonnmatt- und Längackerstrasse\
+ , Aarburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

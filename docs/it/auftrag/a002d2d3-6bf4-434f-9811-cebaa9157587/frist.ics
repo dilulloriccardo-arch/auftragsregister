@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a002d2d3-6bf4-434f-9811-cebaa9157587-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: (b26043-4) Instandsetzung Taubenstrasse 16\, Bern / BKP 2
+ 15
+DESCRIPTION:Ente pubblico: Bundesamt für Bauten und Logistik BBL\nScadenza
+ : 12.02.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag
+ /a002d2d3-6bf4-434f-9811-cebaa9157587/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/a002d2d3-6bf4-434f-9811-cebaa9157587
+URL:https://auftragsregister.ch/it/auftrag/a002d2d3-6bf4-434f-9811-cebaa915
+ 7587/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: (b26043-4) Instandsetzung Taubenstrasse 16\, Bern / B
+ KP 215
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35e7ba4b-11dd-4dc1-82ee-9fad78511ac7-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Délai de remise : Smartphones 2027
+DESCRIPTION:Acheteur public : BERNMOBIL Städt. Verkehrsbetriebe Bern (SV
+ B)\nDélai de remise : 14.01.2027\, 12 h 00\nDans le registre : ht
+ tps://auftragsregister.ch/fr/auftrag/35e7ba4b-11dd-4dc1-82ee-9fad78511ac7/
+ \nPublication officielle : https://www.simap.ch/fr/project-detail/35e7ba
+ 4b-11dd-4dc1-82ee-9fad78511ac7
+URL:https://auftragsregister.ch/fr/auftrag/35e7ba4b-11dd-4dc1-82ee-9fad7851
+ 1ac7/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Smartphones 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c1b81cb-f416-45ff-aa5c-8183f6242651-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270430T215900Z
+SUMMARY:Submission deadline: Ersatz Polizeiboot P40 Bielersee
+DESCRIPTION:Public buyer: Kantonspolizei Bern\nSubmission deadline: 30 Apr
+  2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/4c
+ 1b81cb-f416-45ff-aa5c-8183f6242651/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/4c1b81cb-f416-45ff-aa5c-8183f6242651
+URL:https://auftragsregister.ch/en/auftrag/4c1b81cb-f416-45ff-aa5c-8183f624
+ 2651/
+LOCATION:Twann
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ersatz Polizeiboot P40 Bielersee
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

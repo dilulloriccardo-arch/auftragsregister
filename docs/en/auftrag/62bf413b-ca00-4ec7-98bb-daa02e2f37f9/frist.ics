@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62bf413b-ca00-4ec7-98bb-daa02e2f37f9-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270108T100000Z
+SUMMARY:Submission deadline: Sanierung Glaubenbergstrasse\, Abschnitt Finst
+ erwald - Stillaubbücke: Strassensanierung und Werkleitungsausbau
+DESCRIPTION:Public buyer: Gemeinde Entlebuch (Felder+Partner Bauingenieure 
+ AG)\nSubmission deadline: 8 Jan 2027\, 11:00\nIn the register: https://a
+ uftragsregister.ch/en/auftrag/62bf413b-ca00-4ec7-98bb-daa02e2f37f9/\nOffic
+ ial publication: https://www.simap.ch/en/project-detail/62bf413b-ca00-4ec7
+ -98bb-daa02e2f37f9
+URL:https://auftragsregister.ch/en/auftrag/62bf413b-ca00-4ec7-98bb-daa02e2f
+ 37f9/
+LOCATION:Entlebuch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Glaubenbergstrasse\, Abschnitt F
+ insterwald - Stillaubbücke: Strassensanierung und Werkleitungsausbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

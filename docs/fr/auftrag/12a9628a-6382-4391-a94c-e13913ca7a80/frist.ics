@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12a9628a-6382-4391-a94c-e13913ca7a80-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Délai de remise : Beschaffung von Flächendesinfektionsmittel
+DESCRIPTION:Acheteur public : ZüriPharm AG\nDélai de remise : 15.01.2
+ 027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/12a9628a-6382-4391-a94c-e13913ca7a80/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/12a9628a-6382-4391-a94c-e13913ca7a80
+URL:https://auftragsregister.ch/fr/auftrag/12a9628a-6382-4391-a94c-e13913ca
+ 7a80/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Flächendesinfektionsmitte
+ l
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

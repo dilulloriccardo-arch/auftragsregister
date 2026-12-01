@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cd2dae9b-6306-4d3d-a7a4-682590319da3-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Submission deadline: CAP _ Centre Archives et Patrimoine\, La Chaux
+ -de-Fonds. Lot-1603_dossier_AO_CFC_273_0_Portes_interieures_bois
+DESCRIPTION:Public buyer: Service des bâtiments de l'Etat de Neuchâtel - 
+ DOSP\nSubmission deadline: 27 Jan 2027\, 23:59\nIn the register: https:/
+ /auftragsregister.ch/en/auftrag/cd2dae9b-6306-4d3d-a7a4-682590319da3/\nOff
+ icial publication: https://www.simap.ch/en/project-detail/cd2dae9b-6306-4d
+ 3d-a7a4-682590319da3
+URL:https://auftragsregister.ch/en/auftrag/cd2dae9b-6306-4d3d-a7a4-68259031
+ 9da3/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CAP _ Centre Archives et Patrimoine\, La C
+ haux-de-Fonds. Lot-1603_dossier_AO_CFC_273_0_Portes_interieures_bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc978c0a-1458-4288-8c95-7a3b33b1c0f8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : 27710 Cloisons Mobiles Equipement Communal Mix
+ te à Veyrier
+DESCRIPTION:Acheteur public : Commune de Veyrier (bureau architech )\nDé
+ lai de remise : 25.01.2027\, 12 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/cc978c0a-1458-4288-8c95-7a3b33b1c0f8/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/cc978c0a-1458
+ -4288-8c95-7a3b33b1c0f8
+URL:https://auftragsregister.ch/fr/auftrag/cc978c0a-1458-4288-8c95-7a3b33b1
+ c0f8/
+LOCATION:Veyrier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 27710 Cloisons Mobiles Equipement Communal
+  Mixte à Veyrier
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dc82bbd-ea39-4d9c-9da2-0becae5620df-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270106T150000Z
+SUMMARY:Délai de remise : Neubau SUHRENTAL Alterszentrum\, Schöftland: 
+ Fachplanung HLKS inkl. Fachkoordination Gebäudetechnik\, Entwässerungs- 
+ und Kanalisationsplanung\, Koordination Werkleitungen
+DESCRIPTION:Acheteur public : Suhrental Alterszentrum AG (H. Limacher Par
+ tner AG)\nDélai de remise : 06.01.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/8dc82bbd-ea39-4d9c-9da2-0becae
+ 5620df/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /8dc82bbd-ea39-4d9c-9da2-0becae5620df
+URL:https://auftragsregister.ch/fr/auftrag/8dc82bbd-ea39-4d9c-9da2-0becae56
+ 20df/
+LOCATION:Schöftland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau SUHRENTAL Alterszentrum\, Schöftla
+ nd: Fachplanung HLKS inkl. Fachkoordination Gebäudetechnik\, Entwässerun
+ gs- und Kanalisationsplanung\, Koordination Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

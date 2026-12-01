@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5154362-ac6e-4dca-9f79-ecd914912f7d-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270321T225900Z
+SUMMARY:Eingabefrist: Rangierfahrzeuge Typ Geaf 2/2
+DESCRIPTION:Auftraggeber: Rhätische Bahn AG\nEingabefrist: 21.03.2027\, 23
+ .59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/c5154362-ac6
+ e-4dca-9f79-ecd914912f7d/\nAmtliche Publikation: https://www.simap.ch/de/p
+ roject-detail/c5154362-ac6e-4dca-9f79-ecd914912f7d
+URL:https://auftragsregister.ch/de/auftrag/c5154362-ac6e-4dca-9f79-ecd91491
+ 2f7d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rangierfahrzeuge Typ Geaf 2/2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

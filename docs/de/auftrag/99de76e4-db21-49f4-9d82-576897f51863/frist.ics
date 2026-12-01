@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:99de76e4-db21-49f4-9d82-576897f51863-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20261221T110000Z
+SUMMARY:Eingabefrist: Sanierung Hallenbad Feldacker\, Mels / BKP 244 Lüftu
+ ngsanlagen
+DESCRIPTION:Auftraggeber: Politische Gemeinde Mels\nEingabefrist: 21.12.202
+ 6\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/99de76
+ e4-db21-49f4-9d82-576897f51863/\nAmtliche Publikation: https://www.simap.c
+ h/de/project-detail/99de76e4-db21-49f4-9d82-576897f51863
+URL:https://auftragsregister.ch/de/auftrag/99de76e4-db21-49f4-9d82-576897f5
+ 1863/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Hallenbad Feldacker\, Mels / BKP 244 L
+ üftungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

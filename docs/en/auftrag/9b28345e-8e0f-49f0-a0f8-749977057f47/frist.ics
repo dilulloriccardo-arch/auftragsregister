@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b28345e-8e0f-49f0-a0f8-749977057f47-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Submission deadline: CSE - Centre Scolaire de Erde / Conthey - CFC 
+ 281.6 carrelage
+DESCRIPTION:Public buyer: Commune de Conthey\nSubmission deadline: 28 Jan
+  2027\nIn the register: https://auftragsregister.ch/en/auftrag/9b28345e-8
+ e0f-49f0-a0f8-749977057f47/\nOfficial publication: https://www.simap.ch/en
+ /project-detail/9b28345e-8e0f-49f0-a0f8-749977057f47
+URL:https://auftragsregister.ch/en/auftrag/9b28345e-8e0f-49f0-a0f8-74997705
+ 7f47/
+LOCATION:Erde
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CSE - Centre Scolaire de Erde / Conthey - 
+ CFC 281.6 carrelage
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

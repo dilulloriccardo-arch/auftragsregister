@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:867f9fa4-f308-453b-9dbb-ce348cd51023-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Submission deadline: Renovation and Redesign of Friedhofstrasse in 
+ Kriens
+DESCRIPTION:Public buyer: Stadt Kriens\, Bau- und Umweltdepartement\nSubmis
+ sion deadline: 15 Jan 2027\, 16:00\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/867f9fa4-f308-453b-9dbb-ce348cd51023/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/867f9fa4-f308-453b-9dbb-ce34
+ 8cd51023
+URL:https://auftragsregister.ch/en/auftrag/867f9fa4-f308-453b-9dbb-ce348cd5
+ 1023/
+LOCATION:Kriens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Renovation and Redesign of Friedhofstrasse
+  in Kriens
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

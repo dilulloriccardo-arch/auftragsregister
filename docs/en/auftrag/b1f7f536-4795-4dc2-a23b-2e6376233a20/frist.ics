@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1f7f536-4795-4dc2-a23b-2e6376233a20-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Submission deadline: Procurement of FFP face masks without valves
+DESCRIPTION:Public buyer: ZüriPharm AG\nSubmission deadline: 15 Jan 2027
+ \, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/b1f7f536
+ -4795-4dc2-a23b-2e6376233a20/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/b1f7f536-4795-4dc2-a23b-2e6376233a20
+URL:https://auftragsregister.ch/en/auftrag/b1f7f536-4795-4dc2-a23b-2e637623
+ 3a20/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Procurement of FFP face masks without valv
+ es
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

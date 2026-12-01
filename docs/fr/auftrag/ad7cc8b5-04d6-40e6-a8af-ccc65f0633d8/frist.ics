@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Délai de remise : Beschaffung von Einweg-Kopfhauben
+DESCRIPTION:Acheteur public : ZüriPharm AG\nDélai de remise : 15.01.2
+ 027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8
+URL:https://auftragsregister.ch/fr/auftrag/ad7cc8b5-04d6-40e6-a8af-ccc65f06
+ 33d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Einweg-Kopfhauben
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

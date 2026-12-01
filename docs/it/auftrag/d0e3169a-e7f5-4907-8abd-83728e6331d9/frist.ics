@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d0e3169a-e7f5-4907-8abd-83728e6331d9-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Scadenza: Umgang mit Boden in der Stadt Zürich - Aufzeigen von Han
+ dlungsbedarf\, Erstellung Konzept sowie Projektunterstützung
+DESCRIPTION:Ente pubblico: TED - Grün Stadt Zürich (GSZ)\nScadenza: 15.01
+ .2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/d0e316
+ 9a-e7f5-4907-8abd-83728e6331d9/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/d0e3169a-e7f5-4907-8abd-83728e6331d9
+URL:https://auftragsregister.ch/it/auftrag/d0e3169a-e7f5-4907-8abd-83728e63
+ 31d9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Umgang mit Boden in der Stadt Zürich - Aufzeigen von
+  Handlungsbedarf\, Erstellung Konzept sowie Projektunterstützung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

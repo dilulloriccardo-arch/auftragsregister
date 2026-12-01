@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:63a047fd-300f-4cd5-ada7-25a5025b3eb3-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Délai de remise : P23.0434_Spiez Honrich\, construction d'une no
+ uvelle étable pour les bovins_CFC 231.51
+DESCRIPTION:Acheteur public : Amt für Grundstücke und Gebäude des Kant
+ ons Bern (AGG)\nDélai de remise : 22.01.2027\, 23 h 59\nDans le reg
+ istre : https://auftragsregister.ch/fr/auftrag/63a047fd-300f-4cd5-ada7-2
+ 5a5025b3eb3/\nPublication officielle : https://www.simap.ch/fr/project-d
+ etail/63a047fd-300f-4cd5-ada7-25a5025b3eb3
+URL:https://auftragsregister.ch/fr/auftrag/63a047fd-300f-4cd5-ada7-25a5025b
+ 3eb3/
+LOCATION:Hondrich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : P23.0434_Spiez Honrich\, construction d'un
+ e nouvelle étable pour les bovins_CFC 231.51
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

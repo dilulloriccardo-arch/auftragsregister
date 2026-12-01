@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5154362-ac6e-4dca-9f79-ecd914912f7d-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270321T225900Z
+SUMMARY:Scadenza: Rangierfahrzeuge Typ Geaf 2/2
+DESCRIPTION:Ente pubblico: Rhätische Bahn AG\nScadenza: 21.03.2027\, 23:59
+ \nNel registro: https://auftragsregister.ch/it/auftrag/c5154362-ac6e-4dca-
+ 9f79-ecd914912f7d/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/c5154362-ac6e-4dca-9f79-ecd914912f7d
+URL:https://auftragsregister.ch/it/auftrag/c5154362-ac6e-4dca-9f79-ecd91491
+ 2f7d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rangierfahrzeuge Typ Geaf 2/2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

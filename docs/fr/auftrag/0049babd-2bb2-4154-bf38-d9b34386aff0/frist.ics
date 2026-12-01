@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0049babd-2bb2-4154-bf38-d9b34386aff0-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Délai de remise : Beschaffung von Händedesinfektionsmittel
+DESCRIPTION:Acheteur public : ZüriPharm AG\nDélai de remise : 15.01.2
+ 027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/0049babd-2bb2-4154-bf38-d9b34386aff0/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/0049babd-2bb2-4154-bf38-d9b34386aff0
+URL:https://auftragsregister.ch/fr/auftrag/0049babd-2bb2-4154-bf38-d9b34386
+ aff0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Händedesinfektionsmittel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

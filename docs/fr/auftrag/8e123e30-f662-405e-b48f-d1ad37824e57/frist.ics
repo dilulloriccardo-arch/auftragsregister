@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e123e30-f662-405e-b48f-d1ad37824e57-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : Rahmenvertrag für schulische ICT-Endgeräte
+DESCRIPTION:Acheteur public : Schule Pfäffikon ZH\nDélai de remise : 
+ 22.01.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/8e123e30-f662-405e-b48f-d1ad37824e57/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/8e123e30-f662-405e-b48f-d1ad37
+ 824e57
+URL:https://auftragsregister.ch/fr/auftrag/8e123e30-f662-405e-b48f-d1ad3782
+ 4e57/
+LOCATION:Pfäffikon ZH
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rahmenvertrag für schulische ICT-Endgerä
+ te
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

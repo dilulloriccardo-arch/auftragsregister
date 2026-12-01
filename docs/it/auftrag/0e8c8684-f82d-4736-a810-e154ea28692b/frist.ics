@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8c8684-f82d-4736-a810-e154ea28692b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270107T110000Z
+SUMMARY:Scadenza: Muttenz - Berufsbildungs-Zentrum (BBZ) / Metallbaufertigt
+ eile
+DESCRIPTION:Ente pubblico: Zentrale Beschaffungsstelle Kanton Basel-Landsch
+ aft\nScadenza: 07.01.2027\, 12:00\nNel registro: https://auftragsregister.
+ ch/it/auftrag/0e8c8684-f82d-4736-a810-e154ea28692b/\nPubblicazione ufficia
+ le: https://www.simap.ch/it/project-detail/0e8c8684-f82d-4736-a810-e154ea2
+ 8692b
+URL:https://auftragsregister.ch/it/auftrag/0e8c8684-f82d-4736-a810-e154ea28
+ 692b/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Muttenz - Berufsbildungs-Zentrum (BBZ) / Metallbaufer
+ tigteile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

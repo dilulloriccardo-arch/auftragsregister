@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fb8c0e3-31de-4d15-a2a8-98c1b08acaa9-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Scadenza: Revitalisation ruisseau des Rochettes: plantations et ent
+ retien
+DESCRIPTION:Ente pubblico: Commune de Cossonay\, service technique (p.A. Ho
+ linger SA)\nScadenza: 01.02.2027\, 11:00\nNel registro: https://auftragsre
+ gister.ch/it/auftrag/7fb8c0e3-31de-4d15-a2a8-98c1b08acaa9/\nPubblicazione 
+ ufficiale: https://www.simap.ch/it/project-detail/7fb8c0e3-31de-4d15-a2a8-
+ 98c1b08acaa9
+URL:https://auftragsregister.ch/it/auftrag/7fb8c0e3-31de-4d15-a2a8-98c1b08a
+ caa9/
+LOCATION:Cossonay
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Revitalisation ruisseau des Rochettes: plantations et
+  entretien
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

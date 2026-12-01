@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6be7e59c-e5d6-4add-9823-5d15db605faa-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Délai de remise : Beschaffung von Hygienemasken IIR
+DESCRIPTION:Acheteur public : ZüriPharm AG\nDélai de remise : 15.01.2
+ 027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/6be7e59c-e5d6-4add-9823-5d15db605faa/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/6be7e59c-e5d6-4add-9823-5d15db605faa
+URL:https://auftragsregister.ch/fr/auftrag/6be7e59c-e5d6-4add-9823-5d15db60
+ 5faa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Hygienemasken IIR
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

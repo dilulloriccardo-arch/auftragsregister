@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:664be7f3-bdfa-4b28-b450-ab35a480a941-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T220000Z
+SUMMARY:Délai de remise : Logistikpartner für die Lagerung\, die logist
+ ische Bewirtschaftung und im Bedarfsfall die Kommissionierung und Ausliefe
+ rung von Schutzmaterialien und Desinfektionsmitteln
+DESCRIPTION:Acheteur public : ZüriPharm AG\nDélai de remise : 15.01.2
+ 027\, 23 h 00\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/664be7f3-bdfa-4b28-b450-ab35a480a941/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/664be7f3-bdfa-4b28-b450-ab35a480a941
+URL:https://auftragsregister.ch/fr/auftrag/664be7f3-bdfa-4b28-b450-ab35a480
+ a941/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Logistikpartner für die Lagerung\, die lo
+ gistische Bewirtschaftung und im Bedarfsfall die Kommissionierung und Ausl
+ ieferung von Schutzmaterialien und Desinfektionsmitteln
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

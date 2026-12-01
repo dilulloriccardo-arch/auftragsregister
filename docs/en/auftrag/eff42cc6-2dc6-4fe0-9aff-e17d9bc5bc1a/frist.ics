@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eff42cc6-2dc6-4fe0-9aff-e17d9bc5bc1a-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Submission deadline: Scientific/Technical Project Support
+DESCRIPTION:Public buyer: armasuisse Ressourcen und Support CC WTO\nSubmiss
+ ion deadline: 8 Feb 2027\, 16:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/eff42cc6-2dc6-4fe0-9aff-e17d9bc5bc1a/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/eff42cc6-2dc6-4fe0-9aff-e17d9b
+ c5bc1a
+URL:https://auftragsregister.ch/en/auftrag/eff42cc6-2dc6-4fe0-9aff-e17d9bc5
+ bc1a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Scientific/Technical Project Support
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

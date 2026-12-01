@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82a69889-dc6c-48eb-8d26-490b377d0396-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Scadenza: 42100 Aménagements Extérieurs Communal Mixte à Veyrier
+DESCRIPTION:Ente pubblico: Commune de Veyrier (bureau architech )\nScadenza
+ : 25.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /82a69889-dc6c-48eb-8d26-490b377d0396/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/82a69889-dc6c-48eb-8d26-490b377d0396
+URL:https://auftragsregister.ch/it/auftrag/82a69889-dc6c-48eb-8d26-490b377d
+ 0396/
+LOCATION:Veyrier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 42100 Aménagements Extérieurs Communal Mixte à Vey
+ rier
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

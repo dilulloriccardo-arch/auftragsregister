@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a126cbec-c898-4832-907a-331a9d21b3ed-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Délai de remise : CAP _ Centre Archives et Patrimoine\, La Chaux
+ -de-Fonds. Lot 2001 - Aménagement extérieur\, CFC 4 Aménagements extér
+ ieurs
+DESCRIPTION:Acheteur public : Service des bâtiments de l'Etat de Neuchâ
+ tel - DOSP\nDélai de remise : 27.01.2027\, 23 h 59\nDans le registr
+ e : https://auftragsregister.ch/fr/auftrag/a126cbec-c898-4832-907a-331a9
+ d21b3ed/\nPublication officielle : https://www.simap.ch/fr/project-detai
+ l/a126cbec-c898-4832-907a-331a9d21b3ed
+URL:https://auftragsregister.ch/fr/auftrag/a126cbec-c898-4832-907a-331a9d21
+ b3ed/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CAP _ Centre Archives et Patrimoine\, La C
+ haux-de-Fonds. Lot 2001 - Aménagement extérieur\, CFC 4 Aménagements ex
+ térieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6259e9aa-22c6-4274-a20b-56b87fd920df-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270119T100000Z
+SUMMARY:Délai de remise : erzo ARA\, Klärschlammtrocknung Oftringen - E
+ lektroinstallationen
+DESCRIPTION:Acheteur public : erzo ARA (Reatech AG)\nDélai de remise :
+  19.01.2027\, 11 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/6259e9aa-22c6-4274-a20b-56b87fd920df/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/6259e9aa-22c6-4274-a20b-56b87f
+ d920df
+URL:https://auftragsregister.ch/fr/auftrag/6259e9aa-22c6-4274-a20b-56b87fd9
+ 20df/
+LOCATION:Oftringen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : erzo ARA\, Klärschlammtrocknung Oftringen
+  - Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

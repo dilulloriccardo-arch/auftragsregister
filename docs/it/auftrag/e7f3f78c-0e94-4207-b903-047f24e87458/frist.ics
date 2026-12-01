@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7f3f78c-0e94-4207-b903-047f24e87458-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Scadenza: Schulraumerweiterung Herrenhof\, Uzwil\; BKP 271 Gipserar
+ beiten
+DESCRIPTION:Ente pubblico: Gemeinde Uzwil\nScadenza: 25.01.2027\, 16:00\nNe
+ l registro: https://auftragsregister.ch/it/auftrag/e7f3f78c-0e94-4207-b903
+ -047f24e87458/\nPubblicazione ufficiale: https://www.simap.ch/it/project-d
+ etail/e7f3f78c-0e94-4207-b903-047f24e87458
+URL:https://auftragsregister.ch/it/auftrag/e7f3f78c-0e94-4207-b903-047f24e8
+ 7458/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schulraumerweiterung Herrenhof\, Uzwil\; BKP 271 Gips
+ erarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

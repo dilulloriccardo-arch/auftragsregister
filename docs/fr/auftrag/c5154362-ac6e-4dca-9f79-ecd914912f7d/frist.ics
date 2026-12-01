@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5154362-ac6e-4dca-9f79-ecd914912f7d-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270321T225900Z
+SUMMARY:Délai de remise : Rangierfahrzeuge Typ Geaf 2/2
+DESCRIPTION:Acheteur public : Rhätische Bahn AG\nDélai de remise : 21
+ .03.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/c5154362-ac6e-4dca-9f79-ecd914912f7d/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/c5154362-ac6e-4dca-9f79-ecd914912
+ f7d
+URL:https://auftragsregister.ch/fr/auftrag/c5154362-ac6e-4dca-9f79-ecd91491
+ 2f7d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rangierfahrzeuge Typ Geaf 2/2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

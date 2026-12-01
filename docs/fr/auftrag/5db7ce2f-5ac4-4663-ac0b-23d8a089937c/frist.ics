@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5db7ce2f-5ac4-4663-ac0b-23d8a089937c-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270111T153000Z
+SUMMARY:Délai de remise : Surélévation du Cycle d'Orientation Aubépin
+ e - CFC 214 : Construction bois
+DESCRIPTION:Acheteur public : Office cantonale des bâtiments (OCBA)\nDé
+ lai de remise : 11.01.2027\, 16 h 30\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/5db7ce2f-5ac4-4663-ac0b-23d8a089937c/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/5db7ce2f-5ac4
+ -4663-ac0b-23d8a089937c
+URL:https://auftragsregister.ch/fr/auftrag/5db7ce2f-5ac4-4663-ac0b-23d8a089
+ 937c/
+LOCATION:rue de l'aubépine 21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Surélévation du Cycle d'Orientation Aub
+ épine - CFC 214 : Construction bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:63a047fd-300f-4cd5-ada7-25a5025b3eb3-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Scadenza: P23.0342_Spiez Hondrich\, Inforama\, Neubau Rindviehstall
+ _BKP 231.51
+DESCRIPTION:Ente pubblico: Amt für Grundstücke und Gebäude des Kantons B
+ ern (AGG)\nScadenza: 22.01.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/63a047fd-300f-4cd5-ada7-25a5025b3eb3/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/63a047fd-300f-4cd5-ada7-2
+ 5a5025b3eb3
+URL:https://auftragsregister.ch/it/auftrag/63a047fd-300f-4cd5-ada7-25a5025b
+ 3eb3/
+LOCATION:Hondrich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: P23.0342_Spiez Hondrich\, Inforama\, Neubau Rindviehs
+ tall_BKP 231.51
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

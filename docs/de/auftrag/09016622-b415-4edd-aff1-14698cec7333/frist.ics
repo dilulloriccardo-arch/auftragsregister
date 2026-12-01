@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09016622-b415-4edd-aff1-14698cec7333-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270210T080000Z
+SUMMARY:Eingabefrist: BKP 379 Passkontrollschalter Feste Einrichtungen / P1
+ 9AA522 Erweiterung Passkontrollhalle (PKH)
+DESCRIPTION:Auftraggeber: Flughafen Zürich AG - Einfache Gesellschaft "Rau
+ mfachwerk"\nEingabefrist: 10.02.2027\, 9.00 Uhr\nIm Register: https://auf
+ tragsregister.ch/de/auftrag/09016622-b415-4edd-aff1-14698cec7333/\nAmtlich
+ e Publikation: https://www.simap.ch/de/project-detail/09016622-b415-4edd-a
+ ff1-14698cec7333
+URL:https://auftragsregister.ch/de/auftrag/09016622-b415-4edd-aff1-14698cec
+ 7333/
+LOCATION:Flughafen-Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 379 Passkontrollschalter Feste Einrichtungen 
+ / P19AA522 Erweiterung Passkontrollhalle (PKH)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93fd887b-b99e-46b3-932c-22ce0776395a-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270111T090000Z
+SUMMARY:Délai de remise : Travaux d'installation électriques et informa
+ tique pour un nouveau bâtiment pour l'Université de Fribourg\, situé à
+  la Rue des Cliniques 15 à Fribourg. L'affectation de ce bâtiment est d
+ édiée à la Faculté de Médecine.
+DESCRIPTION:Acheteur public : Université de Fribourg Service Infrastruct
+ ure\nDélai de remise : 11.01.2027\, 10 h 00\nDans le registre : h
+ ttps://auftragsregister.ch/fr/auftrag/93fd887b-b99e-46b3-932c-22ce0776395a
+ /\nPublication officielle : https://www.simap.ch/fr/project-detail/93fd8
+ 87b-b99e-46b3-932c-22ce0776395a
+URL:https://auftragsregister.ch/fr/auftrag/93fd887b-b99e-46b3-932c-22ce0776
+ 395a/
+LOCATION:Fribourg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Travaux d'installation électriques et inf
+ ormatique pour un nouveau bâtiment pour l'Université de Fribourg\, situ
+ é à la Rue des Cliniques 15 à Fribourg. L'affectation de ce bâtiment e
+ st dédiée à la Faculté de Médecine.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

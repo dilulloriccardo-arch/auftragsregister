@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:63a047fd-300f-4cd5-ada7-25a5025b3eb3-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Submission deadline: P23.0342_Spiez Hondrich\, Inforama\, Neubau Ri
+ ndviehstall_BKP 231.51
+DESCRIPTION:Public buyer: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nSubmission deadline: 22 Jan 2027\, 23:59\nIn the register: htt
+ ps://auftragsregister.ch/en/auftrag/63a047fd-300f-4cd5-ada7-25a5025b3eb3/\
+ nOfficial publication: https://www.simap.ch/en/project-detail/63a047fd-300
+ f-4cd5-ada7-25a5025b3eb3
+URL:https://auftragsregister.ch/en/auftrag/63a047fd-300f-4cd5-ada7-25a5025b
+ 3eb3/
+LOCATION:Hondrich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: P23.0342_Spiez Hondrich\, Inforama\, Neuba
+ u Rindviehstall_BKP 231.51
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

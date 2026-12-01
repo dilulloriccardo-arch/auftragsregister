@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86d99b3a-2a2a-47cd-b29a-22af17707b42-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270215T130000Z
+SUMMARY:Submission deadline: 423 Customer Information System (KIS): deliver
+ y of hardware components and service offerings.
+DESCRIPTION:Public buyer: Forchbahn AG\nSubmission deadline: 15 Feb 2027\
+ , 14:00\nIn the register: https://auftragsregister.ch/en/auftrag/86d99b3a-
+ 2a2a-47cd-b29a-22af17707b42/\nOfficial publication: https://www.simap.ch/e
+ n/project-detail/86d99b3a-2a2a-47cd-b29a-22af17707b42
+URL:https://auftragsregister.ch/en/auftrag/86d99b3a-2a2a-47cd-b29a-22af1770
+ 7b42/
+LOCATION:Forch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 423 Customer Information System (KIS): del
+ ivery of hardware components and service offerings.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

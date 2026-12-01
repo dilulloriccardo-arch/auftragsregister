@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f0cb949-6728-4d02-8ce3-3efe36028c5c-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Submission deadline: Schulraumerweiterung Herrenhof\, Uzwil\; BKP 2
+ 22/224 Bedachungs- und Spenglerarbeiten
+DESCRIPTION:Public buyer: Gemeinde Uzwil\nSubmission deadline: 25 Jan 202
+ 7\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/4f0cb94
+ 9-6728-4d02-8ce3-3efe36028c5c/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/4f0cb949-6728-4d02-8ce3-3efe36028c5c
+URL:https://auftragsregister.ch/en/auftrag/4f0cb949-6728-4d02-8ce3-3efe3602
+ 8c5c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Schulraumerweiterung Herrenhof\, Uzwil\; B
+ KP 222/224 Bedachungs- und Spenglerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

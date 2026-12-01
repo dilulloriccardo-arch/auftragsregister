@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13315784-d1b8-4d46-8c39-7eacc32c2838-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Eingabefrist: Nicht-begehbare Trafostationen
+DESCRIPTION:Auftraggeber: BKW Energie AG - Procurement Services\nEingabefri
+ st: 08.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/a
+ uftrag/13315784-d1b8-4d46-8c39-7eacc32c2838/\nAmtliche Publikation: https:
+ //www.simap.ch/de/project-detail/13315784-d1b8-4d46-8c39-7eacc32c2838
+URL:https://auftragsregister.ch/de/auftrag/13315784-d1b8-4d46-8c39-7eacc32c
+ 2838/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Nicht-begehbare Trafostationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

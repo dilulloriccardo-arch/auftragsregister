@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Eingabefrist: Beschaffung von Einweg-Kopfhauben
+DESCRIPTION:Auftraggeber: ZüriPharm AG\nEingabefrist: 15.01.2027\, 23.59 
+ Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/ad7cc8b5-04d6-40e
+ 6-a8af-ccc65f0633d8/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8
+URL:https://auftragsregister.ch/de/auftrag/ad7cc8b5-04d6-40e6-a8af-ccc65f06
+ 33d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung von Einweg-Kopfhauben
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:84f7fb6a-190d-4b9d-87cb-1f5ab43f8ccc-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270119T100000Z
+SUMMARY:Délai de remise : erzo ARA\, Klärschlammtrocknung Oftringen - S
+ chaltgerätekombinationen
+DESCRIPTION:Acheteur public : erzo ARA (Reatech AG)\nDélai de remise :
+  19.01.2027\, 11 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/84f7fb6a-190d-4b9d-87cb-1f5ab43f8ccc/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/84f7fb6a-190d-4b9d-87cb-1f5ab4
+ 3f8ccc
+URL:https://auftragsregister.ch/fr/auftrag/84f7fb6a-190d-4b9d-87cb-1f5ab43f
+ 8ccc/
+LOCATION:Oftringen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : erzo ARA\, Klärschlammtrocknung Oftringen
+  - Schaltgerätekombinationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

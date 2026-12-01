@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13315784-d1b8-4d46-8c39-7eacc32c2838-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Délai de remise : Stations MT/BT non accessibles
+DESCRIPTION:Acheteur public : BKW Energie AG - Procurement Services\nDél
+ ai de remise : 08.02.2027\, 23 h 59\nDans le registre : https://au
+ ftragsregister.ch/fr/auftrag/13315784-d1b8-4d46-8c39-7eacc32c2838/\nPublic
+ ation officielle : https://www.simap.ch/fr/project-detail/13315784-d1b8-
+ 4d46-8c39-7eacc32c2838
+URL:https://auftragsregister.ch/fr/auftrag/13315784-d1b8-4d46-8c39-7eacc32c
+ 2838/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Stations MT/BT non accessibles
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

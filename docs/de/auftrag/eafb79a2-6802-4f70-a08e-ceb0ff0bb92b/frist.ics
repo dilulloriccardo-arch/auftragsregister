@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eafb79a2-6802-4f70-a08e-ceb0ff0bb92b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Eingabefrist: Beschaffung eines Belegungsmesssystems für universit
+ äre Räumlichkeiten (BMS-UniBE)
+DESCRIPTION:Auftraggeber: Unversität Bern Stab der Universitätsleitung\nE
+ ingabefrist: 25.01.2027\, 23.59 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/eafb79a2-6802-4f70-a08e-ceb0ff0bb92b/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/eafb79a2-6802-4f70-a08e-ceb0ff0b
+ b92b
+URL:https://auftragsregister.ch/de/auftrag/eafb79a2-6802-4f70-a08e-ceb0ff0b
+ b92b/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung eines Belegungsmesssystems für unive
+ rsitäre Räumlichkeiten (BMS-UniBE)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

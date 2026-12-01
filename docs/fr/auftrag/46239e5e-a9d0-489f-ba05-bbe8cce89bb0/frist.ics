@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46239e5e-a9d0-489f-ba05-bbe8cce89bb0-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Délai de remise : Turbenthal\, SABA Tösstalstrasse Rämismühle
+ \, Ac/mm
+DESCRIPTION:Acheteur public : Baudirektion Kanton Zürich\, Tiefbauamt\, 
+ Abt. Projektieren und Realisieren\nDélai de remise : 22.01.2027\, 10 
+ h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/46239e
+ 5e-a9d0-489f-ba05-bbe8cce89bb0/\nPublication officielle : https://www.si
+ map.ch/fr/project-detail/46239e5e-a9d0-489f-ba05-bbe8cce89bb0
+URL:https://auftragsregister.ch/fr/auftrag/46239e5e-a9d0-489f-ba05-bbe8cce8
+ 9bb0/
+LOCATION:Zell / Turbenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Turbenthal\, SABA Tösstalstrasse Rämism
+ ühle\, Ac/mm
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

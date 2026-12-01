@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12a9628a-6382-4391-a94c-e13913ca7a80-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Eingabefrist: Beschaffung von Flächendesinfektionsmittel
+DESCRIPTION:Auftraggeber: ZüriPharm AG\nEingabefrist: 15.01.2027\, 23.59 
+ Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/12a9628a-6382-439
+ 1-a94c-e13913ca7a80/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/12a9628a-6382-4391-a94c-e13913ca7a80
+URL:https://auftragsregister.ch/de/auftrag/12a9628a-6382-4391-a94c-e13913ca
+ 7a80/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung von Flächendesinfektionsmittel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

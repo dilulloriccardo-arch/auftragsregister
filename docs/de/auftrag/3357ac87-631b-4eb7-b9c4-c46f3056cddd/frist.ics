@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3357ac87-631b-4eb7-b9c4-c46f3056cddd-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270121T100000Z
+SUMMARY:Eingabefrist: Appalto quadro - Fornitura sottostazioni scambio term
+ ico
+DESCRIPTION:Auftraggeber: +Calore SA\nEingabefrist: 21.01.2027\, 11.00 Uhr
+ \nIm Register: https://auftragsregister.ch/de/auftrag/3357ac87-631b-4eb7-b
+ 9c4-c46f3056cddd/\nAmtliche Publikation: https://www.simap.ch/de/project-d
+ etail/3357ac87-631b-4eb7-b9c4-c46f3056cddd
+URL:https://auftragsregister.ch/de/auftrag/3357ac87-631b-4eb7-b9c4-c46f3056
+ cddd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Appalto quadro - Fornitura sottostazioni scambio 
+ termico
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

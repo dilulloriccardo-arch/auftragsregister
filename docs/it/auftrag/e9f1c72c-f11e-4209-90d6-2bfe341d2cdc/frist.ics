@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9f1c72c-f11e-4209-90d6-2bfe341d2cdc-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Scadenza: CAP _ Centre Archives et Patrimoine\, La Chaux-de-Fonds. 
+ Lot-1701_Dossier_AO_CFC_281_Chapes_et_Resines
+DESCRIPTION:Ente pubblico: Service des bâtiments de l'Etat de Neuchâtel -
+  DOSP\nScadenza: 27.01.2027\, 23:59\nNel registro: https://auftragsregiste
+ r.ch/it/auftrag/e9f1c72c-f11e-4209-90d6-2bfe341d2cdc/\nPubblicazione uffic
+ iale: https://www.simap.ch/it/project-detail/e9f1c72c-f11e-4209-90d6-2bfe3
+ 41d2cdc
+URL:https://auftragsregister.ch/it/auftrag/e9f1c72c-f11e-4209-90d6-2bfe341d
+ 2cdc/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: CAP _ Centre Archives et Patrimoine\, La Chaux-de-Fon
+ ds. Lot-1701_Dossier_AO_CFC_281_Chapes_et_Resines
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

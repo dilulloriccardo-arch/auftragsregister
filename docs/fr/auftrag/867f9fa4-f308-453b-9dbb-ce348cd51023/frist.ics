@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:867f9fa4-f308-453b-9dbb-ce348cd51023-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Délai de remise : Sanierung und Umgestaltung Friedhofstrasse in 
+ Kriens
+DESCRIPTION:Acheteur public : Stadt Kriens\, Bau- und Umweltdepartement\n
+ Délai de remise : 15.01.2027\, 16 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/867f9fa4-f308-453b-9dbb-ce348cd51023/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/867f9fa4-f
+ 308-453b-9dbb-ce348cd51023
+URL:https://auftragsregister.ch/fr/auftrag/867f9fa4-f308-453b-9dbb-ce348cd5
+ 1023/
+LOCATION:Kriens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung und Umgestaltung Friedhofstrasse
+  in Kriens
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

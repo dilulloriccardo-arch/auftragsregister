@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e123e30-f662-405e-b48f-d1ad37824e57-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Submission deadline: Framework agreement for school ICT end-user de
+ vices
+DESCRIPTION:Public buyer: Schule Pfäffikon ZH\nSubmission deadline: 22 Ja
+ n 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/8
+ e123e30-f662-405e-b48f-d1ad37824e57/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/8e123e30-f662-405e-b48f-d1ad37824e57
+URL:https://auftragsregister.ch/en/auftrag/8e123e30-f662-405e-b48f-d1ad3782
+ 4e57/
+LOCATION:Pfäffikon ZH
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Framework agreement for school ICT end-use
+ r devices
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

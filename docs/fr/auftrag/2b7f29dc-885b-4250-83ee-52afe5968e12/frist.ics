@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b7f29dc-885b-4250-83ee-52afe5968e12-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Délai de remise : Schulhaus im Lee / Hans Asper - Schulsportanla
+ ge
+DESCRIPTION:Acheteur public : TED - Grün Stadt Zürich (GSZ)\nDélai de 
+ remise : 19.01.2027\, 12 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/2b7f29dc-885b-4250-83ee-52afe5968e12/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/2b7f29dc-885b-4250-8
+ 3ee-52afe5968e12
+URL:https://auftragsregister.ch/fr/auftrag/2b7f29dc-885b-4250-83ee-52afe596
+ 8e12/
+LOCATION:Zürich\, Hardturmstrasse 400
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Schulhaus im Lee / Hans Asper - Schulsport
+ anlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

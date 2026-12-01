@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dc82bbd-ea39-4d9c-9da2-0becae5620df-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270106T150000Z
+SUMMARY:Eingabefrist: Neubau SUHRENTAL Alterszentrum\, Schöftland: Fachpla
+ nung HLKS inkl. Fachkoordination Gebäudetechnik\, Entwässerungs- und Kan
+ alisationsplanung\, Koordination Werkleitungen
+DESCRIPTION:Auftraggeber: Suhrental Alterszentrum AG (H. Limacher Partner A
+ G)\nEingabefrist: 06.01.2027\, 16.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/8dc82bbd-ea39-4d9c-9da2-0becae5620df/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/8dc82bbd-ea39-4d9c-9da2-0be
+ cae5620df
+URL:https://auftragsregister.ch/de/auftrag/8dc82bbd-ea39-4d9c-9da2-0becae56
+ 20df/
+LOCATION:Schöftland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau SUHRENTAL Alterszentrum\, Schöftland: Fac
+ hplanung HLKS inkl. Fachkoordination Gebäudetechnik\, Entwässerungs- und
+  Kanalisationsplanung\, Koordination Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

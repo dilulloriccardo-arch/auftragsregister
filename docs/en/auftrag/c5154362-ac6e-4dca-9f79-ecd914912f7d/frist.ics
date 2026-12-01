@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5154362-ac6e-4dca-9f79-ecd914912f7d-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270321T225900Z
+SUMMARY:Submission deadline: shunting locomotives Typ Geaf 2/2
+DESCRIPTION:Public buyer: Rhätische Bahn AG\nSubmission deadline: 21 Mar
+  2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/c5
+ 154362-ac6e-4dca-9f79-ecd914912f7d/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/c5154362-ac6e-4dca-9f79-ecd914912f7d
+URL:https://auftragsregister.ch/en/auftrag/c5154362-ac6e-4dca-9f79-ecd91491
+ 2f7d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: shunting locomotives Typ Geaf 2/2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

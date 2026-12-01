@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fb8c0e3-31de-4d15-a2a8-98c1b08acaa9-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : Revitalisation ruisseau des Rochettes: plantat
+ ions et entretien
+DESCRIPTION:Acheteur public : Commune de Cossonay\, service technique (p.
+ A. Holinger SA)\nDélai de remise : 01.02.2027\, 11 h 00\nDans le re
+ gistre : https://auftragsregister.ch/fr/auftrag/7fb8c0e3-31de-4d15-a2a8-
+ 98c1b08acaa9/\nPublication officielle : https://www.simap.ch/fr/project-
+ detail/7fb8c0e3-31de-4d15-a2a8-98c1b08acaa9
+URL:https://auftragsregister.ch/fr/auftrag/7fb8c0e3-31de-4d15-a2a8-98c1b08a
+ caa9/
+LOCATION:Cossonay
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Revitalisation ruisseau des Rochettes: pla
+ ntations et entretien
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

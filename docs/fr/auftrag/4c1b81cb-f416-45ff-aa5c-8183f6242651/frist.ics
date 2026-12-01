@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c1b81cb-f416-45ff-aa5c-8183f6242651-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270430T215900Z
+SUMMARY:Délai de remise : Remplacement bateau de police P40 lac de Bienn
+ e
+DESCRIPTION:Acheteur public : Kantonspolizei Bern\nDélai de remise : 3
+ 0.04.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/4c1b81cb-f416-45ff-aa5c-8183f6242651/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/4c1b81cb-f416-45ff-aa5c-8183f6
+ 242651
+URL:https://auftragsregister.ch/fr/auftrag/4c1b81cb-f416-45ff-aa5c-8183f624
+ 2651/
+LOCATION:Twann
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Remplacement bateau de police P40 lac de B
+ ienne
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

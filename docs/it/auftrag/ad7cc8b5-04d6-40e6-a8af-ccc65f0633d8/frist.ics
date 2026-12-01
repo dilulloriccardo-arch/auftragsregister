@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Scadenza: Beschaffung von Einweg-Kopfhauben
+DESCRIPTION:Ente pubblico: ZüriPharm AG\nScadenza: 15.01.2027\, 23:59\nNel
+  registro: https://auftragsregister.ch/it/auftrag/ad7cc8b5-04d6-40e6-a8af-
+ ccc65f0633d8/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/ad7cc8b5-04d6-40e6-a8af-ccc65f0633d8
+URL:https://auftragsregister.ch/it/auftrag/ad7cc8b5-04d6-40e6-a8af-ccc65f06
+ 33d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Beschaffung von Einweg-Kopfhauben
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

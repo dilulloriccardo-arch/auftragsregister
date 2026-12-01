@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3357ac87-631b-4eb7-b9c4-c46f3056cddd-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270121T100000Z
+SUMMARY:Submission deadline: Framework contract – Supply of heat exchange
+  substations
+DESCRIPTION:Public buyer: +Calore SA\nSubmission deadline: 21 Jan 2027\, 
+ 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/3357ac87-63
+ 1b-4eb7-b9c4-c46f3056cddd/\nOfficial publication: https://www.simap.ch/en/
+ project-detail/3357ac87-631b-4eb7-b9c4-c46f3056cddd
+URL:https://auftragsregister.ch/en/auftrag/3357ac87-631b-4eb7-b9c4-c46f3056
+ cddd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Framework contract – Supply of heat exch
+ ange substations
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

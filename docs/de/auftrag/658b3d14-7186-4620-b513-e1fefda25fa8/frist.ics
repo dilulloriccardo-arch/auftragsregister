@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:658b3d14-7186-4620-b513-e1fefda25fa8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Eingabefrist: Muri b. Bern Gesamtsanierung Schulanlage Horbern - BK
+ P 271/285
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Muri bei Bern (ASP Architekten 
+ AG)\nEingabefrist: 18.01.2027\, 23.59 Uhr\nIm Register: https://auftragsr
+ egister.ch/de/auftrag/658b3d14-7186-4620-b513-e1fefda25fa8/\nAmtliche Publ
+ ikation: https://www.simap.ch/de/project-detail/658b3d14-7186-4620-b513-e1
+ fefda25fa8
+URL:https://auftragsregister.ch/de/auftrag/658b3d14-7186-4620-b513-e1fefda2
+ 5fa8/
+LOCATION:Muri bei Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Muri b. Bern Gesamtsanierung Schulanlage Horbern 
+ - BKP 271/285
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

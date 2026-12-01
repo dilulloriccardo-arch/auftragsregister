@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8c8684-f82d-4736-a810-e154ea28692b-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270107T110000Z
+SUMMARY:Délai de remise : Muttenz - Berufsbildungs-Zentrum (BBZ) / Metal
+ lbaufertigteile
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle Kanton Basel-La
+ ndschaft\nDélai de remise : 07.01.2027\, 12 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/0e8c8684-f82d-4736-a810-e154ea
+ 28692b/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /0e8c8684-f82d-4736-a810-e154ea28692b
+URL:https://auftragsregister.ch/fr/auftrag/0e8c8684-f82d-4736-a810-e154ea28
+ 692b/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Muttenz - Berufsbildungs-Zentrum (BBZ) / M
+ etallbaufertigteile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef319d8f-c405-403b-a050-c07f28cc9da4-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270127T140000Z
+SUMMARY:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / AV-Technik
+DESCRIPTION:Auftraggeber: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nEingabefrist: 27.01.2027\, 15.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/ef319d8f-c405-403b-a050-c07f28cc9da4/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/ef319d8f-c405-403b-a050-c07
+ f28cc9da4
+URL:https://auftragsregister.ch/de/auftrag/ef319d8f-c405-403b-a050-c07f28cc
+ 9da4/
+LOCATION:Muttenz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Muttenz - Berufsbildungs-Zentrum (BBZ) / AV-Techn
+ ik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

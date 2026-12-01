@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b7f29dc-885b-4250-83ee-52afe5968e12-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Scadenza: Schulhaus im Lee / Hans Asper - Schulsportanlage
+DESCRIPTION:Ente pubblico: TED - Grün Stadt Zürich (GSZ)\nScadenza: 19.01
+ .2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/2b7f29
+ dc-885b-4250-83ee-52afe5968e12/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/2b7f29dc-885b-4250-83ee-52afe5968e12
+URL:https://auftragsregister.ch/it/auftrag/2b7f29dc-885b-4250-83ee-52afe596
+ 8e12/
+LOCATION:Zürich\, Hardturmstrasse 400
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schulhaus im Lee / Hans Asper - Schulsportanlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:846555d4-147e-4289-a7a8-fd2137e6353e-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Scadenza: CERM - Centre d'entretien routier des montagnes - La Chau
+ x-de-Fonds - LOT E02_Tableau de distribution - CFC 231\, 331
+DESCRIPTION:Ente pubblico: Service des bâtiments de l'Etat de Neuchâtel -
+  DOSP\nScadenza: 05.02.2027\, 16:00\nNel registro: https://auftragsregiste
+ r.ch/it/auftrag/846555d4-147e-4289-a7a8-fd2137e6353e/\nPubblicazione uffic
+ iale: https://www.simap.ch/it/project-detail/846555d4-147e-4289-a7a8-fd213
+ 7e6353e
+URL:https://auftragsregister.ch/it/auftrag/846555d4-147e-4289-a7a8-fd2137e6
+ 353e/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: CERM - Centre d'entretien routier des montagnes - La 
+ Chaux-de-Fonds - LOT E02_Tableau de distribution - CFC 231\, 331
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

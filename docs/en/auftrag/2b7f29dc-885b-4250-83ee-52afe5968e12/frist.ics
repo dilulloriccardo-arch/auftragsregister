@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b7f29dc-885b-4250-83ee-52afe5968e12-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Submission deadline: Schulhaus im Lee / Hans Asper - Schulsportanla
+ ge
+DESCRIPTION:Public buyer: TED - Grün Stadt Zürich (GSZ)\nSubmission deadl
+ ine: 19 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/2b7f29dc-885b-4250-83ee-52afe5968e12/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/2b7f29dc-885b-4250-83ee-52afe5968e12
+URL:https://auftragsregister.ch/en/auftrag/2b7f29dc-885b-4250-83ee-52afe596
+ 8e12/
+LOCATION:Zürich\, Hardturmstrasse 400
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Schulhaus im Lee / Hans Asper - Schulsport
+ anlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

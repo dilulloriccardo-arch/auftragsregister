@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:768cb8d6-3fd5-4414-85d9-262bf3e9d5eb-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270113T110000Z
+SUMMARY:Eingabefrist: Mietservice Flachwäsche und Berufsbekleidung
+DESCRIPTION:Auftraggeber: Psychiatrie St.Gallen\nEingabefrist: 13.01.2027\,
+  12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/768cb8d6-
+ 3fd5-4414-85d9-262bf3e9d5eb/\nAmtliche Publikation: https://www.simap.ch/d
+ e/project-detail/768cb8d6-3fd5-4414-85d9-262bf3e9d5eb
+URL:https://auftragsregister.ch/de/auftrag/768cb8d6-3fd5-4414-85d9-262bf3e9
+ d5eb/
+LOCATION:Wil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mietservice Flachwäsche und Berufsbekleidung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a56e1d7-ca9a-4b34-a87c-8f5f3cb4e663-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270222T100000Z
+SUMMARY:Délai de remise : Nouveau prélèvement fiscal et remplacement d
+ es partenaires du contrat-cadre pour l'environnement applicatif
+DESCRIPTION:Acheteur public : Kantonales Steueramt Aargau\nDélai de remi
+ se : 22.02.2027\, 11 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/8a56e1d7-ca9a-4b34-a87c-8f5f3cb4e663/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/8a56e1d7-ca9a-4b34-a87c-
+ 8f5f3cb4e663
+URL:https://auftragsregister.ch/fr/auftrag/8a56e1d7-ca9a-4b34-a87c-8f5f3cb4
+ e663/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Nouveau prélèvement fiscal et remplaceme
+ nt des partenaires du contrat-cadre pour l'environnement applicatif
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

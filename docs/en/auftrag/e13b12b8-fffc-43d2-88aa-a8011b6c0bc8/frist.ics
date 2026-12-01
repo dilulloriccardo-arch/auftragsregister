@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e13b12b8-fffc-43d2-88aa-a8011b6c0bc8-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Submission deadline: CSE - Centre Scolaire de Erde / Conthey - CFC 
+ 273 menuiserie
+DESCRIPTION:Public buyer: Commune de Conthey\nSubmission deadline: 28 Jan
+  2027\nIn the register: https://auftragsregister.ch/en/auftrag/e13b12b8-f
+ ffc-43d2-88aa-a8011b6c0bc8/\nOfficial publication: https://www.simap.ch/en
+ /project-detail/e13b12b8-fffc-43d2-88aa-a8011b6c0bc8
+URL:https://auftragsregister.ch/en/auftrag/e13b12b8-fffc-43d2-88aa-a8011b6c
+ 0bc8/
+LOCATION:Erde
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CSE - Centre Scolaire de Erde / Conthey - 
+ CFC 273 menuiserie
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

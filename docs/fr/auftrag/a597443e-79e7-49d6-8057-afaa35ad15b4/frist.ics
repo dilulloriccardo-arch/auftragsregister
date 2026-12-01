@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a597443e-79e7-49d6-8057-afaa35ad15b4-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270107T103000Z
+SUMMARY:Délai de remise : Werkhof\, Nachhaltige Modernisierung: BKP 224 
+ Bedachungsarbeiten
+DESCRIPTION:Acheteur public : Stadt Schlieren\, Bereich Liegenschaften\nD
+ élai de remise : 07.01.2027\, 11 h 30\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/a597443e-79e7-49d6-8057-afaa35ad15b4/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/a597443e-79
+ e7-49d6-8057-afaa35ad15b4
+URL:https://auftragsregister.ch/fr/auftrag/a597443e-79e7-49d6-8057-afaa35ad
+ 15b4/
+LOCATION:Schlieren
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Werkhof\, Nachhaltige Modernisierung: BKP 
+ 224 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

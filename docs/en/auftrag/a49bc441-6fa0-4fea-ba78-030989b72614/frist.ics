@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a49bc441-6fa0-4fea-ba78-030989b72614-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270112T150000Z
+SUMMARY:Submission deadline: Rinnovo Microsoft Enterprise Agreement per il 
+ periodo 2027-2030
+DESCRIPTION:Public buyer: Centro sistemi informativi\nSubmission deadline: 
+ 12 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auf
+ trag/a49bc441-6fa0-4fea-ba78-030989b72614/\nOfficial publication: https://
+ www.simap.ch/en/project-detail/a49bc441-6fa0-4fea-ba78-030989b72614
+URL:https://auftragsregister.ch/en/auftrag/a49bc441-6fa0-4fea-ba78-030989b7
+ 2614/
+LOCATION:Bellinzona
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rinnovo Microsoft Enterprise Agreement per
+  il periodo 2027-2030
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

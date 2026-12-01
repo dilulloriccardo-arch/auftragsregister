@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6be7e59c-e5d6-4add-9823-5d15db605faa-frist@auftragsregister.ch
+DTSTAMP:20261201T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Submission deadline: procurement of Type IIR medical face masks
+DESCRIPTION:Public buyer: ZüriPharm AG\nSubmission deadline: 15 Jan 2027
+ \, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/6be7e59c
+ -e5d6-4add-9823-5d15db605faa/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/6be7e59c-e5d6-4add-9823-5d15db605faa
+URL:https://auftragsregister.ch/en/auftrag/6be7e59c-e5d6-4add-9823-5d15db60
+ 5faa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: procurement of Type IIR medical face masks
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
