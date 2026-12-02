@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:357cedd3-e0c3-4384-8645-db0abe98535e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Délai de remise : Pare-feu Palo Alto avec abonnements (subscript
+ ions) et support
+DESCRIPTION:Acheteur public : Eidgenössische Hochschule für Berufsbildu
+ ng EHB\nDélai de remise : 16.01.2027\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/357cedd3-e0c3-4384-8645-db0abe98535e/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/357cedd3-e0c3-43
+ 84-8645-db0abe98535e
+URL:https://auftragsregister.ch/fr/auftrag/357cedd3-e0c3-4384-8645-db0abe98
+ 535e/
+LOCATION:Zollikofen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Pare-feu Palo Alto avec abonnements (subsc
+ riptions) et support
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5605a7d7-e0b1-4029-83dc-fa4746e2ec3c-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270111T130000Z
+SUMMARY:Eingabefrist: Kantonsstrasse\; Dorfstrasse Rüti\, Ersatz Erlenruns
+ brücke Rüti
+DESCRIPTION:Auftraggeber: Abteilung Tiefbau\nEingabefrist: 11.01.2027\, 14.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/5605a7d7-e0b1
+ -4029-83dc-fa4746e2ec3c/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/5605a7d7-e0b1-4029-83dc-fa4746e2ec3c
+URL:https://auftragsregister.ch/de/auftrag/5605a7d7-e0b1-4029-83dc-fa4746e2
+ ec3c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kantonsstrasse\; Dorfstrasse Rüti\, Ersatz Erlen
+ runsbrücke Rüti
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc73f905-ce39-4975-b29e-239f0471f9de-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270216T160000Z
+SUMMARY:Eingabefrist: Personentransporter 6 Stück Feuerwehr Stadt Luzern
+DESCRIPTION:Auftraggeber: Stadt Luzern\, Sozial- und Sicherheitsdirektion\,
+  Feuerwehr\nEingabefrist: 16.02.2027\, 17.00 Uhr\nIm Register: https://au
+ ftragsregister.ch/de/auftrag/bc73f905-ce39-4975-b29e-239f0471f9de/\nAmtlic
+ he Publikation: https://www.simap.ch/de/project-detail/bc73f905-ce39-4975-
+ b29e-239f0471f9de
+URL:https://auftragsregister.ch/de/auftrag/bc73f905-ce39-4975-b29e-239f0471
+ f9de/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Personentransporter 6 Stück Feuerwehr Stadt Luze
+ rn
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5605a7d7-e0b1-4029-83dc-fa4746e2ec3c-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270111T130000Z
+SUMMARY:Délai de remise : Kantonsstrasse\; Dorfstrasse Rüti\, Ersatz Er
+ lenrunsbrücke Rüti
+DESCRIPTION:Acheteur public : Abteilung Tiefbau\nDélai de remise : 11.
+ 01.2027\, 14 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/5605a7d7-e0b1-4029-83dc-fa4746e2ec3c/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/5605a7d7-e0b1-4029-83dc-fa4746e2ec
+ 3c
+URL:https://auftragsregister.ch/fr/auftrag/5605a7d7-e0b1-4029-83dc-fa4746e2
+ ec3c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kantonsstrasse\; Dorfstrasse Rüti\, Ersat
+ z Erlenrunsbrücke Rüti
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

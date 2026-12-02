@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6daccab6-0a65-4167-887d-201708287fb3-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261218T103000Z
+SUMMARY:Scadenza: Concorso per l’aggiudicazione del contratto di assicura
+ zione per assicurazione per infortuni secondo la LAINF
+DESCRIPTION:Ente pubblico: Humanitas Care Sagl\nScadenza: 18.12.2026\, 11:3
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/6daccab6-0a65-4167
+ -887d-201708287fb3/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/6daccab6-0a65-4167-887d-201708287fb3
+URL:https://auftragsregister.ch/it/auftrag/6daccab6-0a65-4167-887d-20170828
+ 7fb3/
+LOCATION:Giubiasco
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Concorso per l’aggiudicazione del contratto di assi
+ curazione per assicurazione per infortuni secondo la LAINF
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

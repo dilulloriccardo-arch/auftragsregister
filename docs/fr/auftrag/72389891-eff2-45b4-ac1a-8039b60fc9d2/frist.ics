@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:72389891-eff2-45b4-ac1a-8039b60fc9d2-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Délai de remise : Neubau Werkhof Arbon Energie AG Ausschreibung 
+ BKP 201 Tiefbau (Baugrube\, Kanalisation\, Werkleitungen)
+DESCRIPTION:Acheteur public : Arbon Energie AG\nDélai de remise : 15.0
+ 1.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/72389891-eff2-45b4-ac1a-8039b60fc9d2/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/72389891-eff2-45b4-ac1a-8039b60fc9d
+ 2
+URL:https://auftragsregister.ch/fr/auftrag/72389891-eff2-45b4-ac1a-8039b60f
+ c9d2/
+LOCATION:Arbon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Werkhof Arbon Energie AG Ausschreib
+ ung BKP 201 Tiefbau (Baugrube\, Kanalisation\, Werkleitungen)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

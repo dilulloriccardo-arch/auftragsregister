@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2344d036-4523-4a57-a0d6-07256205466b-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Délai de remise : Neubau Werkhof Arbon Energie AG Ausschreibung 
+ BKP 171 Pfähle
+DESCRIPTION:Acheteur public : Arbon Energie AG\nDélai de remise : 15.0
+ 1.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/2344d036-4523-4a57-a0d6-07256205466b/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/2344d036-4523-4a57-a0d6-07256205466
+ b
+URL:https://auftragsregister.ch/fr/auftrag/2344d036-4523-4a57-a0d6-07256205
+ 466b/
+LOCATION:Arbon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Werkhof Arbon Energie AG Ausschreib
+ ung BKP 171 Pfähle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

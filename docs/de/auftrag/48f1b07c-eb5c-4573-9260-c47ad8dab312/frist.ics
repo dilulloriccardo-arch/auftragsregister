@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48f1b07c-eb5c-4573-9260-c47ad8dab312-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270319T225900Z
+SUMMARY:Eingabefrist: AIS-Trenner UW Laufenburg
+DESCRIPTION:Auftraggeber: Swissgrid AG - Asset & Maintenance\nEingabefrist:
+  19.03.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auft
+ rag/48f1b07c-eb5c-4573-9260-c47ad8dab312/\nAmtliche Publikation: https://w
+ ww.simap.ch/de/project-detail/48f1b07c-eb5c-4573-9260-c47ad8dab312
+URL:https://auftragsregister.ch/de/auftrag/48f1b07c-eb5c-4573-9260-c47ad8da
+ b312/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: AIS-Trenner UW Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

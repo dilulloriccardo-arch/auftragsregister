@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b54c41b9-1e62-464a-8707-a6fe23ec6e3a-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270129T140000Z
+SUMMARY:Scadenza: Tankkarten für Strassenfahrzeuge
+DESCRIPTION:Ente pubblico: Schweizerische Bundesbahnen SBB\, Konzerneinkauf
+  Verbrauchsgüter\nScadenza: 29.01.2027\, 15:00\nNel registro: https://auf
+ tragsregister.ch/it/auftrag/b54c41b9-1e62-464a-8707-a6fe23ec6e3a/\nPubblic
+ azione ufficiale: https://www.simap.ch/it/project-detail/b54c41b9-1e62-464
+ a-8707-a6fe23ec6e3a
+URL:https://auftragsregister.ch/it/auftrag/b54c41b9-1e62-464a-8707-a6fe23ec
+ 6e3a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Tankkarten für Strassenfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

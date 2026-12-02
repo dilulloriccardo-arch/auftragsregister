@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca5cbd0d-fad7-41c3-b994-e1c089c37b2e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270121T160000Z
+SUMMARY:Submission deadline: District Heating Wil\, Pipeline Construction T
+ P11.01 Centre South
+DESCRIPTION:Public buyer: Stadt Wil\, Technische Betriebe\, TBW\nSubmission
+  deadline: 21 Jan 2027\, 17:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/ca5cbd0d-fad7-41c3-b994-e1c089c37b2e/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/ca5cbd0d-fad7-41c3-b994-e1c089c3
+ 7b2e
+URL:https://auftragsregister.ch/en/auftrag/ca5cbd0d-fad7-41c3-b994-e1c089c3
+ 7b2e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: District Heating Wil\, Pipeline Constructi
+ on TP11.01 Centre South
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1be64526-fc19-4676-8057-f63fc40e9c2d-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270128T100000Z
+SUMMARY:Eingabefrist: 183_Galetas_Reconstruction d'un magasin de vente de s
+ econde main_CFC211.4\,211.5\,211.6
+DESCRIPTION:Auftraggeber: Centre Social Protestant Vaud (Sylvain Carera Arc
+ hitectes)\nEingabefrist: 28.01.2027\, 11.00 Uhr\nIm Register: https://auf
+ tragsregister.ch/de/auftrag/1be64526-fc19-4676-8057-f63fc40e9c2d/\nAmtlich
+ e Publikation: https://www.simap.ch/de/project-detail/1be64526-fc19-4676-8
+ 057-f63fc40e9c2d
+URL:https://auftragsregister.ch/de/auftrag/1be64526-fc19-4676-8057-f63fc40e
+ 9c2d/
+LOCATION:Le-Mont-sur-Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 183_Galetas_Reconstruction d'un magasin de vente 
+ de seconde main_CFC211.4\,211.5\,211.6
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

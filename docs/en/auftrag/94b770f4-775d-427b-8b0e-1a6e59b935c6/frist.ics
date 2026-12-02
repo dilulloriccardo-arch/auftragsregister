@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94b770f4-775d-427b-8b0e-1a6e59b935c6-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270115T143000Z
+SUMMARY:Submission deadline: P8103 Freispiegelleitung Aaretal 3 - Los 2 - B
+ aumeisterarbeiten
+DESCRIPTION:Public buyer: Wasserverbund Region Bern AG\nSubmission deadline
+ : 15 Jan 2027\, 15:30\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/94b770f4-775d-427b-8b0e-1a6e59b935c6/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/94b770f4-775d-427b-8b0e-1a6e59b935c6
+URL:https://auftragsregister.ch/en/auftrag/94b770f4-775d-427b-8b0e-1a6e59b9
+ 35c6/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: P8103 Freispiegelleitung Aaretal 3 - Los 2
+  - Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42bb3cf1-7deb-44e8-b23f-c1b774584341-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270210T090000Z
+SUMMARY:Scadenza: ARA Werdhölzli - Kapazitätserweiterung Biologie (KEB) G
+ enerplaner
+DESCRIPTION:Ente pubblico: TED - Entsorgung + Recycling Zürich (ERZ) Bänd
+ listrasse 108\, 8010 Zürich\nScadenza: 10.02.2027\, 10:00\nNel registro: 
+ https://auftragsregister.ch/it/auftrag/42bb3cf1-7deb-44e8-b23f-c1b77458434
+ 1/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/42bb3c
+ f1-7deb-44e8-b23f-c1b774584341
+URL:https://auftragsregister.ch/it/auftrag/42bb3cf1-7deb-44e8-b23f-c1b77458
+ 4341/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Werdhölzli - Kapazitätserweiterung Biologie (KE
+ B) Generplaner
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

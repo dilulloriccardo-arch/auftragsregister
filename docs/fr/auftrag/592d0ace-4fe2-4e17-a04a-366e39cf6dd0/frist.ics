@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:592d0ace-4fe2-4e17-a04a-366e39cf6dd0-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Délai de remise : ARA Oberes Sihltal: Elektroinstallationen
+DESCRIPTION:Acheteur public : ARA Oberes Sihltal\nDélai de remise : 27
+ .01.2027\, 10 h 00\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/592d0ace-4fe2-4e17-a04a-366e39cf6dd0/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/592d0ace-4fe2-4e17-a04a-366e39cf6
+ dd0
+URL:https://auftragsregister.ch/fr/auftrag/592d0ace-4fe2-4e17-a04a-366e39cf
+ 6dd0/
+LOCATION:Euthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Oberes Sihltal: Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

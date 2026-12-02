@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42bb3cf1-7deb-44e8-b23f-c1b774584341-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270210T090000Z
+SUMMARY:Délai de remise : ARA Werdhölzli – Extension de la capacité 
+ biologique (KEB) – Planificateur général
+DESCRIPTION:Acheteur public : TED - Entsorgung + Recycling Zürich (ERZ) 
+ Bändlistrasse 108\, 8010 Zürich\nDélai de remise : 10.02.2027\, 10 
+ h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/42bb3c
+ f1-7deb-44e8-b23f-c1b774584341/\nPublication officielle : https://www.si
+ map.ch/fr/project-detail/42bb3cf1-7deb-44e8-b23f-c1b774584341
+URL:https://auftragsregister.ch/fr/auftrag/42bb3cf1-7deb-44e8-b23f-c1b77458
+ 4341/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Werdhölzli – Extension de la capaci
+ té biologique (KEB) – Planificateur général
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

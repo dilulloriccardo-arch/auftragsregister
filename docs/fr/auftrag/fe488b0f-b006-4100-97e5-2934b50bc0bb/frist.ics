@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe488b0f-b006-4100-97e5-2934b50bc0bb-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270107T150000Z
+SUMMARY:Délai de remise : Neubau SUHRENTAL Alterszentrum\, Schöftland: 
+ Fachplanung ELT\, PVA\, GA
+DESCRIPTION:Acheteur public : Suhrental Alterszentrum AG (H. Limacher Par
+ tner AG)\nDélai de remise : 07.01.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/fe488b0f-b006-4100-97e5-2934b5
+ 0bc0bb/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /fe488b0f-b006-4100-97e5-2934b50bc0bb
+URL:https://auftragsregister.ch/fr/auftrag/fe488b0f-b006-4100-97e5-2934b50b
+ c0bb/
+LOCATION:Schöftland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau SUHRENTAL Alterszentrum\, Schöftla
+ nd: Fachplanung ELT\, PVA\, GA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2344d036-4523-4a57-a0d6-07256205466b-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Eingabefrist: Neubau Werkhof Arbon Energie AG Ausschreibung BKP 171
+  Pfähle
+DESCRIPTION:Auftraggeber: Arbon Energie AG\nEingabefrist: 15.01.2027\, 12.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/2344d036-4523-
+ 4a57-a0d6-07256205466b/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/2344d036-4523-4a57-a0d6-07256205466b
+URL:https://auftragsregister.ch/de/auftrag/2344d036-4523-4a57-a0d6-07256205
+ 466b/
+LOCATION:Arbon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Werkhof Arbon Energie AG Ausschreibung BKP
+  171 Pfähle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

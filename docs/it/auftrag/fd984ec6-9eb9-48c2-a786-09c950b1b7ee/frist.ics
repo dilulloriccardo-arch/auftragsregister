@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd984ec6-9eb9-48c2-a786-09c950b1b7ee-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270104T153000Z
+SUMMARY:Scadenza: Musée de l’Hermitage – Rénovation énergétique et 
+ mise aux normes techniques du bâtiment historique - CFC 271.0\, 271.1\, 2
+ 83.2\, 285.1 Plâtrerie\, faux-plafonds en plâtre\, peinture intérieure
+DESCRIPTION:Ente pubblico: Commune de Lausanne – Direction du logement\, 
+ de l'environnement et de l'architecture - Service d’architecture et du l
+ ogement\nScadenza: 04.01.2027\, 16:30\nNel registro: https://auftragsregis
+ ter.ch/it/auftrag/fd984ec6-9eb9-48c2-a786-09c950b1b7ee/\nPubblicazione uff
+ iciale: https://www.simap.ch/it/project-detail/fd984ec6-9eb9-48c2-a786-09c
+ 950b1b7ee
+URL:https://auftragsregister.ch/it/auftrag/fd984ec6-9eb9-48c2-a786-09c950b1
+ b7ee/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Musée de l’Hermitage – Rénovation énergétique
+  et mise aux normes techniques du bâtiment historique - CFC 271.0\, 271.1
+ \, 283.2\, 285.1 Plâtrerie\, faux-plafonds en plâtre\, peinture intérie
+ ure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

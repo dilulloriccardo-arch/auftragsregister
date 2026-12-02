@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Eingabefrist: Installations électriques
+DESCRIPTION:Auftraggeber: Commune de Grolley-Ponthaux\nEingabefrist: 26.01.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/5a9
+ ebddf-c0cc-4d9d-86bf-373e15b9f7e9/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9
+URL:https://auftragsregister.ch/de/auftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9
+ f7e9/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Installations électriques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

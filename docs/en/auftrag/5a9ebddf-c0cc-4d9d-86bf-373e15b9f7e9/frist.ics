@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Submission deadline: Installations électriques
+DESCRIPTION:Public buyer: Commune de Grolley-Ponthaux\nSubmission deadline:
+  26 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9
+URL:https://auftragsregister.ch/en/auftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9
+ f7e9/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Installations électriques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

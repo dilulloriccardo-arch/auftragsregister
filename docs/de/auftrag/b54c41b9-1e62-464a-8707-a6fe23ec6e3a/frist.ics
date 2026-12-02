@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b54c41b9-1e62-464a-8707-a6fe23ec6e3a-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270129T140000Z
+SUMMARY:Eingabefrist: Tankkarten für Strassenfahrzeuge
+DESCRIPTION:Auftraggeber: Schweizerische Bundesbahnen SBB\, Konzerneinkauf 
+ Verbrauchsgüter\nEingabefrist: 29.01.2027\, 15.00 Uhr\nIm Register: http
+ s://auftragsregister.ch/de/auftrag/b54c41b9-1e62-464a-8707-a6fe23ec6e3a/\n
+ Amtliche Publikation: https://www.simap.ch/de/project-detail/b54c41b9-1e62
+ -464a-8707-a6fe23ec6e3a
+URL:https://auftragsregister.ch/de/auftrag/b54c41b9-1e62-464a-8707-a6fe23ec
+ 6e3a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Tankkarten für Strassenfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

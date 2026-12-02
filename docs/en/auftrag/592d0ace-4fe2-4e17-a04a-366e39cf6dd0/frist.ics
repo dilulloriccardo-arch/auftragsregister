@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:592d0ace-4fe2-4e17-a04a-366e39cf6dd0-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Submission deadline: ARA Oberes Sihltal: Elektroinstallationen
+DESCRIPTION:Public buyer: ARA Oberes Sihltal\nSubmission deadline: 27 Jan
+  2027\, 10:00\nIn the register: https://auftragsregister.ch/en/auftrag/59
+ 2d0ace-4fe2-4e17-a04a-366e39cf6dd0/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/592d0ace-4fe2-4e17-a04a-366e39cf6dd0
+URL:https://auftragsregister.ch/en/auftrag/592d0ace-4fe2-4e17-a04a-366e39cf
+ 6dd0/
+LOCATION:Euthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ARA Oberes Sihltal: Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

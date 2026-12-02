@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d8fb0fd-ea76-4056-8ae8-2473a6f02d5c-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Délai de remise : Renouvellement licences Oracle
+DESCRIPTION:Acheteur public : OCAS Office cantonal des assurances sociale
+ s\nDélai de remise : 02.01.2027\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/3d8fb0fd-ea76-4056-8ae8-2473a6f02d5c/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/3d8fb0fd-ea76-4056-8a
+ e8-2473a6f02d5c
+URL:https://auftragsregister.ch/fr/auftrag/3d8fb0fd-ea76-4056-8ae8-2473a6f0
+ 2d5c/
+LOCATION:Genève 2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Renouvellement licences Oracle
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:249d732f-bcaa-4e65-96b5-83987375794e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270205T140000Z
+SUMMARY:Délai de remise : Granulés de bois
+DESCRIPTION:Acheteur public : Schweizerische Bundesbahnen SBB\, Konzernei
+ nkauf Verbrauchsgüter\nDélai de remise : 05.02.2027\, 15 h 00\nDan
+ s le registre : https://auftragsregister.ch/fr/auftrag/249d732f-bcaa-4e6
+ 5-96b5-83987375794e/\nPublication officielle : https://www.simap.ch/fr/p
+ roject-detail/249d732f-bcaa-4e65-96b5-83987375794e
+URL:https://auftragsregister.ch/fr/auftrag/249d732f-bcaa-4e65-96b5-83987375
+ 794e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Granulés de bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

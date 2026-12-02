@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47cca24c-4b8f-4231-a2b9-7a8d26d5c4c1-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Scadenza: ARA Oberes Sihltal: Schaltanlagen
+DESCRIPTION:Ente pubblico: ARA Oberes Sihltal\nScadenza: 27.01.2027\, 10:00
+ \nNel registro: https://auftragsregister.ch/it/auftrag/47cca24c-4b8f-4231-
+ a2b9-7a8d26d5c4c1/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/47cca24c-4b8f-4231-a2b9-7a8d26d5c4c1
+URL:https://auftragsregister.ch/it/auftrag/47cca24c-4b8f-4231-a2b9-7a8d26d5
+ c4c1/
+LOCATION:Euthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Oberes Sihltal: Schaltanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

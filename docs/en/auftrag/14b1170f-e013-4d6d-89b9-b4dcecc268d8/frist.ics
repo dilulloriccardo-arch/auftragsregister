@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14b1170f-e013-4d6d-89b9-b4dcecc268d8-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Submission deadline: IT-Beratungs- und Umsetzungsleistungen
+DESCRIPTION:Public buyer: Eidgenössische Hochschule für Berufsbildung EHB
+ \nSubmission deadline: 23 Jan 2027\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/14b1170f-e013-4d6d-89b9-b4dcecc268d8/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/14b1170f-e013-4d6d-89b9-b4dc
+ ecc268d8
+URL:https://auftragsregister.ch/en/auftrag/14b1170f-e013-4d6d-89b9-b4dcecc2
+ 68d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IT-Beratungs- und Umsetzungsleistungen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

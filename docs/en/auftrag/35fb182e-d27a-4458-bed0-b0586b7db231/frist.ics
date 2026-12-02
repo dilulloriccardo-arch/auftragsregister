@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35fb182e-d27a-4458-bed0-b0586b7db231-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261222T100000Z
+SUMMARY:Submission deadline: Sportanlage Chrummen Freienbach - Sanierung Pl
+ atz 2
+DESCRIPTION:Public buyer: Zwischenraum Landschaftsarchitekur GmbH\nSubmissi
+ on deadline: 22 Dec 2026\, 11:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/35fb182e-d27a-4458-bed0-b0586b7db231/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/35fb182e-d27a-4458-bed0-b0586b
+ 7db231
+URL:https://auftragsregister.ch/en/auftrag/35fb182e-d27a-4458-bed0-b0586b7d
+ b231/
+LOCATION:Freienbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sportanlage Chrummen Freienbach - Sanierun
+ g Platz 2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

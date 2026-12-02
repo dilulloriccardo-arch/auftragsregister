@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:249d732f-bcaa-4e65-96b5-83987375794e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270205T140000Z
+SUMMARY:Submission deadline: Holzpellets
+DESCRIPTION:Public buyer: Schweizerische Bundesbahnen SBB\, Konzerneinkauf 
+ Verbrauchsgüter\nSubmission deadline: 5 Feb 2027\, 15:00\nIn the regist
+ er: https://auftragsregister.ch/en/auftrag/249d732f-bcaa-4e65-96b5-8398737
+ 5794e/\nOfficial publication: https://www.simap.ch/en/project-detail/249d7
+ 32f-bcaa-4e65-96b5-83987375794e
+URL:https://auftragsregister.ch/en/auftrag/249d732f-bcaa-4e65-96b5-83987375
+ 794e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Holzpellets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

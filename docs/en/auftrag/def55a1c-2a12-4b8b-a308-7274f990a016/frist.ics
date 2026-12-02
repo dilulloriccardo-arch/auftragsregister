@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:def55a1c-2a12-4b8b-a308-7274f990a016-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Submission deadline: (b26043-9) Instandsetzung Taubenstrasse 16\, B
+ ern / BKP 561
+DESCRIPTION:Public buyer: Bundesamt für Bauten und Logistik BBL\nSubmissio
+ n deadline: 12 Feb 2027\, 23:59\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/def55a1c-2a12-4b8b-a308-7274f990a016/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/def55a1c-2a12-4b8b-a308-7274f99
+ 0a016
+URL:https://auftragsregister.ch/en/auftrag/def55a1c-2a12-4b8b-a308-7274f990
+ a016/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (b26043-9) Instandsetzung Taubenstrasse 16
+ \, Bern / BKP 561
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

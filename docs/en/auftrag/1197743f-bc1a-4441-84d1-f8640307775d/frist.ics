@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1197743f-bc1a-4441-84d1-f8640307775d-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Submission deadline: Contrat-cadre de location de services en sécu
+ rité ferroviaire
+DESCRIPTION:Public buyer: Transports Publics du Chablais\nSubmission deadli
+ ne: 29 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/1197743f-bc1a-4441-84d1-f8640307775d/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/1197743f-bc1a-4441-84d1-f8640307775d
+URL:https://auftragsregister.ch/en/auftrag/1197743f-bc1a-4441-84d1-f8640307
+ 775d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Contrat-cadre de location de services en s
+ écurité ferroviaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

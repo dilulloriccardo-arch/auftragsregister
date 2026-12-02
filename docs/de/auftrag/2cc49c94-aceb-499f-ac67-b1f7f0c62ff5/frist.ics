@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2cc49c94-aceb-499f-ac67-b1f7f0c62ff5-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Eingabefrist: Schulhaus Campus Signau - Submission BKP 224.1 Flachd
+ acharbeiten
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Signau (Itten+Brechbühl)\nEing
+ abefrist: 13.01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.c
+ h/de/auftrag/2cc49c94-aceb-499f-ac67-b1f7f0c62ff5/\nAmtliche Publikation: 
+ https://www.simap.ch/de/project-detail/2cc49c94-aceb-499f-ac67-b1f7f0c62ff
+ 5
+URL:https://auftragsregister.ch/de/auftrag/2cc49c94-aceb-499f-ac67-b1f7f0c6
+ 2ff5/
+LOCATION:Signau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schulhaus Campus Signau - Submission BKP 224.1 Fl
+ achdacharbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

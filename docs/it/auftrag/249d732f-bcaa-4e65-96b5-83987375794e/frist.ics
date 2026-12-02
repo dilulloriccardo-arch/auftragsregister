@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:249d732f-bcaa-4e65-96b5-83987375794e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270205T140000Z
+SUMMARY:Scadenza: Holzpellets
+DESCRIPTION:Ente pubblico: Schweizerische Bundesbahnen SBB\, Konzerneinkauf
+  Verbrauchsgüter\nScadenza: 05.02.2027\, 15:00\nNel registro: https://auf
+ tragsregister.ch/it/auftrag/249d732f-bcaa-4e65-96b5-83987375794e/\nPubblic
+ azione ufficiale: https://www.simap.ch/it/project-detail/249d732f-bcaa-4e6
+ 5-96b5-83987375794e
+URL:https://auftragsregister.ch/it/auftrag/249d732f-bcaa-4e65-96b5-83987375
+ 794e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Holzpellets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

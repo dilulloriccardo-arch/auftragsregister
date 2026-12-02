@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5605a7d7-e0b1-4029-83dc-fa4746e2ec3c-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270111T130000Z
+SUMMARY:Scadenza: Kantonsstrasse\; Dorfstrasse Rüti\, Ersatz Erlenrunsbrü
+ cke Rüti
+DESCRIPTION:Ente pubblico: Abteilung Tiefbau\nScadenza: 11.01.2027\, 14:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/5605a7d7-e0b1-4029-8
+ 3dc-fa4746e2ec3c/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/5605a7d7-e0b1-4029-83dc-fa4746e2ec3c
+URL:https://auftragsregister.ch/it/auftrag/5605a7d7-e0b1-4029-83dc-fa4746e2
+ ec3c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kantonsstrasse\; Dorfstrasse Rüti\, Ersatz Erlenruns
+ brücke Rüti
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

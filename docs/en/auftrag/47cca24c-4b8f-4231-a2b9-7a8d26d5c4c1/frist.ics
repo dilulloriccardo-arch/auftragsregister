@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47cca24c-4b8f-4231-a2b9-7a8d26d5c4c1-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Submission deadline: ARA Oberes Sihltal: Schaltanlagen
+DESCRIPTION:Public buyer: ARA Oberes Sihltal\nSubmission deadline: 27 Jan
+  2027\, 10:00\nIn the register: https://auftragsregister.ch/en/auftrag/47
+ cca24c-4b8f-4231-a2b9-7a8d26d5c4c1/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/47cca24c-4b8f-4231-a2b9-7a8d26d5c4c1
+URL:https://auftragsregister.ch/en/auftrag/47cca24c-4b8f-4231-a2b9-7a8d26d5
+ c4c1/
+LOCATION:Euthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ARA Oberes Sihltal: Schaltanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

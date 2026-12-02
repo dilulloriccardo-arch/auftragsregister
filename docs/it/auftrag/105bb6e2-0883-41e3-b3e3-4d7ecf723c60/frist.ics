@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:105bb6e2-0883-41e3-b3e3-4d7ecf723c60-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Scadenza: Ausschreibung On Airport Parking Service
+DESCRIPTION:Ente pubblico: Flughafen Zürich AG - Zentraler Einkauf\nScaden
+ za: 22.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/105bb6e2-0883-41e3-b3e3-4d7ecf723c60/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/105bb6e2-0883-41e3-b3e3-4d7ecf723c60
+URL:https://auftragsregister.ch/it/auftrag/105bb6e2-0883-41e3-b3e3-4d7ecf72
+ 3c60/
+LOCATION:Zürich-Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausschreibung On Airport Parking Service
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

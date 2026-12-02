@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a21b4fb6-07ed-4e86-bfbe-5f344d324e60-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Eingabefrist: Servicedesign Multimediageräte\, Multimediaausstattu
+ ng für Schul- & Büroräume
+DESCRIPTION:Auftraggeber: Fachstelle Beschaffungswesen Stadt Bern\nEingabef
+ rist: 18.01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/a21b4fb6-07ed-4e86-bfbe-5f344d324e60/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/a21b4fb6-07ed-4e86-bfbe-5f344d324e60
+URL:https://auftragsregister.ch/de/auftrag/a21b4fb6-07ed-4e86-bfbe-5f344d32
+ 4e60/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Servicedesign Multimediageräte\, Multimediaausst
+ attung für Schul- & Büroräume
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

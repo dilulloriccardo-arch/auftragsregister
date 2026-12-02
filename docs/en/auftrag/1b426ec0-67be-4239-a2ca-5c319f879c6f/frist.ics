@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b426ec0-67be-4239-a2ca-5c319f879c6f-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Submission deadline: Neubau Vierfach-Kindergarten Bannfeld - 273.3 
+ Allgemeine Schreinerarbeiten
+DESCRIPTION:Public buyer: Einwohnergemeinde Olten Direktion Bau\nSubmission
+  deadline: 18 Jan 2027\, 16:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/1b426ec0-67be-4239-a2ca-5c319f879c6f/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/1b426ec0-67be-4239-a2ca-5c319f87
+ 9c6f
+URL:https://auftragsregister.ch/en/auftrag/1b426ec0-67be-4239-a2ca-5c319f87
+ 9c6f/
+LOCATION:Olten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Vierfach-Kindergarten Bannfeld - 27
+ 3.3 Allgemeine Schreinerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

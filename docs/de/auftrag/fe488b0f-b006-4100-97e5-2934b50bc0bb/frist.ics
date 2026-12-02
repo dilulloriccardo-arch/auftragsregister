@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe488b0f-b006-4100-97e5-2934b50bc0bb-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270107T150000Z
+SUMMARY:Eingabefrist: Neubau SUHRENTAL Alterszentrum\, Schöftland: Fachpla
+ nung ELT\, PVA\, GA
+DESCRIPTION:Auftraggeber: Suhrental Alterszentrum AG (H. Limacher Partner A
+ G)\nEingabefrist: 07.01.2027\, 16.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/fe488b0f-b006-4100-97e5-2934b50bc0bb/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/fe488b0f-b006-4100-97e5-293
+ 4b50bc0bb
+URL:https://auftragsregister.ch/de/auftrag/fe488b0f-b006-4100-97e5-2934b50b
+ c0bb/
+LOCATION:Schöftland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau SUHRENTAL Alterszentrum\, Schöftland: Fac
+ hplanung ELT\, PVA\, GA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

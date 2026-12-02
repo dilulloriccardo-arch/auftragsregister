@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eaa247a6-282a-414c-a8f8-76d90b7089ec-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Délai de remise : ARA Briglina Realisierung - BKP 215 Fassaden\,
+  Türen\, Fenster\, Tore
+DESCRIPTION:Acheteur public : Zweckverband ARA Briglina – Ausbau und EM
+ V (SPI)\nDélai de remise : 22.01.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/eaa247a6-282a-414c-a8f8-76d90b
+ 7089ec/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /eaa247a6-282a-414c-a8f8-76d90b7089ec
+URL:https://auftragsregister.ch/fr/auftrag/eaa247a6-282a-414c-a8f8-76d90b70
+ 89ec/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Briglina Realisierung - BKP 215 Fassad
+ en\, Türen\, Fenster\, Tore
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

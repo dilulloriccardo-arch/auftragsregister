@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d2d8fc2-59d0-4027-a354-9a176ddb4221-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270112T150000Z
+SUMMARY:Submission deadline: Einbau zusätzlicher Kunstrasen Sportanlagen L
+ ättich\, Baar
+DESCRIPTION:Public buyer: Einwohnergemeinde Baar\, Planung/Bau – Hochbau\
+ nSubmission deadline: 12 Jan 2027\, 16:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/7d2d8fc2-59d0-4027-a354-9a176ddb4221/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/7d2d8fc2-59d0-4027-a3
+ 54-9a176ddb4221
+URL:https://auftragsregister.ch/en/auftrag/7d2d8fc2-59d0-4027-a354-9a176ddb
+ 4221/
+LOCATION:Baar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Einbau zusätzlicher Kunstrasen Sportanlag
+ en Lättich\, Baar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14b1170f-e013-4d6d-89b9-b4dcecc268d8-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Scadenza: IT-Beratungs- und Umsetzungsleistungen
+DESCRIPTION:Ente pubblico: Eidgenössische Hochschule für Berufsbildung EH
+ B\nScadenza: 23.01.2027\nNel registro: https://auftragsregister.ch/it/auft
+ rag/14b1170f-e013-4d6d-89b9-b4dcecc268d8/\nPubblicazione ufficiale: https:
+ //www.simap.ch/it/project-detail/14b1170f-e013-4d6d-89b9-b4dcecc268d8
+URL:https://auftragsregister.ch/it/auftrag/14b1170f-e013-4d6d-89b9-b4dcecc2
+ 68d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: IT-Beratungs- und Umsetzungsleistungen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42bb3cf1-7deb-44e8-b23f-c1b774584341-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270210T090000Z
+SUMMARY:Eingabefrist: ARA Werdhölzli - Kapazitätserweiterung Biologie (KE
+ B) Generplaner
+DESCRIPTION:Auftraggeber: TED - Entsorgung + Recycling Zürich (ERZ) Bändl
+ istrasse 108\, 8010 Zürich\nEingabefrist: 10.02.2027\, 10.00 Uhr\nIm Reg
+ ister: https://auftragsregister.ch/de/auftrag/42bb3cf1-7deb-44e8-b23f-c1b7
+ 74584341/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/42
+ bb3cf1-7deb-44e8-b23f-c1b774584341
+URL:https://auftragsregister.ch/de/auftrag/42bb3cf1-7deb-44e8-b23f-c1b77458
+ 4341/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ARA Werdhölzli - Kapazitätserweiterung Biologie
+  (KEB) Generplaner
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

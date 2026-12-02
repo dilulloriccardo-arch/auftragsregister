@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6daccab6-0a65-4167-887d-201708287fb3-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261218T103000Z
+SUMMARY:Délai de remise : Concorso per l’aggiudicazione del contratto 
+ di assicurazione per assicurazione per infortuni secondo la LAINF
+DESCRIPTION:Acheteur public : Humanitas Care Sagl\nDélai de remise : 1
+ 8.12.2026\, 11 h 30\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/6daccab6-0a65-4167-887d-201708287fb3/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/6daccab6-0a65-4167-887d-201708
+ 287fb3
+URL:https://auftragsregister.ch/fr/auftrag/6daccab6-0a65-4167-887d-20170828
+ 7fb3/
+LOCATION:Giubiasco
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Concorso per l’aggiudicazione del contra
+ tto di assicurazione per assicurazione per infortuni secondo la LAINF
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

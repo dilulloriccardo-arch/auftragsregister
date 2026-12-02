@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddcf5797-d0f9-431d-a3cc-cc9cf324bcc2-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270111T150000Z
+SUMMARY:Submission deadline: BKP 281 Unterlagsboden - Neubau Hallenbad Ober
+ dorf
+DESCRIPTION:Public buyer: Stadt Dübendorf - Stabstelle Stadtplanung\nSubmi
+ ssion deadline: 11 Jan 2027\, 16:00\nIn the register: https://auftragsre
+ gister.ch/en/auftrag/ddcf5797-d0f9-431d-a3cc-cc9cf324bcc2/\nOfficial publi
+ cation: https://www.simap.ch/en/project-detail/ddcf5797-d0f9-431d-a3cc-cc9
+ cf324bcc2
+URL:https://auftragsregister.ch/en/auftrag/ddcf5797-d0f9-431d-a3cc-cc9cf324
+ bcc2/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 281 Unterlagsboden - Neubau Hallenbad 
+ Oberdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

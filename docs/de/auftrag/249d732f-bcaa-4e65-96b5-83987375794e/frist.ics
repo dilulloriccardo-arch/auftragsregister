@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:249d732f-bcaa-4e65-96b5-83987375794e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:1
+DTSTART:20270205T140000Z
+SUMMARY:Eingabefrist: Holzpellets
+DESCRIPTION:Auftraggeber: Schweizerische Bundesbahnen SBB\, Konzerneinkauf 
+ Verbrauchsgüter\nEingabefrist: 05.02.2027\, 15.00 Uhr\nIm Register: http
+ s://auftragsregister.ch/de/auftrag/249d732f-bcaa-4e65-96b5-83987375794e/\n
+ Amtliche Publikation: https://www.simap.ch/de/project-detail/249d732f-bcaa
+ -4e65-96b5-83987375794e
+URL:https://auftragsregister.ch/de/auftrag/249d732f-bcaa-4e65-96b5-83987375
+ 794e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Holzpellets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6daccab6-0a65-4167-887d-201708287fb3-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261218T103000Z
+SUMMARY:Eingabefrist: Concorso per l’aggiudicazione del contratto di assi
+ curazione per assicurazione per infortuni secondo la LAINF
+DESCRIPTION:Auftraggeber: Humanitas Care Sagl\nEingabefrist: 18.12.2026\, 1
+ 1.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/6daccab6-0a
+ 65-4167-887d-201708287fb3/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/6daccab6-0a65-4167-887d-201708287fb3
+URL:https://auftragsregister.ch/de/auftrag/6daccab6-0a65-4167-887d-20170828
+ 7fb3/
+LOCATION:Giubiasco
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Concorso per l’aggiudicazione del contratto di 
+ assicurazione per assicurazione per infortuni secondo la LAINF
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

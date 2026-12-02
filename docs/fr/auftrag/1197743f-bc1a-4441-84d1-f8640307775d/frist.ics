@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1197743f-bc1a-4441-84d1-f8640307775d-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Contrat-cadre de location de services en sécu
+ rité ferroviaire
+DESCRIPTION:Acheteur public : Transports Publics du Chablais\nDélai de r
+ emise : 29.01.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/1197743f-bc1a-4441-84d1-f8640307775d/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/1197743f-bc1a-4441-84
+ d1-f8640307775d
+URL:https://auftragsregister.ch/fr/auftrag/1197743f-bc1a-4441-84d1-f8640307
+ 775d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Contrat-cadre de location de services en s
+ écurité ferroviaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc73f905-ce39-4975-b29e-239f0471f9de-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270216T160000Z
+SUMMARY:Submission deadline: 6 Passenger Vehicles\, Lucerne City Fire Depar
+ tment
+DESCRIPTION:Public buyer: Stadt Luzern\, Sozial- und Sicherheitsdirektion\,
+  Feuerwehr\nSubmission deadline: 16 Feb 2027\, 17:00\nIn the register: h
+ ttps://auftragsregister.ch/en/auftrag/bc73f905-ce39-4975-b29e-239f0471f9de
+ /\nOfficial publication: https://www.simap.ch/en/project-detail/bc73f905-c
+ e39-4975-b29e-239f0471f9de
+URL:https://auftragsregister.ch/en/auftrag/bc73f905-ce39-4975-b29e-239f0471
+ f9de/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 6 Passenger Vehicles\, Lucerne City Fire D
+ epartment
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

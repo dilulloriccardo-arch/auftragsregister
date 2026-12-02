@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:245fa2c7-5283-4430-8de1-662af6d6674b-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261218T103000Z
+SUMMARY:Scadenza: Concorso per l’aggiudicazione del contratto di assicura
+ zione per assicurazione collettiva d’indennità giornaliera in caso di m
+ alattia per aziende (APG)
+DESCRIPTION:Ente pubblico: Humanitas Care Sagl\nScadenza: 18.12.2026\, 11:3
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/245fa2c7-5283-4430
+ -8de1-662af6d6674b/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/245fa2c7-5283-4430-8de1-662af6d6674b
+URL:https://auftragsregister.ch/it/auftrag/245fa2c7-5283-4430-8de1-662af6d6
+ 674b/
+LOCATION:Giubiasco
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Concorso per l’aggiudicazione del contratto di assi
+ curazione per assicurazione collettiva d’indennità giornaliera in caso 
+ di malattia per aziende (APG)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

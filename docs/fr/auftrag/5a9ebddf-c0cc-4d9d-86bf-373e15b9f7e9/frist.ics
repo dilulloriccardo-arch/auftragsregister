@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Délai de remise : Installations électriques
+DESCRIPTION:Acheteur public : Commune de Grolley-Ponthaux\nDélai de remi
+ se : 26.01.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/5a9ebddf-c0cc-4d9d-86bf-
+ 373e15b9f7e9
+URL:https://auftragsregister.ch/fr/auftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9
+ f7e9/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Installations électriques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2cc49c94-aceb-499f-ac67-b1f7f0c62ff5-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Délai de remise : Schulhaus Campus Signau - Submission BKP 224.1
+  Flachdacharbeiten
+DESCRIPTION:Acheteur public : Einwohnergemeinde Signau (Itten+Brechbühl)
+ \nDélai de remise : 13.01.2027\, 16 h 00\nDans le registre : http
+ s://auftragsregister.ch/fr/auftrag/2cc49c94-aceb-499f-ac67-b1f7f0c62ff5/\n
+ Publication officielle : https://www.simap.ch/fr/project-detail/2cc49c94
+ -aceb-499f-ac67-b1f7f0c62ff5
+URL:https://auftragsregister.ch/fr/auftrag/2cc49c94-aceb-499f-ac67-b1f7f0c6
+ 2ff5/
+LOCATION:Signau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Schulhaus Campus Signau - Submission BKP 2
+ 24.1 Flachdacharbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:def55a1c-2a12-4b8b-a308-7274f990a016-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : (b26043-9) Remise en état Taubenstrasse 16\, 
+ Berne / CFC 561
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 12.02.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/def55a1c-2a12-4b8b-a308-7274f990a016/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/def55a1c-2a12
+ -4b8b-a308-7274f990a016
+URL:https://auftragsregister.ch/fr/auftrag/def55a1c-2a12-4b8b-a308-7274f990
+ a016/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26043-9) Remise en état Taubenstrasse 1
+ 6\, Berne / CFC 561
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

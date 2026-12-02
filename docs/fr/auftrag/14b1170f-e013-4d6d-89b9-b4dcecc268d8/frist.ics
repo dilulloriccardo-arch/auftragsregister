@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14b1170f-e013-4d6d-89b9-b4dcecc268d8-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Délai de remise : Prestations de conseil et de mise en œuvre in
+ formatiques
+DESCRIPTION:Acheteur public : Eidgenössische Hochschule für Berufsbildu
+ ng EHB\nDélai de remise : 23.01.2027\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/14b1170f-e013-4d6d-89b9-b4dcecc268d8/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/14b1170f-e013-4d
+ 6d-89b9-b4dcecc268d8
+URL:https://auftragsregister.ch/fr/auftrag/14b1170f-e013-4d6d-89b9-b4dcecc2
+ 68d8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Prestations de conseil et de mise en œuvr
+ e informatiques
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

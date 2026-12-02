@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:592d0ace-4fe2-4e17-a04a-366e39cf6dd0-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Scadenza: ARA Oberes Sihltal: Elektroinstallationen
+DESCRIPTION:Ente pubblico: ARA Oberes Sihltal\nScadenza: 27.01.2027\, 10:00
+ \nNel registro: https://auftragsregister.ch/it/auftrag/592d0ace-4fe2-4e17-
+ a04a-366e39cf6dd0/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/592d0ace-4fe2-4e17-a04a-366e39cf6dd0
+URL:https://auftragsregister.ch/it/auftrag/592d0ace-4fe2-4e17-a04a-366e39cf
+ 6dd0/
+LOCATION:Euthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Oberes Sihltal: Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

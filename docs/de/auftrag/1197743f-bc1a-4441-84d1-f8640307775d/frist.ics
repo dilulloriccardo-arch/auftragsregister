@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1197743f-bc1a-4441-84d1-f8640307775d-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: Contrat-cadre de location de services en sécurité f
+ erroviaire
+DESCRIPTION:Auftraggeber: Transports Publics du Chablais\nEingabefrist: 29.
+ 01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 1197743f-bc1a-4441-84d1-f8640307775d/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/1197743f-bc1a-4441-84d1-f8640307775d
+URL:https://auftragsregister.ch/de/auftrag/1197743f-bc1a-4441-84d1-f8640307
+ 775d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Contrat-cadre de location de services en sécurit
+ é ferroviaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

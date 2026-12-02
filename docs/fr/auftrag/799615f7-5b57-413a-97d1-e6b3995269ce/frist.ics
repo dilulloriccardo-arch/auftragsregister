@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:799615f7-5b57-413a-97d1-e6b3995269ce-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Délai de remise : Bären- / Waisenhausplatz\, Umgestaltung\, BKP
+  211 Baumeisterarbeiten
+DESCRIPTION:Acheteur public : Fachstelle Beschaffungswesen Stadt Bern\nD
+ élai de remise : 09.02.2027\, 17 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/799615f7-5b57-413a-97d1-e6b3995269ce/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/799615f7-5b
+ 57-413a-97d1-e6b3995269ce
+URL:https://auftragsregister.ch/fr/auftrag/799615f7-5b57-413a-97d1-e6b39952
+ 69ce/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bären- / Waisenhausplatz\, Umgestaltung\,
+  BKP 211 Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

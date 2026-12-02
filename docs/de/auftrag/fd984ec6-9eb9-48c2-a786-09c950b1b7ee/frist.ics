@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd984ec6-9eb9-48c2-a786-09c950b1b7ee-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270104T153000Z
+SUMMARY:Eingabefrist: Musée de l’Hermitage – Rénovation énergétique
+  et mise aux normes techniques du bâtiment historique - CFC 271.0\, 271.1
+ \, 283.2\, 285.1 Plâtrerie\, faux-plafonds en plâtre\, peinture intérie
+ ure
+DESCRIPTION:Auftraggeber: Commune de Lausanne – Direction du logement\, d
+ e l'environnement et de l'architecture - Service d’architecture et du lo
+ gement\nEingabefrist: 04.01.2027\, 16.30 Uhr\nIm Register: https://auftra
+ gsregister.ch/de/auftrag/fd984ec6-9eb9-48c2-a786-09c950b1b7ee/\nAmtliche P
+ ublikation: https://www.simap.ch/de/project-detail/fd984ec6-9eb9-48c2-a786
+ -09c950b1b7ee
+URL:https://auftragsregister.ch/de/auftrag/fd984ec6-9eb9-48c2-a786-09c950b1
+ b7ee/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Musée de l’Hermitage – Rénovation énergét
+ ique et mise aux normes techniques du bâtiment historique - CFC 271.0\, 2
+ 71.1\, 283.2\, 285.1 Plâtrerie\, faux-plafonds en plâtre\, peinture int
+ érieure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

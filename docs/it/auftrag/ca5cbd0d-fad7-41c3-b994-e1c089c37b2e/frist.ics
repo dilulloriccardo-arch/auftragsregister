@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca5cbd0d-fad7-41c3-b994-e1c089c37b2e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270121T160000Z
+SUMMARY:Scadenza: Fernwärme Wil\, Rohrleitungsbau TP11.01 Zentrum Süd
+DESCRIPTION:Ente pubblico: Stadt Wil\, Technische Betriebe\, TBW\nScadenza:
+  21.01.2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/
+ ca5cbd0d-fad7-41c3-b994-e1c089c37b2e/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/ca5cbd0d-fad7-41c3-b994-e1c089c37b2e
+URL:https://auftragsregister.ch/it/auftrag/ca5cbd0d-fad7-41c3-b994-e1c089c3
+ 7b2e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fernwärme Wil\, Rohrleitungsbau TP11.01 Zentrum Süd
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

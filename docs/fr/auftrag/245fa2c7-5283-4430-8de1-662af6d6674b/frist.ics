@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:245fa2c7-5283-4430-8de1-662af6d6674b-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20261218T103000Z
+SUMMARY:Délai de remise : Concorso per l’aggiudicazione del contratto 
+ di assicurazione per assicurazione collettiva d’indennità giornaliera i
+ n caso di malattia per aziende (APG)
+DESCRIPTION:Acheteur public : Humanitas Care Sagl\nDélai de remise : 1
+ 8.12.2026\, 11 h 30\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/245fa2c7-5283-4430-8de1-662af6d6674b/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/245fa2c7-5283-4430-8de1-662af6
+ d6674b
+URL:https://auftragsregister.ch/fr/auftrag/245fa2c7-5283-4430-8de1-662af6d6
+ 674b/
+LOCATION:Giubiasco
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Concorso per l’aggiudicazione del contra
+ tto di assicurazione per assicurazione collettiva d’indennità giornalie
+ ra in caso di malattia per aziende (APG)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

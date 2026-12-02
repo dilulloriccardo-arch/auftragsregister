@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a21b4fb6-07ed-4e86-bfbe-5f344d324e60-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Délai de remise : Servicedesign Multimediageräte\, Multimediaau
+ sstattung für Schul- & Büroräume
+DESCRIPTION:Acheteur public : Fachstelle Beschaffungswesen Stadt Bern\nD
+ élai de remise : 18.01.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/a21b4fb6-07ed-4e86-bfbe-5f344d324e60/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/a21b4fb6-07
+ ed-4e86-bfbe-5f344d324e60
+URL:https://auftragsregister.ch/fr/auftrag/a21b4fb6-07ed-4e86-bfbe-5f344d32
+ 4e60/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Servicedesign Multimediageräte\, Multimed
+ iaausstattung für Schul- & Büroräume
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:357cedd3-e0c3-4384-8645-db0abe98535e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Scadenza: Palo Alto Firewalls mit Subscriptions und Support
+DESCRIPTION:Ente pubblico: Eidgenössische Hochschule für Berufsbildung EH
+ B\nScadenza: 16.01.2027\nNel registro: https://auftragsregister.ch/it/auft
+ rag/357cedd3-e0c3-4384-8645-db0abe98535e/\nPubblicazione ufficiale: https:
+ //www.simap.ch/it/project-detail/357cedd3-e0c3-4384-8645-db0abe98535e
+URL:https://auftragsregister.ch/it/auftrag/357cedd3-e0c3-4384-8645-db0abe98
+ 535e/
+LOCATION:Zollikofen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Palo Alto Firewalls mit Subscriptions und Support
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

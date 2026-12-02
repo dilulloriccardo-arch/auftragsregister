@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Scadenza: Installations électriques
+DESCRIPTION:Ente pubblico: Commune de Grolley-Ponthaux\nScadenza: 26.01.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/5a9ebddf-c
+ 0cc-4d9d-86bf-373e15b9f7e9/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/5a9ebddf-c0cc-4d9d-86bf-373e15b9f7e9
+URL:https://auftragsregister.ch/it/auftrag/5a9ebddf-c0cc-4d9d-86bf-373e15b9
+ f7e9/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Installations électriques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

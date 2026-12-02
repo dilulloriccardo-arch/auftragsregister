@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:92d2bf3c-99c4-4cd3-a8a5-f880ef15c819-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270104T225900Z
+SUMMARY:Submission deadline: Fourniture d'un véhicule châssis-cabine lour
+ d avec grue embarquée et système à crochet - RC 2027
+DESCRIPTION:Public buyer: DMTE - SDM Section logistique d'entretien des rou
+ tes cantonales\nSubmission deadline: 4 Jan 2027\, 23:59\nIn the register
+ : https://auftragsregister.ch/en/auftrag/92d2bf3c-99c4-4cd3-a8a5-f880ef15c
+ 819/\nOfficial publication: https://www.simap.ch/en/project-detail/92d2bf3
+ c-99c4-4cd3-a8a5-f880ef15c819
+URL:https://auftragsregister.ch/en/auftrag/92d2bf3c-99c4-4cd3-a8a5-f880ef15
+ c819/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Fourniture d'un véhicule châssis-cabine 
+ lourd avec grue embarquée et système à crochet - RC 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

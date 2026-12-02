@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a8a424b-39a3-4786-ad1f-d9f0114fdd97-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270118T100000Z
+SUMMARY:Eingabefrist: FRIBOURG – ÉCOLE DU JURA BC: Assainissement\, rén
+ ovation et mise en conformité - CFC 112 / 214 / 215.2 / 222-224
+DESCRIPTION:Auftraggeber: Ville de Fribourg - Service d'urbanisme et d'arch
+ itecture (QUBBARCHITECTES SA)\nEingabefrist: 18.01.2027\, 11.00 Uhr\nIm R
+ egister: https://auftragsregister.ch/de/auftrag/6a8a424b-39a3-4786-ad1f-d9
+ f0114fdd97/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/
+ 6a8a424b-39a3-4786-ad1f-d9f0114fdd97
+URL:https://auftragsregister.ch/de/auftrag/6a8a424b-39a3-4786-ad1f-d9f0114f
+ dd97/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: FRIBOURG – ÉCOLE DU JURA BC: Assainissement\, 
+ rénovation et mise en conformité - CFC 112 / 214 / 215.2 / 222-224
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d2d8fc2-59d0-4027-a354-9a176ddb4221-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270112T150000Z
+SUMMARY:Délai de remise : Einbau zusätzlicher Kunstrasen Sportanlagen L
+ ättich\, Baar
+DESCRIPTION:Acheteur public : Einwohnergemeinde Baar\, Planung/Bau – Ho
+ chbau\nDélai de remise : 12.01.2027\, 16 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/7d2d8fc2-59d0-4027-a354-9a176ddb42
+ 21/\nPublication officielle : https://www.simap.ch/fr/project-detail/7d2
+ d8fc2-59d0-4027-a354-9a176ddb4221
+URL:https://auftragsregister.ch/fr/auftrag/7d2d8fc2-59d0-4027-a354-9a176ddb
+ 4221/
+LOCATION:Baar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Einbau zusätzlicher Kunstrasen Sportanlag
+ en Lättich\, Baar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

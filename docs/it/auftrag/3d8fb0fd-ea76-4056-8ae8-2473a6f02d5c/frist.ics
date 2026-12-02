@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d8fb0fd-ea76-4056-8ae8-2473a6f02d5c-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Scadenza: Renouvellement licences Oracle
+DESCRIPTION:Ente pubblico: OCAS Office cantonal des assurances sociales\nSc
+ adenza: 02.01.2027\nNel registro: https://auftragsregister.ch/it/auftrag/3
+ d8fb0fd-ea76-4056-8ae8-2473a6f02d5c/\nPubblicazione ufficiale: https://www
+ .simap.ch/it/project-detail/3d8fb0fd-ea76-4056-8ae8-2473a6f02d5c
+URL:https://auftragsregister.ch/it/auftrag/3d8fb0fd-ea76-4056-8ae8-2473a6f0
+ 2d5c/
+LOCATION:Genève 2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Renouvellement licences Oracle
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

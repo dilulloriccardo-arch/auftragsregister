@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:72389891-eff2-45b4-ac1a-8039b60fc9d2-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Eingabefrist: Neubau Werkhof Arbon Energie AG Ausschreibung BKP 201
+  Tiefbau (Baugrube\, Kanalisation\, Werkleitungen)
+DESCRIPTION:Auftraggeber: Arbon Energie AG\nEingabefrist: 15.01.2027\, 12.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/72389891-eff2-
+ 45b4-ac1a-8039b60fc9d2/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/72389891-eff2-45b4-ac1a-8039b60fc9d2
+URL:https://auftragsregister.ch/de/auftrag/72389891-eff2-45b4-ac1a-8039b60f
+ c9d2/
+LOCATION:Arbon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Werkhof Arbon Energie AG Ausschreibung BKP
+  201 Tiefbau (Baugrube\, Kanalisation\, Werkleitungen)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

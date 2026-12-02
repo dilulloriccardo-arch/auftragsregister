@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69ab2f5d-1a32-4ccb-b378-283c2675c6c2-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Submission deadline: Submission Catering / Mittagsverpflegung Heilp
+ ädagogische Schule Wetzikon\, Tagesschule
+DESCRIPTION:Public buyer: Heilpädagogische Schule Wetzikon\nSubmission dea
+ dline: 22 Jan 2027\, 10:00\nIn the register: https://auftragsregister.ch
+ /en/auftrag/69ab2f5d-1a32-4ccb-b378-283c2675c6c2/\nOfficial publication: h
+ ttps://www.simap.ch/en/project-detail/69ab2f5d-1a32-4ccb-b378-283c2675c6c2
+URL:https://auftragsregister.ch/en/auftrag/69ab2f5d-1a32-4ccb-b378-283c2675
+ c6c2/
+LOCATION:Wetzikon ZH
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Submission Catering / Mittagsverpflegung H
+ eilpädagogische Schule Wetzikon\, Tagesschule
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

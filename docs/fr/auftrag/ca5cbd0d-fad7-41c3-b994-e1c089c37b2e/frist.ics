@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca5cbd0d-fad7-41c3-b994-e1c089c37b2e-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270121T160000Z
+SUMMARY:Délai de remise : Fernwärme Wil\, Rohrleitungsbau TP11.01 Zentr
+ um Süd
+DESCRIPTION:Acheteur public : Stadt Wil\, Technische Betriebe\, TBW\nDél
+ ai de remise : 21.01.2027\, 17 h 00\nDans le registre : https://au
+ ftragsregister.ch/fr/auftrag/ca5cbd0d-fad7-41c3-b994-e1c089c37b2e/\nPublic
+ ation officielle : https://www.simap.ch/fr/project-detail/ca5cbd0d-fad7-
+ 41c3-b994-e1c089c37b2e
+URL:https://auftragsregister.ch/fr/auftrag/ca5cbd0d-fad7-41c3-b994-e1c089c3
+ 7b2e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Fernwärme Wil\, Rohrleitungsbau TP11.01 Z
+ entrum Süd
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

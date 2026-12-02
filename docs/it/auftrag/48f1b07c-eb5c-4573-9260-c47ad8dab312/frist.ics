@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48f1b07c-eb5c-4573-9260-c47ad8dab312-frist@auftragsregister.ch
+DTSTAMP:20261202T000000Z
+SEQUENCE:0
+DTSTART:20270319T225900Z
+SUMMARY:Scadenza: AIS-Trenner UW Laufenburg
+DESCRIPTION:Ente pubblico: Swissgrid AG - Asset & Maintenance\nScadenza: 19
+ .03.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/48f
+ 1b07c-eb5c-4573-9260-c47ad8dab312/\nPubblicazione ufficiale: https://www.s
+ imap.ch/it/project-detail/48f1b07c-eb5c-4573-9260-c47ad8dab312
+URL:https://auftragsregister.ch/it/auftrag/48f1b07c-eb5c-4573-9260-c47ad8da
+ b312/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: AIS-Trenner UW Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
