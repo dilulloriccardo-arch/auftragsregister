@@ -108,8 +108,8 @@ S = {
                "diese Auswahl abonniert und bestätigt haben: {sel}.",
         "why0": "Sie erhalten diese E-Mail, weil Sie «Ausschreibungen per E-Mail» von auftragsregister.ch gratis "
                 "abonniert und bestätigt haben.",
-        "change": "Auswahl ändern? Klicken Sie unten auf «Abmelden» und abonnieren Sie dann die neue Auswahl auf "
-                  "der {a}Seite «Ausschreibungen per E-Mail»{z}.",
+        "change": "Auswahl ändern? Abonnieren Sie einfach nochmals mit der neuen Auswahl auf der {a}Seite "
+                  "«Ausschreibungen per E-Mail»{z} und bestätigen Sie: Sie ersetzt die bisherige.",
         "unsub": "Abmelden", "privacy": "Datenschutz", "imprint": "Impressum",
         "source": "Quelle: simap.ch (amtliche Publikationen von Bund, Kantonen und Gemeinden)",
         "titles": "Titel erscheinen in der Sprache, in der sie publiziert wurden.", "asof": "Aktualisiert am {d}",
@@ -135,9 +135,8 @@ S = {
                "d’offres par e-mail\u202f» d’auftragsregister.ch pour cette sélection\u202f: {sel}.",
         "why0": "Vous recevez cet e-mail parce que vous avez confirmé votre abonnement gratuit à «\u202fAppels "
                 "d’offres par e-mail\u202f» d’auftragsregister.ch.",
-        "change": "Pour changer de sélection, cliquez sur «\u202fSe désabonner\u202f» ci-dessous, puis "
-                  "réabonnez-vous avec la nouvelle sélection sur la {a}page «\u202fAppels d’offres par "
-                  "e-mail\u202f»{z}.",
+        "change": "Pour changer de sélection, réabonnez-vous simplement sur la {a}page «\u202fAppels d’offres "
+                  "par e-mail\u202f»{z} et confirmez\u202f: la nouvelle sélection remplace l’ancienne.",
         "unsub": "Se désabonner", "privacy": "Protection des données", "imprint": "Mentions légales",
         "source": "Source\u202f: simap.ch (publications officielles de la Confédération, des cantons et des communes)",
         "titles": "Les titres apparaissent dans la langue de publication.", "asof": "Mis à jour le {d}",
@@ -159,8 +158,8 @@ S = {
                "auftragsregister.ch per questa scelta: {sel}.",
         "why0": "Ricevi questa e-mail perché hai confermato l’iscrizione gratuita a «Bandi via e-mail» di "
                 "auftragsregister.ch.",
-        "change": "Vuoi cambiare cantoni o settori? Clicca «Annulla l’iscrizione» qui sotto, poi iscriviti di nuovo "
-                  "nella {a}pagina «Bandi via e-mail»{z}.",
+        "change": "Vuoi cambiare cantoni o settori? Iscriviti di nuovo nella {a}pagina «Bandi via e-mail»{z} e "
+                  "conferma: le nuove scelte sostituiscono quelle di prima.",
         "unsub": "Annulla l’iscrizione", "privacy": "Protezione dei dati", "imprint": "Note legali",
         "source": "Fonte: simap.ch (pubblicazioni ufficiali della Confederazione, dei Cantoni e dei Comuni)",
         "titles": "I titoli compaiono nella lingua in cui sono stati pubblicati.", "asof": "Aggiornato al {d}",
@@ -182,8 +181,8 @@ S = {
                "from auftragsregister.ch for this selection: {sel}.",
         "why0": "You are receiving this email because you confirmed your free subscription to Tenders by email "
                 "from auftragsregister.ch.",
-        "change": "To change your selection, click “Unsubscribe” below, then subscribe again with the new "
-                  "selection on the {a}Tenders by email page{z}.",
+        "change": "To change your selection, simply subscribe again on the {a}Tenders by email page{z} and "
+                  "confirm: the new selection replaces the old one.",
         "unsub": "Unsubscribe", "privacy": "Privacy", "imprint": "Legal notice",
         "source": "Source: simap.ch (official publications of the Confederation, cantons and communes)",
         "titles": "Titles are shown in the language in which they were published.", "asof": "Updated {d}",

@@ -12,3 +12,5 @@ indexnow.key
 # Subscriber e-mail addresses: never in the public repo (nDSG / GDPR).
 avvisi/stato.json*
 avvisi/*.lock
+# What the owner alarm already reported (masked keys, dates): local only.
+avvisi/allarme.json*

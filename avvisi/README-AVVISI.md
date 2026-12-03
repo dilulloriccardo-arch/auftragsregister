@@ -27,8 +27,30 @@ Tutto automatico, gratis (Brevo piano Free: 300 e-mail/giorno). Nessun passo man
    e' illecito. Lo script non cancella e non sblocca MAI nessuno.
    Chi scrive "Stop" a abo@: in Brevo → Transazionale → contatti bloccati, bloccarlo a mano (motivo adminBlocked); al giro
    dopo lo script fa il resto. Rimbalzi definitivi: nessun invio, contatto tenuto.
-   Se un disiscritto risulta modificato dopo il blocco (forse si e' reiscritto) il log lo segnala: decidere a mano entro 7
-   giorni se sbloccarlo in Brevo (solo se la nuova iscrizione e' confermata).
+   Se un disiscritto risulta modificato dopo il blocco (forse si e' reiscritto) il log lo segnala, e dal 3.12.2026 arriva
+   anche l'allarme al proprietario: decidere a mano entro 7 giorni se sbloccarlo in Brevo (solo se la nuova iscrizione
+   e' confermata).
+5. **Cambiare cantoni o settori**: iscriversi di nuovo dal sito con le nuove scelte e confermare. Brevo sostituisce le
+   scelte del contatto, che resta in lista 3 e non viene bloccato (provato il 3.12.2026 con abo@: ZH,BE/72 → ZH/72,48).
+   Fino al 3.12.2026 l'e-mail e la pagina /abo/ok/ (lingue.py `abo_change`) dicevano di disiscriversi prima: chi lo
+   faceva finiva bloccato e trattenuto.
+6. **Allarme al proprietario** (dal 3.12.2026): ogni giro raccoglie i problemi e li manda in UNA e-mail all'indirizzo
+   in `~/.avvisi_proprietario` (una riga, fuori dal repo): dati non pubblicati oggi e `dati/ultimo_ok.txt` non di oggi
+   (solo dalle 12 e solo se aggiorna.py non sta girando: un nightly lento non e' un guasto), righe ATTENZIONE/ERRORE
+   del giro notturno dopo l'ultima pubblicazione di oggi (non quelle `avvisi`), pagine non servite dopo le 12, invii
+   falliti, e-mail respinte, iscritti trattenuti o bloccati, errori imprevisti. Lo stesso problema al massimo una volta
+   al giorno; per un contatto ogni 7 giorni, «bloccato» una volta l'anno (memoria in `avvisi/allarme.json`, gitignored,
+   chiavi a impronta, niente indirizzi). I crash di aggiorna.py (es. Apify 401) finiscono in `launchd.log`, non in
+   aggiorna.log: l'allarme lo dice. Senza quel file tutto resta nel log. Limite: se il Mac e' spento non parte niente.
+7. **E-mail respinte** (dal 3.12.2026): per ogni iscritto si ricordano le e-mail ancora senza esito, con i bandi che
+   contenevano (`msgs` in `stato.json`, max 10). Dal giorno dopo si leggono i loro eventi Brevo: respinta senza consegna (softBounces,
+   hardBounces, blocked, invalid, error) → quei bandi tornano non segnati e ripartono con l'e-mail seguente, con
+   allarme al proprietario (non per abo@); consegnata, o nessuna notizia per 3 giorni → dimenticata. Prima un bando
+   era «inviato» appena Brevo accettava l'e-mail: il 25-26.11.2026 due avvisi respinti per SpamCop sono andati persi.
+8. **Titoli nella lingua dell'iscritto** (dal 3.12.2026): ogni scheda dell'e-mail usa il titolo della pagina del bando
+   sul sito in quella lingua (`<h1 class="rec">` di `docs/<lingua>/auftrag/<id>/`), cioe' la traduzione di simap quando
+   genera.py la giudica sana, altrimenti il testo pubblicato. Prima l'e-mail usava sempre il testo pubblicato: dal 24.11
+   al 2.12 62 bandi su 237 agli iscritti francofoni avevano il titolo francese sul sito e tedesco nell'e-mail.
 
 ## L'e-mail (modello v3, dal 21.10.2026)
 - Modello: `avvisi/mail_v3.py`, design A2 «Brass» approvato il 20.10.2026 (banda nera con il numero dei nuovi bandi e la
@@ -53,6 +75,8 @@ Tutto automatico, gratis (Brevo piano Free: 300 e-mail/giorno). Nessun passo man
   La riga finale di ogni giro: `inviati N, senza novita' N, errori N, dati fino al …`, piu' `rinviati a domani N` se
   qualcuno aveva gia' ricevuto l'e-mail del giorno.
 - Chiave API: `~/.brevo_api_key` (600). Se manca, lo script salta l'invio senza errori.
+- Allarmi al proprietario: oggetto «Allarme avvisi bandi: …», mittente «Allarme avvisi» <abo@>; nel log la riga
+  `allarme inviato al proprietario: …`.
 - Modelli e-mail (id 1 double opt-in, 3 conferma finale, 4 disiscrizione): modificabili via API `PUT /v3/smtp/templates/{id}`.
 
 ## Test fatto il 18.9.2026

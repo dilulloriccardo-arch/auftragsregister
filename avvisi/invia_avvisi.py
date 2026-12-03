@@ -25,6 +25,20 @@ Disiscrizioni: chi usa il link {{ unsubscribe }} finisce nella lista dei bloccat
 dalla lista 3 e se ne svuotano le scelte, ma il contatto e il blocco RESTANO: Brevo sconsiglia di cancellare i
 contatti bloccati (la cancellazione fa perdere il blocco) e sbloccare chi si e' disiscritto esplicitamente e'
 illecito. Nessuno sblocco automatico, mai. Rimbalzi e blocchi amministrativi: nessun invio, niente altro.
+Per cambiare cantoni o settori basta iscriversi di nuovo dal sito e confermare: Brevo sostituisce le scelte del
+contatto, che resta in lista (provato il 3.12.2026). Disiscriversi prima, come diceva l'e-mail fino a quel giorno,
+lo faceva finire bloccato e trattenuto.
+
+E-mail respinte (3.12.2026): un bando si segna come inviato quando Brevo accetta l'e-mail, ma il server
+dell'iscritto puo' rifiutarla dopo (il 25-26.11.2026 due avvisi respinti per un IP di Brevo in lista nera SpamCop:
+quei bandi non sono mai arrivati). Ora si ricordano le e-mail di ogni iscritto ancora senza esito (id e bandi); dal
+giorno dopo si guardano i loro eventi e, se una e' stata respinta senza consegna, i suoi bandi tornano non segnati
+e ripartono con l'e-mail seguente. Consegnata, o nessuna notizia per 3 giorni: dimenticata.
+
+Allarme al proprietario (3.12.2026): i problemi di un giro (dati non pubblicati oggi, nightly con errori, pagine
+non servite, invii falliti, iscritti trattenuti, errori imprevisti) partono anche per e-mail all'indirizzo in
+~/.avvisi_proprietario (fuori dal repo pubblico), al massimo una volta al giorno per problema. Prima finivano solo
+in avvisi.log: a novembre gli avvisi sono rimasti fermi 8 giorni feriali e nessuno lo sapeva.
 
 Storia: fino al 24.09.2026 lo stato era "la data di oggi" e il giro fisso delle 08:50 partiva di solito prima
 che il nightly (08:20 -> fra le 09:00 e le 12:00) scrivesse i bandi del giorno; il giorno dopo il filtro "piu'
@@ -33,6 +47,8 @@ iscritto vero.
 """
 from __future__ import annotations
 import datetime, fcntl, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
+import hashlib, subprocess
+import html as _html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # i cantoni di un bando: lo stesso modulo che usa il sito per le sue liste (kantone.py, nella radice)
@@ -59,8 +75,21 @@ GONE_GRACE_DAYS = 7 # chi sparisce dalla lista senza blocco (intoppo di Brevo?) 
 HOLD_DAYS = 7       # un disiscritto modificato dopo il blocco (forse reiscritto) resta in attesa 7 giorni dalla modifica
 RESUB_MARGIN_MIN = 10  # una modifica fino a 10 minuti dopo il blocco e' la disiscrizione stessa
 LEAVE = {"unsubscribedViaEmail", "unsubscribedViaMA", "unsubscribedViaApi", "contactFlaggedAsSpam", "adminBlocked"}
+OWNER_FILE = pathlib.Path.home() / ".avvisi_proprietario"   # una riga: l'indirizzo del proprietario, FUORI dal repo
+ALARM = ROOT / "avvisi" / "allarme.json"   # problema -> giorno dell'ultimo allarme (niente indirizzi interi; gitignored)
+NIGHTLY_LOG = ROOT / "aggiorna.log"
+OK_FILE = ROOT / "dati" / "ultimo_ok.txt"  # scritto dal nightly solo a giornata riuscita
+ALARM_HOUR = 12      # dalle 12 (giro di riserva delle 12:30) "oggi il sito non e' aggiornato" e' un allarme
+QUIET = {"bloccato": 365, "tenuto": 7, "respinta": 7, "uscita": 7}   # giorni fra due allarmi uguali (altrimenti 1)
+BOUNCED = {"softBounces", "hardBounces", "blocked", "invalid", "error"}   # eventi Brevo di un'e-mail non arrivata
+MSG_KEEP_DAYS = 3    # senza notizie di consegna ne' di rifiuto, un'e-mail si dimentica dopo 3 giorni
+MSG_MAX = 10         # e-mail in attesa di esito ricordate per iscritto (le piu' recenti)
+EVENTS_DOWN = [False]  # gli eventi Brevo non rispondono: in questo giro non si riprova (22 attese da 60 s = invio perso)
+PROBLEMS: list = []  # (chiave, titolo, dettaglio) raccolti nel giro; notify_owner() li manda al proprietario
 _DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _PID = re.compile(r"^[A-Za-z0-9-]{1,80}$")
+_H1 = re.compile(r'<h1 class="rec"[^>]*>(.*?)</h1>', re.S)   # il titolo di una pagina bando (genera.rec_h1)
+_PUBLISHED = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2} (pubblicato: |nessun cambiamento)")  # non "NON pubblicato"
 
 
 def mask(email: str) -> str:
@@ -72,19 +101,138 @@ def mask(email: str) -> str:
     return f"{local[:1]}***@{name[:1]}***.{tld}" if name else f"{local[:1]}***@***"
 
 
-def say(msg: str) -> None:
+def say(msg: str, echo: bool = True) -> None:
+    """Nel log; e su stdout, la cui ultima riga aggiorna.py copia in aggiorna.log (echo=False: solo nel log)."""
     line = f"[{datetime.datetime.now():%Y-%m-%d %H:%M}] {msg}"
-    print(line)
+    if echo:
+        print(line)
     with LOG.open("a") as f:
         f.write(line + "\n")
 
 
-def api(method: str, path: str, body=None):
+def problem(key: str, title: str, detail: str = "") -> None:
+    """Un problema da far sapere al proprietario, non solo al log. Chiavi con ":" (un contatto) tornano ogni 7
+    giorni, le altre ogni giorno finche' il problema resta."""
+    if all(k != key for k, _t, _d in PROBLEMS):
+        PROBLEMS.append((key, title, detail))
+
+
+def ckey(prefix: str, email: str) -> str:
+    """La chiave di allarme di un contatto: un'impronta breve, non mask() (m***@g***.com e' mezza lista)."""
+    return prefix + ":" + hashlib.sha256(email.encode("utf-8", "replace")).hexdigest()[:10]
+
+
+def nightly_running() -> bool:
+    """aggiorna.py (il giro notturno o il recupero) sta girando, e non e' lui ad aver lanciato questo invio? Allora i
+    dati non aggiornati non sono (ancora) un problema: il 29.11.2026 e' partito alle 10:04 e ha pubblicato alle 12:55.
+    Come ~/bin/catchup_jobs.sh: pgrep sul percorso. Nel dubbio: no."""
+    try:
+        r = subprocess.run(["/usr/bin/pgrep", "-f", "auftragsregister/aggiorna.py"], capture_output=True,
+                           text=True, timeout=10)
+    except Exception:
+        return False
+    pids = {int(x) for x in r.stdout.split() if x.isdigit()}
+    return bool(pids - {os.getppid(), os.getpid()})
+
+
+def ora_ch() -> datetime.datetime:
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("Europe/Zurich"))
+    except Exception:          # il Mac e' a Zurigo
+        return datetime.datetime.now()
+
+
+def check_nightly(today: str) -> None:
+    """I segnali del nightly di oggi: righe ATTENZIONE / ERRORE / NON pubblicato in aggiorna.log dopo l'ultima
+    pubblicazione riuscita di oggi (un intoppo gia' recuperato dal giro di recupero non conta) e, dalle 12, una
+    giornata non chiusa (ultimo_ok.txt non e' di oggi: download Apify fallito o nightly non finito)."""
+    bad = []
+    try:
+        for l in NIGHTLY_LOG.read_text(errors="replace").splitlines():
+            if not l.startswith(today):
+                continue
+            if _PUBLISHED.match(l):       # "AAAA-MM-GG HH:MM pubblicato: ..." / "... nessun cambiamento ..."
+                bad = []
+            elif "avvisi" in l:            # l'esito di questo programma: lo segnala lui stesso ("errore")
+                continue
+            elif "ATTENZIONE" in l or "ERRORE" in l or "NON pubblicato" in l:
+                bad.append(l.strip())
+    except OSError:
+        pass
+    if bad:
+        problem("nightly", "il giro notturno di oggi ha dato errori",
+                "Da aggiorna.log:\n" + "\n".join(l[:240] for l in bad[-4:]))
+    if ora_ch().hour >= ALARM_HOUR and not nightly_running():
+        try:
+            ok = OK_FILE.read_text(errors="replace").strip()[:10]
+        except OSError:
+            ok = "mai"
+        if ok != today:
+            problem("incompleto", "il giro notturno di oggi non è finito",
+                    f"dati/ultimo_ok.txt dice «{ok}»: un download da Apify non è riuscito, oppure il giro notturno non "
+                    "è arrivato in fondo. Le cause stanno in ~/auftragsregister/launchd.log e aggiorna.log.")
+
+
+def notify_owner() -> None:
+    """L'allarme al proprietario (3.12.2026): UNA e-mail per giro, solo con i problemi nuovi (lo stesso problema al
+    massimo una volta al giorno, quello di un contatto ogni 7 giorni). Senza ~/.avvisi_proprietario resta tutto
+    nel log come prima. Non ferma mai gli avvisi: ogni errore qui finisce nel log e basta."""
+    if not PROBLEMS:
+        return
+    try:
+        owner = OWNER_FILE.read_text().strip() if OWNER_FILE.exists() else ""
+        if "@" not in owner or not KEYFILE.exists():
+            return
+        today = oggi_ch()
+        with ALARM.with_suffix(".lock").open("w") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            try:
+                memo = json.loads(ALARM.read_text()) if ALARM.exists() else {}
+            except (ValueError, OSError):
+                memo = {}
+            memo = memo if isinstance(memo, dict) else {}
+            fresh = []
+            for key, title, detail in PROBLEMS:
+                last = str(memo.get(key) or "")
+                if _DAY.match(last) and day(last, QUIET.get(key.split(":")[0], 1) if ":" in key else 1) > today:
+                    continue
+                fresh.append((key, title, detail))
+            if not fresh:
+                return
+            subject = f"Allarme avvisi bandi: {fresh[0][1]}" + (f" (+{len(fresh) - 1})" if len(fresh) > 1 else "")
+            items = [(f"{i}. {t[:1].upper()}{t[1:]}.", d) for i, (_k, t, d) in enumerate(fresh, 1)]
+            foot = ("Log: ~/auftragsregister/launchd.log, aggiorna.log e avvisi/avvisi.log. "
+                    "Lo stesso problema ti arriva al massimo una volta al giorno.")
+            text = "Avvisi bandi di auftragsregister.ch: qualcosa non va.\n\n" + "\n\n".join(
+                t + ("\n" + d if d else "") for t, d in items) + "\n\n" + foot
+            body = ('<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:15px;'
+                    'line-height:1.5;color:#1b1b1b;max-width:560px">'
+                    "<p><b>Avvisi bandi di auftragsregister.ch: qualcosa non va.</b></p>"
+                    + "".join(f"<p><b>{_html.escape(t)}</b>"
+                              + (f"<br>{_html.escape(d).replace(chr(10), '<br>')}" if d else "") + "</p>"
+                              for t, d in items)
+                    + f'<p style="color:#777;font-size:13px">{_html.escape(foot)}</p></div>')
+            api("POST", "/smtp/email", {"sender": {"name": "Allarme avvisi", "email": SENDER["email"]},
+                                        "to": [{"email": owner, "contactPixelTrackingConsent": False}],
+                                        "subject": subject, "textContent": text, "htmlContent": body})
+            for key, _t, _d in fresh:
+                memo[key] = today
+            memo = {k: v for k, v in memo.items() if isinstance(v, str) and _DAY.match(v) and day(v, 366) > today}
+            tmp = ALARM.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(memo, indent=1, sort_keys=True))
+            os.replace(tmp, ALARM)
+        say("allarme inviato al proprietario: " + ", ".join(k.split(":")[0] for k, _t, _d in fresh), echo=False)
+    except Exception as e:
+        say(f"ATTENZIONE allarme al proprietario non inviato: {type(e).__name__} {str(e)[:120]}", echo=False)
+
+
+def api(method: str, path: str, body=None, timeout: int = 60):
     key = KEYFILE.read_text().strip()
     req = urllib.request.Request("https://api.brevo.com/v3" + path, method=method,
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"api-key": key, "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "auftragsregister-avvisi/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode() or "{}")
 
 LIST_ID = 3   # lista Brevo "Avvisi bandi" (solo chi ha confermato il double opt-in ci entra)
@@ -157,6 +305,8 @@ def leave(email: str) -> bool:
         say(f"ATTENZIONE uscita dalla lista di {mask(email)} fallita: HTTP {e.code}")
     except (urllib.error.URLError, OSError) as e:
         say(f"ATTENZIONE uscita dalla lista di {mask(email)} fallita: {type(e).__name__}")
+    problem(ckey("uscita", email), f"non sono riuscito a togliere {mask(email)} dalla lista",
+            "Si è disiscritto ma è ancora nella lista 3 di Brevo. Ci riprovo al prossimo giro.")
     return False
 
 
@@ -209,12 +359,41 @@ def order(rows: list) -> list:
     return sorted(sorted(rows, key=pub_day, reverse=True), key=frist)
 
 
+def page_title(t: dict, lang: str):
+    """Il titolo che la pagina del bando mostra in questa lingua (3.12.2026): genera.de_lang prende la traduzione di
+    simap quando e' sana (non incollata su piu' lotti, non tagliata, non un modello vuoto), altrimenti il testo
+    pubblicato. L'e-mail usava sempre il testo pubblicato: dal 24.11 al 2.12 62 bandi su 237 mandati agli iscritti
+    francofoni avevano il titolo francese sul sito e tedesco nell'e-mail. Nessuna pagina o nessun titolo: None."""
+    pid = str(t.get("projectId") or "")
+    if not _PID.match(pid):
+        return None
+    try:
+        m = _H1.search((DOCS / lang / "auftrag" / pid / "index.html").read_text(errors="replace"))
+    except OSError:
+        return None
+    if not m:
+        return None
+    text = _html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).replace("\u00ad", "")
+    text = re.sub(r"\s+", " ", text).strip()
+    return text or None
+
+
+def localized(rows: list, lang: str) -> list:
+    """Copie dei bandi col titolo della pagina del sito in quella lingua (le righe originali non si toccano)."""
+    out = []
+    for t in rows:
+        title = page_title(t, lang)
+        out.append({**t, "title": title} if title and title != t.get("title") else t)
+    return out
+
+
 def message(email: str, contact: dict, lang: str, rows: list, since: str, today: str) -> dict:
     """L'UNICA e-mail del giorno per un iscritto, pronta per Brevo: modello v3 (mail_v3.py), i primi MAX_PER_MAIL
     bandi in ordine di urgenza come schede, gli altri contati in una riga col pulsante verso la lista del sito.
     Mai divisa: se 40 schede portassero l'HTML oltre i 100 KB (titoli lunghissimi) ne mostra meno e conta il
     resto. Pro spento. Pura: non invia nulla, non tocca lo stato."""
     rows = order(rows)
+    rows = localized(rows[:MAX_PER_MAIL], lang) + rows[MAX_PER_MAIL:]   # le schede: titolo come sul sito
     n = mail_v3.fit(lang, rows, since, contact, today, cap=MAX_PER_MAIL)
     subject, body = mail_v3.render(lang, rows, since, contact, today, cap=n, pro=False)
     return {"sender": SENDER, "to": [{"email": email, "contactPixelTrackingConsent": False}],
@@ -276,14 +455,86 @@ def contact_state(raw, hw: str) -> dict:
             sent = {str(k): str(v)[:10] for k, v in sent.items() if _DAY.match(str(v)[:10])}
             last = str(raw.get("last"))[:10] if raw.get("last") else None
             mailed = str(raw.get("mailed") or "")[:10]
+            msgs = [m for m in raw.get("msgs") if valid_msg(m)] if isinstance(raw.get("msgs"), list) else []
             return {"floor": floor, "last": last if last and _DAY.match(last) else None,
-                    "sent": sent, "gone": raw.get("gone"), "mailed": mailed if _DAY.match(mailed) else None}
+                    "sent": sent, "gone": raw.get("gone"), "mailed": mailed if _DAY.match(mailed) else None,
+                    "msgs": msgs[-MSG_MAX:]}
         if isinstance(raw, str) and _DAY.match(raw[:10]):
             d = day(raw[:10], -1)   # il vecchio formato salvava "oggi" su dati di ieri
-            return {"floor": d, "last": d, "sent": {}, "gone": None, "mailed": None}
+            return {"floor": d, "last": d, "sent": {}, "gone": None, "mailed": None, "msgs": []}
     except (ValueError, TypeError):
         pass
-    return {"floor": hw, "last": None, "sent": {}, "gone": None, "mailed": None}   # nuovo: dal giorno piu' recente
+    return {"floor": hw, "last": None, "sent": {}, "gone": None, "mailed": None, "msgs": []}   # nuovo: dal giorno piu' recente
+
+
+def valid_msg(m) -> bool:
+    """Un'e-mail in attesa di esito ben formata: {"id", "day" (data vera), "keys" (lista)}."""
+    if not isinstance(m, dict) or not m.get("id") or not isinstance(m.get("keys"), list):
+        return False
+    d = str(m.get("day") or "")
+    if not _DAY.fullmatch(d):
+        return False
+    try:
+        datetime.date.fromisoformat(d)
+    except ValueError:
+        return False
+    return True
+
+
+def requeue(email: str, st: dict, oggi: str) -> int:
+    """Le e-mail in attesa di esito di un iscritto (st["msgs"]), dal giorno dopo l'invio: respinta senza consegna ->
+    i suoi bandi tornano non segnati e ripartono con l'e-mail seguente; consegnata -> dimenticata; nessuna notizia,
+    o eventi illeggibili, per MSG_KEEP_DAYS -> dimenticata. Una lista, non solo l'ultima: un'e-mail ancora in
+    tentativo il giorno dopo non viene coperta da quella nuova. Non solleva mai: un errore azzera la lista."""
+    try:
+        return _requeue(email, st, oggi)
+    except Exception as e:
+        say(f"ATTENZIONE controllo delle e-mail respinte per {mask(email)}: {type(e).__name__}")
+        st["msgs"] = []
+        return 0
+
+
+def _requeue(email: str, st: dict, oggi: str) -> int:
+    keep, back_n, whys = [], 0, set()
+    for m in [m for m in (st.get("msgs") or []) if valid_msg(m)]:
+        if m["day"] >= oggi:
+            keep.append(m)
+            continue
+        old = day(m["day"], MSG_KEEP_DAYS) <= oggi
+        try:
+            if EVENTS_DOWN[0]:
+                raise OSError("eventi Brevo gia' giu' in questo giro")
+            d = api("GET", "/smtp/statistics/events?limit=100&messageId=" + urllib.parse.quote(str(m["id"]), safe=""),
+                    timeout=10)
+            kinds = {str(e.get("event") or "") for e in (d.get("events") or []) if isinstance(e, dict)}
+        except Exception as e:
+            if not EVENTS_DOWN[0]:
+                EVENTS_DOWN[0] = True
+                say(f"ATTENZIONE eventi Brevo non leggibili ({type(e).__name__}): e-mail respinte ricontrollate al "
+                    "prossimo giro")
+            if not old:
+                keep.append(m)          # rete o Brevo giu': si riguarda al giro dopo (ma dopo 3 giorni si dimentica)
+            continue
+        if "delivered" in kinds:
+            continue
+        if kinds & BOUNCED:
+            back = [str(k) for k in m["keys"] if str(k) in st["sent"]]
+            for k in back:
+                del st["sent"][k]
+            back_n += len([k for k in back if not k.startswith("P:")]) or len(back)
+            whys |= kinds & BOUNCED
+            continue
+        if not old:
+            keep.append(m)
+    st["msgs"] = keep[-MSG_MAX:]
+    if back_n:
+        why = ", ".join(sorted(whys))
+        say(f"e-mail a {mask(email)} respinta ({why}): {back_n} bandi di nuovo in coda")
+        if email != SENDER["email"]:   # l'indirizzo di prova del proprietario (inoltro ImprovMX) non fa allarme
+            problem(ckey("respinta", email), f"un avviso a {mask(email)} è stato respinto",
+                    f"Il suo server l'ha rifiutato ({why}). I bandi ancora aperti di quell'e-mail ripartono con "
+                    "la prossima.")
+    return back_n
 
 
 def select(contact: dict, rows_all: list, st: dict, hw: str, today: str, lang: str) -> list:
@@ -382,11 +633,16 @@ def deliver(plan: list, work: dict, hw: str, today: str, oggi: str) -> tuple:
             else:
                 if rows:
                     since = st["last"] or day(st["floor"], -1)
-                    api("POST", "/smtp/email", message(email, c, lang, rows, since, today))   # una sola e-mail
+                    r = api("POST", "/smtp/email", message(email, c, lang, rows, since, today))   # una sola e-mail
                     for t in rows:   # segnato solo cio' che e' davvero partito: le schede E i bandi contati nel "+ N"
                         for k in keys_of(t):   # (annunciati e sul sito: domani non tornano come "nuovi")
                             st["sent"][k] = pub_day(t)
                     st["mailed"] = oggi
+                    mid = r.get("messageId") if isinstance(r, dict) else None
+                    if mid:
+                        st["msgs"] = ([m for m in (st.get("msgs") or []) if valid_msg(m)]
+                                      + [{"id": str(mid), "day": oggi, "keys": [k for t in rows for k in keys_of(t)]}]
+                                      )[-MSG_MAX:]
                     save_state(work)
                     sent += 1
                 else:
@@ -412,23 +668,42 @@ def main() -> int:
             break
         except OSError:
             if time.time() >= waited:
-                say("ATTENZIONE un altro invio e' in corso da oltre 15 minuti: salto"); return 0
+                say("ATTENZIONE un altro invio e' in corso da oltre 15 minuti: salto")
+                problem("lock", "un giro degli avvisi è rimasto bloccato", "Un altro invio era in corso da oltre "
+                        "15 minuti: questo giro è saltato.")
+                return 0
             time.sleep(15)
     if not DATA.exists():
-        say("nessun dato pubblicato (dati/gare_pubblicate.json): invio saltato"); return 0
+        say("nessun dato pubblicato (dati/gare_pubblicate.json): invio saltato")
+        problem("nodati", "mancano i dati pubblicati", "dati/gare_pubblicate.json non c'è: nessun invio.")
+        return 0
     try:
         rows_all = json.loads(DATA.read_text())
     except (ValueError, OSError):
-        say("ATTENZIONE dati pubblicati illeggibili: invio saltato"); return 0
+        say("ATTENZIONE dati pubblicati illeggibili: invio saltato")
+        problem("nodati", "i dati pubblicati sono illeggibili", "dati/gare_pubblicate.json è rovinato: nessun invio.")
+        return 0
     rows_all = [t for t in (rows_all if isinstance(rows_all, list) else []) if isinstance(t, dict)]
     today = datetime.date.today().isoformat()
     days = [d for d in (pub_day(t) for t in rows_all) if d and d <= today]
     if not days:
-        say("nessun bando nei dati: invio saltato"); return 0
+        say("nessun bando nei dati: invio saltato")
+        problem("nodati", "nei dati pubblicati non c'è nessun bando", "Nessun invio.")
+        return 0
     hw = max(days)                     # il giorno piu' recente nei dati (futuri esclusi)
     age_h = (time.time() - DATA.stat().st_mtime) / 3600
     if age_h > 36:
         say(f"ATTENZIONE dati pubblicati fermi da {age_h:.0f} ore (dati fino al {hw}): il nightly ha pubblicato?")
+    try:   # i controlli per l'allarme non devono mai fermare gli invii
+        published = datetime.datetime.fromtimestamp(DATA.stat().st_mtime).date().isoformat()
+        if (published < oggi_ch() and ora_ch().hour >= ALARM_HOUR and not nightly_running()):
+            problem("fermi", "oggi il sito non è stato aggiornato",
+                    f"Ultima pubblicazione: {published}, {age_h:.0f} ore fa (dati fino al {hw}). Finché il giro "
+                    "notturno non pubblica, gli iscritti non ricevono i bandi nuovi. Le cause stanno in "
+                    "~/auftragsregister/launchd.log e aggiorna.log.")
+        check_nightly(oggi_ch())
+    except Exception as e:
+        say(f"ATTENZIONE controlli per l'allarme saltati: {type(e).__name__}")
 
     state = load_state()
     people = contacts()                # se Brevo non risponde si ferma qui, stato intatto
@@ -457,6 +732,10 @@ def main() -> int:
                 left = HOLD_DAYS - (now - mod).days
                 say(f"ATTENZIONE {mask(email)} disiscritto ma modificato dopo il blocco: forse si e' reiscritto. "
                     f"Nessun invio; se confermato, sbloccarlo a mano in Brevo entro {left} giorni")
+                problem(ckey("tenuto", email), f"{mask(email)} si è disiscritto e poi iscritto di nuovo",
+                        "Brevo lo tiene bloccato, quindi non riceve avvisi. Se la nuova iscrizione è vera, "
+                        f"sbloccalo tu in Brevo (contatti bloccati delle e-mail transazionali) entro {left} giorni; "
+                        "altrimenti esce dalla lista.")
                 held.append(email)
             else:
                 if resub:
@@ -464,6 +743,8 @@ def main() -> int:
                 leaving.append(email)
         else:
             say(f"{mask(email)} bloccato da Brevo ({reason or '?'}): nessun invio, contatto tenuto")
+            problem(ckey("bloccato", email), f"Brevo blocca gli invii a {mask(email)} ({reason or '?'})",
+                    "Di solito è un indirizzo che non esiste più. Nessuna azione urgente.")
             held.append(email)
 
     keep_from = day(hw, -KEEP_SENT_DAYS)   # la promessa dei 45 giorni vale anche per i contatti in attesa
@@ -494,6 +775,7 @@ def main() -> int:
     for email, c in active:
         st = contact_state(work.get(email), hw)
         st["gone"] = None
+        requeue(email, st, oggi_ch())
         lang = lang_of(c)
         # una rettifica tardiva tiene viva la memoria del progetto: non si riannuncia dopo 45 giorni
         for t in rows_all:
@@ -504,16 +786,24 @@ def main() -> int:
             rows = select(c, rows_all, st, hw, today, lang)
         except Exception as e:     # una riga strana non deve fermare tutti
             say(f"ATTENZIONE selezione per {mask(email)}: {type(e).__name__}"); rows = []
+            problem("selezione", "errore nella scelta dei bandi per un iscritto", f"{mask(email)}: {type(e).__name__}")
         work[email] = st
         plan.append((email, c, st, lang, rows))
 
     if not wait_live(plan):
         save_state(work)
-        say("il sito non serve ancora le pagine nuove: invio rimandato al prossimo giro"); return 0
+        say("il sito non serve ancora le pagine nuove: invio rimandato al prossimo giro")
+        if ora_ch().hour >= ALARM_HOUR:
+            problem("pagine", "GitHub Pages non serve le pagine nuove",
+                    "Gli avvisi di oggi aspettano. Controlla che il sito pubblichi (GitHub Pages).")
+        return 0
     plan = only_live(plan)
 
     sent, skipped, failed, later = deliver(plan, work, hw, today, oggi_ch())
     save_state(work)
+    if failed:
+        problem("invio", f"{failed} e-mail di avviso non sono partite",
+                "Brevo le ha rifiutate: il dettaglio è in avvisi/avvisi.log. Ripartono al prossimo giro.")
     say(f"inviati {sent}, senza novita' {skipped}, errori {failed}, dati fino al {hw}"
         + (f", rinviati a domani {later} (e-mail di oggi gia' partita)" if later else "")
         + (f", dati cancellati per {gone_now} disiscritti" if gone_now else ""))
@@ -522,11 +812,14 @@ def main() -> int:
 
 if __name__ == "__main__":
     try:
-        sys.exit(main())
+        code = main()
     except SystemExit:
         raise
     except BaseException as exc:
         import traceback
         say(f"ATTENZIONE errore imprevisto: {type(exc).__name__}: {str(exc)[:200]}")
         say("  " + traceback.format_exc().strip().replace("\n", "\n  ")[-1500:])
-        sys.exit(1)
+        problem("errore", "il programma degli avvisi si è fermato", f"{type(exc).__name__}: {str(exc)[:200]}")
+        code = 1
+    notify_owner()
+    sys.exit(code)

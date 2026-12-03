@@ -3795,12 +3795,16 @@ META["abo_when"] = {
     "it": "Ti scriviamo nei giorni feriali in cui escono nuovi bandi per te, di solito al mattino.",
     "en": "We email you on days with new matching tenders, usually in the morning.",
 }
+# Re-subscribing with new choices and confirming replaces the old ones (tested 3.12.2026 with abo@: Brevo updates the
+# contact, which stays on the list). Unsubscribing first, as this said until then, left the reader blocked.
 META["abo_change"] = {
-    "de": "Auswahl ändern? Melden Sie sich über den Link am Ende einer E-Mail ab und abonnieren Sie dann neu.",
-    "fr": "Pour changer de sélection, désabonnez-vous avec le lien au bas d'un e-mail, puis abonnez-vous à nouveau.",
-    "it": "Vuoi cambiare cantoni o settori? Annulla l'iscrizione con il link in fondo a un'e-mail, poi iscriviti di "
-          "nuovo.",
-    "en": "To change your selection, unsubscribe with the link at the bottom of an email, then subscribe again.",
+    "de": "Auswahl ändern? Abonnieren Sie einfach nochmals mit der neuen Auswahl und bestätigen Sie: Sie ersetzt die "
+          "bisherige.",
+    "fr": "Pour changer de sélection, réabonnez-vous simplement avec la nouvelle sélection et confirmez\u202f: elle "
+          "remplace l’ancienne.",
+    "it": "Vuoi cambiare cantoni o settori? Iscriviti di nuovo con le nuove scelte e conferma: sostituiscono quelle "
+          "di prima.",
+    "en": "To change your selection, simply subscribe again with the new choices and confirm: they replace the old ones.",
 }
 META["nf_text"] = {
     "de": "Diese Seite gibt es nicht oder nicht mehr. Abgelaufene Ausschreibungen bleiben {days} Tage online.",
