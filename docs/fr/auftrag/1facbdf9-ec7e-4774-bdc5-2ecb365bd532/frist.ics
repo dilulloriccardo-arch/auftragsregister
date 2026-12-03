@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1facbdf9-ec7e-4774-bdc5-2ecb365bd532-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Délai de remise : Aushub- + Baumeisterarbeiten MFH Pilotprojekt 
+ 2401 | 7504 Pontresina
+DESCRIPTION:Acheteur public : Fundaziun da Puntraschigna\nDélai de remis
+ e : 15.01.2027\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/1facbdf9-ec7e-4774-bdc5-2ecb365bd532/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/1facbdf9-ec7e-4774-bdc5-2ecb365bd532
+URL:https://auftragsregister.ch/fr/auftrag/1facbdf9-ec7e-4774-bdc5-2ecb365b
+ d532/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Aushub- + Baumeisterarbeiten MFH Pilotproj
+ ekt 2401 | 7504 Pontresina
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

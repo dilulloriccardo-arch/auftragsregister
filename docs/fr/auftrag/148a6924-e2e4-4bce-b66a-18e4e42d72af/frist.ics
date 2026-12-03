@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:148a6924-e2e4-4bce-b66a-18e4e42d72af-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270305T100000Z
+SUMMARY:Délai de remise : Construction du nouveau centre hospitalier 2\,
+  phase 1\, SKP 281.6\, travaux de carrelage – sols et revêtements murau
+ x
+DESCRIPTION:Acheteur public : Universitätsspital Basel\nDélai de remise
+  : 05.03.2027\, 11 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/148a6924-e2e4-4bce-b66a-18e4e42d72af/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/148a6924-e2e4-4bce-b66a-18
+ e4e42d72af
+URL:https://auftragsregister.ch/fr/auftrag/148a6924-e2e4-4bce-b66a-18e4e42d
+ 72af/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction du nouveau centre hospitalier
+  2\, phase 1\, SKP 281.6\, travaux de carrelage – sols et revêtements m
+ uraux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

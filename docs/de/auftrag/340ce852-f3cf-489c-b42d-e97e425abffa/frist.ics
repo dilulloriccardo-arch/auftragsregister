@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:340ce852-f3cf-489c-b42d-e97e425abffa-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Eingabefrist: APPEL D’OFFRES PUBLIC POUR LA LOCATION ET L’ENTRE
+ TIEN DE WC CHIMIQUES
+DESCRIPTION:Auftraggeber: Centrale commune d'achats (CCA)\nEingabefrist: 01
+ .02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /340ce852-f3cf-489c-b42d-e97e425abffa/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/340ce852-f3cf-489c-b42d-e97e425abffa
+URL:https://auftragsregister.ch/de/auftrag/340ce852-f3cf-489c-b42d-e97e425a
+ bffa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: APPEL D’OFFRES PUBLIC POUR LA LOCATION ET L’E
+ NTRETIEN DE WC CHIMIQUES
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

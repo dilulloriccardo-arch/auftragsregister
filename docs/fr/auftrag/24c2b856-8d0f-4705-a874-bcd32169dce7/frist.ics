@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24c2b856-8d0f-4705-a874-bcd32169dce7-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Délai de remise : Concorso per il mandato di gestione dell’Uff
+ icio energia intercomunale ABM
+DESCRIPTION:Acheteur public : Comune di Bioggio\nDélai de remise : 29.
+ 01.2027\, 11 h 30\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/24c2b856-8d0f-4705-a874-bcd32169dce7/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/24c2b856-8d0f-4705-a874-bcd32169dc
+ e7
+URL:https://auftragsregister.ch/fr/auftrag/24c2b856-8d0f-4705-a874-bcd32169
+ dce7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Concorso per il mandato di gestione dell
+ ’Ufficio energia intercomunale ABM
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d54d6821-6608-4a77-91c7-7351a7f53a61-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Scadenza: CFC 244 Ventilo-convecteurs y.c. CFC 273 caissons de tran
+ sfert
+DESCRIPTION:Ente pubblico: Commune de Grolley-Ponthaux\nScadenza: 29.01.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/d54d6821-6
+ 608-4a77-91c7-7351a7f53a61/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/d54d6821-6608-4a77-91c7-7351a7f53a61
+URL:https://auftragsregister.ch/it/auftrag/d54d6821-6608-4a77-91c7-7351a7f5
+ 3a61/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: CFC 244 Ventilo-convecteurs y.c. CFC 273 caissons de 
+ transfert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

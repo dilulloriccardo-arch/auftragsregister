@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38c6bbd8-fdeb-4638-b483-7ae3d6496674-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassung\, 
+ BKP 272 Metallbauarbeiten (Los 01 Allgemein)
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 20.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/38c6bbd8-fdeb-4638-b483-7ae3d6496674/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/38c6bbd8-fdeb-4638-b483-7ae3d6496674
+URL:https://auftragsregister.ch/de/auftrag/38c6bbd8-fdeb-4638-b483-7ae3d649
+ 6674/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassun
+ g\, BKP 272 Metallbauarbeiten (Los 01 Allgemein)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

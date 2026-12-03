@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96a1a511-e73b-4b79-a619-e4e0876d885c-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270203T130000Z
+SUMMARY:Submission deadline: KS 25\, Chamerstrasse\, Stadt Zug
+DESCRIPTION:Public buyer: Tiefbauamt des Kantons Zug\nSubmission deadline: 
+ 3 Feb 2027\, 14:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/96a1a511-e73b-4b79-a619-e4e0876d885c/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/96a1a511-e73b-4b79-a619-e4e0876d885c
+URL:https://auftragsregister.ch/en/auftrag/96a1a511-e73b-4b79-a619-e4e0876d
+ 885c/
+LOCATION:Zug
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: KS 25\, Chamerstrasse\, Stadt Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

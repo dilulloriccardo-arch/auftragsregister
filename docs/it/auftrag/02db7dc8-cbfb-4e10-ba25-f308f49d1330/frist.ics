@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02db7dc8-cbfb-4e10-ba25-f308f49d1330-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Scadenza: Umsetzung Quartierpläne Unterwetzikon und Kanal Leuthold
+ strasse\, Strassenbau und Kanalisation
+DESCRIPTION:Ente pubblico: Stadt Wetzikon\, GB Bau\, Planung + Umwelt\, Abt
+ eilung Tiefbau\nScadenza: 05.02.2027\, 10:00\nNel registro: https://auftra
+ gsregister.ch/it/auftrag/02db7dc8-cbfb-4e10-ba25-f308f49d1330/\nPubblicazi
+ one ufficiale: https://www.simap.ch/it/project-detail/02db7dc8-cbfb-4e10-b
+ a25-f308f49d1330
+URL:https://auftragsregister.ch/it/auftrag/02db7dc8-cbfb-4e10-ba25-f308f49d
+ 1330/
+LOCATION:Wetzikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Umsetzung Quartierpläne Unterwetzikon und Kanal Leut
+ holdstrasse\, Strassenbau und Kanalisation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02db7dc8-cbfb-4e10-ba25-f308f49d1330-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Délai de remise : Umsetzung Quartierpläne Unterwetzikon und Kan
+ al Leutholdstrasse\, Strassenbau und Kanalisation
+DESCRIPTION:Acheteur public : Stadt Wetzikon\, GB Bau\, Planung + Umwelt\
+ , Abteilung Tiefbau\nDélai de remise : 05.02.2027\, 10 h 00\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/02db7dc8-cbfb-4e10-b
+ a25-f308f49d1330/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/02db7dc8-cbfb-4e10-ba25-f308f49d1330
+URL:https://auftragsregister.ch/fr/auftrag/02db7dc8-cbfb-4e10-ba25-f308f49d
+ 1330/
+LOCATION:Wetzikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Umsetzung Quartierpläne Unterwetzikon und
+  Kanal Leutholdstrasse\, Strassenbau und Kanalisation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

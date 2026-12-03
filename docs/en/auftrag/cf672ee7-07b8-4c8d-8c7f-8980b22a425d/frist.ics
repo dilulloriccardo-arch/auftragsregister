@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf672ee7-07b8-4c8d-8c7f-8980b22a425d-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Submission deadline: KZN l 46024 l BKP 250-01 Sanitäranlagen
+DESCRIPTION:Public buyer: Hochbauamt\, Baubereich B\nSubmission deadline: 2
+ 6 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/cf672ee7-07b8-4c8d-8c7f-8980b22a425d/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/cf672ee7-07b8-4c8d-8c7f-8980b22a425d
+URL:https://auftragsregister.ch/en/auftrag/cf672ee7-07b8-4c8d-8c7f-8980b22a
+ 425d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: KZN l 46024 l BKP 250-01 Sanitäranlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:29be2969-aa4c-44ad-a389-d34d19db72d6-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Scadenza: KZN l 46024 l BKP 244-01 Lüftungsanlagen
+DESCRIPTION:Ente pubblico: Hochbauamt\, Baubereich B\nScadenza: 26.01.2027\
+ , 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/29be2969-aa4
+ c-44ad-a389-d34d19db72d6/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/29be2969-aa4c-44ad-a389-d34d19db72d6
+URL:https://auftragsregister.ch/it/auftrag/29be2969-aa4c-44ad-a389-d34d19db
+ 72d6/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: KZN l 46024 l BKP 244-01 Lüftungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

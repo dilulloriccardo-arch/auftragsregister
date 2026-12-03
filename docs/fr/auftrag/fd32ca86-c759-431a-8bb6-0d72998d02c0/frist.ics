@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd32ca86-c759-431a-8bb6-0d72998d02c0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : Lubrifiants pour les véhicules - Contrat-Cadr
+ e
+DESCRIPTION:Acheteur public : Genève Aéroport\nDélai de remise : 01.
+ 02.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/fd32ca86-c759-431a-8bb6-0d72998d02c0/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/fd32ca86-c759-431a-8bb6-0d72998d02
+ c0
+URL:https://auftragsregister.ch/fr/auftrag/fd32ca86-c759-431a-8bb6-0d72998d
+ 02c0/
+LOCATION:GENEVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Lubrifiants pour les véhicules - Contrat-
+ Cadre
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

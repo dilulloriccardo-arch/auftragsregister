@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37f0f897-6e10-4c91-8ee6-d9671b90ffbe-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Eingabefrist: Kranlastwagen
+DESCRIPTION:Auftraggeber: Schweizer Salinen AG\nEingabefrist: 15.01.2027\, 
+ 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/37f0f897-6
+ e10-4c91-8ee6-d9671b90ffbe/\nAmtliche Publikation: https://www.simap.ch/de
+ /project-detail/37f0f897-6e10-4c91-8ee6-d9671b90ffbe
+URL:https://auftragsregister.ch/de/auftrag/37f0f897-6e10-4c91-8ee6-d9671b90
+ ffbe/
+LOCATION:Möhlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kranlastwagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37f0f897-6e10-4c91-8ee6-d9671b90ffbe-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Submission deadline: Truck with loader crane
+DESCRIPTION:Public buyer: Schweizer Salinen AG\nSubmission deadline: 15 Ja
+ n 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/3
+ 7f0f897-6e10-4c91-8ee6-d9671b90ffbe/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/37f0f897-6e10-4c91-8ee6-d9671b90ffbe
+URL:https://auftragsregister.ch/en/auftrag/37f0f897-6e10-4c91-8ee6-d9671b90
+ ffbe/
+LOCATION:Möhlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Truck with loader crane
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d54d6821-6608-4a77-91c7-7351a7f53a61-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Délai de remise : CFC 244 Ventilo-convecteurs y.c. CFC 273 caiss
+ ons de transfert
+DESCRIPTION:Acheteur public : Commune de Grolley-Ponthaux\nDélai de remi
+ se : 29.01.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/d54d6821-6608-4a77-91c7-7351a7f53a61/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/d54d6821-6608-4a77-91c7-
+ 7351a7f53a61
+URL:https://auftragsregister.ch/fr/auftrag/d54d6821-6608-4a77-91c7-7351a7f5
+ 3a61/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 244 Ventilo-convecteurs y.c. CFC 273 c
+ aissons de transfert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

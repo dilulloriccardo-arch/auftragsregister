@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32364668-c92e-4d28-a786-3bf58238ee23-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270204T225900Z
+SUMMARY:Délai de remise : Réfection de la chaussée sur la RC no 529 Ra
+ ccordement de la Sionne\, sur le territoire de la commune de Savièse
+DESCRIPTION:Acheteur public : Département de la mobilité\, du territoir
+ e et de l'environnement\nDélai de remise : 04.02.2027\, 23 h 59\nDa
+ ns le registre : https://auftragsregister.ch/fr/auftrag/32364668-c92e-4d
+ 28-a786-3bf58238ee23/\nPublication officielle : https://www.simap.ch/fr/
+ project-detail/32364668-c92e-4d28-a786-3bf58238ee23
+URL:https://auftragsregister.ch/fr/auftrag/32364668-c92e-4d28-a786-3bf58238
+ ee23/
+LOCATION:Savièse
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Réfection de la chaussée sur la RC no 52
+ 9 Raccordement de la Sionne\, sur le territoire de la commune de Savièse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

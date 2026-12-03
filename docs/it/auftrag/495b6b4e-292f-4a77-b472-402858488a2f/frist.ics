@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:495b6b4e-292f-4a77-b472-402858488a2f-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Scadenza: Sanierung Gemeindehaus Meggen - BKP 221.4 Fenster aus Alu
+ minium
+DESCRIPTION:Ente pubblico: Gemeinde Meggen\nScadenza: 14.01.2027\, 12:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/495b6b4e-292f-4a77-b47
+ 2-402858488a2f/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/495b6b4e-292f-4a77-b472-402858488a2f
+URL:https://auftragsregister.ch/it/auftrag/495b6b4e-292f-4a77-b472-40285848
+ 8a2f/
+LOCATION:Meggen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Gemeindehaus Meggen - BKP 221.4 Fenster aus
+  Aluminium
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

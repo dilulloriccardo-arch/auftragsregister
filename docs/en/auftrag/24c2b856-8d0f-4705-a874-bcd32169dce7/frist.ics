@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24c2b856-8d0f-4705-a874-bcd32169dce7-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Submission deadline: Concorso per il mandato di gestione dell’Uff
+ icio energia intercomunale ABM
+DESCRIPTION:Public buyer: Comune di Bioggio\nSubmission deadline: 29 Jan 
+ 2027\, 11:30\nIn the register: https://auftragsregister.ch/en/auftrag/24c2
+ b856-8d0f-4705-a874-bcd32169dce7/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/24c2b856-8d0f-4705-a874-bcd32169dce7
+URL:https://auftragsregister.ch/en/auftrag/24c2b856-8d0f-4705-a874-bcd32169
+ dce7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Concorso per il mandato di gestione dell
+ ’Ufficio energia intercomunale ABM
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

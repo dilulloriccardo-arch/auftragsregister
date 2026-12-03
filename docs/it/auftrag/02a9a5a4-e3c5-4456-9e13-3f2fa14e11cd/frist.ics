@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270208T160000Z
+SUMMARY:Scadenza: Gelenksteiger
+DESCRIPTION:Ente pubblico: Verkehrsbetriebe Zürich (VBZ)\nScadenza: 08.02.
+ 2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/02a9a5a
+ 4-e3c5-4456-9e13-3f2fa14e11cd/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd
+URL:https://auftragsregister.ch/it/auftrag/02a9a5a4-e3c5-4456-9e13-3f2fa14e
+ 11cd/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Gelenksteiger
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

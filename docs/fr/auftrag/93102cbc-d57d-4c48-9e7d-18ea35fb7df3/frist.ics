@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93102cbc-d57d-4c48-9e7d-18ea35fb7df3-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Délai de remise : Sanitärinstallationen | MFH Pilotprojekt 2401
+  | 7504 Pontresina
+DESCRIPTION:Acheteur public : Fundaziun da Puntraschigna\nDélai de remis
+ e : 15.01.2027\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/93102cbc-d57d-4c48-9e7d-18ea35fb7df3/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/93102cbc-d57d-4c48-9e7d-18ea35fb7df3
+URL:https://auftragsregister.ch/fr/auftrag/93102cbc-d57d-4c48-9e7d-18ea35fb
+ 7df3/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanitärinstallationen | MFH Pilotprojekt 
+ 2401 | 7504 Pontresina
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d54d6821-6608-4a77-91c7-7351a7f53a61-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: CFC 244 Ventilo-convecteurs y.c. CFC 273 caissons de 
+ transfert
+DESCRIPTION:Auftraggeber: Commune de Grolley-Ponthaux\nEingabefrist: 29.01.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/d54
+ d6821-6608-4a77-91c7-7351a7f53a61/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/d54d6821-6608-4a77-91c7-7351a7f53a61
+URL:https://auftragsregister.ch/de/auftrag/d54d6821-6608-4a77-91c7-7351a7f5
+ 3a61/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: CFC 244 Ventilo-convecteurs y.c. CFC 273 caissons
+  de transfert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

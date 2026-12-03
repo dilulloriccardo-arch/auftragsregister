@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Eingabefrist: Fitnessangebot
+DESCRIPTION:Auftraggeber: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nEi
+ ngabefrist: 26.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/cfdd60ad-0cff-4c31-9d02-1a4edb3d0
+ ff0
+URL:https://auftragsregister.ch/de/auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d
+ 0ff0/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fitnessangebot
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

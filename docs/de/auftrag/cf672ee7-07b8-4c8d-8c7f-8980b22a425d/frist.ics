@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf672ee7-07b8-4c8d-8c7f-8980b22a425d-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Eingabefrist: KZN l 46024 l BKP 250-01 Sanitäranlagen
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 26.01.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/cf672
+ ee7-07b8-4c8d-8c7f-8980b22a425d/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/cf672ee7-07b8-4c8d-8c7f-8980b22a425d
+URL:https://auftragsregister.ch/de/auftrag/cf672ee7-07b8-4c8d-8c7f-8980b22a
+ 425d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: KZN l 46024 l BKP 250-01 Sanitäranlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

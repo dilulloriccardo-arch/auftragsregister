@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46e8fe6a-579c-4e84-833b-c6be2020cbe7-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:1
+DTSTART:20270108T140000Z
+SUMMARY:Submission deadline: Software-Entwicklungspartner für Applikatione
+ n der mobilen Bahnkommunikation
+DESCRIPTION:Public buyer: SBB AG\nSubmission deadline: 8 Jan 2027\, 15:00
+ \nIn the register: https://auftragsregister.ch/en/auftrag/46e8fe6a-579c-4e
+ 84-833b-c6be2020cbe7/\nOfficial publication: https://www.simap.ch/en/proje
+ ct-detail/46e8fe6a-579c-4e84-833b-c6be2020cbe7
+URL:https://auftragsregister.ch/en/auftrag/46e8fe6a-579c-4e84-833b-c6be2020
+ cbe7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Software-Entwicklungspartner für Applikat
+ ionen der mobilen Bahnkommunikation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

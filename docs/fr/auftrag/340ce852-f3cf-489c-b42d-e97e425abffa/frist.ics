@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:340ce852-f3cf-489c-b42d-e97e425abffa-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : APPEL D’OFFRES PUBLIC POUR LA LOCATION ET L
+ ’ENTRETIEN DE WC CHIMIQUES
+DESCRIPTION:Acheteur public : Centrale commune d'achats (CCA)\nDélai de 
+ remise : 01.02.2027\, 12 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/340ce852-f3cf-489c-b42d-e97e425abffa/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/340ce852-f3cf-489c-b
+ 42d-e97e425abffa
+URL:https://auftragsregister.ch/fr/auftrag/340ce852-f3cf-489c-b42d-e97e425a
+ bffa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : APPEL D’OFFRES PUBLIC POUR LA LOCATION E
+ T L’ENTRETIEN DE WC CHIMIQUES
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94f6ef4a-d588-46a2-9813-f77317690097-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Submission deadline: Tiefgarage Hofmatt\, 6415 Arth (SZ)\, Ausschre
+ ibung Landschaftsplanung mit Fachbauleitung
+DESCRIPTION:Public buyer: Gemeinde Arth\nSubmission deadline: 27 Jan 2027
+ \, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/94f6ef4a
+ -d588-46a2-9813-f77317690097/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/94f6ef4a-d588-46a2-9813-f77317690097
+URL:https://auftragsregister.ch/en/auftrag/94f6ef4a-d588-46a2-9813-f7731769
+ 0097/
+LOCATION:Arth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Tiefgarage Hofmatt\, 6415 Arth (SZ)\, Auss
+ chreibung Landschaftsplanung mit Fachbauleitung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1e1d705-211b-4269-97a7-cc739acd6251-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270128T110000Z
+SUMMARY:Eingabefrist: ESH - Altlastensanierung und Infrastrukturprojekt\, A
+ real Islas Mitte\, St. Moritz / BKP 211 Baumeisterarbeiten Etappe 2
+DESCRIPTION:Auftraggeber: Gemeinde St. Moritz\nEingabefrist: 28.01.2027\, 1
+ 2.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/c1e1d705-21
+ 1b-4269-97a7-cc739acd6251/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/c1e1d705-211b-4269-97a7-cc739acd6251
+URL:https://auftragsregister.ch/de/auftrag/c1e1d705-211b-4269-97a7-cc739acd
+ 6251/
+LOCATION:St. Moritz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ESH - Altlastensanierung und Infrastrukturprojekt
+ \, Areal Islas Mitte\, St. Moritz / BKP 211 Baumeisterarbeiten Etappe 2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

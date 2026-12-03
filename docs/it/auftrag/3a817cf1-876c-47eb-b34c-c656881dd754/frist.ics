@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a817cf1-876c-47eb-b34c-c656881dd754-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270315T150000Z
+SUMMARY:Scadenza: PSW Gr4 – Kühlwasser und Drainage
+DESCRIPTION:Ente pubblico: Kraftwerke Oberhasli AG\nScadenza: 15.03.2027\, 
+ 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/3a817cf1-876c-
+ 47eb-b34c-c656881dd754/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/3a817cf1-876c-47eb-b34c-c656881dd754
+URL:https://auftragsregister.ch/it/auftrag/3a817cf1-876c-47eb-b34c-c656881d
+ d754/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: PSW Gr4 – Kühlwasser und Drainage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

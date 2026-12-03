@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c88c04d-7dda-416e-8917-429fba1e8055-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Eingabefrist: ARA Briglina Realisierung. BKP 681 Rohrleitungen NRST
+  und Armaturen
+DESCRIPTION:Auftraggeber: Gemeindezweckverband ARA Briglina\nEingabefrist: 
+ 26.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftr
+ ag/0c88c04d-7dda-416e-8917-429fba1e8055/\nAmtliche Publikation: https://ww
+ w.simap.ch/de/project-detail/0c88c04d-7dda-416e-8917-429fba1e8055
+URL:https://auftragsregister.ch/de/auftrag/0c88c04d-7dda-416e-8917-429fba1e
+ 8055/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ARA Briglina Realisierung. BKP 681 Rohrleitungen 
+ NRST und Armaturen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44f7cb78-e5aa-49da-8159-57ccc47a0439-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Délai de remise : Tiefgarage Hofmatt\, 6415 Arth (SZ)\, Ausschre
+ ibung HLKS-Planerleistungen
+DESCRIPTION:Acheteur public : Gemeinde Arth\nDélai de remise : 27.01.2
+ 027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/44f7cb78-e5aa-49da-8159-57ccc47a0439/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/44f7cb78-e5aa-49da-8159-57ccc47a0439
+URL:https://auftragsregister.ch/fr/auftrag/44f7cb78-e5aa-49da-8159-57ccc47a
+ 0439/
+LOCATION:Arth
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Tiefgarage Hofmatt\, 6415 Arth (SZ)\, Auss
+ chreibung HLKS-Planerleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

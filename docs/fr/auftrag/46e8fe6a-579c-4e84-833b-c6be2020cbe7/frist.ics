@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46e8fe6a-579c-4e84-833b-c6be2020cbe7-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:1
+DTSTART:20270108T140000Z
+SUMMARY:Délai de remise : Partenaire de développement de logiciels pour
+  les applications de communication ferroviaire mobile
+DESCRIPTION:Acheteur public : SBB AG\nDélai de remise : 08.01.2027\, 1
+ 5 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/46
+ e8fe6a-579c-4e84-833b-c6be2020cbe7/\nPublication officielle : https://ww
+ w.simap.ch/fr/project-detail/46e8fe6a-579c-4e84-833b-c6be2020cbe7
+URL:https://auftragsregister.ch/fr/auftrag/46e8fe6a-579c-4e84-833b-c6be2020
+ cbe7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Partenaire de développement de logiciels 
+ pour les applications de communication ferroviaire mobile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

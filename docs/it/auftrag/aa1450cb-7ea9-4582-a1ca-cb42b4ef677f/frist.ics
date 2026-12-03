@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa1450cb-7ea9-4582-a1ca-cb42b4ef677f-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Scadenza: Sanierung Gemeindehaus Meggen - BKP 230 Elektroinstallati
+ onen
+DESCRIPTION:Ente pubblico: Gemeinde Meggen\nScadenza: 14.01.2027\, 12:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/aa1450cb-7ea9-4582-a1c
+ a-cb42b4ef677f/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/aa1450cb-7ea9-4582-a1ca-cb42b4ef677f
+URL:https://auftragsregister.ch/it/auftrag/aa1450cb-7ea9-4582-a1ca-cb42b4ef
+ 677f/
+LOCATION:Meggen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Gemeindehaus Meggen - BKP 230 Elektroinstal
+ lationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Scadenza: Fitnessangebot
+DESCRIPTION:Ente pubblico: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nS
+ cadenza: 26.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0
+URL:https://auftragsregister.ch/it/auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d
+ 0ff0/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fitnessangebot
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

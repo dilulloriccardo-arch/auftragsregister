@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a817cf1-876c-47eb-b34c-c656881dd754-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270315T150000Z
+SUMMARY:Délai de remise : PSW Gr4 – Kühlwasser und Drainage
+DESCRIPTION:Acheteur public : Kraftwerke Oberhasli AG\nDélai de remise
+  : 15.03.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/3a817cf1-876c-47eb-b34c-c656881dd754/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/3a817cf1-876c-47eb-b34c-c6
+ 56881dd754
+URL:https://auftragsregister.ch/fr/auftrag/3a817cf1-876c-47eb-b34c-c656881d
+ d754/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : PSW Gr4 – Kühlwasser und Drainage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

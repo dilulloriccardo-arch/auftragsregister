@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d0bc7dd-68aa-429a-a4a5-65afb4392a1b-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: CFC 242 Installation chauffage-ventilation
+DESCRIPTION:Public buyer: Commune de Grolley-Ponthaux\nSubmission deadline:
+  29 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/4d0bc7dd-68aa-429a-a4a5-65afb4392a1b/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/4d0bc7dd-68aa-429a-a4a5-65afb4392a1b
+URL:https://auftragsregister.ch/en/auftrag/4d0bc7dd-68aa-429a-a4a5-65afb439
+ 2a1b/
+LOCATION:Grolley
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CFC 242 Installation chauffage-ventilation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

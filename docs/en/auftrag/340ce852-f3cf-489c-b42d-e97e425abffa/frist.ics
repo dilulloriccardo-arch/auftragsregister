@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:340ce852-f3cf-489c-b42d-e97e425abffa-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: APPEL D’OFFRES PUBLIC POUR LA LOCATION ET L
+ ’ENTRETIEN DE WC CHIMIQUES
+DESCRIPTION:Public buyer: Centrale commune d'achats (CCA)\nSubmission deadl
+ ine: 1 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/340ce852-f3cf-489c-b42d-e97e425abffa/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/340ce852-f3cf-489c-b42d-e97e425abffa
+URL:https://auftragsregister.ch/en/auftrag/340ce852-f3cf-489c-b42d-e97e425a
+ bffa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: APPEL D’OFFRES PUBLIC POUR LA LOCATION E
+ T L’ENTRETIEN DE WC CHIMIQUES
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

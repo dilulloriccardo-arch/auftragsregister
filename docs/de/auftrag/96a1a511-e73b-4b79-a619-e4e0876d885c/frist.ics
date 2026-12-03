@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96a1a511-e73b-4b79-a619-e4e0876d885c-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270203T130000Z
+SUMMARY:Eingabefrist: KS 25\, Chamerstrasse\, Stadt Zug
+DESCRIPTION:Auftraggeber: Tiefbauamt des Kantons Zug\nEingabefrist: 03.02.2
+ 027\, 14.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/96a1
+ a511-e73b-4b79-a619-e4e0876d885c/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/96a1a511-e73b-4b79-a619-e4e0876d885c
+URL:https://auftragsregister.ch/de/auftrag/96a1a511-e73b-4b79-a619-e4e0876d
+ 885c/
+LOCATION:Zug
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: KS 25\, Chamerstrasse\, Stadt Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

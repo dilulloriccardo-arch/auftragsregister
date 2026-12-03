@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93102cbc-d57d-4c48-9e7d-18ea35fb7df3-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Submission deadline: Sanitärinstallationen | MFH Pilotprojekt 2401
+  | 7504 Pontresina
+DESCRIPTION:Public buyer: Fundaziun da Puntraschigna\nSubmission deadline: 
+ 15 Jan 2027\nIn the register: https://auftragsregister.ch/en/auftrag/931
+ 02cbc-d57d-4c48-9e7d-18ea35fb7df3/\nOfficial publication: https://www.sima
+ p.ch/en/project-detail/93102cbc-d57d-4c48-9e7d-18ea35fb7df3
+URL:https://auftragsregister.ch/en/auftrag/93102cbc-d57d-4c48-9e7d-18ea35fb
+ 7df3/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanitärinstallationen | MFH Pilotprojekt 
+ 2401 | 7504 Pontresina
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d85987e-8729-483a-9347-7f8e18c1bd30-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Submission deadline: Sanierung Gemeindehaus Meggen - BKP 221.6 Auss
+ entüren und Tore aus Metall
+DESCRIPTION:Public buyer: Gemeinde Meggen\nSubmission deadline: 14 Jan 20
+ 27\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/1d8598
+ 7e-8729-483a-9347-7f8e18c1bd30/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/1d85987e-8729-483a-9347-7f8e18c1bd30
+URL:https://auftragsregister.ch/en/auftrag/1d85987e-8729-483a-9347-7f8e18c1
+ bd30/
+LOCATION:Meggen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Gemeindehaus Meggen - BKP 221.6 
+ Aussentüren und Tore aus Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

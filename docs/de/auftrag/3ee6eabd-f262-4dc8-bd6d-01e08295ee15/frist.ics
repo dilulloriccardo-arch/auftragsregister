@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ee6eabd-f262-4dc8-bd6d-01e08295ee15-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Eingabefrist: Mise à jour\, recalage\, mise en œuvre des scénari
+ os et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Gen
+ ève
+DESCRIPTION:Auftraggeber: GLCT des Transports Publics Transfrontaliers\nEin
+ gabefrist: 15.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.
+ ch/de/auftrag/3ee6eabd-f262-4dc8-bd6d-01e08295ee15/\nAmtliche Publikation:
+  https://www.simap.ch/de/project-detail/3ee6eabd-f262-4dc8-bd6d-01e08295ee
+ 15
+URL:https://auftragsregister.ch/de/auftrag/3ee6eabd-f262-4dc8-bd6d-01e08295
+ ee15/
+LOCATION:ARCHAMPS
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mise à jour\, recalage\, mise en œuvre des scé
+ narios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand
+  Genève
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

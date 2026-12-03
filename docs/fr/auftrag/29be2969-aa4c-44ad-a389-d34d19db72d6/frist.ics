@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:29be2969-aa4c-44ad-a389-d34d19db72d6-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Délai de remise : KZN l 46024 l BKP 244-01 Lüftungsanlagen
+DESCRIPTION:Acheteur public : Hochbauamt\, Baubereich B\nDélai de remise
+  : 26.01.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/29be2969-aa4c-44ad-a389-d34d19db72d6/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/29be2969-aa4c-44ad-a389-d3
+ 4d19db72d6
+URL:https://auftragsregister.ch/fr/auftrag/29be2969-aa4c-44ad-a389-d34d19db
+ 72d6/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KZN l 46024 l BKP 244-01 Lüftungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

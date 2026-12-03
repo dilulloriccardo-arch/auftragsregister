@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e040fed-34ff-44c8-a67c-451c22d3b356-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Eingabefrist: MP-070070 N2 EP15 Lugano-Rivera\, Lot 8131\, installa
+ tions électriques\, dispositifs divers\, armoires et coffrets normalisés
+DESCRIPTION:Auftraggeber: Ufficio federale delle strade USTRA\, divisione i
+ nfrastruttura stradale Est\nEingabefrist: 01.02.2027\, 16.00 Uhr\nIm Regi
+ ster: https://auftragsregister.ch/de/auftrag/3e040fed-34ff-44c8-a67c-451c2
+ 2d3b356/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/3e0
+ 40fed-34ff-44c8-a67c-451c22d3b356
+URL:https://auftragsregister.ch/de/auftrag/3e040fed-34ff-44c8-a67c-451c22d3
+ b356/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MP-070070 N2 EP15 Lugano-Rivera\, Lot 8131\, inst
+ allations électriques\, dispositifs divers\, armoires et coffrets normali
+ sés
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

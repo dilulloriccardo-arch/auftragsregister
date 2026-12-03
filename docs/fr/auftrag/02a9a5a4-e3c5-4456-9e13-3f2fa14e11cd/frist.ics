@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270208T160000Z
+SUMMARY:Délai de remise : Nacelle articulée
+DESCRIPTION:Acheteur public : Verkehrsbetriebe Zürich (VBZ)\nDélai de r
+ emise : 08.02.2027\, 17 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/02a9a5a4-e3c5-4456-9e
+ 13-3f2fa14e11cd
+URL:https://auftragsregister.ch/fr/auftrag/02a9a5a4-e3c5-4456-9e13-3f2fa14e
+ 11cd/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Nacelle articulée
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

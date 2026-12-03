@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93102cbc-d57d-4c48-9e7d-18ea35fb7df3-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Eingabefrist: Sanitärinstallationen | MFH Pilotprojekt 2401 | 7504
+  Pontresina
+DESCRIPTION:Auftraggeber: Fundaziun da Puntraschigna\nEingabefrist: 15.01.2
+ 027\nIm Register: https://auftragsregister.ch/de/auftrag/93102cbc-d57d-4c4
+ 8-9e7d-18ea35fb7df3/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/93102cbc-d57d-4c48-9e7d-18ea35fb7df3
+URL:https://auftragsregister.ch/de/auftrag/93102cbc-d57d-4c48-9e7d-18ea35fb
+ 7df3/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanitärinstallationen | MFH Pilotprojekt 2401 | 
+ 7504 Pontresina
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

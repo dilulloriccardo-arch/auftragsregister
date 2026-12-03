@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee1ec7f8-7e14-43da-85a1-2e9484410098-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Submission deadline: BKP 272.2 Wandverkleidungen aus Metall
+DESCRIPTION:Public buyer: Flughafen Zürich AG - ELP\nSubmission deadline: 
+ 20 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auf
+ trag/ee1ec7f8-7e14-43da-85a1-2e9484410098/\nOfficial publication: https://
+ www.simap.ch/en/project-detail/ee1ec7f8-7e14-43da-85a1-2e9484410098
+URL:https://auftragsregister.ch/en/auftrag/ee1ec7f8-7e14-43da-85a1-2e948441
+ 0098/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 272.2 Wandverkleidungen aus Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24c2b856-8d0f-4705-a874-bcd32169dce7-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Eingabefrist: Concorso per il mandato di gestione dell’Ufficio en
+ ergia intercomunale ABM
+DESCRIPTION:Auftraggeber: Comune di Bioggio\nEingabefrist: 29.01.2027\, 11.
+ 30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/24c2b856-8d0f
+ -4705-a874-bcd32169dce7/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/24c2b856-8d0f-4705-a874-bcd32169dce7
+URL:https://auftragsregister.ch/de/auftrag/24c2b856-8d0f-4705-a874-bcd32169
+ dce7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Concorso per il mandato di gestione dell’Uffici
+ o energia intercomunale ABM
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

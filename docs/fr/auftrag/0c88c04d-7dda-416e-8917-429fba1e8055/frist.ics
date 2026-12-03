@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c88c04d-7dda-416e-8917-429fba1e8055-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Délai de remise : ARA Briglina Realisierung. BKP 681 Rohrleitung
+ en NRST und Armaturen
+DESCRIPTION:Acheteur public : Gemeindezweckverband ARA Briglina\nDélai d
+ e remise : 26.01.2027\, 12 h 00\nDans le registre : https://auftra
+ gsregister.ch/fr/auftrag/0c88c04d-7dda-416e-8917-429fba1e8055/\nPublicatio
+ n officielle : https://www.simap.ch/fr/project-detail/0c88c04d-7dda-416e
+ -8917-429fba1e8055
+URL:https://auftragsregister.ch/fr/auftrag/0c88c04d-7dda-416e-8917-429fba1e
+ 8055/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Briglina Realisierung. BKP 681 Rohrlei
+ tungen NRST und Armaturen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

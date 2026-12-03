@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e040fed-34ff-44c8-a67c-451c22d3b356-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Scadenza: MP-070070 N2 EP15 Lugano-Rivera\, Lotto 8131\, installazi
+ oni elettriche\, dispositivi diversi\, armadi e armadietti normalizzati
+DESCRIPTION:Ente pubblico: Ufficio federale delle strade USTRA\, divisione 
+ infrastruttura stradale Est\nScadenza: 01.02.2027\, 16:00\nNel registro: h
+ ttps://auftragsregister.ch/it/auftrag/3e040fed-34ff-44c8-a67c-451c22d3b356
+ /\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/3e040fe
+ d-34ff-44c8-a67c-451c22d3b356
+URL:https://auftragsregister.ch/it/auftrag/3e040fed-34ff-44c8-a67c-451c22d3
+ b356/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: MP-070070 N2 EP15 Lugano-Rivera\, Lotto 8131\, instal
+ lazioni elettriche\, dispositivi diversi\, armadi e armadietti normalizzat
+ i
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

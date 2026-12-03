@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a44ad46-aa47-45a3-b2bc-6ef34c5f7383-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270108T110000Z
+SUMMARY:Délai de remise : Maintenance des convoyeurs à bande - Chenevie
+ rs 3
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 08.01.2027\, 12 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/0a44ad46-aa47-45a3-b2bc-6e
+ f34c5f7383/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/0a44ad46-aa47-45a3-b2bc-6ef34c5f7383
+URL:https://auftragsregister.ch/fr/auftrag/0a44ad46-aa47-45a3-b2bc-6ef34c5f
+ 7383/
+LOCATION:Aire la ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Maintenance des convoyeurs à bande - Chen
+ eviers 3
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

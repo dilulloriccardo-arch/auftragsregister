@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37f0f897-6e10-4c91-8ee6-d9671b90ffbe-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Scadenza: Kranlastwagen
+DESCRIPTION:Ente pubblico: Schweizer Salinen AG\nScadenza: 15.01.2027\, 12:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/37f0f897-6e10-4c9
+ 1-8ee6-d9671b90ffbe/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/37f0f897-6e10-4c91-8ee6-d9671b90ffbe
+URL:https://auftragsregister.ch/it/auftrag/37f0f897-6e10-4c91-8ee6-d9671b90
+ ffbe/
+LOCATION:Möhlin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kranlastwagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

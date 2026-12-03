@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a44ad46-aa47-45a3-b2bc-6ef34c5f7383-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270108T110000Z
+SUMMARY:Eingabefrist: Maintenance des convoyeurs à bande - Cheneviers 3
+DESCRIPTION:Auftraggeber: Services industriels de Genève (SIG) - Direction
+  Achats\nEingabefrist: 08.01.2027\, 12.00 Uhr\nIm Register: https://auftr
+ agsregister.ch/de/auftrag/0a44ad46-aa47-45a3-b2bc-6ef34c5f7383/\nAmtliche 
+ Publikation: https://www.simap.ch/de/project-detail/0a44ad46-aa47-45a3-b2b
+ c-6ef34c5f7383
+URL:https://auftragsregister.ch/de/auftrag/0a44ad46-aa47-45a3-b2bc-6ef34c5f
+ 7383/
+LOCATION:Aire la ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Maintenance des convoyeurs à bande - Cheneviers 
+ 3
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

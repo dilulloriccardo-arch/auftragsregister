@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa1450cb-7ea9-4582-a1ca-cb42b4ef677f-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270114T110000Z
+SUMMARY:Submission deadline: Sanierung Gemeindehaus Meggen - BKP 230 Elektr
+ oinstallationen
+DESCRIPTION:Public buyer: Gemeinde Meggen\nSubmission deadline: 14 Jan 20
+ 27\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/aa1450
+ cb-7ea9-4582-a1ca-cb42b4ef677f/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/aa1450cb-7ea9-4582-a1ca-cb42b4ef677f
+URL:https://auftragsregister.ch/en/auftrag/aa1450cb-7ea9-4582-a1ca-cb42b4ef
+ 677f/
+LOCATION:Meggen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Gemeindehaus Meggen - BKP 230 El
+ ektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

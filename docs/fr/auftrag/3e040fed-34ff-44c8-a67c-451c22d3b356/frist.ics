@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e040fed-34ff-44c8-a67c-451c22d3b356-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : MP-070070 N2 EP15 Lugano-Rivera\, Lot 8131\, i
+ nstallations électriques\, dispositifs divers\, armoires et coffrets norm
+ alisés
+DESCRIPTION:Acheteur public : Ufficio federale delle strade USTRA\, divis
+ ione infrastruttura stradale Est\nDélai de remise : 01.02.2027\, 16 h
+  00\nDans le registre : https://auftragsregister.ch/fr/auftrag/3e040fe
+ d-34ff-44c8-a67c-451c22d3b356/\nPublication officielle : https://www.sim
+ ap.ch/fr/project-detail/3e040fed-34ff-44c8-a67c-451c22d3b356
+URL:https://auftragsregister.ch/fr/auftrag/3e040fed-34ff-44c8-a67c-451c22d3
+ b356/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP-070070 N2 EP15 Lugano-Rivera\, Lot 8131
+ \, installations électriques\, dispositifs divers\, armoires et coffrets 
+ normalisés
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

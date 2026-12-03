@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02db7dc8-cbfb-4e10-ba25-f308f49d1330-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Submission deadline: Umsetzung Quartierpläne Unterwetzikon und Kan
+ al Leutholdstrasse\, Strassenbau und Kanalisation
+DESCRIPTION:Public buyer: Stadt Wetzikon\, GB Bau\, Planung + Umwelt\, Abte
+ ilung Tiefbau\nSubmission deadline: 5 Feb 2027\, 10:00\nIn the register:
+  https://auftragsregister.ch/en/auftrag/02db7dc8-cbfb-4e10-ba25-f308f49d13
+ 30/\nOfficial publication: https://www.simap.ch/en/project-detail/02db7dc8
+ -cbfb-4e10-ba25-f308f49d1330
+URL:https://auftragsregister.ch/en/auftrag/02db7dc8-cbfb-4e10-ba25-f308f49d
+ 1330/
+LOCATION:Wetzikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Umsetzung Quartierpläne Unterwetzikon und
+  Kanal Leutholdstrasse\, Strassenbau und Kanalisation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

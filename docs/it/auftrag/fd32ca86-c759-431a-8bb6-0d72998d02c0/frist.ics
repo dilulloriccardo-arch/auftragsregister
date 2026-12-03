@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd32ca86-c759-431a-8bb6-0d72998d02c0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Scadenza: Lubrifiants pour les véhicules - Contrat-Cadre
+DESCRIPTION:Ente pubblico: Genève Aéroport\nScadenza: 01.02.2027\, 11:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/fd32ca86-c759-431a-8
+ bb6-0d72998d02c0/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/fd32ca86-c759-431a-8bb6-0d72998d02c0
+URL:https://auftragsregister.ch/it/auftrag/fd32ca86-c759-431a-8bb6-0d72998d
+ 02c0/
+LOCATION:GENEVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Lubrifiants pour les véhicules - Contrat-Cadre
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

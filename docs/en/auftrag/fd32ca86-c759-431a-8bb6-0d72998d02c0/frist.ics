@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd32ca86-c759-431a-8bb6-0d72998d02c0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Submission deadline: Lubrifiants pour les véhicules - Contrat-Cadr
+ e
+DESCRIPTION:Public buyer: Genève Aéroport\nSubmission deadline: 1 Feb 2
+ 027\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/fd32c
+ a86-c759-431a-8bb6-0d72998d02c0/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/fd32ca86-c759-431a-8bb6-0d72998d02c0
+URL:https://auftragsregister.ch/en/auftrag/fd32ca86-c759-431a-8bb6-0d72998d
+ 02c0/
+LOCATION:GENEVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lubrifiants pour les véhicules - Contrat-
+ Cadre
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

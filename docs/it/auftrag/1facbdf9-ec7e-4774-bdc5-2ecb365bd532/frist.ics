@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1facbdf9-ec7e-4774-bdc5-2ecb365bd532-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Scadenza: Aushub- + Baumeisterarbeiten MFH Pilotprojekt 2401 | 7504
+  Pontresina
+DESCRIPTION:Ente pubblico: Fundaziun da Puntraschigna\nScadenza: 15.01.2027
+ \nNel registro: https://auftragsregister.ch/it/auftrag/1facbdf9-ec7e-4774-
+ bdc5-2ecb365bd532/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/1facbdf9-ec7e-4774-bdc5-2ecb365bd532
+URL:https://auftragsregister.ch/it/auftrag/1facbdf9-ec7e-4774-bdc5-2ecb365b
+ d532/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Aushub- + Baumeisterarbeiten MFH Pilotprojekt 2401 | 
+ 7504 Pontresina
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

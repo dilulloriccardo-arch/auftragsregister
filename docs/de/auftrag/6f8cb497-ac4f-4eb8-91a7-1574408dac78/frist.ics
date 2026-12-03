@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f8cb497-ac4f-4eb8-91a7-1574408dac78-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassung - 
+ BKP 271 Gipserarbeiten (Los 2 Stuckaturen)
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 20.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/6f8cb497-ac4f-4eb8-91a7-1574408dac78/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/6f8cb497-ac4f-4eb8-91a7-1574408dac78
+URL:https://auftragsregister.ch/de/auftrag/6f8cb497-ac4f-4eb8-91a7-1574408d
+ ac78/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassun
+ g - BKP 271 Gipserarbeiten (Los 2 Stuckaturen)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

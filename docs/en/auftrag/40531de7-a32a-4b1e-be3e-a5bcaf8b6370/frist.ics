@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40531de7-a32a-4b1e-be3e-a5bcaf8b6370-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270107T150000Z
+SUMMARY:Submission deadline: BKP 214.1 Holzbauarbeiten - Sanierung Kirchmat
+ t\, Erstfeld
+DESCRIPTION:Public buyer: Röm.-kath. Pfarramt St. Ambrosius (Büro für Ba
+ uökonomie AG)\nSubmission deadline: 7 Jan 2027\, 16:00\nIn the register
+ : https://auftragsregister.ch/en/auftrag/40531de7-a32a-4b1e-be3e-a5bcaf8b6
+ 370/\nOfficial publication: https://www.simap.ch/en/project-detail/40531de
+ 7-a32a-4b1e-be3e-a5bcaf8b6370
+URL:https://auftragsregister.ch/en/auftrag/40531de7-a32a-4b1e-be3e-a5bcaf8b
+ 6370/
+LOCATION:Erstfeld
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 214.1 Holzbauarbeiten - Sanierung Kirc
+ hmatt\, Erstfeld
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

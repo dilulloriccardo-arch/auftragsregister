@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c88c04d-7dda-416e-8917-429fba1e8055-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Submission deadline: ARA Briglina Realisierung. BKP 681 Rohrleitung
+ en NRST und Armaturen
+DESCRIPTION:Public buyer: Gemeindezweckverband ARA Briglina\nSubmission dea
+ dline: 26 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch
+ /en/auftrag/0c88c04d-7dda-416e-8917-429fba1e8055/\nOfficial publication: h
+ ttps://www.simap.ch/en/project-detail/0c88c04d-7dda-416e-8917-429fba1e8055
+URL:https://auftragsregister.ch/en/auftrag/0c88c04d-7dda-416e-8917-429fba1e
+ 8055/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ARA Briglina Realisierung. BKP 681 Rohrlei
+ tungen NRST und Armaturen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

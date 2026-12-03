@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96a1a511-e73b-4b79-a619-e4e0876d885c-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270203T130000Z
+SUMMARY:Délai de remise : KS 25\, Chamerstrasse\, Stadt Zug
+DESCRIPTION:Acheteur public : Tiefbauamt des Kantons Zug\nDélai de remis
+ e : 03.02.2027\, 14 h 00\nDans le registre : https://auftragsregis
+ ter.ch/fr/auftrag/96a1a511-e73b-4b79-a619-e4e0876d885c/\nPublication offic
+ ielle : https://www.simap.ch/fr/project-detail/96a1a511-e73b-4b79-a619-e
+ 4e0876d885c
+URL:https://auftragsregister.ch/fr/auftrag/96a1a511-e73b-4b79-a619-e4e0876d
+ 885c/
+LOCATION:Zug
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KS 25\, Chamerstrasse\, Stadt Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

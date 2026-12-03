@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270208T160000Z
+SUMMARY:Submission deadline: Gelenksteiger
+DESCRIPTION:Public buyer: Verkehrsbetriebe Zürich (VBZ)\nSubmission deadli
+ ne: 8 Feb 2027\, 17:00\nIn the register: https://auftragsregister.ch/en/
+ auftrag/02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd/\nOfficial publication: https
+ ://www.simap.ch/en/project-detail/02a9a5a4-e3c5-4456-9e13-3f2fa14e11cd
+URL:https://auftragsregister.ch/en/auftrag/02a9a5a4-e3c5-4456-9e13-3f2fa14e
+ 11cd/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gelenksteiger
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

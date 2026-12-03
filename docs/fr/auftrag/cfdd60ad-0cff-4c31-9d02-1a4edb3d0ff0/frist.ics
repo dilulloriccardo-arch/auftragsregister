@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0-frist@auftragsregister.ch
+DTSTAMP:20261203T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Délai de remise : Offre de fitness
+DESCRIPTION:Acheteur public : BERNMOBIL Städt. Verkehrsbetriebe Bern (SV
+ B)\nDélai de remise : 26.01.2027\, 12 h 00\nDans le registre : ht
+ tps://auftragsregister.ch/fr/auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d0ff0/
+ \nPublication officielle : https://www.simap.ch/fr/project-detail/cfdd60
+ ad-0cff-4c31-9d02-1a4edb3d0ff0
+URL:https://auftragsregister.ch/fr/auftrag/cfdd60ad-0cff-4c31-9d02-1a4edb3d
+ 0ff0/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Offre de fitness
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
