@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ed16a1f-ed79-43ea-9b81-ac6ea9f9716b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270219T160000Z
+SUMMARY:Eingabefrist: BKP 598-02 l JVA Pöschwies l Instandsetzung Bestands
+ bauten und Bereitstellung Rochadeflächen l Bauherrenseitige Qualitätssic
+ herung
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 19.02.20
+ 27\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/0ed16
+ a1f-ed79-43ea-9b81-ac6ea9f9716b/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/0ed16a1f-ed79-43ea-9b81-ac6ea9f9716b
+URL:https://auftragsregister.ch/de/auftrag/0ed16a1f-ed79-43ea-9b81-ac6ea9f9
+ 716b/
+LOCATION:Regensdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 598-02 l JVA Pöschwies l Instandsetzung Best
+ andsbauten und Bereitstellung Rochadeflächen l Bauherrenseitige Qualität
+ ssicherung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

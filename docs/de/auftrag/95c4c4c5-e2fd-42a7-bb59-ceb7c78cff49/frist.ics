@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270126T153000Z
+SUMMARY:Eingabefrist: 272.00 Portes intérieures métal
+DESCRIPTION:Auftraggeber: Ville de Carouge - Service des constructions\, en
+ tretien et sports\nEingabefrist: 26.01.2027\, 16.30 Uhr\nIm Register: htt
+ ps://auftragsregister.ch/de/auftrag/95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49/\
+ nAmtliche Publikation: https://www.simap.ch/de/project-detail/95c4c4c5-e2f
+ d-42a7-bb59-ceb7c78cff49
+URL:https://auftragsregister.ch/de/auftrag/95c4c4c5-e2fd-42a7-bb59-ceb7c78c
+ ff49/
+LOCATION:Carouge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 272.00 Portes intérieures métal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

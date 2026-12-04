@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cdd93e1-89b5-455a-95c0-20cab928d2db-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Scadenza: Ablösung und Erneuerung der Palo Alto Networks Firewall-
+ Infrastruktur
+DESCRIPTION:Ente pubblico: Amt für Informatik und Telekommunikation ITA\nS
+ cadenza: 04.02.2027\, 11:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/8cdd93e1-89b5-455a-95c0-20cab928d2db/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/8cdd93e1-89b5-455a-95c0-20cab928d2db
+URL:https://auftragsregister.ch/it/auftrag/8cdd93e1-89b5-455a-95c0-20cab928
+ d2db/
+LOCATION:Givisiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ablösung und Erneuerung der Palo Alto Networks Firew
+ all-Infrastruktur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

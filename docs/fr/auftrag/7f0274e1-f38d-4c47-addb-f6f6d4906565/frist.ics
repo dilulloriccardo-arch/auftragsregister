@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f0274e1-f38d-4c47-addb-f6f6d4906565-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Délai de remise : Externe Projektleitung Schulraumplanung Gemein
+ de Ingenbohl
+DESCRIPTION:Acheteur public : Gemeinde Ingenbohl\nDélai de remise : 22
+ .01.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/7f0274e1-f38d-4c47-addb-f6f6d4906565/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/7f0274e1-f38d-4c47-addb-f6f6d4906
+ 565
+URL:https://auftragsregister.ch/fr/auftrag/7f0274e1-f38d-4c47-addb-f6f6d490
+ 6565/
+LOCATION:Brunnen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Externe Projektleitung Schulraumplanung Ge
+ meinde Ingenbohl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

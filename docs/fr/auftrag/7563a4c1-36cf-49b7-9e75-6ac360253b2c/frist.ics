@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7563a4c1-36cf-49b7-9e75-6ac360253b2c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Délai de remise : Université de Fribourg - PER 02-04 - CFC 246 
+ Rafraichissement et distribution de froid
+DESCRIPTION:Acheteur public : Etat de Fribourg Service des Bâtiments (Bu
+ reau Chammartin Spicher)\nDélai de remise : 29.01.2027\, 11 h 00\nD
+ ans le registre : https://auftragsregister.ch/fr/auftrag/7563a4c1-36cf-4
+ 9b7-9e75-6ac360253b2c/\nPublication officielle : https://www.simap.ch/fr
+ /project-detail/7563a4c1-36cf-49b7-9e75-6ac360253b2c
+URL:https://auftragsregister.ch/fr/auftrag/7563a4c1-36cf-49b7-9e75-6ac36025
+ 3b2c/
+LOCATION:Fribourg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Université de Fribourg - PER 02-04 - CFC 
+ 246 Rafraichissement et distribution de froid
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

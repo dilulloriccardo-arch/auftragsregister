@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cdd93e1-89b5-455a-95c0-20cab928d2db-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Délai de remise : Renouvellement de l’infrastructure de firewa
+ lls Palo Alto Networks
+DESCRIPTION:Acheteur public : Amt für Informatik und Telekommunikation I
+ TA\nDélai de remise : 04.02.2027\, 11 h 00\nDans le registre : ht
+ tps://auftragsregister.ch/fr/auftrag/8cdd93e1-89b5-455a-95c0-20cab928d2db/
+ \nPublication officielle : https://www.simap.ch/fr/project-detail/8cdd93
+ e1-89b5-455a-95c0-20cab928d2db
+URL:https://auftragsregister.ch/fr/auftrag/8cdd93e1-89b5-455a-95c0-20cab928
+ d2db/
+LOCATION:Givisiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Renouvellement de l’infrastructure de fi
+ rewalls Palo Alto Networks
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

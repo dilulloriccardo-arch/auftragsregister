@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40dbd1e3-172f-4448-a41d-9a28c76e552a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Délai de remise : Neubau Anschlussnetz\, Herisauerstrasse
+DESCRIPTION:Acheteur public : Wasserversorgung Herisau\nDélai de remise
+  : 22.01.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/40dbd1e3-172f-4448-a41d-9a28c76e552a/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/40dbd1e3-172f-4448-a41d-9a
+ 28c76e552a
+URL:https://auftragsregister.ch/fr/auftrag/40dbd1e3-172f-4448-a41d-9a28c76e
+ 552a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Anschlussnetz\, Herisauerstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

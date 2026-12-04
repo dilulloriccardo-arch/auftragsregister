@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e851b15c-e997-4062-93e3-9eb1d900e0b9-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T100000Z
+SUMMARY:Scadenza: QP Untere Bruech Meilen
+DESCRIPTION:Ente pubblico: Gemeinde Meilen\, Tiefbauabteilung\nScadenza: 18
+ .01.2027\, 11:00\nNel registro: https://auftragsregister.ch/it/auftrag/e85
+ 1b15c-e997-4062-93e3-9eb1d900e0b9/\nPubblicazione ufficiale: https://www.s
+ imap.ch/it/project-detail/e851b15c-e997-4062-93e3-9eb1d900e0b9
+URL:https://auftragsregister.ch/it/auftrag/e851b15c-e997-4062-93e3-9eb1d900
+ e0b9/
+LOCATION:Meilen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: QP Untere Bruech Meilen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

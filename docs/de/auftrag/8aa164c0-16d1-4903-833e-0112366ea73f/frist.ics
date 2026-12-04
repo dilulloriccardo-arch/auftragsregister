@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8aa164c0-16d1-4903-833e-0112366ea73f-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Eingabefrist: LOS B&S – Neues Brauchwassersystem und neues Sicker
+ wassersystem Kraftwerk Pradella
+DESCRIPTION:Auftraggeber: Engadiner Kraftwerke AG\nEingabefrist: 29.01.2027
+ \nIm Register: https://auftragsregister.ch/de/auftrag/8aa164c0-16d1-4903-8
+ 33e-0112366ea73f/\nAmtliche Publikation: https://www.simap.ch/de/project-d
+ etail/8aa164c0-16d1-4903-833e-0112366ea73f
+URL:https://auftragsregister.ch/de/auftrag/8aa164c0-16d1-4903-833e-0112366e
+ a73f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: LOS B&S – Neues Brauchwassersystem und neues Si
+ ckerwassersystem Kraftwerk Pradella
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:125b2544-f22c-4fa3-b76f-0bc5d0536dc1-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:Eingabefrist: Rénovation bâtiment Beau-Site à Aigle - CFC 273.3 
+ – Menuiserie Courante
+DESCRIPTION:Auftraggeber: Transports Publics du Chablais SA\nEingabefrist: 
+ 18.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftr
+ ag/125b2544-f22c-4fa3-b76f-0bc5d0536dc1/\nAmtliche Publikation: https://ww
+ w.simap.ch/de/project-detail/125b2544-f22c-4fa3-b76f-0bc5d0536dc1
+URL:https://auftragsregister.ch/de/auftrag/125b2544-f22c-4fa3-b76f-0bc5d053
+ 6dc1/
+LOCATION:Aigle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rénovation bâtiment Beau-Site à Aigle - CFC 27
+ 3.3 – Menuiserie Courante
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

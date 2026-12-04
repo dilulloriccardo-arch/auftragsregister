@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4978d38-8f51-48c9-91c3-2347d7e6a669-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : Revitalisation du cours d'eau du Bied de Vent
+DESCRIPTION:Acheteur public : Service des ponts et chaussées\nDélai de 
+ remise : 01.02.2027\, 11 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/a4978d38-8f51-48c9-91c3-2347d7e6a669/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/a4978d38-8f51-48c9-9
+ 1c3-2347d7e6a669
+URL:https://auftragsregister.ch/fr/auftrag/a4978d38-8f51-48c9-91c3-2347d7e6
+ a669/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Revitalisation du cours d'eau du Bied de V
+ ent
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

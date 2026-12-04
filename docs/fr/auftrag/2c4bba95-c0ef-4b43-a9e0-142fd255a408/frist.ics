@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c4bba95-c0ef-4b43-a9e0-142fd255a408-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Délai de remise : IT.SBL - Solution de sauvegarde M365
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle Kanton Basel-La
+ ndschaft\nDélai de remise : 01.02.2027\, 15 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/2c4bba95-c0ef-4b43-a9e0-142fd2
+ 55a408/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /2c4bba95-c0ef-4b43-a9e0-142fd255a408
+URL:https://auftragsregister.ch/fr/auftrag/2c4bba95-c0ef-4b43-a9e0-142fd255
+ a408/
+LOCATION:Liestal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : IT.SBL - Solution de sauvegarde M365
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

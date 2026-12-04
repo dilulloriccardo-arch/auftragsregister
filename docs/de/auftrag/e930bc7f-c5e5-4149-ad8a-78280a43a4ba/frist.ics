@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e930bc7f-c5e5-4149-ad8a-78280a43a4ba-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Eingabefrist: Lenzburg\, AO\; K247 Tunnel Erlengut und Angelrain\, 
+ Erneuerung BSA\, Elektroinstallationen
+DESCRIPTION:Auftraggeber: Abteilung Tiefbau (ATB)\nEingabefrist: 29.01.2027
+ \, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e930bc7
+ f-c5e5-4149-ad8a-78280a43a4ba/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/e930bc7f-c5e5-4149-ad8a-78280a43a4ba
+URL:https://auftragsregister.ch/de/auftrag/e930bc7f-c5e5-4149-ad8a-78280a43
+ a4ba/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Lenzburg\, AO\; K247 Tunnel Erlengut und Angelrai
+ n\, Erneuerung BSA\, Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

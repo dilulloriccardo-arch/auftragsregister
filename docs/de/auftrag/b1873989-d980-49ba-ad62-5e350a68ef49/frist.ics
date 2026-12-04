@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1873989-d980-49ba-ad62-5e350a68ef49-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Eingabefrist: Réaménagement de la Place de Sport
+DESCRIPTION:Auftraggeber: Commune de Vuadens\nEingabefrist: 08.02.2027\, 16
+ .00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/b1873989-d98
+ 0-49ba-ad62-5e350a68ef49/\nAmtliche Publikation: https://www.simap.ch/de/p
+ roject-detail/b1873989-d980-49ba-ad62-5e350a68ef49
+URL:https://auftragsregister.ch/de/auftrag/b1873989-d980-49ba-ad62-5e350a68
+ ef49/
+LOCATION:Vuadens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Réaménagement de la Place de Sport
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

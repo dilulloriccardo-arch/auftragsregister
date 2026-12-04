@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d98fb37-f3cd-447e-a7c4-e0032a12de95-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Submission deadline: Stadion Schützenwiese\, Ersatzneubau Stirntri
+ bünen/Betriebs- und Garderobengebäude\; BKP 213 Montagebau Stahl
+DESCRIPTION:Public buyer: Amt für Städtebau\nSubmission deadline: 13 Jan
+  2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/3d
+ 98fb37-f3cd-447e-a7c4-e0032a12de95/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/3d98fb37-f3cd-447e-a7c4-e0032a12de95
+URL:https://auftragsregister.ch/en/auftrag/3d98fb37-f3cd-447e-a7c4-e0032a12
+ de95/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Stadion Schützenwiese\, Ersatzneubau Stir
+ ntribünen/Betriebs- und Garderobengebäude\; BKP 213 Montagebau Stahl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

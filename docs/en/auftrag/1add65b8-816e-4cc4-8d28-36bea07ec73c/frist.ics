@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1add65b8-816e-4cc4-8d28-36bea07ec73c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Submission deadline: Building for School Safenwil
+DESCRIPTION:Public buyer: Gemeinde Safenwil (Cockpit Projektmanagement AG)\
+ nSubmission deadline: 19 Feb 2027\, 12:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/1add65b8-816e-4cc4-8d28-36bea07ec73c/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/1add65b8-816e-4cc4-8d
+ 28-36bea07ec73c
+URL:https://auftragsregister.ch/en/auftrag/1add65b8-816e-4cc4-8d28-36bea07e
+ c73c/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Building for School Safenwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7563a4c1-36cf-49b7-9e75-6ac360253b2c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Submission deadline: Université de Fribourg - PER 02-04 - CFC 246 
+ Rafraichissement et distribution de froid
+DESCRIPTION:Public buyer: Etat de Fribourg Service des Bâtiments (Bureau C
+ hammartin Spicher)\nSubmission deadline: 29 Jan 2027\, 11:00\nIn the reg
+ ister: https://auftragsregister.ch/en/auftrag/7563a4c1-36cf-49b7-9e75-6ac3
+ 60253b2c/\nOfficial publication: https://www.simap.ch/en/project-detail/75
+ 63a4c1-36cf-49b7-9e75-6ac360253b2c
+URL:https://auftragsregister.ch/en/auftrag/7563a4c1-36cf-49b7-9e75-6ac36025
+ 3b2c/
+LOCATION:Fribourg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Université de Fribourg - PER 02-04 - CFC 
+ 246 Rafraichissement et distribution de froid
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

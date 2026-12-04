@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e23e1e99-a907-4655-9713-87ed6399b2a6-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : Payerne/VD\, Nouveaux bâtiments CMR + PM Oues
+ t\, soumission n°20\, CFC 273\, 171 – Portes intérieures Bois
+DESCRIPTION:Acheteur public : armasuisse Immobilien\nDélai de remise :
+  05.02.2027\, 23 h 59\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/e23e1e99-a907-4655-9713-87ed6399b2a6/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/e23e1e99-a907-4655-9713-87ed63
+ 99b2a6
+URL:https://auftragsregister.ch/fr/auftrag/e23e1e99-a907-4655-9713-87ed6399
+ b2a6/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Payerne/VD\, Nouveaux bâtiments CMR + PM 
+ Ouest\, soumission n°20\, CFC 273\, 171 – Portes intérieures Bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

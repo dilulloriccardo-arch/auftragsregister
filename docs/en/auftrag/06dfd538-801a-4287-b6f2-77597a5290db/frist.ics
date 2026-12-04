@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06dfd538-801a-4287-b6f2-77597a5290db-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: ZAA21 l 45405 l 215-03 Metallbauarbeiten Fassa
+ de
+DESCRIPTION:Public buyer: Hochbauamt\, Baubereich B\nSubmission deadline: 2
+ 9 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/06dfd538-801a-4287-b6f2-77597a5290db/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/06dfd538-801a-4287-b6f2-77597a5290db
+URL:https://auftragsregister.ch/en/auftrag/06dfd538-801a-4287-b6f2-77597a52
+ 90db/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ZAA21 l 45405 l 215-03 Metallbauarbeiten F
+ assade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

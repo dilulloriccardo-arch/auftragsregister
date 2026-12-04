@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00f78433-aa4f-43f9-a911-b246b58a1979-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270115T153000Z
+SUMMARY:Submission deadline: Parc des Sports - Les Diablerets_Démolition e
+ t construction d’une nouvelle patinoire avec piscine et tennis_CFC 291 A
+ rchitecte_AO ouvert
+DESCRIPTION:Public buyer: Parc des Sports des Diablerets SA\, Commune d'Orm
+ ont-Dessus (BAMO pom+Consulting SA)\nSubmission deadline: 15 Jan 2027\, 
+ 16:30\nIn the register: https://auftragsregister.ch/en/auftrag/00f78433-aa
+ 4f-43f9-a911-b246b58a1979/\nOfficial publication: https://www.simap.ch/en/
+ project-detail/00f78433-aa4f-43f9-a911-b246b58a1979
+URL:https://auftragsregister.ch/en/auftrag/00f78433-aa4f-43f9-a911-b246b58a
+ 1979/
+LOCATION:Les Diablerets
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Parc des Sports - Les Diablerets_Démoliti
+ on et construction d’une nouvelle patinoire avec piscine et tennis_CFC 2
+ 91 Architecte_AO ouvert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55b2549b-5eb0-48a1-9416-970dda138a2c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270106T130000Z
+SUMMARY:Délai de remise : BKP 900 Schulmöbel | Aufstockung Turnhallen T
+ BS5\, Weinfelden
+DESCRIPTION:Acheteur public : Sekundarschulgemeinde Weinfelden (MLR Bauma
+ nagement GmbH)\nDélai de remise : 06.01.2027\, 14 h 00\nDans le reg
+ istre : https://auftragsregister.ch/fr/auftrag/55b2549b-5eb0-48a1-9416-9
+ 70dda138a2c/\nPublication officielle : https://www.simap.ch/fr/project-d
+ etail/55b2549b-5eb0-48a1-9416-970dda138a2c
+URL:https://auftragsregister.ch/fr/auftrag/55b2549b-5eb0-48a1-9416-970dda13
+ 8a2c/
+LOCATION:Weinfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BKP 900 Schulmöbel | Aufstockung Turnhall
+ en TBS5\, Weinfelden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

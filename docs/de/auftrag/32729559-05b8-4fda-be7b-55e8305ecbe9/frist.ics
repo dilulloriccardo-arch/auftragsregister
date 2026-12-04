@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32729559-05b8-4fda-be7b-55e8305ecbe9-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassung - 
+ BKP 221 Fenster\, Aussentüren\, Tore (Los 04 Aussentüren neu in Holz)
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 18.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/32729559-05b8-4fda-be7b-55e8305ecbe9/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/32729559-05b8-4fda-be7b-55e8305ecbe9
+URL:https://auftragsregister.ch/de/auftrag/32729559-05b8-4fda-be7b-55e8305e
+ cbe9/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PEG52 Alte Gewerbeschule\, Sanierung und Anpassun
+ g - BKP 221 Fenster\, Aussentüren\, Tore (Los 04 Aussentüren neu in Holz
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

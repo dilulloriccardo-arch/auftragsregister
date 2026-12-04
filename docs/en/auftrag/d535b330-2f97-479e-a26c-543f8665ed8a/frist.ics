@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d535b330-2f97-479e-a26c-543f8665ed8a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Submission deadline: Landquart\, Gleis- und Perronanlage Phase B\, 
+ Bauversicherung
+DESCRIPTION:Public buyer: Rhätische Bahn AG\nSubmission deadline: 31 Jan
+  2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/d5
+ 35b330-2f97-479e-a26c-543f8665ed8a/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/d535b330-2f97-479e-a26c-543f8665ed8a
+URL:https://auftragsregister.ch/en/auftrag/d535b330-2f97-479e-a26c-543f8665
+ ed8a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Landquart\, Gleis- und Perronanlage Phase 
+ B\, Bauversicherung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35a02435-469d-4077-953a-1b145a210e37-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Submission deadline: Sanierung Trachslauerstrasse\, Einsiedeln\; Ab
+ schnitt Ziegelhüttenbrücke-Moosstrasse
+DESCRIPTION:Public buyer: Bezirk Einsiedeln Ressort Infrastruktur\nSubmissi
+ on deadline: 22 Jan 2027\, 12:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/35a02435-469d-4077-953a-1b145a210e37/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/35a02435-469d-4077-953a-1b145a
+ 210e37
+URL:https://auftragsregister.ch/en/auftrag/35a02435-469d-4077-953a-1b145a21
+ 0e37/
+LOCATION:Einsiedeln - Ortsteil Trachslau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Trachslauerstrasse\, Einsiedeln\
+ ; Abschnitt Ziegelhüttenbrücke-Moosstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

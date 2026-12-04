@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:565b7948-08f0-4789-8d06-8161c8d88d9a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Scadenza: MP-260053\, BHU\, Phase 31 - 53
+DESCRIPTION:Ente pubblico: Bundesamt für Strassen ASTRA - Filiale Winterth
+ ur\nScadenza: 08.02.2027\, 23:59\nNel registro: https://auftragsregister.c
+ h/it/auftrag/565b7948-08f0-4789-8d06-8161c8d88d9a/\nPubblicazione ufficial
+ e: https://www.simap.ch/it/project-detail/565b7948-08f0-4789-8d06-8161c8d8
+ 8d9a
+URL:https://auftragsregister.ch/it/auftrag/565b7948-08f0-4789-8d06-8161c8d8
+ 8d9a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: MP-260053\, BHU\, Phase 31 - 53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

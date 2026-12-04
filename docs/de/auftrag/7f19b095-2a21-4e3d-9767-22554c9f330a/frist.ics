@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f19b095-2a21-4e3d-9767-22554c9f330a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: ZAA21 l 45405 l BKP 215-02 Fassadenarbeiten
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 29.01.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/7f19b
+ 095-2a21-4e3d-9767-22554c9f330a/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/7f19b095-2a21-4e3d-9767-22554c9f330a
+URL:https://auftragsregister.ch/de/auftrag/7f19b095-2a21-4e3d-9767-22554c9f
+ 330a/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ZAA21 l 45405 l BKP 215-02 Fassadenarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

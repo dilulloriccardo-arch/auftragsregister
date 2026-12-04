@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2e0153a-c192-460c-954d-ebb8a68e280b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Scadenza: Erweiterung Schulhaus Brühl 3(2.Etappe)\, Gebenstorf\, B
+ KP 254 Sanitärinstallationen
+DESCRIPTION:Ente pubblico: Gemeinde Gebenstorf\nScadenza: 29.01.2027\, 16:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/e2e0153a-c192-460c
+ -954d-ebb8a68e280b/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/e2e0153a-c192-460c-954d-ebb8a68e280b
+URL:https://auftragsregister.ch/it/auftrag/e2e0153a-c192-460c-954d-ebb8a68e
+ 280b/
+LOCATION:Gebenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erweiterung Schulhaus Brühl 3(2.Etappe)\, Gebenstorf
+ \, BKP 254 Sanitärinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

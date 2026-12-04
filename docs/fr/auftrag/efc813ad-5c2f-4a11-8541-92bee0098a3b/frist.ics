@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efc813ad-5c2f-4a11-8541-92bee0098a3b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:Délai de remise : AO PDZIA Rouette FTI
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 18.01.2027\, 12 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/efc813ad-5c2f-4a11-8541-92
+ bee0098a3b/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/efc813ad-5c2f-4a11-8541-92bee0098a3b
+URL:https://auftragsregister.ch/fr/auftrag/efc813ad-5c2f-4a11-8541-92bee009
+ 8a3b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : AO PDZIA Rouette FTI
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

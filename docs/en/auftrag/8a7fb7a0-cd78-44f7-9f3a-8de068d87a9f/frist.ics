@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a7fb7a0-cd78-44f7-9f3a-8de068d87a9f-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Submission deadline: Stations de pompage de l'APEC / EM 03 / Turbin
+ e Dullive
+DESCRIPTION:Public buyer: APEC / Association Intercommunale pour l'épurati
+ on des eaux usées de la Côte\nSubmission deadline: 15 Feb 2027\, 12:00
+ \nIn the register: https://auftragsregister.ch/en/auftrag/8a7fb7a0-cd78-44
+ f7-9f3a-8de068d87a9f/\nOfficial publication: https://www.simap.ch/en/proje
+ ct-detail/8a7fb7a0-cd78-44f7-9f3a-8de068d87a9f
+URL:https://auftragsregister.ch/en/auftrag/8a7fb7a0-cd78-44f7-9f3a-8de068d8
+ 7a9f/
+LOCATION:Gland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Stations de pompage de l'APEC / EM 03 / Tu
+ rbine Dullive
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

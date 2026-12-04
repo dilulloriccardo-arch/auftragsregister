@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a52ad03-7fd6-4102-9eb7-099b8f7846d4-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270125T080000Z
+SUMMARY:Scadenza: Création d’habitats aquatiques en aval de la Touvière
+ .
+DESCRIPTION:Ente pubblico: Office cantonal de l'eau (OCEAU) - Service de l'
+ aménagement des eaux et de la pêche (SAEP)\nScadenza: 25.01.2027\, 09:00
+ \nNel registro: https://auftragsregister.ch/it/auftrag/5a52ad03-7fd6-4102-
+ 9eb7-099b8f7846d4/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/5a52ad03-7fd6-4102-9eb7-099b8f7846d4
+URL:https://auftragsregister.ch/it/auftrag/5a52ad03-7fd6-4102-9eb7-099b8f78
+ 46d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Création d’habitats aquatiques en aval de la Touvi
+ ère.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

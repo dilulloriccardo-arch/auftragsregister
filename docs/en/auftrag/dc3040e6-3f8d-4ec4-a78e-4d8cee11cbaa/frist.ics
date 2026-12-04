@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc3040e6-3f8d-4ec4-a78e-4d8cee11cbaa-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270125T140000Z
+SUMMARY:Submission deadline: HUG - UMSCOM Travaux CFC 24 CVC
+DESCRIPTION:Public buyer: Centrale d'achats et d'ingénierie biomédicale V
+ aud-Genève (CAIB)\nSubmission deadline: 25 Jan 2027\, 15:00\nIn the reg
+ ister: https://auftragsregister.ch/en/auftrag/dc3040e6-3f8d-4ec4-a78e-4d8c
+ ee11cbaa/\nOfficial publication: https://www.simap.ch/en/project-detail/dc
+ 3040e6-3f8d-4ec4-a78e-4d8cee11cbaa
+URL:https://auftragsregister.ch/en/auftrag/dc3040e6-3f8d-4ec4-a78e-4d8cee11
+ cbaa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: HUG - UMSCOM Travaux CFC 24 CVC
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

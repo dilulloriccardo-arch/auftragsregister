@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e851b15c-e997-4062-93e3-9eb1d900e0b9-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T100000Z
+SUMMARY:Eingabefrist: QP Untere Bruech Meilen
+DESCRIPTION:Auftraggeber: Gemeinde Meilen\, Tiefbauabteilung\nEingabefrist:
+  18.01.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auft
+ rag/e851b15c-e997-4062-93e3-9eb1d900e0b9/\nAmtliche Publikation: https://w
+ ww.simap.ch/de/project-detail/e851b15c-e997-4062-93e3-9eb1d900e0b9
+URL:https://auftragsregister.ch/de/auftrag/e851b15c-e997-4062-93e3-9eb1d900
+ e0b9/
+LOCATION:Meilen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: QP Untere Bruech Meilen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

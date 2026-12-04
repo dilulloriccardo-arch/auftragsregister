@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d535b330-2f97-479e-a26c-543f8665ed8a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Scadenza: Landquart\, Gleis- und Perronanlage Phase B\, Bauversiche
+ rung
+DESCRIPTION:Ente pubblico: Rhätische Bahn AG\nScadenza: 31.01.2027\, 23:59
+ \nNel registro: https://auftragsregister.ch/it/auftrag/d535b330-2f97-479e-
+ a26c-543f8665ed8a/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/d535b330-2f97-479e-a26c-543f8665ed8a
+URL:https://auftragsregister.ch/it/auftrag/d535b330-2f97-479e-a26c-543f8665
+ ed8a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Landquart\, Gleis- und Perronanlage Phase B\, Bauvers
+ icherung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

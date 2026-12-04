@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2d08c4d-3150-41e4-b8ca-8ce0b2353578-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Délai de remise : Préavis cadre énergétique pour la Commune d
+ e Bussigny
+DESCRIPTION:Acheteur public : Commune de Bussigny\nDélai de remise : 0
+ 5.02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/b2d08c4d-3150-41e4-b8ca-8ce0b2353578/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/b2d08c4d-3150-41e4-b8ca-8ce0b2
+ 353578
+URL:https://auftragsregister.ch/fr/auftrag/b2d08c4d-3150-41e4-b8ca-8ce0b235
+ 3578/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Préavis cadre énergétique pour la Commu
+ ne de Bussigny
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a7fb7a0-cd78-44f7-9f3a-8de068d87a9f-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Eingabefrist: Stations de pompage de l'APEC / EM 03 / Turbine Dulli
+ ve
+DESCRIPTION:Auftraggeber: APEC / Association Intercommunale pour l'épurati
+ on des eaux usées de la Côte\nEingabefrist: 15.02.2027\, 12.00 Uhr\nIm 
+ Register: https://auftragsregister.ch/de/auftrag/8a7fb7a0-cd78-44f7-9f3a-8
+ de068d87a9f/\nAmtliche Publikation: https://www.simap.ch/de/project-detail
+ /8a7fb7a0-cd78-44f7-9f3a-8de068d87a9f
+URL:https://auftragsregister.ch/de/auftrag/8a7fb7a0-cd78-44f7-9f3a-8de068d8
+ 7a9f/
+LOCATION:Gland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Stations de pompage de l'APEC / EM 03 / Turbine D
+ ullive
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

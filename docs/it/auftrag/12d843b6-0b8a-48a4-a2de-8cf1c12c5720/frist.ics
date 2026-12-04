@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12d843b6-0b8a-48a4-a2de-8cf1c12c5720-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Scadenza: Umbau und Sanierung Chärnshalle Rothenburg / BKP 214 Mon
+ tagebau in Holz
+DESCRIPTION:Ente pubblico: Gemeinde Rothenburg\nScadenza: 21.01.2027\, 16:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/12d843b6-0b8a-48a4
+ -a2de-8cf1c12c5720/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/12d843b6-0b8a-48a4-a2de-8cf1c12c5720
+URL:https://auftragsregister.ch/it/auftrag/12d843b6-0b8a-48a4-a2de-8cf1c12c
+ 5720/
+LOCATION:Rothenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Umbau und Sanierung Chärnshalle Rothenburg / BKP 214
+  Montagebau in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

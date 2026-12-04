@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e636c38f-0c54-4f18-98ab-4b9669085ec1-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Délai de remise : ARA Thurau\, Schützen und Dammbalken
+DESCRIPTION:Acheteur public : Abwasserverband Thurau\nDélai de remise 
+ : 04.02.2027\, 12 h 00\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/e636c38f-0c54-4f18-98ab-4b9669085ec1/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/e636c38f-0c54-4f18-98ab-4b966
+ 9085ec1
+URL:https://auftragsregister.ch/fr/auftrag/e636c38f-0c54-4f18-98ab-4b966908
+ 5ec1/
+LOCATION:Uzwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Thurau\, Schützen und Dammbalken
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

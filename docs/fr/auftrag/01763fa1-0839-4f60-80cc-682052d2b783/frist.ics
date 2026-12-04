@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01763fa1-0839-4f60-80cc-682052d2b783-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Délai de remise : Rénovation du centre scolaire communal de Man
+ no – Travaux réalisés par un entrepreneur en bâtiment\, rénovation d
+ u béton apparent
+DESCRIPTION:Acheteur public : Comune di Manno\nDélai de remise : 04.02
+ .2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/01763fa1-0839-4f60-80cc-682052d2b783/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/01763fa1-0839-4f60-80cc-682052d2b783
+URL:https://auftragsregister.ch/fr/auftrag/01763fa1-0839-4f60-80cc-682052d2
+ b783/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du centre scolaire communal de
+  Manno – Travaux réalisés par un entrepreneur en bâtiment\, rénovati
+ on du béton apparent
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

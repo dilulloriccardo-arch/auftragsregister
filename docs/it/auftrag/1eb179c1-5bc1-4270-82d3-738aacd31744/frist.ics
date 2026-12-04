@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1eb179c1-5bc1-4270-82d3-738aacd31744-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: BB07 Forschungszentrum Medizin Universität Bern - BKP 27
+ 3.0 Innentüren aus Holz
+DESCRIPTION:Ente pubblico: Amt für Grundstücke und Gebäude des Kantons B
+ ern (AGG)\nScadenza: 12.02.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/1eb179c1-5bc1-4270-82d3-738aacd31744/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/1eb179c1-5bc1-4270-82d3-7
+ 38aacd31744
+URL:https://auftragsregister.ch/it/auftrag/1eb179c1-5bc1-4270-82d3-738aacd3
+ 1744/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BB07 Forschungszentrum Medizin Universität Bern - BK
+ P 273.0 Innentüren aus Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

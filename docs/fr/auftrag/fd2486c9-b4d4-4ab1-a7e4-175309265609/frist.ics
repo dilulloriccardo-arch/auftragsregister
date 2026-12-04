@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd2486c9-b4d4-4ab1-a7e4-175309265609-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270125T140000Z
+SUMMARY:Délai de remise : Rectification des rails (boucle + 2 voies) 202
+ 8-2030\, éventuellement 2032
+DESCRIPTION:Acheteur public : Schweizerische Südostbahn AG (SOB) F&S-LOG
+ -E\nDélai de remise : 25.01.2027\, 15 h 00\nDans le registre : ht
+ tps://auftragsregister.ch/fr/auftrag/fd2486c9-b4d4-4ab1-a7e4-175309265609/
+ \nPublication officielle : https://www.simap.ch/fr/project-detail/fd2486
+ c9-b4d4-4ab1-a7e4-175309265609
+URL:https://auftragsregister.ch/fr/auftrag/fd2486c9-b4d4-4ab1-a7e4-17530926
+ 5609/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rectification des rails (boucle + 2 voies)
+  2028-2030\, éventuellement 2032
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

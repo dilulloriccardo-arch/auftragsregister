@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acba4e34-79c0-40ef-836c-46c1ff52dc5e-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270115T220000Z
+SUMMARY:Eingabefrist: BKP 221.6 Aussentüren\, Tore aus Metall
+DESCRIPTION:Auftraggeber: Politische Gemeinde Balgach (Ralbau AG)\nEingabef
+ rist: 15.01.2027\, 23.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/acba4e34-79c0-40ef-836c-46c1ff52dc5e/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/acba4e34-79c0-40ef-836c-46c1ff52dc5e
+URL:https://auftragsregister.ch/de/auftrag/acba4e34-79c0-40ef-836c-46c1ff52
+ dc5e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 221.6 Aussentüren\, Tore aus Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

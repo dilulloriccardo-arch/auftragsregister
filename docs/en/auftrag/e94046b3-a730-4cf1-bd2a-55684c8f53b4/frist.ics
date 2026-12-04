@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e94046b3-a730-4cf1-bd2a-55684c8f53b4-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Submission deadline: Schloss Laufen am Rheinfall\, Dachsen\, Instan
+ dsetzung Besucherwege
+DESCRIPTION:Public buyer: Kanton Zürich\, Baudirektion\, Hochbauamt\, Baub
+ ereich A\nSubmission deadline: 21 Jan 2027\, 16:00\nIn the register: htt
+ ps://auftragsregister.ch/en/auftrag/e94046b3-a730-4cf1-bd2a-55684c8f53b4/\
+ nOfficial publication: https://www.simap.ch/en/project-detail/e94046b3-a73
+ 0-4cf1-bd2a-55684c8f53b4
+URL:https://auftragsregister.ch/en/auftrag/e94046b3-a730-4cf1-bd2a-55684c8f
+ 53b4/
+LOCATION:Dachsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Schloss Laufen am Rheinfall\, Dachsen\, In
+ standsetzung Besucherwege
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

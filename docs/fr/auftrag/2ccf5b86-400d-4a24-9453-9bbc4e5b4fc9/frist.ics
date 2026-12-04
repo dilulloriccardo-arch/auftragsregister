@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ccf5b86-400d-4a24-9453-9bbc4e5b4fc9-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270114T150000Z
+SUMMARY:Délai de remise : Erneuerung Wasser-\, Erdgasleitung\, Strom und
+  Kanalisation Diebold-Schilling-Strasse/Schirmerstrasse
+DESCRIPTION:Acheteur public : ewl Wasser AG\nDélai de remise : 14.01.2
+ 027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/2ccf5b86-400d-4a24-9453-9bbc4e5b4fc9/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/2ccf5b86-400d-4a24-9453-9bbc4e5b4fc9
+URL:https://auftragsregister.ch/fr/auftrag/2ccf5b86-400d-4a24-9453-9bbc4e5b
+ 4fc9/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erneuerung Wasser-\, Erdgasleitung\, Strom
+  und Kanalisation Diebold-Schilling-Strasse/Schirmerstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

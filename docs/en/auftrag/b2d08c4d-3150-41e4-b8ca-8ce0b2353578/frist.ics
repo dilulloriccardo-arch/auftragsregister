@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2d08c4d-3150-41e4-b8ca-8ce0b2353578-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Submission deadline: Préavis cadre énergétique pour la Commune d
+ e Bussigny
+DESCRIPTION:Public buyer: Commune de Bussigny\nSubmission deadline: 5 Feb
+  2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/b2
+ d08c4d-3150-41e4-b8ca-8ce0b2353578/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/b2d08c4d-3150-41e4-b8ca-8ce0b2353578
+URL:https://auftragsregister.ch/en/auftrag/b2d08c4d-3150-41e4-b8ca-8ce0b235
+ 3578/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Préavis cadre énergétique pour la Commu
+ ne de Bussigny
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

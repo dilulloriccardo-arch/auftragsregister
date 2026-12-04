@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a52ad03-7fd6-4102-9eb7-099b8f7846d4-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270125T080000Z
+SUMMARY:Submission deadline: Création d’habitats aquatiques en aval de l
+ a Touvière.
+DESCRIPTION:Public buyer: Office cantonal de l'eau (OCEAU) - Service de l'a
+ ménagement des eaux et de la pêche (SAEP)\nSubmission deadline: 25 Jan
+  2027\, 09:00\nIn the register: https://auftragsregister.ch/en/auftrag/5a
+ 52ad03-7fd6-4102-9eb7-099b8f7846d4/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/5a52ad03-7fd6-4102-9eb7-099b8f7846d4
+URL:https://auftragsregister.ch/en/auftrag/5a52ad03-7fd6-4102-9eb7-099b8f78
+ 46d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Création d’habitats aquatiques en aval 
+ de la Touvière.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

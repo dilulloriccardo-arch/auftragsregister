@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d98fb37-f3cd-447e-a7c4-e0032a12de95-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Scadenza: Stadion Schützenwiese\, Ersatzneubau Stirntribünen/Betr
+ iebs- und Garderobengebäude\; BKP 213 Montagebau Stahl
+DESCRIPTION:Ente pubblico: Amt für Städtebau\nScadenza: 13.01.2027\, 16:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/3d98fb37-f3cd-447e
+ -a7c4-e0032a12de95/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/3d98fb37-f3cd-447e-a7c4-e0032a12de95
+URL:https://auftragsregister.ch/it/auftrag/3d98fb37-f3cd-447e-a7c4-e0032a12
+ de95/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Stadion Schützenwiese\, Ersatzneubau Stirntribünen/
+ Betriebs- und Garderobengebäude\; BKP 213 Montagebau Stahl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

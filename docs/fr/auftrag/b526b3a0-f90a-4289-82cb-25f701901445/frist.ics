@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b526b3a0-f90a-4289-82cb-25f701901445-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270107T160000Z
+SUMMARY:Délai de remise : Werkleitungssanierung & Strassenoberbau Engeha
+ ldenweg
+DESCRIPTION:Acheteur public : SH Power\nDélai de remise : 07.01.2027\,
+  17 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/
+ b526b3a0-f90a-4289-82cb-25f701901445/\nPublication officielle : https://
+ www.simap.ch/fr/project-detail/b526b3a0-f90a-4289-82cb-25f701901445
+URL:https://auftragsregister.ch/fr/auftrag/b526b3a0-f90a-4289-82cb-25f70190
+ 1445/
+LOCATION:Engehaldenweg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Werkleitungssanierung & Strassenoberbau En
+ gehaldenweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

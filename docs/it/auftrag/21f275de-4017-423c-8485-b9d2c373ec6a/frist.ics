@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21f275de-4017-423c-8485-b9d2c373ec6a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Scadenza: Stadion Schützenwiese\, Ersatzneubau Stirntribünen/Betr
+ iebs- und Garderobengebäude\; BKP 452 Werkleitungen
+DESCRIPTION:Ente pubblico: Amt für Städtebau\nScadenza: 13.01.2027\, 16:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/21f275de-4017-423c
+ -8485-b9d2c373ec6a/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/21f275de-4017-423c-8485-b9d2c373ec6a
+URL:https://auftragsregister.ch/it/auftrag/21f275de-4017-423c-8485-b9d2c373
+ ec6a/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Stadion Schützenwiese\, Ersatzneubau Stirntribünen/
+ Betriebs- und Garderobengebäude\; BKP 452 Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

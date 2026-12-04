@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed2f6b29-d9bc-4ecf-b655-e7305b38ada1-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : Wartung Lüftungssensorik GE VII
+DESCRIPTION:Acheteur public : Tiefbauamt\, Abt. Gebietseinheit VII\nDéla
+ i de remise : 05.02.2027\, 16 h 00\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/ed2f6b29-d9bc-4ecf-b655-e7305b38ada1/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/ed2f6b29-d9bc-4
+ ecf-b655-e7305b38ada1
+URL:https://auftragsregister.ch/fr/auftrag/ed2f6b29-d9bc-4ecf-b655-e7305b38
+ ada1/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Wartung Lüftungssensorik GE VII
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

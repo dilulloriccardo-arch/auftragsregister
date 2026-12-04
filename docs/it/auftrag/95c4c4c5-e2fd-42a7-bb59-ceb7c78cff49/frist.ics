@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270126T153000Z
+SUMMARY:Scadenza: 272.00 Portes intérieures métal
+DESCRIPTION:Ente pubblico: Ville de Carouge - Service des constructions\, e
+ ntretien et sports\nScadenza: 26.01.2027\, 16:30\nNel registro: https://au
+ ftragsregister.ch/it/auftrag/95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49/\nPubbli
+ cazione ufficiale: https://www.simap.ch/it/project-detail/95c4c4c5-e2fd-42
+ a7-bb59-ceb7c78cff49
+URL:https://auftragsregister.ch/it/auftrag/95c4c4c5-e2fd-42a7-bb59-ceb7c78c
+ ff49/
+LOCATION:Carouge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 272.00 Portes intérieures métal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

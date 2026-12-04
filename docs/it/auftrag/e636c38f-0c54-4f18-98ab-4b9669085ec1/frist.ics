@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e636c38f-0c54-4f18-98ab-4b9669085ec1-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Scadenza: ARA Thurau\, Schützen und Dammbalken
+DESCRIPTION:Ente pubblico: Abwasserverband Thurau\nScadenza: 04.02.2027\, 1
+ 2:00\nNel registro: https://auftragsregister.ch/it/auftrag/e636c38f-0c54-4
+ f18-98ab-4b9669085ec1/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/e636c38f-0c54-4f18-98ab-4b9669085ec1
+URL:https://auftragsregister.ch/it/auftrag/e636c38f-0c54-4f18-98ab-4b966908
+ 5ec1/
+LOCATION:Uzwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Thurau\, Schützen und Dammbalken
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

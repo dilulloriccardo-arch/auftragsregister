@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8080ec38-7cd2-4eb3-8ad5-5a13f5386363-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Scadenza: Restaurierung und Umbau der Gebäude der Domaine des Fave
+ rges\, Vignobles de l'Etat de Fribourg
+DESCRIPTION:Ente pubblico: Etat de Fribourg - DIME - Service des bâtiments
+  SBat\nScadenza: 29.01.2027\, 16:00\nNel registro: https://auftragsregiste
+ r.ch/it/auftrag/8080ec38-7cd2-4eb3-8ad5-5a13f5386363/\nPubblicazione uffic
+ iale: https://www.simap.ch/it/project-detail/8080ec38-7cd2-4eb3-8ad5-5a13f
+ 5386363
+URL:https://auftragsregister.ch/it/auftrag/8080ec38-7cd2-4eb3-8ad5-5a13f538
+ 6363/
+LOCATION:Saint-Saphorin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Restaurierung und Umbau der Gebäude der Domaine des 
+ Faverges\, Vignobles de l'Etat de Fribourg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

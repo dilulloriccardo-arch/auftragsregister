@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1add65b8-816e-4cc4-8d28-36bea07ec73c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Délai de remise : Neubau Schule Safenwil
+DESCRIPTION:Acheteur public : Gemeinde Safenwil (Cockpit Projektmanagemen
+ t AG)\nDélai de remise : 19.02.2027\, 12 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/1add65b8-816e-4cc4-8d28-36bea07ec7
+ 3c/\nPublication officielle : https://www.simap.ch/fr/project-detail/1ad
+ d65b8-816e-4cc4-8d28-36bea07ec73c
+URL:https://auftragsregister.ch/fr/auftrag/1add65b8-816e-4cc4-8d28-36bea07e
+ c73c/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Schule Safenwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:565b7948-08f0-4789-8d06-8161c8d88d9a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Submission deadline: MP-260053\, BHU\, Phase 31 - 53
+DESCRIPTION:Public buyer: Bundesamt für Strassen ASTRA - Filiale Winterthu
+ r\nSubmission deadline: 8 Feb 2027\, 23:59\nIn the register: https://auf
+ tragsregister.ch/en/auftrag/565b7948-08f0-4789-8d06-8161c8d88d9a/\nOfficia
+ l publication: https://www.simap.ch/en/project-detail/565b7948-08f0-4789-8
+ d06-8161c8d88d9a
+URL:https://auftragsregister.ch/en/auftrag/565b7948-08f0-4789-8d06-8161c8d8
+ 8d9a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: MP-260053\, BHU\, Phase 31 - 53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

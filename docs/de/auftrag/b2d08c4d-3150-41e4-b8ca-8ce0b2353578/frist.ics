@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2d08c4d-3150-41e4-b8ca-8ce0b2353578-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: Préavis cadre énergétique pour la Commune de Bussi
+ gny
+DESCRIPTION:Auftraggeber: Commune de Bussigny\nEingabefrist: 05.02.2027\, 1
+ 2.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/b2d08c4d-31
+ 50-41e4-b8ca-8ce0b2353578/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/b2d08c4d-3150-41e4-b8ca-8ce0b2353578
+URL:https://auftragsregister.ch/de/auftrag/b2d08c4d-3150-41e4-b8ca-8ce0b235
+ 3578/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Préavis cadre énergétique pour la Commune de B
+ ussigny
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

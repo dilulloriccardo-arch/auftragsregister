@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8080ec38-7cd2-4eb3-8ad5-5a13f5386363-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: Restaurierung und Umbau der Gebäude der Domai
+ ne des Faverges\, Vignobles de l'Etat de Fribourg
+DESCRIPTION:Public buyer: Etat de Fribourg - DIME - Service des bâtiments 
+ SBat\nSubmission deadline: 29 Jan 2027\, 16:00\nIn the register: https:/
+ /auftragsregister.ch/en/auftrag/8080ec38-7cd2-4eb3-8ad5-5a13f5386363/\nOff
+ icial publication: https://www.simap.ch/en/project-detail/8080ec38-7cd2-4e
+ b3-8ad5-5a13f5386363
+URL:https://auftragsregister.ch/en/auftrag/8080ec38-7cd2-4eb3-8ad5-5a13f538
+ 6363/
+LOCATION:Saint-Saphorin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Restaurierung und Umbau der Gebäude der D
+ omaine des Faverges\, Vignobles de l'Etat de Fribourg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

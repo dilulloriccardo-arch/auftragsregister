@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d44dc9c5-7347-414d-8a93-4a78b315b67b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Eingabefrist: Koordinationsstelle Demenz leben
+DESCRIPTION:Auftraggeber: Gesundheitsamt Solothurn\nEingabefrist: 15.02.202
+ 7\nIm Register: https://auftragsregister.ch/de/auftrag/d44dc9c5-7347-414d-
+ 8a93-4a78b315b67b/\nAmtliche Publikation: https://www.simap.ch/de/project-
+ detail/d44dc9c5-7347-414d-8a93-4a78b315b67b
+URL:https://auftragsregister.ch/de/auftrag/d44dc9c5-7347-414d-8a93-4a78b315
+ b67b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Koordinationsstelle Demenz leben
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

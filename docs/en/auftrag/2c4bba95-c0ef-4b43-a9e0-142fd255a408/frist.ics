@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c4bba95-c0ef-4b43-a9e0-142fd255a408-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Submission deadline: IT.SBL - M365 Backup-Lösung
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 1 Feb 2027\, 15:00\nIn the register: https://au
+ ftragsregister.ch/en/auftrag/2c4bba95-c0ef-4b43-a9e0-142fd255a408/\nOffici
+ al publication: https://www.simap.ch/en/project-detail/2c4bba95-c0ef-4b43-
+ a9e0-142fd255a408
+URL:https://auftragsregister.ch/en/auftrag/2c4bba95-c0ef-4b43-a9e0-142fd255
+ a408/
+LOCATION:Liestal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IT.SBL - M365 Backup-Lösung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

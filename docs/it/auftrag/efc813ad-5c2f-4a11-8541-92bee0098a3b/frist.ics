@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efc813ad-5c2f-4a11-8541-92bee0098a3b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:Scadenza: AO PDZIA Rouette FTI
+DESCRIPTION:Ente pubblico: Services industriels de Genève (SIG) - Directio
+ n Achats\nScadenza: 18.01.2027\, 12:00\nNel registro: https://auftragsregi
+ ster.ch/it/auftrag/efc813ad-5c2f-4a11-8541-92bee0098a3b/\nPubblicazione uf
+ ficiale: https://www.simap.ch/it/project-detail/efc813ad-5c2f-4a11-8541-92
+ bee0098a3b
+URL:https://auftragsregister.ch/it/auftrag/efc813ad-5c2f-4a11-8541-92bee009
+ 8a3b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: AO PDZIA Rouette FTI
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

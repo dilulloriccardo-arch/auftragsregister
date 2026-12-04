@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e94046b3-a730-4cf1-bd2a-55684c8f53b4-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Scadenza: Schloss Laufen am Rheinfall\, Dachsen\, Instandsetzung Be
+ sucherwege
+DESCRIPTION:Ente pubblico: Kanton Zürich\, Baudirektion\, Hochbauamt\, Bau
+ bereich A\nScadenza: 21.01.2027\, 16:00\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/e94046b3-a730-4cf1-bd2a-55684c8f53b4/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/e94046b3-a730-4cf1-bd2a-5
+ 5684c8f53b4
+URL:https://auftragsregister.ch/it/auftrag/e94046b3-a730-4cf1-bd2a-55684c8f
+ 53b4/
+LOCATION:Dachsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schloss Laufen am Rheinfall\, Dachsen\, Instandsetzun
+ g Besucherwege
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0db24c85-627c-486f-9bc6-a16547c12570-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Délai de remise : Stade de la Schützenwiese\, remplacement des 
+ tribunes de tête / bâtiment d’exploitation et vestiaires \; CFC 212 : 
+ construction préfabriquée en béton.
+DESCRIPTION:Acheteur public : Amt für Städtebau\nDélai de remise : 1
+ 3.01.2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/0db24c85-627c-486f-9bc6-a16547c12570/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/0db24c85-627c-486f-9bc6-a16547
+ c12570
+URL:https://auftragsregister.ch/fr/auftrag/0db24c85-627c-486f-9bc6-a16547c1
+ 2570/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Stade de la Schützenwiese\, remplacement 
+ des tribunes de tête / bâtiment d’exploitation et vestiaires \; CFC 21
+ 2 : construction préfabriquée en béton.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

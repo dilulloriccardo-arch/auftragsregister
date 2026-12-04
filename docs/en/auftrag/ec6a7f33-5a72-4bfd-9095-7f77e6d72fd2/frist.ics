@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec6a7f33-5a72-4bfd-9095-7f77e6d72fd2-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Submission deadline: SATOM SA - Bâtiment LAVACID - CFC 215.20 Faç
+ ades métalliques
+DESCRIPTION:Public buyer: SATOM SA (aalberti bureau d'architecture SA)\nSub
+ mission deadline: 3 Feb 2027\, 23:59\nIn the register: https://auftragsr
+ egister.ch/en/auftrag/ec6a7f33-5a72-4bfd-9095-7f77e6d72fd2/\nOfficial publ
+ ication: https://www.simap.ch/en/project-detail/ec6a7f33-5a72-4bfd-9095-7f
+ 77e6d72fd2
+URL:https://auftragsregister.ch/en/auftrag/ec6a7f33-5a72-4bfd-9095-7f77e6d7
+ 2fd2/
+LOCATION:Monthey
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: SATOM SA - Bâtiment LAVACID - CFC 215.20 
+ Façades métalliques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

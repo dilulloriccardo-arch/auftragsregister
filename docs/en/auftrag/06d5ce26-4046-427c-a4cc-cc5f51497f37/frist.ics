@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06d5ce26-4046-427c-a4cc-cc5f51497f37-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Submission deadline: Sanierung Sand- und Binzenweg\; Schafisheim - 
+ Baumeisterarbeiten
+DESCRIPTION:Public buyer: Gemeinde Schafisheim\nSubmission deadline: 22 Ja
+ n 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/0
+ 6d5ce26-4046-427c-a4cc-cc5f51497f37/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/06d5ce26-4046-427c-a4cc-cc5f51497f37
+URL:https://auftragsregister.ch/en/auftrag/06d5ce26-4046-427c-a4cc-cc5f5149
+ 7f37/
+LOCATION:Schafisheim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Sand- und Binzenweg\; Schafishei
+ m - Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

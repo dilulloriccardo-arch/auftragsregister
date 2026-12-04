@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9c011f35-8434-4c24-b8d8-ec7ad7b77856-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Délai de remise : Verschiebung Buswendeplatz Zen Stecken – Bau
+ meisterarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Zermatt (Matterhorn Engineering AG
+ )\nDélai de remise : 21.01.2027\, 23 h 59\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/9c011f35-8434-4c24-b8d8-ec7ad7b77856/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/9c011f3
+ 5-8434-4c24-b8d8-ec7ad7b77856
+URL:https://auftragsregister.ch/fr/auftrag/9c011f35-8434-4c24-b8d8-ec7ad7b7
+ 7856/
+LOCATION:Zermatt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Verschiebung Buswendeplatz Zen Stecken –
+  Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

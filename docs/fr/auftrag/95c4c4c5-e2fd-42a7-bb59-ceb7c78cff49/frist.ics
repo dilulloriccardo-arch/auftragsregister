@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270126T153000Z
+SUMMARY:Délai de remise : 272.00 Portes intérieures métal
+DESCRIPTION:Acheteur public : Ville de Carouge - Service des construction
+ s\, entretien et sports\nDélai de remise : 26.01.2027\, 16 h 30\nDa
+ ns le registre : https://auftragsregister.ch/fr/auftrag/95c4c4c5-e2fd-42
+ a7-bb59-ceb7c78cff49/\nPublication officielle : https://www.simap.ch/fr/
+ project-detail/95c4c4c5-e2fd-42a7-bb59-ceb7c78cff49
+URL:https://auftragsregister.ch/fr/auftrag/95c4c4c5-e2fd-42a7-bb59-ceb7c78c
+ ff49/
+LOCATION:Carouge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 272.00 Portes intérieures métal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3bd6f0e8-7ec5-4a93-a95f-7b7b0568c1c2-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: Erweiterung Schulhaus Brühl 3 (2.Etappe)\, Ge
+ benstorf\, BKP 232 Elektroinstallationen
+DESCRIPTION:Public buyer: Gemeinde Gebenstorf\nSubmission deadline: 29 Jan
+  2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/3b
+ d6f0e8-7ec5-4a93-a95f-7b7b0568c1c2/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/3bd6f0e8-7ec5-4a93-a95f-7b7b0568c1c2
+URL:https://auftragsregister.ch/en/auftrag/3bd6f0e8-7ec5-4a93-a95f-7b7b0568
+ c1c2/
+LOCATION:Gebenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Erweiterung Schulhaus Brühl 3 (2.Etappe)\
+ , Gebenstorf\, BKP 232 Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

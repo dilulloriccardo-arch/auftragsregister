@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e930bc7f-c5e5-4149-ad8a-78280a43a4ba-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Submission deadline: Lenzburg\, AO\; K247 Tunnel Erlengut und Angel
+ rain\, Erneuerung BSA\, Elektroinstallationen
+DESCRIPTION:Public buyer: Abteilung Tiefbau (ATB)\nSubmission deadline: 29
+  Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/e930bc7f-c5e5-4149-ad8a-78280a43a4ba/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/e930bc7f-c5e5-4149-ad8a-78280a43a4ba
+URL:https://auftragsregister.ch/en/auftrag/e930bc7f-c5e5-4149-ad8a-78280a43
+ a4ba/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lenzburg\, AO\; K247 Tunnel Erlengut und A
+ ngelrain\, Erneuerung BSA\, Elektroinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

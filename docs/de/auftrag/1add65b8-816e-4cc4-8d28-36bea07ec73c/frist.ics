@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1add65b8-816e-4cc4-8d28-36bea07ec73c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Eingabefrist: Neubau Schule Safenwil
+DESCRIPTION:Auftraggeber: Gemeinde Safenwil (Cockpit Projektmanagement AG)\
+ nEingabefrist: 19.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregis
+ ter.ch/de/auftrag/1add65b8-816e-4cc4-8d28-36bea07ec73c/\nAmtliche Publikat
+ ion: https://www.simap.ch/de/project-detail/1add65b8-816e-4cc4-8d28-36bea0
+ 7ec73c
+URL:https://auftragsregister.ch/de/auftrag/1add65b8-816e-4cc4-8d28-36bea07e
+ c73c/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Schule Safenwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

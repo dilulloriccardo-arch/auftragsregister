@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aff16b31-dcd4-4bb6-99a8-b59277bd4fc6-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Délai de remise : BAV 80930 SA Käferholz\, Instandsetzung - CFC
+  271 Plâtrerie
+DESCRIPTION:Acheteur public : HBD - Amt für Hochbauten (AHB)\nDélai de 
+ remise : 13.01.2027\, 16 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/aff16b31-dcd4-4bb6-99a8-b59277bd4fc6/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/aff16b31-dcd4-4bb6-9
+ 9a8-b59277bd4fc6
+URL:https://auftragsregister.ch/fr/auftrag/aff16b31-dcd4-4bb6-99a8-b59277bd
+ 4fc6/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BAV 80930 SA Käferholz\, Instandsetzung -
+  CFC 271 Plâtrerie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

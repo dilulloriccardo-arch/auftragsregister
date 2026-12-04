@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00f78433-aa4f-43f9-a911-b246b58a1979-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270115T153000Z
+SUMMARY:Délai de remise : Parc des Sports - Les Diablerets_Démolition e
+ t construction d’une nouvelle patinoire avec piscine et tennis_CFC 291 A
+ rchitecte_AO ouvert
+DESCRIPTION:Acheteur public : Parc des Sports des Diablerets SA\, Commune
+  d'Ormont-Dessus (BAMO pom+Consulting SA)\nDélai de remise : 15.01.2027
+ \, 16 h 30\nDans le registre : https://auftragsregister.ch/fr/auftra
+ g/00f78433-aa4f-43f9-a911-b246b58a1979/\nPublication officielle : https:
+ //www.simap.ch/fr/project-detail/00f78433-aa4f-43f9-a911-b246b58a1979
+URL:https://auftragsregister.ch/fr/auftrag/00f78433-aa4f-43f9-a911-b246b58a
+ 1979/
+LOCATION:Les Diablerets
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Parc des Sports - Les Diablerets_Démoliti
+ on et construction d’une nouvelle patinoire avec piscine et tennis_CFC 2
+ 91 Architecte_AO ouvert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

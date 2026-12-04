@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d44dc9c5-7347-414d-8a93-4a78b315b67b-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Scadenza: Koordinationsstelle Demenz leben
+DESCRIPTION:Ente pubblico: Gesundheitsamt Solothurn\nScadenza: 15.02.2027\n
+ Nel registro: https://auftragsregister.ch/it/auftrag/d44dc9c5-7347-414d-8a
+ 93-4a78b315b67b/\nPubblicazione ufficiale: https://www.simap.ch/it/project
+ -detail/d44dc9c5-7347-414d-8a93-4a78b315b67b
+URL:https://auftragsregister.ch/it/auftrag/d44dc9c5-7347-414d-8a93-4a78b315
+ b67b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Koordinationsstelle Demenz leben
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

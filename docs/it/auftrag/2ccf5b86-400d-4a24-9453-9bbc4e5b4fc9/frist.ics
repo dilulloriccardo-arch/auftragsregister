@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ccf5b86-400d-4a24-9453-9bbc4e5b4fc9-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270114T150000Z
+SUMMARY:Scadenza: Erneuerung Wasser-\, Erdgasleitung\, Strom und Kanalisati
+ on Diebold-Schilling-Strasse/Schirmerstrasse
+DESCRIPTION:Ente pubblico: ewl Wasser AG\nScadenza: 14.01.2027\, 16:00\nNel
+  registro: https://auftragsregister.ch/it/auftrag/2ccf5b86-400d-4a24-9453-
+ 9bbc4e5b4fc9/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/2ccf5b86-400d-4a24-9453-9bbc4e5b4fc9
+URL:https://auftragsregister.ch/it/auftrag/2ccf5b86-400d-4a24-9453-9bbc4e5b
+ 4fc9/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erneuerung Wasser-\, Erdgasleitung\, Strom und Kanali
+ sation Diebold-Schilling-Strasse/Schirmerstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

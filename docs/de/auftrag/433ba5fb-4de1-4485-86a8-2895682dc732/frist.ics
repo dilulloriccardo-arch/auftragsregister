@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:433ba5fb-4de1-4485-86a8-2895682dc732-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: MP 1783 Bärenfelserstrasse\, Inlinerarbeiten Kanalis
+ ation
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 20.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/433ba5fb-4de1-4485-86a8-2895682dc732/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/433ba5fb-4de1-4485-86a8-2895682dc732
+URL:https://auftragsregister.ch/de/auftrag/433ba5fb-4de1-4485-86a8-2895682d
+ c732/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MP 1783 Bärenfelserstrasse\, Inlinerarbeiten Kan
+ alisation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

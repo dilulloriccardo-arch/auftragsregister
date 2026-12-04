@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f0274e1-f38d-4c47-addb-f6f6d4906565-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Submission deadline: External Project Management for School Facilit
+ ies Planning – Municipality of Ingenbohl
+DESCRIPTION:Public buyer: Gemeinde Ingenbohl\nSubmission deadline: 22 Jan
+  2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/7f
+ 0274e1-f38d-4c47-addb-f6f6d4906565/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/7f0274e1-f38d-4c47-addb-f6f6d4906565
+URL:https://auftragsregister.ch/en/auftrag/7f0274e1-f38d-4c47-addb-f6f6d490
+ 6565/
+LOCATION:Brunnen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: External Project Management for School Fac
+ ilities Planning – Municipality of Ingenbohl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cdd93e1-89b5-455a-95c0-20cab928d2db-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Eingabefrist: Ablösung und Erneuerung der Palo Alto Networks Firew
+ all-Infrastruktur
+DESCRIPTION:Auftraggeber: Amt für Informatik und Telekommunikation ITA\nEi
+ ngabefrist: 04.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/8cdd93e1-89b5-455a-95c0-20cab928d2db/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/8cdd93e1-89b5-455a-95c0-20cab928d
+ 2db
+URL:https://auftragsregister.ch/de/auftrag/8cdd93e1-89b5-455a-95c0-20cab928
+ d2db/
+LOCATION:Givisiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ablösung und Erneuerung der Palo Alto Networks F
+ irewall-Infrastruktur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

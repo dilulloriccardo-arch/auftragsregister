@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd2486c9-b4d4-4ab1-a7e4-175309265609-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270125T140000Z
+SUMMARY:Submission deadline: Schleifen (Schleifzug + 2 Wege Fz) 2028-2030 o
+ ptional 2032
+DESCRIPTION:Public buyer: Schweizerische Südostbahn AG (SOB) F&S-LOG-E\nSu
+ bmission deadline: 25 Jan 2027\, 15:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/fd2486c9-b4d4-4ab1-a7e4-175309265609/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/fd2486c9-b4d4-4ab1-a7e4-
+ 175309265609
+URL:https://auftragsregister.ch/en/auftrag/fd2486c9-b4d4-4ab1-a7e4-17530926
+ 5609/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Schleifen (Schleifzug + 2 Wege Fz) 2028-20
+ 30 optional 2032
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

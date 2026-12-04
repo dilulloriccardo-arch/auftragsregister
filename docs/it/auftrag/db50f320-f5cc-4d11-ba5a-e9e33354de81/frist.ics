@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db50f320-f5cc-4d11-ba5a-e9e33354de81-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270113T130000Z
+SUMMARY:Scadenza: Sanierung Sihlstrasse\, Menzingen
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Menzingen\, Abteilung Bau\nSca
+ denza: 13.01.2027\, 14:00\nNel registro: https://auftragsregister.ch/it/au
+ ftrag/db50f320-f5cc-4d11-ba5a-e9e33354de81/\nPubblicazione ufficiale: http
+ s://www.simap.ch/it/project-detail/db50f320-f5cc-4d11-ba5a-e9e33354de81
+URL:https://auftragsregister.ch/it/auftrag/db50f320-f5cc-4d11-ba5a-e9e33354
+ de81/
+LOCATION:Menzingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Sihlstrasse\, Menzingen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

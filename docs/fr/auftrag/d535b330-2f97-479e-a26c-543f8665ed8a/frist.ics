@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d535b330-2f97-479e-a26c-543f8665ed8a-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Délai de remise : Landquart\, phase B\, Assurance construction
+DESCRIPTION:Acheteur public : Rhätische Bahn AG\nDélai de remise : 31
+ .01.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/d535b330-2f97-479e-a26c-543f8665ed8a/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/d535b330-2f97-479e-a26c-543f8665e
+ d8a
+URL:https://auftragsregister.ch/fr/auftrag/d535b330-2f97-479e-a26c-543f8665
+ ed8a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Landquart\, phase B\, Assurance constructi
+ on
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

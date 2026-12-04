@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55b2549b-5eb0-48a1-9416-970dda138a2c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270106T130000Z
+SUMMARY:Scadenza: BKP 900 Schulmöbel | Aufstockung Turnhallen TBS5\, Weinf
+ elden
+DESCRIPTION:Ente pubblico: Sekundarschulgemeinde Weinfelden (MLR Baumanagem
+ ent GmbH)\nScadenza: 06.01.2027\, 14:00\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/55b2549b-5eb0-48a1-9416-970dda138a2c/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/55b2549b-5eb0-48a1-9416-9
+ 70dda138a2c
+URL:https://auftragsregister.ch/it/auftrag/55b2549b-5eb0-48a1-9416-970dda13
+ 8a2c/
+LOCATION:Weinfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BKP 900 Schulmöbel | Aufstockung Turnhallen TBS5\, W
+ einfelden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

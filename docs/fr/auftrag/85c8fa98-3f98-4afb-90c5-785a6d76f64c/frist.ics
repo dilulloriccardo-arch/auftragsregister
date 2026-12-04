@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85c8fa98-3f98-4afb-90c5-785a6d76f64c-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270126T103000Z
+SUMMARY:Délai de remise : Forestiers_A2 / Entretien et mise en oeuvre du
+  plan de gestion des forêts
+DESCRIPTION:Acheteur public : Centrale municipale d'achat et d'impression
+  de la Ville de Genève\nDélai de remise : 26.01.2027\, 11 h 30\nDa
+ ns le registre : https://auftragsregister.ch/fr/auftrag/85c8fa98-3f98-4a
+ fb-90c5-785a6d76f64c/\nPublication officielle : https://www.simap.ch/fr/
+ project-detail/85c8fa98-3f98-4afb-90c5-785a6d76f64c
+URL:https://auftragsregister.ch/fr/auftrag/85c8fa98-3f98-4afb-90c5-785a6d76
+ f64c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Forestiers_A2 / Entretien et mise en oeuvr
+ e du plan de gestion des forêts
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

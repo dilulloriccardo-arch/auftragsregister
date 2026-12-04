@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06dfd538-801a-4287-b6f2-77597a5290db-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: ZAA21 l 45405 l 215-03 Metallbauarbeiten Fassade
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 29.01.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/06dfd
+ 538-801a-4287-b6f2-77597a5290db/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/06dfd538-801a-4287-b6f2-77597a5290db
+URL:https://auftragsregister.ch/de/auftrag/06dfd538-801a-4287-b6f2-77597a52
+ 90db/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ZAA21 l 45405 l 215-03 Metallbauarbeiten Fassade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

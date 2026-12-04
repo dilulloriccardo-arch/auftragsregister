@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8aa164c0-16d1-4903-833e-0112366ea73f-frist@auftragsregister.ch
+DTSTAMP:20261204T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Délai de remise : LOS B&S – Neues Brauchwassersystem und neues
+  Sickerwassersystem Kraftwerk Pradella
+DESCRIPTION:Acheteur public : Engadiner Kraftwerke AG\nDélai de remise
+  : 29.01.2027\nDans le registre : https://auftragsregister.ch/fr/auftr
+ ag/8aa164c0-16d1-4903-833e-0112366ea73f/\nPublication officielle : https
+ ://www.simap.ch/fr/project-detail/8aa164c0-16d1-4903-833e-0112366ea73f
+URL:https://auftragsregister.ch/fr/auftrag/8aa164c0-16d1-4903-833e-0112366e
+ a73f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : LOS B&S – Neues Brauchwassersystem und n
+ eues Sickerwassersystem Kraftwerk Pradella
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
