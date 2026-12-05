@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a05b90fc-4bf7-426c-88e1-08741fc5140b-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Scadenza: Beschaffung Schienen
+DESCRIPTION:Ente pubblico: VBG Verkehrsbetriebe Glattal AG\nScadenza: 15.01
+ .2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/a05b90
+ fc-4bf7-426c-88e1-08741fc5140b/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/a05b90fc-4bf7-426c-88e1-08741fc5140b
+URL:https://auftragsregister.ch/it/auftrag/a05b90fc-4bf7-426c-88e1-08741fc5
+ 140b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Beschaffung Schienen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

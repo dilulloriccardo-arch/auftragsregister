@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b6486e6-f8be-410f-ac14-c3e6eb39ba6d-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Submission deadline: HES-SO Genève | Exploitation des cafétérias
+  de la HEAD\, de la HEdS\, de la HEG et de l’HEPIA
+DESCRIPTION:Public buyer: HES-SO Genève (Prodem Conseils Sàrl)\nSubmissio
+ n deadline: 16 Feb 2027\, 12:00\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/3b6486e6-f8be-410f-ac14-c3e6eb39ba6d/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/3b6486e6-f8be-410f-ac14-c3e6eb3
+ 9ba6d
+URL:https://auftragsregister.ch/en/auftrag/3b6486e6-f8be-410f-ac14-c3e6eb39
+ ba6d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: HES-SO Genève | Exploitation des cafété
+ rias de la HEAD\, de la HEdS\, de la HEG et de l’HEPIA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

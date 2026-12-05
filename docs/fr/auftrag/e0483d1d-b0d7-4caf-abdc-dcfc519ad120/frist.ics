@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0483d1d-b0d7-4caf-abdc-dcfc519ad120-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270126T100000Z
+SUMMARY:Délai de remise : Pneumatiques - Contrat-Cadre
+DESCRIPTION:Acheteur public : Genève Aéroport\nDélai de remise : 26.
+ 01.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/e0483d1d-b0d7-4caf-abdc-dcfc519ad120/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/e0483d1d-b0d7-4caf-abdc-dcfc519ad1
+ 20
+URL:https://auftragsregister.ch/fr/auftrag/e0483d1d-b0d7-4caf-abdc-dcfc519a
+ d120/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Pneumatiques - Contrat-Cadre
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

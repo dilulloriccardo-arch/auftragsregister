@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0483d1d-b0d7-4caf-abdc-dcfc519ad120-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270126T100000Z
+SUMMARY:Eingabefrist: Pneumatiques - Contrat-Cadre
+DESCRIPTION:Auftraggeber: Genève Aéroport\nEingabefrist: 26.01.2027\, 11.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e0483d1d-b0d7
+ -4caf-abdc-dcfc519ad120/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/e0483d1d-b0d7-4caf-abdc-dcfc519ad120
+URL:https://auftragsregister.ch/de/auftrag/e0483d1d-b0d7-4caf-abdc-dcfc519a
+ d120/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Pneumatiques - Contrat-Cadre
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

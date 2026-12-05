@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a05b90fc-4bf7-426c-88e1-08741fc5140b-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Submission deadline: Procurement of Rails
+DESCRIPTION:Public buyer: VBG Verkehrsbetriebe Glattal AG\nSubmission deadl
+ ine: 15 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/a05b90fc-4bf7-426c-88e1-08741fc5140b/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/a05b90fc-4bf7-426c-88e1-08741fc5140b
+URL:https://auftragsregister.ch/en/auftrag/a05b90fc-4bf7-426c-88e1-08741fc5
+ 140b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Procurement of Rails
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

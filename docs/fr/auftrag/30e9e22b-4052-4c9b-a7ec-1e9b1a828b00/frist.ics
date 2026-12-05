@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:30e9e22b-4052-4c9b-a7ec-1e9b1a828b00-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270114T225500Z
+SUMMARY:Délai de remise : EBP-667_CNC-Dreh-& Fräszentrum
+DESCRIPTION:Acheteur public : Energie Wasser Bern\nDélai de remise : 1
+ 4.01.2027\, 23 h 55\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/30e9e22b-4052-4c9b-a7ec-1e9b1a828b00/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/30e9e22b-4052-4c9b-a7ec-1e9b1a
+ 828b00
+URL:https://auftragsregister.ch/fr/auftrag/30e9e22b-4052-4c9b-a7ec-1e9b1a82
+ 8b00/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : EBP-667_CNC-Dreh-& Fräszentrum
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

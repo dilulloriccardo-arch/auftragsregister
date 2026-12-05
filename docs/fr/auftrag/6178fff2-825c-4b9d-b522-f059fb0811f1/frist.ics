@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6178fff2-825c-4b9d-b522-f059fb0811f1-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20261215T090000Z
+SUMMARY:Délai de remise : QUARTET 2 - Aménagement intérieur pour trois
+  hautes écoles HES-SO à Genève - CFC 9 - Mobiliers
+DESCRIPTION:Acheteur public : Service immobilier HES-SO Genève (Itten+Br
+ echbühl SA)\nDélai de remise : 15.12.2026\, 10 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/6178fff2-825c-4b9d-b522-f0
+ 59fb0811f1/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/6178fff2-825c-4b9d-b522-f059fb0811f1
+URL:https://auftragsregister.ch/fr/auftrag/6178fff2-825c-4b9d-b522-f059fb08
+ 11f1/
+LOCATION:Rue de Lyon 114-116
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : QUARTET 2 - Aménagement intérieur pour t
+ rois hautes écoles HES-SO à Genève - CFC 9 - Mobiliers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

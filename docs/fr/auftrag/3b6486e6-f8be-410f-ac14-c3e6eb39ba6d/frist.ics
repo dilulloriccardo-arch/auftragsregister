@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b6486e6-f8be-410f-ac14-c3e6eb39ba6d-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Délai de remise : HES-SO Genève | Exploitation des cafétérias
+  de la HEAD\, de la HEdS\, de la HEG et de l’HEPIA
+DESCRIPTION:Acheteur public : HES-SO Genève (Prodem Conseils Sàrl)\nDé
+ lai de remise : 16.02.2027\, 12 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/3b6486e6-f8be-410f-ac14-c3e6eb39ba6d/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/3b6486e6-f8be
+ -410f-ac14-c3e6eb39ba6d
+URL:https://auftragsregister.ch/fr/auftrag/3b6486e6-f8be-410f-ac14-c3e6eb39
+ ba6d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : HES-SO Genève | Exploitation des cafété
+ rias de la HEAD\, de la HEdS\, de la HEG et de l’HEPIA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11b7d9cd-5586-45dd-acaf-cfad1b79b816-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Délai de remise : Commune Val de Ruz – CER-CSM / Réaménageme
+ nt Rue des Esserts
+DESCRIPTION:Acheteur public : Commune de Val-de-Ruz\, Travaux Publics\nD
+ élai de remise : 28.01.2027\, 17 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/11b7d9cd-5586-45dd-acaf-cfad1b79b816/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/11b7d9cd-55
+ 86-45dd-acaf-cfad1b79b816
+URL:https://auftragsregister.ch/fr/auftrag/11b7d9cd-5586-45dd-acaf-cfad1b79
+ b816/
+LOCATION:Cernier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Commune Val de Ruz – CER-CSM / Réaména
+ gement Rue des Esserts
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

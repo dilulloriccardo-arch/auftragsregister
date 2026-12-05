@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a201214a-a8f2-4e02-92d5-58a058996322-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Submission deadline: Beschaffung eines Tanklöschfahrzeuges TLF 1 g
+ emäss Pflichtenheft
+DESCRIPTION:Public buyer: Gemeinde Waltenschwil\nSubmission deadline: 22 J
+ an 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/
+ a201214a-a8f2-4e02-92d5-58a058996322/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/a201214a-a8f2-4e02-92d5-58a058996322
+URL:https://auftragsregister.ch/en/auftrag/a201214a-a8f2-4e02-92d5-58a05899
+ 6322/
+LOCATION:Waltenschwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Beschaffung eines Tanklöschfahrzeuges TLF
+  1 gemäss Pflichtenheft
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

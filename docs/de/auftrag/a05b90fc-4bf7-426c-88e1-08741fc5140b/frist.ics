@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a05b90fc-4bf7-426c-88e1-08741fc5140b-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270115T110000Z
+SUMMARY:Eingabefrist: Beschaffung Schienen
+DESCRIPTION:Auftraggeber: VBG Verkehrsbetriebe Glattal AG\nEingabefrist: 15
+ .01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /a05b90fc-4bf7-426c-88e1-08741fc5140b/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/a05b90fc-4bf7-426c-88e1-08741fc5140b
+URL:https://auftragsregister.ch/de/auftrag/a05b90fc-4bf7-426c-88e1-08741fc5
+ 140b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung Schienen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

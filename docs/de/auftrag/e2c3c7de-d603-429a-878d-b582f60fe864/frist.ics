@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2c3c7de-d603-429a-878d-b582f60fe864-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Eingabefrist: Leubringen\, Ostbereich: Baumeister- und Stahlbetonar
+ beiten
+DESCRIPTION:Auftraggeber: Tiefbauamt des Kantons Bern\nEingabefrist: 05.02.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e2c
+ 3c7de-d603-429a-878d-b582f60fe864/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/e2c3c7de-d603-429a-878d-b582f60fe864
+URL:https://auftragsregister.ch/de/auftrag/e2c3c7de-d603-429a-878d-b582f60f
+ e864/
+LOCATION:Leubringen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Leubringen\, Ostbereich: Baumeister- und Stahlbet
+ onarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

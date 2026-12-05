@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b6486e6-f8be-410f-ac14-c3e6eb39ba6d-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Scadenza: HES-SO Genève | Exploitation des cafétérias de la HEAD
+ \, de la HEdS\, de la HEG et de l’HEPIA
+DESCRIPTION:Ente pubblico: HES-SO Genève (Prodem Conseils Sàrl)\nScadenza
+ : 16.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /3b6486e6-f8be-410f-ac14-c3e6eb39ba6d/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/3b6486e6-f8be-410f-ac14-c3e6eb39ba6d
+URL:https://auftragsregister.ch/it/auftrag/3b6486e6-f8be-410f-ac14-c3e6eb39
+ ba6d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: HES-SO Genève | Exploitation des cafétérias de la 
+ HEAD\, de la HEdS\, de la HEG et de l’HEPIA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

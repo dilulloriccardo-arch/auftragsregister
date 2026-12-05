@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae9c485e-ab5c-4958-ba89-15fe793f3ef0-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270212T090000Z
+SUMMARY:Eingabefrist: ProFil – Erneuerung ERP - Finanzsystem
+DESCRIPTION:Auftraggeber: Stadt Luzern\, Zentrale Informatikdienste\nEingab
+ efrist: 12.02.2027\, 10.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/ae9c485e-ab5c-4958-ba89-15fe793f3ef0/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/ae9c485e-ab5c-4958-ba89-15fe793f3ef0
+URL:https://auftragsregister.ch/de/auftrag/ae9c485e-ab5c-4958-ba89-15fe793f
+ 3ef0/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ProFil – Erneuerung ERP - Finanzsystem
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

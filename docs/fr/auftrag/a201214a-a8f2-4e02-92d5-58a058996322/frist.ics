@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a201214a-a8f2-4e02-92d5-58a058996322-frist@auftragsregister.ch
+DTSTAMP:20261205T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : Acquisition d'un camion-citerne TLF 1 conforme
+  au cahier des charges
+DESCRIPTION:Acheteur public : Gemeinde Waltenschwil\nDélai de remise :
+  22.01.2027\, 12 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/a201214a-a8f2-4e02-92d5-58a058996322/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/a201214a-a8f2-4e02-92d5-58a058
+ 996322
+URL:https://auftragsregister.ch/fr/auftrag/a201214a-a8f2-4e02-92d5-58a05899
+ 6322/
+LOCATION:Waltenschwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Acquisition d'un camion-citerne TLF 1 conf
+ orme au cahier des charges
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
