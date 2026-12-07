@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39cf5b91-0fd1-4d31-9ef2-eacb7e502009-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : KRW l 13177 l CFC 283 Faux-plafonds
+DESCRIPTION:Acheteur public : Hochbauamt\, Baubereich B\nDélai de remise
+  : 05.02.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/39cf5b91-0fd1-4d31-9ef2-eacb7e502009/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/39cf5b91-0fd1-4d31-9ef2-ea
+ cb7e502009
+URL:https://auftragsregister.ch/fr/auftrag/39cf5b91-0fd1-4d31-9ef2-eacb7e50
+ 2009/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KRW l 13177 l CFC 283 Faux-plafonds
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

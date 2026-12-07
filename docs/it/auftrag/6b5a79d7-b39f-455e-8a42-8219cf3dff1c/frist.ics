@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b5a79d7-b39f-455e-8a42-8219cf3dff1c-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270113T110000Z
+SUMMARY:Scadenza: GAF - Gebäudehüllensanierung Durchgangszentrum Friedeck
+DESCRIPTION:Ente pubblico: Kantonales Hochbauamt\nScadenza: 13.01.2027\, 12
+ :00\nNel registro: https://auftragsregister.ch/it/auftrag/6b5a79d7-b39f-45
+ 5e-8a42-8219cf3dff1c/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/6b5a79d7-b39f-455e-8a42-8219cf3dff1c
+URL:https://auftragsregister.ch/it/auftrag/6b5a79d7-b39f-455e-8a42-8219cf3d
+ ff1c/
+LOCATION:Buch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: GAF - Gebäudehüllensanierung Durchgangszentrum Frie
+ deck
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

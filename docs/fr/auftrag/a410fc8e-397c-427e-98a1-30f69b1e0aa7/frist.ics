@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a410fc8e-397c-427e-98a1-30f69b1e0aa7-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270127T110000Z
+SUMMARY:Délai de remise : Contrat-cadre pour l’acquisition de système
+ s d’affranchissement
+DESCRIPTION:Acheteur public : Kanton Zürich\, Finanzdirektion\, kdmz\, B
+ eschaffung Material\nDélai de remise : 27.01.2027\, 12 h 00\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/a410fc8e-397c-427e-9
+ 8a1-30f69b1e0aa7/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/a410fc8e-397c-427e-98a1-30f69b1e0aa7
+URL:https://auftragsregister.ch/fr/auftrag/a410fc8e-397c-427e-98a1-30f69b1e
+ 0aa7/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Contrat-cadre pour l’acquisition de syst
+ èmes d’affranchissement
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

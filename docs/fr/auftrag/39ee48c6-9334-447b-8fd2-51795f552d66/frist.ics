@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39ee48c6-9334-447b-8fd2-51795f552d66-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Délai de remise : Construction de remplacement de la caserne des
+  pompiers et du bâtiment des services techniques communaux / CFC 211 – 
+ Travaux de l’entreprise de maçonnerie
+DESCRIPTION:Acheteur public : Politische Gemeinde Bad Ragaz\nDélai de re
+ mise : 22.01.2027\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/39ee48c6-9334-447b-8fd2-51795f552d66/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/39ee48c6-9334-447b-8fd2-51795f552d66
+URL:https://auftragsregister.ch/fr/auftrag/39ee48c6-9334-447b-8fd2-51795f55
+ 2d66/
+LOCATION:Bad Ragaz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction de remplacement de la caserne
+  des pompiers et du bâtiment des services techniques communaux / CFC 211 
+ – Travaux de l’entreprise de maçonnerie
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

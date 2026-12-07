@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38b6f660-0772-435b-8514-a403d2cce01f-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Scadenza: Ersatzneubau Feuerwehrdepot und Werkhofgebäude / BKP 201
+  Baugrubenaushub
+DESCRIPTION:Ente pubblico: Politische Gemeinde Bad Ragaz\nScadenza: 22.01.2
+ 027\nNel registro: https://auftragsregister.ch/it/auftrag/38b6f660-0772-43
+ 5b-8514-a403d2cce01f/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/38b6f660-0772-435b-8514-a403d2cce01f
+URL:https://auftragsregister.ch/it/auftrag/38b6f660-0772-435b-8514-a403d2cc
+ e01f/
+LOCATION:Bad Ragaz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatzneubau Feuerwehrdepot und Werkhofgebäude / BKP
+  201 Baugrubenaushub
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

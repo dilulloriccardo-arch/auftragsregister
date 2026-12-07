@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07f477b4-6488-40d7-809c-fe7263ca9855-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: Transports comprenant les formalités de douanes et d
+ e sortie/entrée des territoires français et suisse\, manutentions et emb
+ allages d’œuvres d’art empruntées au Centre Pompidou (Paris) pour de
+ s expositions à Plateforme 10 (octobre 2027 – mars 2028)
+DESCRIPTION:Auftraggeber: FONDATION PLATEFORME 10\nEingabefrist: 20.01.2027
+ \, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/07f477b
+ 4-6488-40d7-809c-fe7263ca9855/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/07f477b4-6488-40d7-809c-fe7263ca9855
+URL:https://auftragsregister.ch/de/auftrag/07f477b4-6488-40d7-809c-fe7263ca
+ 9855/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Transports comprenant les formalités de douanes 
+ et de sortie/entrée des territoires français et suisse\, manutentions et
+  emballages d’œuvres d’art empruntées au Centre Pompidou (Paris) pou
+ r des expositions à Plateforme 10 (octobre 2027 – mars 2028)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

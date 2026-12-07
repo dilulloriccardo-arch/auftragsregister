@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:459e32e5-0de2-4d40-bc7c-ac63dfb8a73f-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Submission deadline: CENTRE SCOLAIRE MARLY CITÉ\, ASSAINISSEMENT E
+ T AGRANDISSEMENT\, CFC 221\, FENÊTRES EN BOIS ET EN BOIS-MÉTAL
+DESCRIPTION:Public buyer: Commune de Marly\nSubmission deadline: 22 Jan 2
+ 027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/459e3
+ 2e5-0de2-4d40-bc7c-ac63dfb8a73f/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/459e32e5-0de2-4d40-bc7c-ac63dfb8a73f
+URL:https://auftragsregister.ch/en/auftrag/459e32e5-0de2-4d40-bc7c-ac63dfb8
+ a73f/
+LOCATION:Marly
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CENTRE SCOLAIRE MARLY CITÉ\, ASSAINISSEME
+ NT ET AGRANDISSEMENT\, CFC 221\, FENÊTRES EN BOIS ET EN BOIS-MÉTAL
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

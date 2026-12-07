@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5c28b0e-6b13-4422-ba04-10e30867c897-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Délai de remise : Dienstleistungen für das Hacken von Energieho
+ lz und Lieferung
+DESCRIPTION:Acheteur public : Stadtgrün Winterthur\nDélai de remise :
+  18.01.2027\, 23 h 59\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/b5c28b0e-6b13-4422-ba04-10e30867c897/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/b5c28b0e-6b13-4422-ba04-10e308
+ 67c897
+URL:https://auftragsregister.ch/fr/auftrag/b5c28b0e-6b13-4422-ba04-10e30867
+ c897/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Dienstleistungen für das Hacken von Energ
+ ieholz und Lieferung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

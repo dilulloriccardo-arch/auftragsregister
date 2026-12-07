@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b5a79d7-b39f-455e-8a42-8219cf3dff1c-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270113T110000Z
+SUMMARY:Délai de remise : GAF - Gebäudehüllensanierung Durchgangszentr
+ um Friedeck
+DESCRIPTION:Acheteur public : Kantonales Hochbauamt\nDélai de remise :
+  13.01.2027\, 12 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/6b5a79d7-b39f-455e-8a42-8219cf3dff1c/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/6b5a79d7-b39f-455e-8a42-8219cf
+ 3dff1c
+URL:https://auftragsregister.ch/fr/auftrag/6b5a79d7-b39f-455e-8a42-8219cf3d
+ ff1c/
+LOCATION:Buch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : GAF - Gebäudehüllensanierung Durchgangsz
+ entrum Friedeck
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

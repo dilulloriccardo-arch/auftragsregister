@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2246ac09-c098-4ee6-ba18-3588a1137efa-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T220000Z
+SUMMARY:Délai de remise : Planificateur général - Bülach\; aménageme
+ nt et rénovation sur la place d'armes Kloten-Bülach
+DESCRIPTION:Acheteur public : armasuisse Immobilien\nDélai de remise :
+  08.01.2027\, 23 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/2246ac09-c098-4ee6-ba18-3588a1137efa/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/2246ac09-c098-4ee6-ba18-3588a1
+ 137efa
+URL:https://auftragsregister.ch/fr/auftrag/2246ac09-c098-4ee6-ba18-3588a113
+ 7efa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Planificateur général - Bülach\; aména
+ gement et rénovation sur la place d'armes Kloten-Bülach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

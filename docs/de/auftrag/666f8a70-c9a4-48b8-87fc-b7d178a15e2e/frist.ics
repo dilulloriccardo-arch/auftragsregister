@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:666f8a70-c9a4-48b8-87fc-b7d178a15e2e-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Eingabefrist: Beschaffung von Symantec by Broadcom Web Security Liz
+ enzen inklusive technische Sup- portleistungen
+DESCRIPTION:Auftraggeber: Beschaffung Informatik Aargau\nEingabefrist: 18.0
+ 1.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/6
+ 66f8a70-c9a4-48b8-87fc-b7d178a15e2e/\nAmtliche Publikation: https://www.si
+ map.ch/de/project-detail/666f8a70-c9a4-48b8-87fc-b7d178a15e2e
+URL:https://auftragsregister.ch/de/auftrag/666f8a70-c9a4-48b8-87fc-b7d178a1
+ 5e2e/
+LOCATION:Unterentfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung von Symantec by Broadcom Web Security
+  Lizenzen inklusive technische Sup- portleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03ce91f7-d6cc-48a3-bb8e-40cfebf484c3-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Scadenza: Fornitura di pellet di legno
+DESCRIPTION:Ente pubblico: HBD - Immobilien Stadt Zürich (IMMO)\nScadenza:
+  27.01.2027\, 10:00\nNel registro: https://auftragsregister.ch/it/auftrag/
+ 03ce91f7-d6cc-48a3-bb8e-40cfebf484c3/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/03ce91f7-d6cc-48a3-bb8e-40cfebf484c3
+URL:https://auftragsregister.ch/it/auftrag/03ce91f7-d6cc-48a3-bb8e-40cfebf4
+ 84c3/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fornitura di pellet di legno
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

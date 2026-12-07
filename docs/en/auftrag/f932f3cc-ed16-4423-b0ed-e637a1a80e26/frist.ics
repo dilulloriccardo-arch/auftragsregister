@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f932f3cc-ed16-4423-b0ed-e637a1a80e26-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Submission deadline: RFQ- Beatmungsgeräte für die pädiatrische I
+ ntensivbehandlung
+DESCRIPTION:Public buyer: Insel Gruppe AG\nSubmission deadline: 1 Feb 202
+ 7\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/f932f3c
+ c-ed16-4423-b0ed-e637a1a80e26/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/f932f3cc-ed16-4423-b0ed-e637a1a80e26
+URL:https://auftragsregister.ch/en/auftrag/f932f3cc-ed16-4423-b0ed-e637a1a8
+ 0e26/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: RFQ- Beatmungsgeräte für die pädiatrisc
+ he Intensivbehandlung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

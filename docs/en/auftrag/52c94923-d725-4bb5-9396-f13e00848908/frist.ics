@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:52c94923-d725-4bb5-9396-f13e00848908-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Submission deadline: KRW l 13177 l BKP 224 Bedachungsarbeiten
+DESCRIPTION:Public buyer: Hochbauamt\, Baubereich B\nSubmission deadline: 5
+  Feb 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/52c94923-d725-4bb5-9396-f13e00848908/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/52c94923-d725-4bb5-9396-f13e00848908
+URL:https://auftragsregister.ch/en/auftrag/52c94923-d725-4bb5-9396-f13e0084
+ 8908/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: KRW l 13177 l BKP 224 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

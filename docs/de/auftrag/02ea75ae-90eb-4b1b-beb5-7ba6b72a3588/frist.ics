@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02ea75ae-90eb-4b1b-beb5-7ba6b72a3588-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Eingabefrist: Bodycam 2026
+DESCRIPTION:Auftraggeber: SID - Stadtpolizei (Stapo)\nEingabefrist: 31.01.2
+ 027\nIm Register: https://auftragsregister.ch/de/auftrag/02ea75ae-90eb-4b1
+ b-beb5-7ba6b72a3588/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/02ea75ae-90eb-4b1b-beb5-7ba6b72a3588
+URL:https://auftragsregister.ch/de/auftrag/02ea75ae-90eb-4b1b-beb5-7ba6b72a
+ 3588/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bodycam 2026
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

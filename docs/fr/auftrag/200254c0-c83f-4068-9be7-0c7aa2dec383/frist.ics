@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:200254c0-c83f-4068-9be7-0c7aa2dec383-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270126T225900Z
+SUMMARY:Délai de remise : MP-080401 N13/28_32 UPlaNS Haag – Oberriet :
+  revêtements PQM : laboratoire du maître d’ouvrage\, y c. évaluation
+DESCRIPTION:Acheteur public : Bundesamt für Strassen ASTRA - Filiale Win
+ terthur\nDélai de remise : 26.01.2027\, 23 h 59\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/200254c0-c83f-4068-9be7-0c7aa2
+ dec383/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /200254c0-c83f-4068-9be7-0c7aa2dec383
+URL:https://auftragsregister.ch/fr/auftrag/200254c0-c83f-4068-9be7-0c7aa2de
+ c383/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP-080401 N13/28_32 UPlaNS Haag – Oberri
+ et : revêtements PQM : laboratoire du maître d’ouvrage\, y c. évaluat
+ ion
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

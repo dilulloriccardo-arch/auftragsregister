@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3426a62-65aa-4c40-833b-6fb5645218b9-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Submission deadline: Werkleitungsersatz und Strassensanierung Aebni
+ tstrasse
+DESCRIPTION:Public buyer: Einwohnergemeinde Oberhofen am Thunersee\nSubmiss
+ ion deadline: 13 Feb 2027\nIn the register: https://auftragsregister.ch/
+ en/auftrag/f3426a62-65aa-4c40-833b-6fb5645218b9/\nOfficial publication: ht
+ tps://www.simap.ch/en/project-detail/f3426a62-65aa-4c40-833b-6fb5645218b9
+URL:https://auftragsregister.ch/en/auftrag/f3426a62-65aa-4c40-833b-6fb56452
+ 18b9/
+LOCATION:Oberhofen am Thunersee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Werkleitungsersatz und Strassensanierung A
+ ebnitstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

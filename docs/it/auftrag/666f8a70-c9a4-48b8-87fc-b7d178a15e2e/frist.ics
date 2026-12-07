@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:666f8a70-c9a4-48b8-87fc-b7d178a15e2e-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Beschaffung von Symantec by Broadcom Web Security Lizenze
+ n inklusive technische Sup- portleistungen
+DESCRIPTION:Ente pubblico: Beschaffung Informatik Aargau\nScadenza: 18.01.2
+ 027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/666f8a70
+ -c9a4-48b8-87fc-b7d178a15e2e/\nPubblicazione ufficiale: https://www.simap.
+ ch/it/project-detail/666f8a70-c9a4-48b8-87fc-b7d178a15e2e
+URL:https://auftragsregister.ch/it/auftrag/666f8a70-c9a4-48b8-87fc-b7d178a1
+ 5e2e/
+LOCATION:Unterentfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Beschaffung von Symantec by Broadcom Web Security Liz
+ enzen inklusive technische Sup- portleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

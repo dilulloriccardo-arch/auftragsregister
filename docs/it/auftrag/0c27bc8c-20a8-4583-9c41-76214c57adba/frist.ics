@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c27bc8c-20a8-4583-9c41-76214c57adba-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Scadenza: Schutzmasken für die Stadt Zürich
+DESCRIPTION:Ente pubblico: Stadtspital Zürich\, Supply Chain Management\nS
+ cadenza: 22.01.2027\, 10:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/0c27bc8c-20a8-4583-9c41-76214c57adba/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/0c27bc8c-20a8-4583-9c41-76214c57adba
+URL:https://auftragsregister.ch/it/auftrag/0c27bc8c-20a8-4583-9c41-76214c57
+ adba/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schutzmasken für die Stadt Zürich
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:220e335f-22be-4434-9d40-3efb1a0777b0-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T101500Z
+SUMMARY:Eingabefrist: Costruzione nuovo campeggio alpino a Brione Verzasca 
+ - Opere da carpentiere e copritetto
+DESCRIPTION:Auftraggeber: Patriziato di Brione Verzasca\nEingabefrist: 25.0
+ 1.2027\, 11.15 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/2
+ 20e335f-22be-4434-9d40-3efb1a0777b0/\nAmtliche Publikation: https://www.si
+ map.ch/de/project-detail/220e335f-22be-4434-9d40-3efb1a0777b0
+URL:https://auftragsregister.ch/de/auftrag/220e335f-22be-4434-9d40-3efb1a07
+ 77b0/
+LOCATION:Brione Verzasca
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Costruzione nuovo campeggio alpino a Brione Verza
+ sca - Opere da carpentiere e copritetto
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

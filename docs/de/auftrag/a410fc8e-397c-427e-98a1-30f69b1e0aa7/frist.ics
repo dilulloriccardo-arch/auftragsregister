@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a410fc8e-397c-427e-98a1-30f69b1e0aa7-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270127T110000Z
+SUMMARY:Eingabefrist: Rahmenvertrag Beschaffung von Frankiersystemen
+DESCRIPTION:Auftraggeber: Kanton Zürich\, Finanzdirektion\, kdmz\, Beschaf
+ fung Material\nEingabefrist: 27.01.2027\, 12.00 Uhr\nIm Register: https:/
+ /auftragsregister.ch/de/auftrag/a410fc8e-397c-427e-98a1-30f69b1e0aa7/\nAmt
+ liche Publikation: https://www.simap.ch/de/project-detail/a410fc8e-397c-42
+ 7e-98a1-30f69b1e0aa7
+URL:https://auftragsregister.ch/de/auftrag/a410fc8e-397c-427e-98a1-30f69b1e
+ 0aa7/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rahmenvertrag Beschaffung von Frankiersystemen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

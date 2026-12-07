@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03ce91f7-d6cc-48a3-bb8e-40cfebf484c3-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Submission deadline: Supply of wood pellets
+DESCRIPTION:Public buyer: HBD - Immobilien Stadt Zürich (IMMO)\nSubmission
+  deadline: 27 Jan 2027\, 10:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/03ce91f7-d6cc-48a3-bb8e-40cfebf484c3/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/03ce91f7-d6cc-48a3-bb8e-40cfebf4
+ 84c3
+URL:https://auftragsregister.ch/en/auftrag/03ce91f7-d6cc-48a3-bb8e-40cfebf4
+ 84c3/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Supply of wood pellets
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:220e335f-22be-4434-9d40-3efb1a0777b0-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T101500Z
+SUMMARY:Délai de remise : Costruzione nuovo campeggio alpino a Brione Ve
+ rzasca - Opere da carpentiere e copritetto
+DESCRIPTION:Acheteur public : Patriziato di Brione Verzasca\nDélai de re
+ mise : 25.01.2027\, 11 h 15\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/220e335f-22be-4434-9d40-3efb1a0777b0/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/220e335f-22be-4434-9d4
+ 0-3efb1a0777b0
+URL:https://auftragsregister.ch/fr/auftrag/220e335f-22be-4434-9d40-3efb1a07
+ 77b0/
+LOCATION:Brione Verzasca
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Costruzione nuovo campeggio alpino a Brion
+ e Verzasca - Opere da carpentiere e copritetto
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a410fc8e-397c-427e-98a1-30f69b1e0aa7-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270127T110000Z
+SUMMARY:Scadenza: Rahmenvertrag Beschaffung von Frankiersystemen
+DESCRIPTION:Ente pubblico: Kanton Zürich\, Finanzdirektion\, kdmz\, Bescha
+ ffung Material\nScadenza: 27.01.2027\, 12:00\nNel registro: https://auftra
+ gsregister.ch/it/auftrag/a410fc8e-397c-427e-98a1-30f69b1e0aa7/\nPubblicazi
+ one ufficiale: https://www.simap.ch/it/project-detail/a410fc8e-397c-427e-9
+ 8a1-30f69b1e0aa7
+URL:https://auftragsregister.ch/it/auftrag/a410fc8e-397c-427e-98a1-30f69b1e
+ 0aa7/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenvertrag Beschaffung von Frankiersystemen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

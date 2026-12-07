@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14601392-27e2-41ec-b0d7-2b839682bf7a-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270201T090000Z
+SUMMARY:Eingabefrist: Erlen\, Hauptstrasse Engishofen\, K117\, Flurhofstras
+ se bis Hofweg
+DESCRIPTION:Auftraggeber: Kantonales Tiefbauamt Thurgau\nEingabefrist: 01.0
+ 2.2027\, 10.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/1
+ 4601392-27e2-41ec-b0d7-2b839682bf7a/\nAmtliche Publikation: https://www.si
+ map.ch/de/project-detail/14601392-27e2-41ec-b0d7-2b839682bf7a
+URL:https://auftragsregister.ch/de/auftrag/14601392-27e2-41ec-b0d7-2b839682
+ bf7a/
+LOCATION:Engishofen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Erlen\, Hauptstrasse Engishofen\, K117\, Flurhofs
+ trasse bis Hofweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

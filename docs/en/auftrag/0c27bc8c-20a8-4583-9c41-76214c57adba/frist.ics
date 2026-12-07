@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c27bc8c-20a8-4583-9c41-76214c57adba-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Submission deadline: Face Masks for the City of Zurich
+DESCRIPTION:Public buyer: Stadtspital Zürich\, Supply Chain Management\nSu
+ bmission deadline: 22 Jan 2027\, 10:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/0c27bc8c-20a8-4583-9c41-76214c57adba/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/0c27bc8c-20a8-4583-9c41-
+ 76214c57adba
+URL:https://auftragsregister.ch/en/auftrag/0c27bc8c-20a8-4583-9c41-76214c57
+ adba/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Face Masks for the City of Zurich
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

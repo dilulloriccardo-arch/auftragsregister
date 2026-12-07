@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f932f3cc-ed16-4423-b0ed-e637a1a80e26-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : Submission Respirateurs
+DESCRIPTION:Acheteur public : Insel Gruppe AG\nDélai de remise : 01.02
+ .2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/f932f3cc-ed16-4423-b0ed-e637a1a80e26/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/f932f3cc-ed16-4423-b0ed-e637a1a80e26
+URL:https://auftragsregister.ch/fr/auftrag/f932f3cc-ed16-4423-b0ed-e637a1a8
+ 0e26/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Submission Respirateurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

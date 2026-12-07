@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07f477b4-6488-40d7-809c-fe7263ca9855-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Scadenza: Transports comprenant les formalités de douanes et de so
+ rtie/entrée des territoires français et suisse\, manutentions et emballa
+ ges d’œuvres d’art empruntées au Centre Pompidou (Paris) pour des ex
+ positions à Plateforme 10 (octobre 2027 – mars 2028)
+DESCRIPTION:Ente pubblico: FONDATION PLATEFORME 10\nScadenza: 20.01.2027\, 
+ 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/07f477b4-6488-
+ 40d7-809c-fe7263ca9855/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/07f477b4-6488-40d7-809c-fe7263ca9855
+URL:https://auftragsregister.ch/it/auftrag/07f477b4-6488-40d7-809c-fe7263ca
+ 9855/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Transports comprenant les formalités de douanes et d
+ e sortie/entrée des territoires français et suisse\, manutentions et emb
+ allages d’œuvres d’art empruntées au Centre Pompidou (Paris) pour de
+ s expositions à Plateforme 10 (octobre 2027 – mars 2028)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a330991-d475-411e-a536-c0a7a04890d0-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Eingabefrist: Kooperationsengagement Evaluationen (KEE) der Direkti
+ on für Entwicklung und Zusammenarbeit (DEZA) im Westbalkan zwischen 2017/
+ 18 – 2027/28\, Auftrag für den Zeitraum vom 15.03.2027 bis 31.03.2029
+DESCRIPTION:Auftraggeber: EDA / DEZA\nEingabefrist: 25.01.2027\, 23.59 Uhr
+ \nIm Register: https://auftragsregister.ch/de/auftrag/4a330991-d475-411e-a
+ 536-c0a7a04890d0/\nAmtliche Publikation: https://www.simap.ch/de/project-d
+ etail/4a330991-d475-411e-a536-c0a7a04890d0
+URL:https://auftragsregister.ch/de/auftrag/4a330991-d475-411e-a536-c0a7a048
+ 90d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kooperationsengagement Evaluationen (KEE) der Dir
+ ektion für Entwicklung und Zusammenarbeit (DEZA) im Westbalkan zwischen 2
+ 017/18 – 2027/28\, Auftrag für den Zeitraum vom 15.03.2027 bis 31.03.20
+ 29
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

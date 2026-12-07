@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:666f8a70-c9a4-48b8-87fc-b7d178a15e2e-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Délai de remise : Beschaffung von Symantec by Broadcom Web Secur
+ ity Lizenzen inklusive technische Sup- portleistungen
+DESCRIPTION:Acheteur public : Beschaffung Informatik Aargau\nDélai de re
+ mise : 18.01.2027\, 23 h 59\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/666f8a70-c9a4-48b8-87fc-b7d178a15e2e/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/666f8a70-c9a4-48b8-87f
+ c-b7d178a15e2e
+URL:https://auftragsregister.ch/fr/auftrag/666f8a70-c9a4-48b8-87fc-b7d178a1
+ 5e2e/
+LOCATION:Unterentfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Symantec by Broadcom Web S
+ ecurity Lizenzen inklusive technische Sup- portleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

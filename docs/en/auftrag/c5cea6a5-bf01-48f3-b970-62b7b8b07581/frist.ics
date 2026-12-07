@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5cea6a5-bf01-48f3-b970-62b7b8b07581-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T110000Z
+SUMMARY:Submission deadline: Achat de papier pour les copieurs
+DESCRIPTION:Public buyer: OCAS Office cantonal des assurances sociales\nSub
+ mission deadline: 18 Jan 2027\, 12:00\nIn the register: https://auftrags
+ register.ch/en/auftrag/c5cea6a5-bf01-48f3-b970-62b7b8b07581/\nOfficial pub
+ lication: https://www.simap.ch/en/project-detail/c5cea6a5-bf01-48f3-b970-6
+ 2b7b8b07581
+URL:https://auftragsregister.ch/en/auftrag/c5cea6a5-bf01-48f3-b970-62b7b8b0
+ 7581/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Achat de papier pour les copieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

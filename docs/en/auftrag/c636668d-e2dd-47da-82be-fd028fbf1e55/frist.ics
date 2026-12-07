@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c636668d-e2dd-47da-82be-fd028fbf1e55-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Submission deadline: CJ - Services d'infogérance\, d'hébergement 
+ et de cybersécurité
+DESCRIPTION:Public buyer: Compagnie des chemins de fer du Jura (C.J.) SA\nS
+ ubmission deadline: 5 Feb 2027\, 16:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/c636668d-e2dd-47da-82be-fd028fbf1e55/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/c636668d-e2dd-47da-82be-
+ fd028fbf1e55
+URL:https://auftragsregister.ch/en/auftrag/c636668d-e2dd-47da-82be-fd028fbf
+ 1e55/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CJ - Services d'infogérance\, d'hébergem
+ ent et de cybersécurité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

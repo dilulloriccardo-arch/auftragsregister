@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b5a79d7-b39f-455e-8a42-8219cf3dff1c-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270113T110000Z
+SUMMARY:Submission deadline: GAF - Gebäudehüllensanierung Durchgangszentr
+ um Friedeck
+DESCRIPTION:Public buyer: Kantonales Hochbauamt\nSubmission deadline: 13 J
+ an 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/
+ 6b5a79d7-b39f-455e-8a42-8219cf3dff1c/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/6b5a79d7-b39f-455e-8a42-8219cf3dff1c
+URL:https://auftragsregister.ch/en/auftrag/6b5a79d7-b39f-455e-8a42-8219cf3d
+ ff1c/
+LOCATION:Buch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: GAF - Gebäudehüllensanierung Durchgangsz
+ entrum Friedeck
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

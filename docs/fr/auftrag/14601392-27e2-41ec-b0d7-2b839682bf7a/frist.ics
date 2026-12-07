@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14601392-27e2-41ec-b0d7-2b839682bf7a-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270201T090000Z
+SUMMARY:Délai de remise : Erlen\, Hauptstrasse Engishofen\, K117\, Flurh
+ ofstrasse bis Hofweg
+DESCRIPTION:Acheteur public : Kantonales Tiefbauamt Thurgau\nDélai de re
+ mise : 01.02.2027\, 10 h 00\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/14601392-27e2-41ec-b0d7-2b839682bf7a/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/14601392-27e2-41ec-b0d
+ 7-2b839682bf7a
+URL:https://auftragsregister.ch/fr/auftrag/14601392-27e2-41ec-b0d7-2b839682
+ bf7a/
+LOCATION:Engishofen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erlen\, Hauptstrasse Engishofen\, K117\, F
+ lurhofstrasse bis Hofweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

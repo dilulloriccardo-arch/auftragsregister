@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07f477b4-6488-40d7-809c-fe7263ca9855-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Délai de remise : Transports comprenant les formalités de douan
+ es et de sortie/entrée des territoires français et suisse\, manutentions
+  et emballages d’œuvres d’art empruntées au Centre Pompidou (Paris) 
+ pour des expositions à Plateforme 10 (octobre 2027 – mars 2028)
+DESCRIPTION:Acheteur public : FONDATION PLATEFORME 10\nDélai de remise
+  : 20.01.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/07f477b4-6488-40d7-809c-fe7263ca9855/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/07f477b4-6488-40d7-809c-fe
+ 7263ca9855
+URL:https://auftragsregister.ch/fr/auftrag/07f477b4-6488-40d7-809c-fe7263ca
+ 9855/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Transports comprenant les formalités de d
+ ouanes et de sortie/entrée des territoires français et suisse\, manutent
+ ions et emballages d’œuvres d’art empruntées au Centre Pompidou (Par
+ is) pour des expositions à Plateforme 10 (octobre 2027 – mars 2028)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a330991-d475-411e-a536-c0a7a04890d0-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Délai de remise : Kooperationsengagement Evaluationen (KEE) der 
+ Direktion für Entwicklung und Zusammenarbeit (DEZA) im Westbalkan zwische
+ n 2017/18 – 2027/28\, Auftrag für den Zeitraum vom 15.03.2027 bis 31.03
+ .2029
+DESCRIPTION:Acheteur public : EDA / DEZA\nDélai de remise : 25.01.2027
+ \, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auftra
+ g/4a330991-d475-411e-a536-c0a7a04890d0/\nPublication officielle : https:
+ //www.simap.ch/fr/project-detail/4a330991-d475-411e-a536-c0a7a04890d0
+URL:https://auftragsregister.ch/fr/auftrag/4a330991-d475-411e-a536-c0a7a048
+ 90d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kooperationsengagement Evaluationen (KEE) 
+ der Direktion für Entwicklung und Zusammenarbeit (DEZA) im Westbalkan zwi
+ schen 2017/18 – 2027/28\, Auftrag für den Zeitraum vom 15.03.2027 bis 3
+ 1.03.2029
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

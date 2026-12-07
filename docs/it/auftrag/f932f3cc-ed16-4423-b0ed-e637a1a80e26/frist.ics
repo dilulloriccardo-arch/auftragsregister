@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f932f3cc-ed16-4423-b0ed-e637a1a80e26-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Scadenza: RFQ- Beatmungsgeräte für die pädiatrische Intensivbeha
+ ndlung
+DESCRIPTION:Ente pubblico: Insel Gruppe AG\nScadenza: 01.02.2027\, 16:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/f932f3cc-ed16-4423-b0e
+ d-e637a1a80e26/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/f932f3cc-ed16-4423-b0ed-e637a1a80e26
+URL:https://auftragsregister.ch/it/auftrag/f932f3cc-ed16-4423-b0ed-e637a1a8
+ 0e26/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: RFQ- Beatmungsgeräte für die pädiatrische Intensiv
+ behandlung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

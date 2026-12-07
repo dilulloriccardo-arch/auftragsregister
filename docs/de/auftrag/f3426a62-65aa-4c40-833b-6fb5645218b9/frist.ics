@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3426a62-65aa-4c40-833b-6fb5645218b9-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Eingabefrist: Werkleitungsersatz und Strassensanierung Aebnitstrass
+ e
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Oberhofen am Thunersee\nEingabe
+ frist: 13.02.2027\nIm Register: https://auftragsregister.ch/de/auftrag/f34
+ 26a62-65aa-4c40-833b-6fb5645218b9/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/f3426a62-65aa-4c40-833b-6fb5645218b9
+URL:https://auftragsregister.ch/de/auftrag/f3426a62-65aa-4c40-833b-6fb56452
+ 18b9/
+LOCATION:Oberhofen am Thunersee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Werkleitungsersatz und Strassensanierung Aebnitst
+ rasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

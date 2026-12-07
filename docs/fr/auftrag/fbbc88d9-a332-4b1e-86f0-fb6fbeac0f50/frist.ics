@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbbc88d9-a332-4b1e-86f0-fb6fbeac0f50-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T150000Z
+SUMMARY:Délai de remise : Ostschweizer Kinderspital OKS: PTS TK Umbau Wi
+ esentalstrasse 22+24 - Elektroanlagen
+DESCRIPTION:Acheteur public : Stiftung Ostschweizer Kinderspital\nDélai 
+ de remise : 08.01.2027\, 16 h 00\nDans le registre : https://auftr
+ agsregister.ch/fr/auftrag/fbbc88d9-a332-4b1e-86f0-fb6fbeac0f50/\nPublicati
+ on officielle : https://www.simap.ch/fr/project-detail/fbbc88d9-a332-4b1
+ e-86f0-fb6fbeac0f50
+URL:https://auftragsregister.ch/fr/auftrag/fbbc88d9-a332-4b1e-86f0-fb6fbeac
+ 0f50/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ostschweizer Kinderspital OKS: PTS TK Umba
+ u Wiesentalstrasse 22+24 - Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

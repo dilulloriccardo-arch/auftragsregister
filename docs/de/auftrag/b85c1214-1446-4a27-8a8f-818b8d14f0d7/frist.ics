@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b85c1214-1446-4a27-8a8f-818b8d14f0d7-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: JVA PÖW I 13520.10 I Erweiterung\, äusserer Sicherh
+ eitsperimeter I BKP 422-01 Einfriedungen
+DESCRIPTION:Auftraggeber: Baudirektion\, Zürich\, Hochbauamt\, Baubereich 
+ B\nEingabefrist: 29.01.2027\, 16.00 Uhr\nIm Register: https://auftragsreg
+ ister.ch/de/auftrag/b85c1214-1446-4a27-8a8f-818b8d14f0d7/\nAmtliche Publik
+ ation: https://www.simap.ch/de/project-detail/b85c1214-1446-4a27-8a8f-818b
+ 8d14f0d7
+URL:https://auftragsregister.ch/de/auftrag/b85c1214-1446-4a27-8a8f-818b8d14
+ f0d7/
+LOCATION:Regensdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: JVA PÖW I 13520.10 I Erweiterung\, äusserer Sic
+ herheitsperimeter I BKP 422-01 Einfriedungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

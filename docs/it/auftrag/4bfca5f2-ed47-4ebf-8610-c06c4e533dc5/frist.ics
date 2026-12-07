@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4bfca5f2-ed47-4ebf-8610-c06c4e533dc5-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Scadenza: Ersatzneubau Feuerwehrdepot und Werkhofgebäude / BKP 230
+  Elektroanlagen
+DESCRIPTION:Ente pubblico: Politische Gemeinde Bad Ragaz\nScadenza: 22.01.2
+ 027\nNel registro: https://auftragsregister.ch/it/auftrag/4bfca5f2-ed47-4e
+ bf-8610-c06c4e533dc5/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/4bfca5f2-ed47-4ebf-8610-c06c4e533dc5
+URL:https://auftragsregister.ch/it/auftrag/4bfca5f2-ed47-4ebf-8610-c06c4e53
+ 3dc5/
+LOCATION:Bad Ragaz - Schweiz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatzneubau Feuerwehrdepot und Werkhofgebäude / BKP
+  230 Elektroanlagen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

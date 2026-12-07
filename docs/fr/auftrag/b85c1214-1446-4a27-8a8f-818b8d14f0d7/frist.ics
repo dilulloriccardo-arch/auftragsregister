@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b85c1214-1446-4a27-8a8f-818b8d14f0d7-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Délai de remise : JVA PÖW I 13520.10 I Erweiterung\, äusserer 
+ Sicherheitsperimeter I BKP 422-01 Einfriedungen
+DESCRIPTION:Acheteur public : Baudirektion\, Zürich\, Hochbauamt\, Baube
+ reich B\nDélai de remise : 29.01.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/b85c1214-1446-4a27-8a8f-818b8d
+ 14f0d7/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /b85c1214-1446-4a27-8a8f-818b8d14f0d7
+URL:https://auftragsregister.ch/fr/auftrag/b85c1214-1446-4a27-8a8f-818b8d14
+ f0d7/
+LOCATION:Regensdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : JVA PÖW I 13520.10 I Erweiterung\, äusse
+ rer Sicherheitsperimeter I BKP 422-01 Einfriedungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

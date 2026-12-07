@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2246ac09-c098-4ee6-ba18-3588a1137efa-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T220000Z
+SUMMARY:Submission deadline: Generalplaner – Bülach Ausbau und Sanierung
+  auf dem Waffenplatz Kloten-Bülach
+DESCRIPTION:Public buyer: armasuisse Immobilien\nSubmission deadline: 8 Ja
+ n 2027\, 23:00\nIn the register: https://auftragsregister.ch/en/auftrag/2
+ 246ac09-c098-4ee6-ba18-3588a1137efa/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/2246ac09-c098-4ee6-ba18-3588a1137efa
+URL:https://auftragsregister.ch/en/auftrag/2246ac09-c098-4ee6-ba18-3588a113
+ 7efa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Generalplaner – Bülach Ausbau und Sanie
+ rung auf dem Waffenplatz Kloten-Bülach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

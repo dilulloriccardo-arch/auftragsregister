@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a3091a9-87d6-4244-9cba-cc1f48e407b2-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Eingabefrist: tpg – Transformation et rénovation du CMB - LOT N
+ ° 7 – Installations électriques – CFC 23
+DESCRIPTION:Auftraggeber: Transport publics genevois (tpg)\nEingabefrist: 0
+ 4.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftra
+ g/2a3091a9-87d6-4244-9cba-cc1f48e407b2/\nAmtliche Publikation: https://www
+ .simap.ch/de/project-detail/2a3091a9-87d6-4244-9cba-cc1f48e407b2
+URL:https://auftragsregister.ch/de/auftrag/2a3091a9-87d6-4244-9cba-cc1f48e4
+ 07b2/
+LOCATION:Grand-Lancy
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: tpg – Transformation et rénovation du CMB - LO
+ T N° 7 – Installations électriques – CFC 23
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbe8d966-4f7e-461e-9e1c-3046b7326243-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : Achat d'enveloppes
+DESCRIPTION:Acheteur public : OCAS Office cantonal des assurances sociale
+ s\nDélai de remise : 25.01.2027\, 12 h 00\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/bbe8d966-4f7e-461e-9e1c-3046b7326243/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/bbe8d96
+ 6-4f7e-461e-9e1c-3046b7326243
+URL:https://auftragsregister.ch/fr/auftrag/bbe8d966-4f7e-461e-9e1c-3046b732
+ 6243/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Achat d'enveloppes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

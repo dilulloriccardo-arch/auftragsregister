@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39cf5b91-0fd1-4d31-9ef2-eacb7e502009-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Scadenza: KRW l 13177 l BKP 283 Deckenbekleidungen
+DESCRIPTION:Ente pubblico: Hochbauamt\, Baubereich B\nScadenza: 05.02.2027\
+ , 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/39cf5b91-0fd
+ 1-4d31-9ef2-eacb7e502009/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/39cf5b91-0fd1-4d31-9ef2-eacb7e502009
+URL:https://auftragsregister.ch/it/auftrag/39cf5b91-0fd1-4d31-9ef2-eacb7e50
+ 2009/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: KRW l 13177 l BKP 283 Deckenbekleidungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

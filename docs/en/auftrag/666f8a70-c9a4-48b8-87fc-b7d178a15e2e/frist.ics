@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:666f8a70-c9a4-48b8-87fc-b7d178a15e2e-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Submission deadline: Beschaffung von Symantec by Broadcom Web Secur
+ ity Lizenzen inklusive technische Sup- portleistungen
+DESCRIPTION:Public buyer: Beschaffung Informatik Aargau\nSubmission deadlin
+ e: 18 Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/
+ auftrag/666f8a70-c9a4-48b8-87fc-b7d178a15e2e/\nOfficial publication: https
+ ://www.simap.ch/en/project-detail/666f8a70-c9a4-48b8-87fc-b7d178a15e2e
+URL:https://auftragsregister.ch/en/auftrag/666f8a70-c9a4-48b8-87fc-b7d178a1
+ 5e2e/
+LOCATION:Unterentfelden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Beschaffung von Symantec by Broadcom Web S
+ ecurity Lizenzen inklusive technische Sup- portleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

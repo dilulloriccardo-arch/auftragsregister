@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b5a79d7-b39f-455e-8a42-8219cf3dff1c-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270113T110000Z
+SUMMARY:Eingabefrist: GAF - Gebäudehüllensanierung Durchgangszentrum Frie
+ deck
+DESCRIPTION:Auftraggeber: Kantonales Hochbauamt\nEingabefrist: 13.01.2027\,
+  12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/6b5a79d7-
+ b39f-455e-8a42-8219cf3dff1c/\nAmtliche Publikation: https://www.simap.ch/d
+ e/project-detail/6b5a79d7-b39f-455e-8a42-8219cf3dff1c
+URL:https://auftragsregister.ch/de/auftrag/6b5a79d7-b39f-455e-8a42-8219cf3d
+ ff1c/
+LOCATION:Buch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: GAF - Gebäudehüllensanierung Durchgangszentrum 
+ Friedeck
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

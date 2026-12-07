@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93758101-8900-46d4-8fb4-d4cc6beae4ec-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270203T100000Z
+SUMMARY:Eingabefrist: STEP EHVV - GC02 - Structures bois
+DESCRIPTION:Auftraggeber: Groupement CSD-WSP-Erbat-DTP (CWED)\nEingabefrist
+ : 03.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/93758101-8900-46d4-8fb4-d4cc6beae4ec/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/93758101-8900-46d4-8fb4-d4cc6beae4ec
+URL:https://auftragsregister.ch/de/auftrag/93758101-8900-46d4-8fb4-d4cc6bea
+ e4ec/
+LOCATION:La Sarraz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: STEP EHVV - GC02 - Structures bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

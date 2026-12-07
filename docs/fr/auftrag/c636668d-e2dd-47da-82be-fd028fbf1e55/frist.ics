@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c636668d-e2dd-47da-82be-fd028fbf1e55-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : CJ - Services d'infogérance\, d'hébergement 
+ et de cybersécurité
+DESCRIPTION:Acheteur public : Compagnie des chemins de fer du Jura (C.J.)
+  SA\nDélai de remise : 05.02.2027\, 16 h 00\nDans le registre : h
+ ttps://auftragsregister.ch/fr/auftrag/c636668d-e2dd-47da-82be-fd028fbf1e55
+ /\nPublication officielle : https://www.simap.ch/fr/project-detail/c6366
+ 68d-e2dd-47da-82be-fd028fbf1e55
+URL:https://auftragsregister.ch/fr/auftrag/c636668d-e2dd-47da-82be-fd028fbf
+ 1e55/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CJ - Services d'infogérance\, d'hébergem
+ ent et de cybersécurité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

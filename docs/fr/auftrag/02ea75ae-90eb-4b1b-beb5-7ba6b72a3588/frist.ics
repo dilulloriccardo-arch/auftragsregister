@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02ea75ae-90eb-4b1b-beb5-7ba6b72a3588-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Délai de remise : Caméras corporelles 2026
+DESCRIPTION:Acheteur public : SID - Stadtpolizei (Stapo)\nDélai de remis
+ e : 31.01.2027\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/02ea75ae-90eb-4b1b-beb5-7ba6b72a3588/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/02ea75ae-90eb-4b1b-beb5-7ba6b72a3588
+URL:https://auftragsregister.ch/fr/auftrag/02ea75ae-90eb-4b1b-beb5-7ba6b72a
+ 3588/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Caméras corporelles 2026
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

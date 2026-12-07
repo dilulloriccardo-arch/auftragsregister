@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fcc615b0-c106-42f2-afa6-bec1ea2863e0-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Délai de remise : Centre de Compétences Sécuritaires de Lausan
+ ne Gare (731-CCS)
+DESCRIPTION:Acheteur public : Etat de Vaud-DEIEP-DGIP\nDélai de remise
+  : 29.01.2027\, 11 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/fcc615b0-c106-42f2-afa6-bec1ea2863e0/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/fcc615b0-c106-42f2-afa6-be
+ c1ea2863e0
+URL:https://auftragsregister.ch/fr/auftrag/fcc615b0-c106-42f2-afa6-bec1ea28
+ 63e0/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Centre de Compétences Sécuritaires de La
+ usanne Gare (731-CCS)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3f589d37-7f32-4b34-bb3b-5d0ecc4a92df-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T150000Z
+SUMMARY:Délai de remise : Ostschweizer Kinderspital OKS: PTS TK Umbau Wi
+ esentalstrasse 22+24 - Gipserarbeiten
+DESCRIPTION:Acheteur public : Stiftung Ostschweizer Kinderspital\nDélai 
+ de remise : 08.01.2027\, 16 h 00\nDans le registre : https://auftr
+ agsregister.ch/fr/auftrag/3f589d37-7f32-4b34-bb3b-5d0ecc4a92df/\nPublicati
+ on officielle : https://www.simap.ch/fr/project-detail/3f589d37-7f32-4b3
+ 4-bb3b-5d0ecc4a92df
+URL:https://auftragsregister.ch/fr/auftrag/3f589d37-7f32-4b34-bb3b-5d0ecc4a
+ 92df/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ostschweizer Kinderspital OKS: PTS TK Umba
+ u Wiesentalstrasse 22+24 - Gipserarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

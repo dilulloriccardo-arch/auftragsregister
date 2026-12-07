@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c27bc8c-20a8-4583-9c41-76214c57adba-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270122T090000Z
+SUMMARY:Eingabefrist: Schutzmasken für die Stadt Zürich
+DESCRIPTION:Auftraggeber: Stadtspital Zürich\, Supply Chain Management\nEi
+ ngabefrist: 22.01.2027\, 10.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/0c27bc8c-20a8-4583-9c41-76214c57adba/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/0c27bc8c-20a8-4583-9c41-76214c57a
+ dba
+URL:https://auftragsregister.ch/de/auftrag/0c27bc8c-20a8-4583-9c41-76214c57
+ adba/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schutzmasken für die Stadt Zürich
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

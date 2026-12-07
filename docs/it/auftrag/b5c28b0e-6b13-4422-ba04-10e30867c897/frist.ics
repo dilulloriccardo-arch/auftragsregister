@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5c28b0e-6b13-4422-ba04-10e30867c897-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Dienstleistungen für das Hacken von Energieholz und Lief
+ erung
+DESCRIPTION:Ente pubblico: Stadtgrün Winterthur\nScadenza: 18.01.2027\, 23
+ :59\nNel registro: https://auftragsregister.ch/it/auftrag/b5c28b0e-6b13-44
+ 22-ba04-10e30867c897/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/b5c28b0e-6b13-4422-ba04-10e30867c897
+URL:https://auftragsregister.ch/it/auftrag/b5c28b0e-6b13-4422-ba04-10e30867
+ c897/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Dienstleistungen für das Hacken von Energieholz und 
+ Lieferung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

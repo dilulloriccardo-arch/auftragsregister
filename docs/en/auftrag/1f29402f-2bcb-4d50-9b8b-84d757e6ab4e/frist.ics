@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f29402f-2bcb-4d50-9b8b-84d757e6ab4e-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Submission deadline: Ersatzneubau Feuerwehrdepot und Werkhofgebäud
+ e / BKP 250 Sanitäranlagen
+DESCRIPTION:Public buyer: Politische Gemeinde Bad Ragaz\nSubmission deadlin
+ e: 22 Jan 2027\nIn the register: https://auftragsregister.ch/en/auftrag/
+ 1f29402f-2bcb-4d50-9b8b-84d757e6ab4e/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/1f29402f-2bcb-4d50-9b8b-84d757e6ab4e
+URL:https://auftragsregister.ch/en/auftrag/1f29402f-2bcb-4d50-9b8b-84d757e6
+ ab4e/
+LOCATION:Bad Ragaz - Schweiz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ersatzneubau Feuerwehrdepot und Werkhofgeb
+ äude / BKP 250 Sanitäranlagen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

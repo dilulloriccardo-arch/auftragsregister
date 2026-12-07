@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c105e60c-21cf-4bd7-920d-5b031b4901bf-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Eingabefrist: (b26075) Sportzentrum Tenero (CST)\, Sportanlagenplan
+ er - Drainage Fussballfelder / BKP 496
+DESCRIPTION:Auftraggeber: Bundesamt für Bauten und Logistik BBL\nEingabefr
+ ist: 28.01.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/c105e60c-21cf-4bd7-920d-5b031b4901bf/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/c105e60c-21cf-4bd7-920d-5b031b4901bf
+URL:https://auftragsregister.ch/de/auftrag/c105e60c-21cf-4bd7-920d-5b031b49
+ 01bf/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (b26075) Sportzentrum Tenero (CST)\, Sportanlagen
+ planer - Drainage Fussballfelder / BKP 496
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

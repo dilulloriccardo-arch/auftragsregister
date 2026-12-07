@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c84415d4-8845-4610-ad93-247385a0a9d8-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270129T153000Z
+SUMMARY:Eingabefrist: Réaménagement de l'Avenue de la Gare - Commune de l
+ a Tour-de-Peilz
+DESCRIPTION:Auftraggeber: Ville de La Tour-de-Peilz - Service de l'urbanism
+ e et des espaces publics\nEingabefrist: 29.01.2027\, 16.30 Uhr\nIm Regist
+ er: https://auftragsregister.ch/de/auftrag/c84415d4-8845-4610-ad93-247385a
+ 0a9d8/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/c8441
+ 5d4-8845-4610-ad93-247385a0a9d8
+URL:https://auftragsregister.ch/de/auftrag/c84415d4-8845-4610-ad93-247385a0
+ a9d8/
+LOCATION:La Tour-de-Peilz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Réaménagement de l'Avenue de la Gare - Commune 
+ de la Tour-de-Peilz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

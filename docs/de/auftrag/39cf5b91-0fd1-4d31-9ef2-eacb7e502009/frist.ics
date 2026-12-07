@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39cf5b91-0fd1-4d31-9ef2-eacb7e502009-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Eingabefrist: KRW l 13177 l BKP 283 Deckenbekleidungen
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 05.02.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/39cf5
+ b91-0fd1-4d31-9ef2-eacb7e502009/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/39cf5b91-0fd1-4d31-9ef2-eacb7e502009
+URL:https://auftragsregister.ch/de/auftrag/39cf5b91-0fd1-4d31-9ef2-eacb7e50
+ 2009/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: KRW l 13177 l BKP 283 Deckenbekleidungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

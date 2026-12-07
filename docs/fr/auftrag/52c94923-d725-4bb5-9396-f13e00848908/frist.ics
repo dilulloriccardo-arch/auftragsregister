@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:52c94923-d725-4bb5-9396-f13e00848908-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : KRW l 13177 l CFC 224 Travaux de couverture
+DESCRIPTION:Acheteur public : Hochbauamt\, Baubereich B\nDélai de remise
+  : 05.02.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/52c94923-d725-4bb5-9396-f13e00848908/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/52c94923-d725-4bb5-9396-f1
+ 3e00848908
+URL:https://auftragsregister.ch/fr/auftrag/52c94923-d725-4bb5-9396-f13e0084
+ 8908/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KRW l 13177 l CFC 224 Travaux de couvertur
+ e
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

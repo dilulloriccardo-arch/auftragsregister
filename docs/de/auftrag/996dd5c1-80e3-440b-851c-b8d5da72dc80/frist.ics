@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:996dd5c1-80e3-440b-851c-b8d5da72dc80-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Eingabefrist: Logiciel ERP
+DESCRIPTION:Auftraggeber: La Castalie (Loyco SA)\nEingabefrist: 25.01.2027\
+ , 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/996dd5c1
+ -80e3-440b-851c-b8d5da72dc80/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/996dd5c1-80e3-440b-851c-b8d5da72dc80
+URL:https://auftragsregister.ch/de/auftrag/996dd5c1-80e3-440b-851c-b8d5da72
+ dc80/
+LOCATION:Monthey
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Logiciel ERP
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

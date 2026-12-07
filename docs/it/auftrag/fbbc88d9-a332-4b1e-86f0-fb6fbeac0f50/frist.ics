@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbbc88d9-a332-4b1e-86f0-fb6fbeac0f50-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T150000Z
+SUMMARY:Scadenza: Ostschweizer Kinderspital OKS: PTS TK Umbau Wiesentalstra
+ sse 22+24 - Elektroanlagen
+DESCRIPTION:Ente pubblico: Stiftung Ostschweizer Kinderspital\nScadenza: 08
+ .01.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/fbb
+ c88d9-a332-4b1e-86f0-fb6fbeac0f50/\nPubblicazione ufficiale: https://www.s
+ imap.ch/it/project-detail/fbbc88d9-a332-4b1e-86f0-fb6fbeac0f50
+URL:https://auftragsregister.ch/it/auftrag/fbbc88d9-a332-4b1e-86f0-fb6fbeac
+ 0f50/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ostschweizer Kinderspital OKS: PTS TK Umbau Wiesental
+ strasse 22+24 - Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

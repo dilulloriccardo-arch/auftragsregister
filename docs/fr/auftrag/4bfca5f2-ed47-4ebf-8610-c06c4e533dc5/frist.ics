@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4bfca5f2-ed47-4ebf-8610-c06c4e533dc5-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Délai de remise : Construction de remplacement de la caserne des
+  pompiers et du bâtiment des services techniques communaux / CFC 230 – 
+ Installations électriques
+DESCRIPTION:Acheteur public : Politische Gemeinde Bad Ragaz\nDélai de re
+ mise : 22.01.2027\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/4bfca5f2-ed47-4ebf-8610-c06c4e533dc5/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/4bfca5f2-ed47-4ebf-8610-c06c4e533dc5
+URL:https://auftragsregister.ch/fr/auftrag/4bfca5f2-ed47-4ebf-8610-c06c4e53
+ 3dc5/
+LOCATION:Bad Ragaz - Schweiz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction de remplacement de la caserne
+  des pompiers et du bâtiment des services techniques communaux / CFC 230 
+ – Installations électriques
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

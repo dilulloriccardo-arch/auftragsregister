@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cd7f2165-520a-4128-8f05-c6649cd7ddcf-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270111T225900Z
+SUMMARY:Eingabefrist: 11636.3 Bündelung Bushaltekanten BehiG\, Bündel Nr.
+  3\, Vermessungsarbeiten
+DESCRIPTION:Auftraggeber: Kanton Luzern\, Verkehr und Infrastruktur (vif)\n
+ Eingabefrist: 11.01.2027\, 23.59 Uhr\nIm Register: https://auftragsregist
+ er.ch/de/auftrag/cd7f2165-520a-4128-8f05-c6649cd7ddcf/\nAmtliche Publikati
+ on: https://www.simap.ch/de/project-detail/cd7f2165-520a-4128-8f05-c6649cd
+ 7ddcf
+URL:https://auftragsregister.ch/de/auftrag/cd7f2165-520a-4128-8f05-c6649cd7
+ ddcf/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 11636.3 Bündelung Bushaltekanten BehiG\, Bündel
+  Nr. 3\, Vermessungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

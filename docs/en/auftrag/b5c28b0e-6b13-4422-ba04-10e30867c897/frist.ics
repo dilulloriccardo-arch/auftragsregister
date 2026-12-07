@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5c28b0e-6b13-4422-ba04-10e30867c897-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Submission deadline: Services for chipping energy wood and delivery
+DESCRIPTION:Public buyer: Stadtgrün Winterthur\nSubmission deadline: 18 J
+ an 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/
+ b5c28b0e-6b13-4422-ba04-10e30867c897/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/b5c28b0e-6b13-4422-ba04-10e30867c897
+URL:https://auftragsregister.ch/en/auftrag/b5c28b0e-6b13-4422-ba04-10e30867
+ c897/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Services for chipping energy wood and deli
+ very
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

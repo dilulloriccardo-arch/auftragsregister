@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3f589d37-7f32-4b34-bb3b-5d0ecc4a92df-frist@auftragsregister.ch
+DTSTAMP:20261207T000000Z
+SEQUENCE:0
+DTSTART:20270108T150000Z
+SUMMARY:Eingabefrist: Ostschweizer Kinderspital OKS: PTS TK Umbau Wiesental
+ strasse 22+24 - Gipserarbeiten
+DESCRIPTION:Auftraggeber: Stiftung Ostschweizer Kinderspital\nEingabefrist:
+  08.01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auft
+ rag/3f589d37-7f32-4b34-bb3b-5d0ecc4a92df/\nAmtliche Publikation: https://w
+ ww.simap.ch/de/project-detail/3f589d37-7f32-4b34-bb3b-5d0ecc4a92df
+URL:https://auftragsregister.ch/de/auftrag/3f589d37-7f32-4b34-bb3b-5d0ecc4a
+ 92df/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ostschweizer Kinderspital OKS: PTS TK Umbau Wiese
+ ntalstrasse 22+24 - Gipserarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
