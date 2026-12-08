@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:810b69bd-4c68-44d8-9136-439ad4fb0ade-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : APPEL D'OFFRES PUBLIC POUR L'ACQUISITION DE CO
+ RDONS DE BRASSAGE ET DE MODULES DE CONNEXION
+DESCRIPTION:Acheteur public : Centrale commune d'achats (CCA)\nDélai de 
+ remise : 01.02.2027\, 12 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/810b69bd-4c68-44d8-9136-439ad4fb0ade/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/810b69bd-4c68-44d8-9
+ 136-439ad4fb0ade
+URL:https://auftragsregister.ch/fr/auftrag/810b69bd-4c68-44d8-9136-439ad4fb
+ 0ade/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : APPEL D'OFFRES PUBLIC POUR L'ACQUISITION D
+ E CORDONS DE BRASSAGE ET DE MODULES DE CONNEXION
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

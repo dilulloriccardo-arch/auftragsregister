@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79198854-46dc-4d56-aaa2-1eda223c8ddd-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270217T225900Z
+SUMMARY:Eingabefrist: Belagserneuerungen 2027 SI Mittelland West
+DESCRIPTION:Auftraggeber: Tiefbauamt des Kantons Bern\nEingabefrist: 17.02.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/791
+ 98854-46dc-4d56-aaa2-1eda223c8ddd/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/79198854-46dc-4d56-aaa2-1eda223c8ddd
+URL:https://auftragsregister.ch/de/auftrag/79198854-46dc-4d56-aaa2-1eda223c
+ 8ddd/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Belagserneuerungen 2027 SI Mittelland West
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

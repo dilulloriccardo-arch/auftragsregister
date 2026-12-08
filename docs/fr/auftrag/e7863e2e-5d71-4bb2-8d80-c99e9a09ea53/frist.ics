@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7863e2e-5d71-4bb2-8d80-c99e9a09ea53-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Délai de remise : Services d'ingénierie informatique (DevSecOps
+ ) pour le Campus de cyberdéfense « armasuisse W+T »
+DESCRIPTION:Acheteur public : armasuisse Ressourcen und Support CC WTO\nD
+ élai de remise : 15.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/e7863e2e-5d71-4bb2-8d80-c99e9a09ea53/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/e7863e2e-5d
+ 71-4bb2-8d80-c99e9a09ea53
+URL:https://auftragsregister.ch/fr/auftrag/e7863e2e-5d71-4bb2-8d80-c99e9a09
+ ea53/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Services d'ingénierie informatique (DevSe
+ cOps) pour le Campus de cyberdéfense « armasuisse W+T »
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

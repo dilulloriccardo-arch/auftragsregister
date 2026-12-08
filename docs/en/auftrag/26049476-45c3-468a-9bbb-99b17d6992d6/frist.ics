@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26049476-45c3-468a-9bbb-99b17d6992d6-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Submission deadline: Prestations de services – Nettoyage des loca
+ ux
+DESCRIPTION:Public buyer: Services industriels de Genève\nSubmission deadl
+ ine: 25 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/26049476-45c3-468a-9bbb-99b17d6992d6/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/26049476-45c3-468a-9bbb-99b17d6992d6
+URL:https://auftragsregister.ch/en/auftrag/26049476-45c3-468a-9bbb-99b17d69
+ 92d6/
+LOCATION:Aire-la-Ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Prestations de services – Nettoyage des 
+ locaux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

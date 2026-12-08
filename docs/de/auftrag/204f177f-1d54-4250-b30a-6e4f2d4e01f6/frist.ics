@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:204f177f-1d54-4250-b30a-6e4f2d4e01f6-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Eingabefrist: Lieferung\, Bereitstellung und Wartung Speicherkompon
+ enten
+DESCRIPTION:Auftraggeber: Basler Verkehrs-Betriebe (BVB)\nEingabefrist: 16.
+ 02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 204f177f-1d54-4250-b30a-6e4f2d4e01f6/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/204f177f-1d54-4250-b30a-6e4f2d4e01f6
+URL:https://auftragsregister.ch/de/auftrag/204f177f-1d54-4250-b30a-6e4f2d4e
+ 01f6/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Lieferung\, Bereitstellung und Wartung Speicherko
+ mponenten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

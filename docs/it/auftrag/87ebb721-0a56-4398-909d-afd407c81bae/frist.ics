@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87ebb721-0a56-4398-909d-afd407c81bae-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270206T170000Z
+SUMMARY:Scadenza: Strategische Kommunikationsplattform
+DESCRIPTION:Ente pubblico: Staatskanzlei Aargau\, Kommunikationsdienst des 
+ Regierungsrats\nScadenza: 06.02.2027\, 18:00\nNel registro: https://auftra
+ gsregister.ch/it/auftrag/87ebb721-0a56-4398-909d-afd407c81bae/\nPubblicazi
+ one ufficiale: https://www.simap.ch/it/project-detail/87ebb721-0a56-4398-9
+ 09d-afd407c81bae
+URL:https://auftragsregister.ch/it/auftrag/87ebb721-0a56-4398-909d-afd407c8
+ 1bae/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Strategische Kommunikationsplattform
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

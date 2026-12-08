@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3068b3a-2704-466d-a2ca-500b8a6de466-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270218T225900Z
+SUMMARY:Scadenza: N01.10 MP-130060 - Upn.Oulens-Essert-Pittet+PUN - Vorbere
+ itungsarbeiten TP2 (ID 12198)
+DESCRIPTION:Ente pubblico: Office fédéral des routes OFROU\, Division Inf
+ rastructure routière Ouest\, filiale Estavayer-le-Lac\nScadenza: 18.02.20
+ 27\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/f3068b3a-
+ 2704-466d-a2ca-500b8a6de466/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/f3068b3a-2704-466d-a2ca-500b8a6de466
+URL:https://auftragsregister.ch/it/auftrag/f3068b3a-2704-466d-a2ca-500b8a6d
+ e466/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: N01.10 MP-130060 - Upn.Oulens-Essert-Pittet+PUN - Vor
+ bereitungsarbeiten TP2 (ID 12198)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

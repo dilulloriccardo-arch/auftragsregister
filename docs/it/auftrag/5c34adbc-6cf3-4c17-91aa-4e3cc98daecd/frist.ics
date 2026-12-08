@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c34adbc-6cf3-4c17-91aa-4e3cc98daecd-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Scadenza: Gesamtsanierung Gerechtigkeitsgasse 40\, Postgasse 31 + 3
+ 3 und Gerechtigkeitsgasse 42\, Postgasse 35 - BKP 287 Baureinigung
+DESCRIPTION:Ente pubblico: Burgergemeinde Bern\, Immobilien p.A. Domänenve
+ rwaltung\nScadenza: 29.01.2027\, 17:00\nNel registro: https://auftragsregi
+ ster.ch/it/auftrag/5c34adbc-6cf3-4c17-91aa-4e3cc98daecd/\nPubblicazione uf
+ ficiale: https://www.simap.ch/it/project-detail/5c34adbc-6cf3-4c17-91aa-4e
+ 3cc98daecd
+URL:https://auftragsregister.ch/it/auftrag/5c34adbc-6cf3-4c17-91aa-4e3cc98d
+ aecd/
+LOCATION:BErn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Gesamtsanierung Gerechtigkeitsgasse 40\, Postgasse 31
+  + 33 und Gerechtigkeitsgasse 42\, Postgasse 35 - BKP 287 Baureinigung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

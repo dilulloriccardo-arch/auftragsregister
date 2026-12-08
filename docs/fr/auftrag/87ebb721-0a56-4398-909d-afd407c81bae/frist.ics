@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87ebb721-0a56-4398-909d-afd407c81bae-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270206T170000Z
+SUMMARY:Délai de remise : Plateforme de planification stratégique
+DESCRIPTION:Acheteur public : Staatskanzlei Aargau\, Kommunikationsdienst
+  des Regierungsrats\nDélai de remise : 06.02.2027\, 18 h 00\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/87ebb721-0a56-4398-9
+ 09d-afd407c81bae/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/87ebb721-0a56-4398-909d-afd407c81bae
+URL:https://auftragsregister.ch/fr/auftrag/87ebb721-0a56-4398-909d-afd407c8
+ 1bae/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Plateforme de planification stratégique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

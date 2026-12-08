@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5ce26d3-c966-4f7b-bb2f-5a83c063d788-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Délai de remise : Laufen - Verlegung Naubrücke / Baumeisterarbe
+ iten SBB Bauwerke
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle Kanton Basel-La
+ ndschaft\nDélai de remise : 31.01.2027\, 23 h 59\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/f5ce26d3-c966-4f7b-bb2f-5a83c0
+ 63d788/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /f5ce26d3-c966-4f7b-bb2f-5a83c063d788
+URL:https://auftragsregister.ch/fr/auftrag/f5ce26d3-c966-4f7b-bb2f-5a83c063
+ d788/
+LOCATION:Laufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Laufen - Verlegung Naubrücke / Baumeister
+ arbeiten SBB Bauwerke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

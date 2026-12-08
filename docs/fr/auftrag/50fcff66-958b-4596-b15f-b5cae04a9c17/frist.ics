@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50fcff66-958b-4596-b15f-b5cae04a9c17-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Délai de remise : ZHAW WIN CT\, TL Neubau und Ersatzneubau\, 713
+ -02 diffractomètre à rayons X (XRD)
+DESCRIPTION:Acheteur public : Hochbauamt Kanton Zürich\, Baubereich C\nD
+ élai de remise : 12.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/50fcff66-958b-4596-b15f-b5cae04a9c17/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/50fcff66-95
+ 8b-4596-b15f-b5cae04a9c17
+URL:https://auftragsregister.ch/fr/auftrag/50fcff66-958b-4596-b15f-b5cae04a
+ 9c17/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ZHAW WIN CT\, TL Neubau und Ersatzneubau\,
+  713-02 diffractomètre à rayons X (XRD)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

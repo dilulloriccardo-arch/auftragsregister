@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d90ce107-e1ea-4fde-86d6-9680f3405dc2-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Eingabefrist: COMMUNE DE COMMUGNY – RENOVATION ENERGETIQUE DU COM
+ PLEXE SCOLAIRE\, IMMEUBLES D’HABITATIONS ET LOCAUX ANNEXES - 221.4 Fenê
+ tre en aluminium
+DESCRIPTION:Auftraggeber: Commune de Commugny - Bureau de l'Urbanisme\nEing
+ abefrist: 25.01.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.c
+ h/de/auftrag/d90ce107-e1ea-4fde-86d6-9680f3405dc2/\nAmtliche Publikation: 
+ https://www.simap.ch/de/project-detail/d90ce107-e1ea-4fde-86d6-9680f3405dc
+ 2
+URL:https://auftragsregister.ch/de/auftrag/d90ce107-e1ea-4fde-86d6-9680f340
+ 5dc2/
+LOCATION:COMMUGNY
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: COMMUNE DE COMMUGNY – RENOVATION ENERGETIQUE DU
+  COMPLEXE SCOLAIRE\, IMMEUBLES D’HABITATIONS ET LOCAUX ANNEXES - 221.4 F
+ enêtre en aluminium
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

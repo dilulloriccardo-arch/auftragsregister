@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dba33241-04c0-49f0-ac65-189622532ba7-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : Berneck\, Sanierung Feldmülistrasse
+DESCRIPTION:Acheteur public : Politische Gemeinde Berneck\nDélai de remi
+ se : 22.01.2027\, 12 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/dba33241-04c0-49f0-ac65-189622532ba7/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/dba33241-04c0-49f0-ac65-
+ 189622532ba7
+URL:https://auftragsregister.ch/fr/auftrag/dba33241-04c0-49f0-ac65-18962253
+ 2ba7/
+LOCATION:Berneck
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Berneck\, Sanierung Feldmülistrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Submission deadline: (b26007) Nacherfassung Flächen und Volumen
+DESCRIPTION:Public buyer: Bundesamt für Bauten und Logistik BBL\nSubmissio
+ n deadline: 8 Feb 2027\, 23:59\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/7d09f6ff-6c7e-4b7d-a146-4ccad4ac
+ 2752
+URL:https://auftragsregister.ch/en/auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac
+ 2752/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (b26007) Nacherfassung Flächen und Volume
+ n
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

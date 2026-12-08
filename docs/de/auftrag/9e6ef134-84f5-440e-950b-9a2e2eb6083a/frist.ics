@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e6ef134-84f5-440e-950b-9a2e2eb6083a-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270208T110000Z
+SUMMARY:Eingabefrist: Neubau Verwaltungsgebäude Tafers FR - BKP 211 Baumei
+ sterarbeiten
+DESCRIPTION:Auftraggeber: Gemeinde Tafers\nEingabefrist: 08.02.2027\, 12.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/9e6ef134-84f5-4
+ 40e-950b-9a2e2eb6083a/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/9e6ef134-84f5-440e-950b-9a2e2eb6083a
+URL:https://auftragsregister.ch/de/auftrag/9e6ef134-84f5-440e-950b-9a2e2eb6
+ 083a/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Verwaltungsgebäude Tafers FR - BKP 211 Ba
+ umeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

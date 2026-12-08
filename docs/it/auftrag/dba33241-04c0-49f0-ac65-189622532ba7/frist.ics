@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dba33241-04c0-49f0-ac65-189622532ba7-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Scadenza: Berneck\, Sanierung Feldmülistrasse
+DESCRIPTION:Ente pubblico: Politische Gemeinde Berneck\nScadenza: 22.01.202
+ 7\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/dba33241-0
+ 4c0-49f0-ac65-189622532ba7/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/dba33241-04c0-49f0-ac65-189622532ba7
+URL:https://auftragsregister.ch/it/auftrag/dba33241-04c0-49f0-ac65-18962253
+ 2ba7/
+LOCATION:Berneck
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Berneck\, Sanierung Feldmülistrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

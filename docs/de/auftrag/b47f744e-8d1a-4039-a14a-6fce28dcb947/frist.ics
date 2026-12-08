@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b47f744e-8d1a-4039-a14a-6fce28dcb947-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Eingabefrist: Contrat-Cadre de mandataires d’entretien 2027-2028 
+ - lot Parc Musées et Patrimoine et lot Parc Prisons - Prestations d’Éq
+ uipe de Projet (direction de projet et des travaux\, architecte et ingéni
+ eurs CVC-S-E-MCR)
+DESCRIPTION:Auftraggeber: Direction générale des immeubles et du patrimoi
+ ne (Altim Développement SA)\nEingabefrist: 29.01.2027\, 11.00 Uhr\nIm Re
+ gister: https://auftragsregister.ch/de/auftrag/b47f744e-8d1a-4039-a14a-6fc
+ e28dcb947/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/b
+ 47f744e-8d1a-4039-a14a-6fce28dcb947
+URL:https://auftragsregister.ch/de/auftrag/b47f744e-8d1a-4039-a14a-6fce28dc
+ b947/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Contrat-Cadre de mandataires d’entretien 2027-2
+ 028 - lot Parc Musées et Patrimoine et lot Parc Prisons - Prestations d
+ ’Équipe de Projet (direction de projet et des travaux\, architecte et i
+ ngénieurs CVC-S-E-MCR)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

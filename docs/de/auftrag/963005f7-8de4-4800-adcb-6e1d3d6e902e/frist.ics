@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:963005f7-8de4-4800-adcb-6e1d3d6e902e-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Eingabefrist: Projet d’extension du groupe scolaire - Marché de 
+ contracting énergétique pour la production de chaleur et d’eau chaude 
+ sanitaire par des PAC air / eau
+DESCRIPTION:Auftraggeber: Commune de Puplinge\nEingabefrist: 25.01.2027\, 1
+ 1.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/963005f7-8d
+ e4-4800-adcb-6e1d3d6e902e/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/963005f7-8de4-4800-adcb-6e1d3d6e902e
+URL:https://auftragsregister.ch/de/auftrag/963005f7-8de4-4800-adcb-6e1d3d6e
+ 902e/
+LOCATION:Puplinge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Projet d’extension du groupe scolaire - Marché
+  de contracting énergétique pour la production de chaleur et d’eau cha
+ ude sanitaire par des PAC air / eau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

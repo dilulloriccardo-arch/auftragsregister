@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f36d0df4-38a2-42b9-af49-615d94b091d8-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Scadenza: PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPECIAUX
+DESCRIPTION:Ente pubblico: Services industriels de Genève\nScadenza: 25.01
+ .2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/f36d0d
+ f4-38a2-42b9-af49-615d94b091d8/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/f36d0df4-38a2-42b9-af49-615d94b091d8
+URL:https://auftragsregister.ch/it/auftrag/f36d0df4-38a2-42b9-af49-615d94b0
+ 91d8/
+LOCATION:Aire-la-Ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPECIAUX
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

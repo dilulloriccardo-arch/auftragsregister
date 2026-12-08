@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:204f177f-1d54-4250-b30a-6e4f2d4e01f6-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Délai de remise : Livraison\, mise à disposition et maintenance
+  des composants de stockage
+DESCRIPTION:Acheteur public : Basler Verkehrs-Betriebe (BVB)\nDélai de r
+ emise : 16.02.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/204f177f-1d54-4250-b30a-6e4f2d4e01f6/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/204f177f-1d54-4250-b3
+ 0a-6e4f2d4e01f6
+URL:https://auftragsregister.ch/fr/auftrag/204f177f-1d54-4250-b30a-6e4f2d4e
+ 01f6/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Livraison\, mise à disposition et mainten
+ ance des composants de stockage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

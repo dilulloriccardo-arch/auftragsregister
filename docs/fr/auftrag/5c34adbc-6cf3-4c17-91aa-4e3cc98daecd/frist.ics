@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c34adbc-6cf3-4c17-91aa-4e3cc98daecd-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Délai de remise : Gesamtsanierung Gerechtigkeitsgasse 40\, Postg
+ asse 31 + 33 und Gerechtigkeitsgasse 42\, Postgasse 35 - BKP 287 Baureinig
+ ung
+DESCRIPTION:Acheteur public : Burgergemeinde Bern\, Immobilien p.A. Domä
+ nenverwaltung\nDélai de remise : 29.01.2027\, 17 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/5c34adbc-6cf3-4c17-91aa-4e
+ 3cc98daecd/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/5c34adbc-6cf3-4c17-91aa-4e3cc98daecd
+URL:https://auftragsregister.ch/fr/auftrag/5c34adbc-6cf3-4c17-91aa-4e3cc98d
+ aecd/
+LOCATION:BErn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gesamtsanierung Gerechtigkeitsgasse 40\, P
+ ostgasse 31 + 33 und Gerechtigkeitsgasse 42\, Postgasse 35 - BKP 287 Baure
+ inigung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

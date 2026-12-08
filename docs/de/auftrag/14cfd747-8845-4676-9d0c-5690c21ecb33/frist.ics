@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14cfd747-8845-4676-9d0c-5690c21ecb33-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270114T225900Z
+SUMMARY:Eingabefrist: BKP 230.6 Elektro Los 6 / Elektroinstalltionen
+DESCRIPTION:Auftraggeber: brügger architekten ag\nEingabefrist: 14.01.2027
+ \, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/14cfd74
+ 7-8845-4676-9d0c-5690c21ecb33/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/14cfd747-8845-4676-9d0c-5690c21ecb33
+URL:https://auftragsregister.ch/de/auftrag/14cfd747-8845-4676-9d0c-5690c21e
+ cb33/
+LOCATION:Interlaken
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 230.6 Elektro Los 6 / Elektroinstalltionen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

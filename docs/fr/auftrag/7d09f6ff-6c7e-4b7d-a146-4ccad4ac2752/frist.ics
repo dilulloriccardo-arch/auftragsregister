@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Délai de remise : (b26007) Saisie rétrospective des surfaces et
+  des volumes
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 08.02.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/7d09f6ff-6c7e
+ -4b7d-a146-4ccad4ac2752
+URL:https://auftragsregister.ch/fr/auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac
+ 2752/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26007) Saisie rétrospective des surface
+ s et des volumes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

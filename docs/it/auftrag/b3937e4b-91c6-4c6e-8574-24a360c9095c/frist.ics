@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3937e4b-91c6-4c6e-8574-24a360c9095c-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Scadenza: (26257) 105 IT Dienstleistungen im Bereich Support und Sy
+ stemadministration
+DESCRIPTION:Ente pubblico: Schweizerisches Bundesgericht\nScadenza: 27.01.2
+ 027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/b3937e4b
+ -91c6-4c6e-8574-24a360c9095c/\nPubblicazione ufficiale: https://www.simap.
+ ch/it/project-detail/b3937e4b-91c6-4c6e-8574-24a360c9095c
+URL:https://auftragsregister.ch/it/auftrag/b3937e4b-91c6-4c6e-8574-24a360c9
+ 095c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: (26257) 105 IT Dienstleistungen im Bereich Support un
+ d Systemadministration
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

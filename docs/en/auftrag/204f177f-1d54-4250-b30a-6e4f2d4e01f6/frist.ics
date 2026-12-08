@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:204f177f-1d54-4250-b30a-6e4f2d4e01f6-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Submission deadline: Lieferung\, Bereitstellung und Wartung Speiche
+ rkomponenten
+DESCRIPTION:Public buyer: Basler Verkehrs-Betriebe (BVB)\nSubmission deadli
+ ne: 16 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/204f177f-1d54-4250-b30a-6e4f2d4e01f6/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/204f177f-1d54-4250-b30a-6e4f2d4e01f6
+URL:https://auftragsregister.ch/en/auftrag/204f177f-1d54-4250-b30a-6e4f2d4e
+ 01f6/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lieferung\, Bereitstellung und Wartung Spe
+ icherkomponenten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

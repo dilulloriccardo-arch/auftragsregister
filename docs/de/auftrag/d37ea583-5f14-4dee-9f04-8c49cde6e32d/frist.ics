@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d37ea583-5f14-4dee-9f04-8c49cde6e32d-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: Rénovation énergétique des ensembles immobiliers -
+  Route du Grand-Lancy 66-70 & Chemin des Vignes 26 - Prestations architect
+ e\, Ingénieur CVR\, Physicien du bâtiment - Phases SIA 31 à 53
+DESCRIPTION:Auftraggeber: Ville de Lancy - Service des travaux et de l'éne
+ rgie (STE)\nEingabefrist: 05.02.2027\, 12.00 Uhr\nIm Register: https://au
+ ftragsregister.ch/de/auftrag/d37ea583-5f14-4dee-9f04-8c49cde6e32d/\nAmtlic
+ he Publikation: https://www.simap.ch/de/project-detail/d37ea583-5f14-4dee-
+ 9f04-8c49cde6e32d
+URL:https://auftragsregister.ch/de/auftrag/d37ea583-5f14-4dee-9f04-8c49cde6
+ e32d/
+LOCATION:Route du Grand-Lancy 66-70 / Chemin des Vignes 26
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rénovation énergétique des ensembles immobilie
+ rs - Route du Grand-Lancy 66-70 & Chemin des Vignes 26 - Prestations archi
+ tecte\, Ingénieur CVR\, Physicien du bâtiment - Phases SIA 31 à 53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

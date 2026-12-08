@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3068b3a-2704-466d-a2ca-500b8a6de466-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270218T225900Z
+SUMMARY:Délai de remise : N01.10 MP-130060 - Upn.Oulens-Essert-Pittet+PU
+ N - Vorbereitungsarbeiten TP2 (ID 12198)
+DESCRIPTION:Acheteur public : Office fédéral des routes OFROU\, Divisio
+ n Infrastructure routière Ouest\, filiale Estavayer-le-Lac\nDélai de rem
+ ise : 18.02.2027\, 23 h 59\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/f3068b3a-2704-466d-a2ca-500b8a6de466/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/f3068b3a-2704-466d-a2ca
+ -500b8a6de466
+URL:https://auftragsregister.ch/fr/auftrag/f3068b3a-2704-466d-a2ca-500b8a6d
+ e466/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : N01.10 MP-130060 - Upn.Oulens-Essert-Pitte
+ t+PUN - Vorbereitungsarbeiten TP2 (ID 12198)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50fcff66-958b-4596-b15f-b5cae04a9c17-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Submission deadline: ZHAW WIN CT\, TL Neubau und Ersatzneubau\, 713
+ -02 Röntgendiffraktometer (XRD)
+DESCRIPTION:Public buyer: Hochbauamt Kanton Zürich\, Baubereich C\nSubmiss
+ ion deadline: 12 Feb 2027\, 16:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/50fcff66-958b-4596-b15f-b5cae04a9c17/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/50fcff66-958b-4596-b15f-b5cae
+ 04a9c17
+URL:https://auftragsregister.ch/en/auftrag/50fcff66-958b-4596-b15f-b5cae04a
+ 9c17/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ZHAW WIN CT\, TL Neubau und Ersatzneubau\,
+  713-02 Röntgendiffraktometer (XRD)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a24c0622-995f-4493-9748-cc1e105f8b64-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270108T103000Z
+SUMMARY:Scadenza: Appel d'offres : "Acquisition en contrat-cadre de mobilie
+ rs scolaires"
+DESCRIPTION:Ente pubblico: Direction des achats et de la logistique (DAL)\n
+ Scadenza: 08.01.2027\, 11:30\nNel registro: https://auftragsregister.ch/it
+ /auftrag/a24c0622-995f-4493-9748-cc1e105f8b64/\nPubblicazione ufficiale: h
+ ttps://www.simap.ch/it/project-detail/a24c0622-995f-4493-9748-cc1e105f8b64
+URL:https://auftragsregister.ch/it/auftrag/a24c0622-995f-4493-9748-cc1e105f
+ 8b64/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Appel d'offres : "Acquisition en contrat-cadre de mob
+ iliers scolaires"
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

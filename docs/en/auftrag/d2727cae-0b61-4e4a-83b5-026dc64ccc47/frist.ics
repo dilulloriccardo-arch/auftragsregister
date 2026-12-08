@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2727cae-0b61-4e4a-83b5-026dc64ccc47-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T210000Z
+SUMMARY:Submission deadline: Planung und Durchführung von Werbekampagnen
+DESCRIPTION:Public buyer: Schweizer Salinen AG\nSubmission deadline: 25 Ja
+ n 2027\, 22:00\nIn the register: https://auftragsregister.ch/en/auftrag/d
+ 2727cae-0b61-4e4a-83b5-026dc64ccc47/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/d2727cae-0b61-4e4a-83b5-026dc64ccc47
+URL:https://auftragsregister.ch/en/auftrag/d2727cae-0b61-4e4a-83b5-026dc64c
+ cc47/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Planung und Durchführung von Werbekampagn
+ en
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

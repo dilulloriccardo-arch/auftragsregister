@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24308c65-18a5-4030-8391-5ea6e5ca352a-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Scadenza: Construction d'un immeuble de logements et commerces GDR9
+DESCRIPTION:Ente pubblico: Lp&Co développement SA\nScadenza: 29.01.2027\, 
+ 11:00\nNel registro: https://auftragsregister.ch/it/auftrag/24308c65-18a5-
+ 4030-8391-5ea6e5ca352a/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/24308c65-18a5-4030-8391-5ea6e5ca352a
+URL:https://auftragsregister.ch/it/auftrag/24308c65-18a5-4030-8391-5ea6e5ca
+ 352a/
+LOCATION:Gland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Construction d'un immeuble de logements et commerces 
+ GDR9
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

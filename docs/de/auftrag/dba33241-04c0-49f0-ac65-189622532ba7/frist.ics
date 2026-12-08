@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dba33241-04c0-49f0-ac65-189622532ba7-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Eingabefrist: Berneck\, Sanierung Feldmülistrasse
+DESCRIPTION:Auftraggeber: Politische Gemeinde Berneck\nEingabefrist: 22.01.
+ 2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/dba
+ 33241-04c0-49f0-ac65-189622532ba7/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/dba33241-04c0-49f0-ac65-189622532ba7
+URL:https://auftragsregister.ch/de/auftrag/dba33241-04c0-49f0-ac65-18962253
+ 2ba7/
+LOCATION:Berneck
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Berneck\, Sanierung Feldmülistrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

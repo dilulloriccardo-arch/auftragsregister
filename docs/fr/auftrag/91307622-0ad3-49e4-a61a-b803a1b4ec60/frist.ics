@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91307622-0ad3-49e4-a61a-b803a1b4ec60-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270222T150000Z
+SUMMARY:Délai de remise : Enquête statistique SOMED & Spitex dans le ca
+ nton de Zurich pour les années 2028-2031
+DESCRIPTION:Acheteur public : Gesundheitsdirektion Kanton Zürich\nDélai
+  de remise : 22.02.2027\, 16 h 00\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/91307622-0ad3-49e4-a61a-b803a1b4ec60/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/91307622-0ad3-49
+ e4-a61a-b803a1b4ec60
+URL:https://auftragsregister.ch/fr/auftrag/91307622-0ad3-49e4-a61a-b803a1b4
+ ec60/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Enquête statistique SOMED & Spitex dans l
+ e canton de Zurich pour les années 2028-2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

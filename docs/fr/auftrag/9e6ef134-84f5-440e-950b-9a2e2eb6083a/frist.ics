@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e6ef134-84f5-440e-950b-9a2e2eb6083a-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270208T110000Z
+SUMMARY:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP 211
+  Baumeisterarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Tafers\nDélai de remise : 08.02
+ .2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/9e6ef134-84f5-440e-950b-9a2e2eb6083a/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/9e6ef134-84f5-440e-950b-9a2e2eb6083a
+URL:https://auftragsregister.ch/fr/auftrag/9e6ef134-84f5-440e-950b-9a2e2eb6
+ 083a/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP
+  211 Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

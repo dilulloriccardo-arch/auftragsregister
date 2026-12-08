@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91307622-0ad3-49e4-a61a-b803a1b4ec60-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270222T150000Z
+SUMMARY:Eingabefrist: Statistische Erhebung SOMED & Spitex im Kanton Züric
+ h für die Jahre 2028-2031
+DESCRIPTION:Auftraggeber: Gesundheitsdirektion Kanton Zürich\nEingabefrist
+ : 22.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/91307622-0ad3-49e4-a61a-b803a1b4ec60/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/91307622-0ad3-49e4-a61a-b803a1b4ec60
+URL:https://auftragsregister.ch/de/auftrag/91307622-0ad3-49e4-a61a-b803a1b4
+ ec60/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Statistische Erhebung SOMED & Spitex im Kanton Z
+ ürich für die Jahre 2028-2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26049476-45c3-468a-9bbb-99b17d6992d6-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Scadenza: Prestations de services – Nettoyage des locaux
+DESCRIPTION:Ente pubblico: Services industriels de Genève\nScadenza: 25.01
+ .2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/260494
+ 76-45c3-468a-9bbb-99b17d6992d6/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/26049476-45c3-468a-9bbb-99b17d6992d6
+URL:https://auftragsregister.ch/it/auftrag/26049476-45c3-468a-9bbb-99b17d69
+ 92d6/
+LOCATION:Aire-la-Ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Prestations de services – Nettoyage des locaux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7863e2e-5d71-4bb2-8d80-c99e9a09ea53-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Submission deadline: IT Engineering Services (DevSecOps) for the "a
+ rmasuisse W+T" Cyber Defence Campus
+DESCRIPTION:Public buyer: armasuisse Ressourcen und Support CC WTO\nSubmiss
+ ion deadline: 15 Feb 2027\, 16:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/e7863e2e-5d71-4bb2-8d80-c99e9a09ea53/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/e7863e2e-5d71-4bb2-8d80-c99e9
+ a09ea53
+URL:https://auftragsregister.ch/en/auftrag/e7863e2e-5d71-4bb2-8d80-c99e9a09
+ ea53/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IT Engineering Services (DevSecOps) for th
+ e "armasuisse W+T" Cyber Defence Campus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

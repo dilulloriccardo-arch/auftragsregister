@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3937e4b-91c6-4c6e-8574-24a360c9095c-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Submission deadline: (26257) 105 IT Dienstleistungen im Bereich Sup
+ port und Systemadministration
+DESCRIPTION:Public buyer: Schweizerisches Bundesgericht\nSubmission deadlin
+ e: 27 Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/
+ auftrag/b3937e4b-91c6-4c6e-8574-24a360c9095c/\nOfficial publication: https
+ ://www.simap.ch/en/project-detail/b3937e4b-91c6-4c6e-8574-24a360c9095c
+URL:https://auftragsregister.ch/en/auftrag/b3937e4b-91c6-4c6e-8574-24a360c9
+ 095c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (26257) 105 IT Dienstleistungen im Bereich
+  Support und Systemadministration
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

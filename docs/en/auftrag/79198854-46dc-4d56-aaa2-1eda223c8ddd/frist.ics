@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79198854-46dc-4d56-aaa2-1eda223c8ddd-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270217T225900Z
+SUMMARY:Submission deadline: Belagserneuerungen 2027 SI Mittelland West
+DESCRIPTION:Public buyer: Tiefbauamt des Kantons Bern\nSubmission deadline:
+  17 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/79198854-46dc-4d56-aaa2-1eda223c8ddd/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/79198854-46dc-4d56-aaa2-1eda223c8ddd
+URL:https://auftragsregister.ch/en/auftrag/79198854-46dc-4d56-aaa2-1eda223c
+ 8ddd/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Belagserneuerungen 2027 SI Mittelland West
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

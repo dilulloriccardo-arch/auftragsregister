@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41e8cdc7-816b-45a8-986e-108d544473ff-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Eingabefrist: Chef de Projet PRA @EPFL
+DESCRIPTION:Auftraggeber: EPFL - Service des Achats\nEingabefrist: 18.01.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/41e8c
+ dc7-816b-45a8-986e-108d544473ff/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/41e8cdc7-816b-45a8-986e-108d544473ff
+URL:https://auftragsregister.ch/de/auftrag/41e8cdc7-816b-45a8-986e-108d5444
+ 73ff/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Chef de Projet PRA @EPFL
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2727cae-0b61-4e4a-83b5-026dc64ccc47-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T210000Z
+SUMMARY:Scadenza: Planung und Durchführung von Werbekampagnen
+DESCRIPTION:Ente pubblico: Schweizer Salinen AG\nScadenza: 25.01.2027\, 22:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/d2727cae-0b61-4e4
+ a-83b5-026dc64ccc47/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/d2727cae-0b61-4e4a-83b5-026dc64ccc47
+URL:https://auftragsregister.ch/it/auftrag/d2727cae-0b61-4e4a-83b5-026dc64c
+ cc47/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Planung und Durchführung von Werbekampagnen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

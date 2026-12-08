@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87ebb721-0a56-4398-909d-afd407c81bae-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270206T170000Z
+SUMMARY:Submission deadline: Strategic Communications Platform
+DESCRIPTION:Public buyer: Staatskanzlei Aargau\, Kommunikationsdienst des R
+ egierungsrats\nSubmission deadline: 6 Feb 2027\, 18:00\nIn the register:
+  https://auftragsregister.ch/en/auftrag/87ebb721-0a56-4398-909d-afd407c81b
+ ae/\nOfficial publication: https://www.simap.ch/en/project-detail/87ebb721
+ -0a56-4398-909d-afd407c81bae
+URL:https://auftragsregister.ch/en/auftrag/87ebb721-0a56-4398-909d-afd407c8
+ 1bae/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Strategic Communications Platform
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

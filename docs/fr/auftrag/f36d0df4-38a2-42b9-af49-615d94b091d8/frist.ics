@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f36d0df4-38a2-42b9-af49-615d94b091d8-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Délai de remise : PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPEC
+ IAUX
+DESCRIPTION:Acheteur public : Services industriels de Genève\nDélai de 
+ remise : 25.01.2027\, 16 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/f36d0df4-38a2-42b9-af49-615d94b091d8/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/f36d0df4-38a2-42b9-a
+ f49-615d94b091d8
+URL:https://auftragsregister.ch/fr/auftrag/f36d0df4-38a2-42b9-af49-615d94b0
+ 91d8/
+LOCATION:Aire-la-Ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX 
+ SPECIAUX
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

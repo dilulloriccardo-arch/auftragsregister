@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:243d694a-8c87-4f3b-8bc4-7c86b27cd888-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T140000Z
+SUMMARY:Submission deadline: Maschinelle Gleisregulierung (Stopfen) 2028-20
+ 32
+DESCRIPTION:Public buyer: Schweizerische Südostbahn AG (SOB) F&S-LOG-E\nSu
+ bmission deadline: 25 Jan 2027\, 15:00\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/243d694a-8c87-4f3b-8bc4-7c86b27cd888/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/243d694a-8c87-4f3b-8bc4-
+ 7c86b27cd888
+URL:https://auftragsregister.ch/en/auftrag/243d694a-8c87-4f3b-8bc4-7c86b27c
+ d888/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Maschinelle Gleisregulierung (Stopfen) 202
+ 8-2032
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

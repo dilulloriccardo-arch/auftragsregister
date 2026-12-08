@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a24c0622-995f-4493-9748-cc1e105f8b64-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270108T103000Z
+SUMMARY:Submission deadline: Appel d'offres : "Acquisition en contrat-cadre
+  de mobiliers scolaires"
+DESCRIPTION:Public buyer: Direction des achats et de la logistique (DAL)\nS
+ ubmission deadline: 8 Jan 2027\, 11:30\nIn the register: https://auftrag
+ sregister.ch/en/auftrag/a24c0622-995f-4493-9748-cc1e105f8b64/\nOfficial pu
+ blication: https://www.simap.ch/en/project-detail/a24c0622-995f-4493-9748-
+ cc1e105f8b64
+URL:https://auftragsregister.ch/en/auftrag/a24c0622-995f-4493-9748-cc1e105f
+ 8b64/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Appel d'offres : "Acquisition en contrat-c
+ adre de mobiliers scolaires"
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

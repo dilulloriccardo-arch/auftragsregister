@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3937e4b-91c6-4c6e-8574-24a360c9095c-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Délai de remise : (26257) 105 Prestations de services TI dans le
+  domaine du support et de l’administration des systèmes
+DESCRIPTION:Acheteur public : Schweizerisches Bundesgericht\nDélai de re
+ mise : 27.01.2027\, 23 h 59\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/b3937e4b-91c6-4c6e-8574-24a360c9095c/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/b3937e4b-91c6-4c6e-857
+ 4-24a360c9095c
+URL:https://auftragsregister.ch/fr/auftrag/b3937e4b-91c6-4c6e-8574-24a360c9
+ 095c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (26257) 105 Prestations de services TI dan
+ s le domaine du support et de l’administration des systèmes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

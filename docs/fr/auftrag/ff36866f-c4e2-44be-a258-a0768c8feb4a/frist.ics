@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff36866f-c4e2-44be-a258-a0768c8feb4a-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270127T100000Z
+SUMMARY:Délai de remise : Ecole du Mervelet (2388TI) équipement salle d
+ e gym
+DESCRIPTION:Acheteur public : Unité soumissions - Département de l'amé
+ nagement\, des constructions et de la mobilité (DACM) de la Ville de Gen
+ ève\nDélai de remise : 27.01.2027\, 11 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/ff36866f-c4e2-44be-a258-a0768c8feb4
+ a/\nPublication officielle : https://www.simap.ch/fr/project-detail/ff36
+ 866f-c4e2-44be-a258-a0768c8feb4a
+URL:https://auftragsregister.ch/fr/auftrag/ff36866f-c4e2-44be-a258-a0768c8f
+ eb4a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ecole du Mervelet (2388TI) équipement sal
+ le de gym
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

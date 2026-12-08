@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:524bf566-dc8f-434b-9f7f-9d9491cb1eaf-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270115T225500Z
+SUMMARY:Délai de remise : Travaux de construction à Bubendorf.
+DESCRIPTION:Acheteur public : Strategischer Einkauf EBL\, Öffentliche Be
+ schaffung\nDélai de remise : 15.01.2027\, 23 h 55\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/524bf566-dc8f-434b-9f7f-9d9491
+ cb1eaf/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /524bf566-dc8f-434b-9f7f-9d9491cb1eaf
+URL:https://auftragsregister.ch/fr/auftrag/524bf566-dc8f-434b-9f7f-9d9491cb
+ 1eaf/
+LOCATION:Bubendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Travaux de construction à Bubendorf.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

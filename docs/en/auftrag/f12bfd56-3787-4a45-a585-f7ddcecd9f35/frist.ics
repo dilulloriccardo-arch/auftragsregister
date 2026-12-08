@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f12bfd56-3787-4a45-a585-f7ddcecd9f35-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Submission deadline: Belagserneuerungen 2027 SI Mittelland Ost
+DESCRIPTION:Public buyer: Tiefbauamt des Kantons Bern\nSubmission deadline:
+  12 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/f12bfd56-3787-4a45-a585-f7ddcecd9f35/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/f12bfd56-3787-4a45-a585-f7ddcecd9f35
+URL:https://auftragsregister.ch/en/auftrag/f12bfd56-3787-4a45-a585-f7ddcecd
+ 9f35/
+LOCATION:Münsingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Belagserneuerungen 2027 SI Mittelland Ost
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

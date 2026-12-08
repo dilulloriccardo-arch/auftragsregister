@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Eingabefrist: (b26007) Nacherfassung Flächen und Volumen
+DESCRIPTION:Auftraggeber: Bundesamt für Bauten und Logistik BBL\nEingabefr
+ ist: 08.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/7d09f6ff-6c7e-4b7d-a146-4ccad4ac2752
+URL:https://auftragsregister.ch/de/auftrag/7d09f6ff-6c7e-4b7d-a146-4ccad4ac
+ 2752/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (b26007) Nacherfassung Flächen und Volumen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

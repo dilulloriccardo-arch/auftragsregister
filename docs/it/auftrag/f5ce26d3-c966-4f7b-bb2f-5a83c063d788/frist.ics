@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5ce26d3-c966-4f7b-bb2f-5a83c063d788-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Scadenza: Laufen - Verlegung Naubrücke / Baumeisterarbeiten SBB Ba
+ uwerke
+DESCRIPTION:Ente pubblico: Zentrale Beschaffungsstelle Kanton Basel-Landsch
+ aft\nScadenza: 31.01.2027\, 23:59\nNel registro: https://auftragsregister.
+ ch/it/auftrag/f5ce26d3-c966-4f7b-bb2f-5a83c063d788/\nPubblicazione ufficia
+ le: https://www.simap.ch/it/project-detail/f5ce26d3-c966-4f7b-bb2f-5a83c06
+ 3d788
+URL:https://auftragsregister.ch/it/auftrag/f5ce26d3-c966-4f7b-bb2f-5a83c063
+ d788/
+LOCATION:Laufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Laufen - Verlegung Naubrücke / Baumeisterarbeiten SB
+ B Bauwerke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

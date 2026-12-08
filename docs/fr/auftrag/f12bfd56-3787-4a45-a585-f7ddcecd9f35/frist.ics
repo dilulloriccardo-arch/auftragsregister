@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f12bfd56-3787-4a45-a585-f7ddcecd9f35-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : Réfection des revêtements 2027 SI Mittelland
+  Est
+DESCRIPTION:Acheteur public : Tiefbauamt des Kantons Bern\nDélai de remi
+ se : 12.02.2027\, 23 h 59\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/f12bfd56-3787-4a45-a585-f7ddcecd9f35/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/f12bfd56-3787-4a45-a585-
+ f7ddcecd9f35
+URL:https://auftragsregister.ch/fr/auftrag/f12bfd56-3787-4a45-a585-f7ddcecd
+ 9f35/
+LOCATION:Münsingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Réfection des revêtements 2027 SI Mittel
+ land Est
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

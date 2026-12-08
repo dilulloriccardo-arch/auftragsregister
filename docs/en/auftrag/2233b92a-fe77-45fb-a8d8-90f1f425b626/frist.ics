@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2233b92a-fe77-45fb-a8d8-90f1f425b626-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Submission deadline: Centre de Compétences Sécuritaires de Lausan
+ ne Gare (731-CCS)
+DESCRIPTION:Public buyer: Etat de Vaud-DEIEP-DGIP\nSubmission deadline: 29
+  Jan 2027\, 11:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/2233b92a-fe77-45fb-a8d8-90f1f425b626/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/2233b92a-fe77-45fb-a8d8-90f1f425b626
+URL:https://auftragsregister.ch/en/auftrag/2233b92a-fe77-45fb-a8d8-90f1f425
+ b626/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Centre de Compétences Sécuritaires de La
+ usanne Gare (731-CCS)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

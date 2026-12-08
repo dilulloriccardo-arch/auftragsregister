@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f36d0df4-38a2-42b9-af49-615d94b091d8-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Eingabefrist: PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPECIAUX
+DESCRIPTION:Auftraggeber: Services industriels de Genève\nEingabefrist: 25
+ .01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /f36d0df4-38a2-42b9-af49-615d94b091d8/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/f36d0df4-38a2-42b9-af49-615d94b091d8
+URL:https://auftragsregister.ch/de/auftrag/f36d0df4-38a2-42b9-af49-615d94b0
+ 91d8/
+LOCATION:Aire-la-Ville
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPECIAU
+ X
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

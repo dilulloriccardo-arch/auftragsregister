@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:524bf566-dc8f-434b-9f7f-9d9491cb1eaf-frist@auftragsregister.ch
+DTSTAMP:20261208T000000Z
+SEQUENCE:0
+DTSTART:20270115T225500Z
+SUMMARY:Submission deadline: Baumeisterarbeiten Bubendorf UW Dreilinden.
+DESCRIPTION:Public buyer: Strategischer Einkauf EBL\, Öffentliche Beschaff
+ ung\nSubmission deadline: 15 Jan 2027\, 23:55\nIn the register: https://
+ auftragsregister.ch/en/auftrag/524bf566-dc8f-434b-9f7f-9d9491cb1eaf/\nOffi
+ cial publication: https://www.simap.ch/en/project-detail/524bf566-dc8f-434
+ b-9f7f-9d9491cb1eaf
+URL:https://auftragsregister.ch/en/auftrag/524bf566-dc8f-434b-9f7f-9d9491cb
+ 1eaf/
+LOCATION:Bubendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Baumeisterarbeiten Bubendorf UW Dreilinden
+ .
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
