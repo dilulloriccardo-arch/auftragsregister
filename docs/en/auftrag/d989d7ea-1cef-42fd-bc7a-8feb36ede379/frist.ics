@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d989d7ea-1cef-42fd-bc7a-8feb36ede379-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270119T160000Z
+SUMMARY:Submission deadline: Réhabilitation du collège d'Yvorne - CFC 246
+  - installation frigorifique\, congélateur communal
+DESCRIPTION:Public buyer: Commune d'Yvorne (dom-aa)\nSubmission deadline: 1
+ 9 Jan 2027\, 17:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/d989d7ea-1cef-42fd-bc7a-8feb36ede379/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/d989d7ea-1cef-42fd-bc7a-8feb36ede379
+URL:https://auftragsregister.ch/en/auftrag/d989d7ea-1cef-42fd-bc7a-8feb36ed
+ e379/
+LOCATION:Yvorne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Réhabilitation du collège d'Yvorne - CFC
+  246 - installation frigorifique\, congélateur communal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

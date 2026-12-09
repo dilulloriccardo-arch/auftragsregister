@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5db873ff-c219-42f8-b031-762930c9237f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T160000Z
+SUMMARY:Délai de remise : Kanalsanierung Busgarage Hagenholz
+DESCRIPTION:Acheteur public : Verkehrsbetriebe Zürich (VBZ)\nDélai de r
+ emise : 25.01.2027\, 17 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/5db873ff-c219-42f8-b031-762930c9237f/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/5db873ff-c219-42f8-b0
+ 31-762930c9237f
+URL:https://auftragsregister.ch/fr/auftrag/5db873ff-c219-42f8-b031-762930c9
+ 237f/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kanalsanierung Busgarage Hagenholz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

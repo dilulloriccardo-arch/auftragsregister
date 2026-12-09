@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d989d7ea-1cef-42fd-bc7a-8feb36ede379-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270119T160000Z
+SUMMARY:Délai de remise : Réhabilitation du collège d'Yvorne - CFC 246
+  - installation frigorifique\, congélateur communal
+DESCRIPTION:Acheteur public : Commune d'Yvorne (dom-aa)\nDélai de remise
+  : 19.01.2027\, 17 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/d989d7ea-1cef-42fd-bc7a-8feb36ede379/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/d989d7ea-1cef-42fd-bc7a-8f
+ eb36ede379
+URL:https://auftragsregister.ch/fr/auftrag/d989d7ea-1cef-42fd-bc7a-8feb36ed
+ e379/
+LOCATION:Yvorne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Réhabilitation du collège d'Yvorne - CFC
+  246 - installation frigorifique\, congélateur communal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

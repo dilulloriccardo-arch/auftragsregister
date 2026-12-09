@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2307be2e-4a0d-4fb0-96b1-fdaf104442c8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Délai de remise : Neubau SWL und NWL Oberer Wässertenweg Grabs
+DESCRIPTION:Acheteur public : Politische Gemeinde Grabs\nDélai de remise
+  : 03.02.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/2307be2e-4a0d-4fb0-96b1-fdaf104442c8/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/2307be2e-4a0d-4fb0-96b1-fd
+ af104442c8
+URL:https://auftragsregister.ch/fr/auftrag/2307be2e-4a0d-4fb0-96b1-fdaf1044
+ 42c8/
+LOCATION:Grabs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau SWL und NWL Oberer Wässertenweg Gr
+ abs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

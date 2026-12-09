@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7586274f-3ff5-45c9-89b8-94e86e1c3818-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270126T160000Z
+SUMMARY:Délai de remise : Ausbau Fernwärmenetz Stadt Bern: Aufwertungsm
+ assnahmen im Strassenraum\, Eigerplatz\, 211
+DESCRIPTION:Acheteur public : Fachstelle Beschaffungswesen Stadt Bern\nD
+ élai de remise : 26.01.2027\, 17 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/7586274f-3ff5-45c9-89b8-94e86e1c3818/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/7586274f-3f
+ f5-45c9-89b8-94e86e1c3818
+URL:https://auftragsregister.ch/fr/auftrag/7586274f-3ff5-45c9-89b8-94e86e1c
+ 3818/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausbau Fernwärmenetz Stadt Bern: Aufwertu
+ ngsmassnahmen im Strassenraum\, Eigerplatz\, 211
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

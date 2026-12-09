@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2307be2e-4a0d-4fb0-96b1-fdaf104442c8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Submission deadline: Neubau SWL und NWL Oberer Wässertenweg Grabs
+DESCRIPTION:Public buyer: Politische Gemeinde Grabs\nSubmission deadline: 3
+  Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/2307be2e-4a0d-4fb0-96b1-fdaf104442c8/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/2307be2e-4a0d-4fb0-96b1-fdaf104442c8
+URL:https://auftragsregister.ch/en/auftrag/2307be2e-4a0d-4fb0-96b1-fdaf1044
+ 42c8/
+LOCATION:Grabs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau SWL und NWL Oberer Wässertenweg Gr
+ abs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

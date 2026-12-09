@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dafc59bd-a6fa-4d48-abca-e81f39b349e5-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:Eingabefrist: 46026.01 / 591-01 Architektur (Machbarkeitsstudie)\, 
+ StaZH Y20 Staatsarchiv\, Erweiterung Bau 4
+DESCRIPTION:Auftraggeber: Hochbauamt Baubereich A\nEingabefrist: 11.01.2027
+ \, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/dafc59b
+ d-a6fa-4d48-abca-e81f39b349e5/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/dafc59bd-a6fa-4d48-abca-e81f39b349e5
+URL:https://auftragsregister.ch/de/auftrag/dafc59bd-a6fa-4d48-abca-e81f39b3
+ 49e5/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 46026.01 / 591-01 Architektur (Machbarkeitsstudie
+ )\, StaZH Y20 Staatsarchiv\, Erweiterung Bau 4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

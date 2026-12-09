@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cbf394c-c1a4-4614-baaf-ab9554e6e417-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270120T080000Z
+SUMMARY:Eingabefrist: IWB\, TBA Ingenieurdienstleistung Arnold Böcklin-Str
+ asse MP 3664
+DESCRIPTION:Auftraggeber: IWB Industrielle Werke Basel\nEingabefrist: 20.01
+ .2027\, 9.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/6cb
+ f394c-c1a4-4614-baaf-ab9554e6e417/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/6cbf394c-c1a4-4614-baaf-ab9554e6e417
+URL:https://auftragsregister.ch/de/auftrag/6cbf394c-c1a4-4614-baaf-ab9554e6
+ e417/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: IWB\, TBA Ingenieurdienstleistung Arnold Böcklin
+ -Strasse MP 3664
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

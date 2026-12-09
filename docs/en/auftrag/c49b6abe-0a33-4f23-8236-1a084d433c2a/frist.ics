@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c49b6abe-0a33-4f23-8236-1a084d433c2a-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270217T140000Z
+SUMMARY:Submission deadline: CFF SA - Contrat-cadre - GIS-OP RWT 2027
+DESCRIPTION:Public buyer: SBB CFF FFS Achats projets de construction Régio
+ n Ouest\nSubmission deadline: 17 Feb 2027\, 15:00\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/c49b6abe-0a33-4f23-8236-1a084d433c2a/\n
+ Official publication: https://www.simap.ch/en/project-detail/c49b6abe-0a33
+ -4f23-8236-1a084d433c2a
+URL:https://auftragsregister.ch/en/auftrag/c49b6abe-0a33-4f23-8236-1a084d43
+ 3c2a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: CFF SA - Contrat-cadre - GIS-OP RWT 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

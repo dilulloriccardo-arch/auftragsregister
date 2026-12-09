@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abc01fdb-4d7d-4149-8309-bec1260336d8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Submission deadline: BKP 225.4 Brandschutzverkleidungen und dgl. - 
+ Neubau Hallenbad Oberdorf
+DESCRIPTION:Public buyer: Stadt Dübendorf - Stabstelle Stadtplanung\nSubmi
+ ssion deadline: 18 Jan 2027\, 16:00\nIn the register: https://auftragsre
+ gister.ch/en/auftrag/abc01fdb-4d7d-4149-8309-bec1260336d8/\nOfficial publi
+ cation: https://www.simap.ch/en/project-detail/abc01fdb-4d7d-4149-8309-bec
+ 1260336d8
+URL:https://auftragsregister.ch/en/auftrag/abc01fdb-4d7d-4149-8309-bec12603
+ 36d8/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 225.4 Brandschutzverkleidungen und dgl
+ . - Neubau Hallenbad Oberdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

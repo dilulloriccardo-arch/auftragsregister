@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec0fe15a-1aed-4812-aeda-460fcec0d3fe-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Eingabefrist: ARA Reuss-Schachen\, E005 BKP 232 Elektroinstallation
+ en
+DESCRIPTION:Auftraggeber: Abwasserverband Reuss-Schachen\nEingabefrist: 22.
+ 01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ ec0fe15a-1aed-4812-aeda-460fcec0d3fe/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/ec0fe15a-1aed-4812-aeda-460fcec0d3fe
+URL:https://auftragsregister.ch/de/auftrag/ec0fe15a-1aed-4812-aeda-460fcec0
+ d3fe/
+LOCATION:Merenschwand
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ARA Reuss-Schachen\, E005 BKP 232 Elektroinstalla
+ tionen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

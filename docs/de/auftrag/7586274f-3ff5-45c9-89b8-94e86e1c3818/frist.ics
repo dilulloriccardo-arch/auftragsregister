@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7586274f-3ff5-45c9-89b8-94e86e1c3818-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270126T160000Z
+SUMMARY:Eingabefrist: Fernwärmenetz\, Ausbau Fernwärmenetz Stadt Bern: Au
+ fwertungsmassnahmen im Strassenraum\, BKP 211 Baumeisterarbeiten/Eigerplat
+ z
+DESCRIPTION:Auftraggeber: Fachstelle Beschaffungswesen Stadt Bern\nEingabef
+ rist: 26.01.2027\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/7586274f-3ff5-45c9-89b8-94e86e1c3818/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/7586274f-3ff5-45c9-89b8-94e86e1c3818
+URL:https://auftragsregister.ch/de/auftrag/7586274f-3ff5-45c9-89b8-94e86e1c
+ 3818/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fernwärmenetz\, Ausbau Fernwärmenetz Stadt Bern
+ : Aufwertungsmassnahmen im Strassenraum\, BKP 211 Baumeisterarbeiten/Eiger
+ platz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec0fe15a-1aed-4812-aeda-460fcec0d3fe-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : ARA Reuss-Schachen\, E005 BKP 232 Elektroinsta
+ llationen
+DESCRIPTION:Acheteur public : Abwasserverband Reuss-Schachen\nDélai de r
+ emise : 22.01.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/ec0fe15a-1aed-4812-aeda-460fcec0d3fe/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/ec0fe15a-1aed-4812-ae
+ da-460fcec0d3fe
+URL:https://auftragsregister.ch/fr/auftrag/ec0fe15a-1aed-4812-aeda-460fcec0
+ d3fe/
+LOCATION:Merenschwand
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Reuss-Schachen\, E005 BKP 232 Elektroi
+ nstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

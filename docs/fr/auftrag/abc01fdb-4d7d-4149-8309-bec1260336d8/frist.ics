@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abc01fdb-4d7d-4149-8309-bec1260336d8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Délai de remise : CFC 225.4 – Revêtements de protection incen
+ die et similaires – Construction de la nouvelle piscine couverte d’Obe
+ rdorf
+DESCRIPTION:Acheteur public : Stadt Dübendorf - Stabstelle Stadtplanung\
+ nDélai de remise : 18.01.2027\, 16 h 00\nDans le registre : https
+ ://auftragsregister.ch/fr/auftrag/abc01fdb-4d7d-4149-8309-bec1260336d8/\nP
+ ublication officielle : https://www.simap.ch/fr/project-detail/abc01fdb-
+ 4d7d-4149-8309-bec1260336d8
+URL:https://auftragsregister.ch/fr/auftrag/abc01fdb-4d7d-4149-8309-bec12603
+ 36d8/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 225.4 – Revêtements de protection i
+ ncendie et similaires – Construction de la nouvelle piscine couverte d
+ ’Oberdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

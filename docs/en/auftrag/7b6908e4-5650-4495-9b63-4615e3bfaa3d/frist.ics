@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b6908e4-5650-4495-9b63-4615e3bfaa3d-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Submission deadline: Rahmenverträge Infusionstechnik - Klinik St. 
+ Anna und Hirslanden Klinik Meggen
+DESCRIPTION:Public buyer: Hirslanden AG - Corporate Office\nSubmission dead
+ line: 4 Jan 2027\nIn the register: https://auftragsregister.ch/en/auftra
+ g/7b6908e4-5650-4495-9b63-4615e3bfaa3d/\nOfficial publication: https://www
+ .simap.ch/en/project-detail/7b6908e4-5650-4495-9b63-4615e3bfaa3d
+URL:https://auftragsregister.ch/en/auftrag/7b6908e4-5650-4495-9b63-4615e3bf
+ aa3d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rahmenverträge Infusionstechnik - Klinik 
+ St. Anna und Hirslanden Klinik Meggen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5601f09b-fb55-4aa6-8fd4-b74357ef01e8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270217T140000Z
+SUMMARY:Délai de remise : 1.1_Ausschreibung_PLANER
+DESCRIPTION:Acheteur public : Schweizerische Bundesbahnen SBB\, Infrastru
+ ktur - Einkauf\, Supply Chain und Produktion - Einkauf Bauprojekte Region 
+ Mitte\nDélai de remise : 17.02.2027\, 15 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/5601f09b-fb55-4aa6-8fd4-b74357ef01
+ e8/\nPublication officielle : https://www.simap.ch/fr/project-detail/560
+ 1f09b-fb55-4aa6-8fd4-b74357ef01e8
+URL:https://auftragsregister.ch/fr/auftrag/5601f09b-fb55-4aa6-8fd4-b74357ef
+ 01e8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 1.1_Ausschreibung_PLANER
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa6eb4bf-c187-4725-bed3-dd1fa39cbc02-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Submission deadline: Appel d'offres public pour la destruction séc
+ urisée de supports de données numériques
+DESCRIPTION:Public buyer: Centrale commune d'achats (CCA)\nSubmission deadl
+ ine: 25 Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/fa6eb4bf-c187-4725-bed3-dd1fa39cbc02/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/fa6eb4bf-c187-4725-bed3-dd1fa39cbc02
+URL:https://auftragsregister.ch/en/auftrag/fa6eb4bf-c187-4725-bed3-dd1fa39c
+ bc02/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Appel d'offres public pour la destruction 
+ sécurisée de supports de données numériques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

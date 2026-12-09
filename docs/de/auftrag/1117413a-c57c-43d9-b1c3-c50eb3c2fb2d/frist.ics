@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1117413a-c57c-43d9-b1c3-c50eb3c2fb2d-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270118T103000Z
+SUMMARY:Eingabefrist: Affaire 21-070 Rénovations chambres BH12-13-14 Sud
+DESCRIPTION:Auftraggeber: CHUV - Constructions ingénierie technique et sé
+ curité (CIT-S)\nEingabefrist: 18.01.2027\, 11.30 Uhr\nIm Register: https
+ ://auftragsregister.ch/de/auftrag/1117413a-c57c-43d9-b1c3-c50eb3c2fb2d/\nA
+ mtliche Publikation: https://www.simap.ch/de/project-detail/1117413a-c57c-
+ 43d9-b1c3-c50eb3c2fb2d
+URL:https://auftragsregister.ch/de/auftrag/1117413a-c57c-43d9-b1c3-c50eb3c2
+ fb2d/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Affaire 21-070 Rénovations chambres BH12-13-14 S
+ ud
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

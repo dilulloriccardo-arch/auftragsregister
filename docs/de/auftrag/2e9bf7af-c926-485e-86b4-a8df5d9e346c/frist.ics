@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e9bf7af-c926-485e-86b4-a8df5d9e346c-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270119T160000Z
+SUMMARY:Eingabefrist: Ersatz Kunststoffrasen\, Sportplatz Allmend\, 424 Spi
+ el- + Sportplätze
+DESCRIPTION:Auftraggeber: Fachstelle Beschaffungswesen Stadt Bern\nEingabef
+ rist: 19.01.2027\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/2e9bf7af-c926-485e-86b4-a8df5d9e346c/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/2e9bf7af-c926-485e-86b4-a8df5d9e346c
+URL:https://auftragsregister.ch/de/auftrag/2e9bf7af-c926-485e-86b4-a8df5d9e
+ 346c/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ersatz Kunststoffrasen\, Sportplatz Allmend\, 424
+  Spiel- + Sportplätze
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

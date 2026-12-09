@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5db873ff-c219-42f8-b031-762930c9237f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T160000Z
+SUMMARY:Eingabefrist: Kanalsanierung Busgarage Hagenholz
+DESCRIPTION:Auftraggeber: Verkehrsbetriebe Zürich (VBZ)\nEingabefrist: 25.
+ 01.2027\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 5db873ff-c219-42f8-b031-762930c9237f/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/5db873ff-c219-42f8-b031-762930c9237f
+URL:https://auftragsregister.ch/de/auftrag/5db873ff-c219-42f8-b031-762930c9
+ 237f/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kanalsanierung Busgarage Hagenholz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

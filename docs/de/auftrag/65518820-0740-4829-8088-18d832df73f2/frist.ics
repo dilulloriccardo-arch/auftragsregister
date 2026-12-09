@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65518820-0740-4829-8088-18d832df73f2-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: Assistant virtuel - SAN SDSI2
+DESCRIPTION:Auftraggeber: Etat de Vaud\, DGNSI - Direction générale du nu
+ mérique et des systèmes d'information\nEingabefrist: 05.02.2027\, 12.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/65518820-0740-4
+ 829-8088-18d832df73f2/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/65518820-0740-4829-8088-18d832df73f2
+URL:https://auftragsregister.ch/de/auftrag/65518820-0740-4829-8088-18d832df
+ 73f2/
+LOCATION:Renens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Assistant virtuel - SAN SDSI2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

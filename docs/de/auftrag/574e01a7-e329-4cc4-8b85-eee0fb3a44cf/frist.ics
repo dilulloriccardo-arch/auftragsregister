@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:574e01a7-e329-4cc4-8b85-eee0fb3a44cf-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Eingabefrist: Integrator zenon Energy Edition für RTB Regionale Te
+ chnische Betriebe und SWL Energie AG
+DESCRIPTION:Auftraggeber: RTB Regionale Technische Betriebe und SWL Energie
+  AG (Sollberger Ingenieure)\nEingabefrist: 15.01.2027\, 23.59 Uhr\nIm Reg
+ ister: https://auftragsregister.ch/de/auftrag/574e01a7-e329-4cc4-8b85-eee0
+ fb3a44cf/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/57
+ 4e01a7-e329-4cc4-8b85-eee0fb3a44cf
+URL:https://auftragsregister.ch/de/auftrag/574e01a7-e329-4cc4-8b85-eee0fb3a
+ 44cf/
+LOCATION:Lenzburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Integrator zenon Energy Edition für RTB Regional
+ e Technische Betriebe und SWL Energie AG
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

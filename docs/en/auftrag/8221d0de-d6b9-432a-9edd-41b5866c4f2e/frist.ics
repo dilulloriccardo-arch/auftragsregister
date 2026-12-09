@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8221d0de-d6b9-432a-9edd-41b5866c4f2e-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Submission deadline: MP 2700 - Wettsteinbrücke Instandsetzung\, In
+ genieurleistung
+DESCRIPTION:Public buyer: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nSubmis
+ sion deadline: 10 Feb 2027\, 12:00\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/8221d0de-d6b9-432a-9edd-41b5866c4f2e/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/8221d0de-d6b9-432a-9edd-41b5
+ 866c4f2e
+URL:https://auftragsregister.ch/en/auftrag/8221d0de-d6b9-432a-9edd-41b5866c
+ 4f2e/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: MP 2700 - Wettsteinbrücke Instandsetzung\
+ , Ingenieurleistung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

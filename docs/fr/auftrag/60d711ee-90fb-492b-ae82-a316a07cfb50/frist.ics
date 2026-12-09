@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d711ee-90fb-492b-ae82-a316a07cfb50-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Délai de remise : ARA Reuss-Schachen\, E003 BKP 231 Schaltgerät
+ ekombinationen
+DESCRIPTION:Acheteur public : Abwasserverband Reuss-Schachen\nDélai de r
+ emise : 22.01.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/60d711ee-90fb-492b-ae82-a316a07cfb50/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/60d711ee-90fb-492b-ae
+ 82-a316a07cfb50
+URL:https://auftragsregister.ch/fr/auftrag/60d711ee-90fb-492b-ae82-a316a07c
+ fb50/
+LOCATION:Merenschwand
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Reuss-Schachen\, E003 BKP 231 Schaltge
+ rätekombinationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

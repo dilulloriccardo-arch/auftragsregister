@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:574e01a7-e329-4cc4-8b85-eee0fb3a44cf-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Délai de remise : Intégrateur zenon Energy Edition pour RTB Reg
+ ionale Technische Betriebe et SWL Energie AG
+DESCRIPTION:Acheteur public : RTB Regionale Technische Betriebe und SWL E
+ nergie AG (Sollberger Ingenieure)\nDélai de remise : 15.01.2027\, 23 
+ h 59\nDans le registre : https://auftragsregister.ch/fr/auftrag/574e01
+ a7-e329-4cc4-8b85-eee0fb3a44cf/\nPublication officielle : https://www.si
+ map.ch/fr/project-detail/574e01a7-e329-4cc4-8b85-eee0fb3a44cf
+URL:https://auftragsregister.ch/fr/auftrag/574e01a7-e329-4cc4-8b85-eee0fb3a
+ 44cf/
+LOCATION:Lenzburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Intégrateur zenon Energy Edition pour RTB
+  Regionale Technische Betriebe et SWL Energie AG
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

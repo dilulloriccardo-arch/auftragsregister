@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b6908e4-5650-4495-9b63-4615e3bfaa3d-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Scadenza: Rahmenverträge Infusionstechnik - Klinik St. Anna und Hi
+ rslanden Klinik Meggen
+DESCRIPTION:Ente pubblico: Hirslanden AG - Corporate Office\nScadenza: 04.0
+ 1.2027\nNel registro: https://auftragsregister.ch/it/auftrag/7b6908e4-5650
+ -4495-9b63-4615e3bfaa3d/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/7b6908e4-5650-4495-9b63-4615e3bfaa3d
+URL:https://auftragsregister.ch/it/auftrag/7b6908e4-5650-4495-9b63-4615e3bf
+ aa3d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenverträge Infusionstechnik - Klinik St. Anna un
+ d Hirslanden Klinik Meggen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

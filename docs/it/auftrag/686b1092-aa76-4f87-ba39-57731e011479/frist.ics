@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:686b1092-aa76-4f87-ba39-57731e011479-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270126T225500Z
+SUMMARY:Scadenza: 10906 / 11637 Geuensee\, K14 Schulhaus - Kapelle\, HWS+R 
+ Dorfbach und Gemeindestrassen Oberdorf und Heugärten
+DESCRIPTION:Ente pubblico: Verkehr und Infrastruktur (vif)\, Planung Strass
+ en und Naturgefahren\nScadenza: 26.01.2027\, 23:55\nNel registro: https://
+ auftragsregister.ch/it/auftrag/686b1092-aa76-4f87-ba39-57731e011479/\nPubb
+ licazione ufficiale: https://www.simap.ch/it/project-detail/686b1092-aa76-
+ 4f87-ba39-57731e011479
+URL:https://auftragsregister.ch/it/auftrag/686b1092-aa76-4f87-ba39-57731e01
+ 1479/
+LOCATION:Emmenbrücke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 10906 / 11637 Geuensee\, K14 Schulhaus - Kapelle\, HW
+ S+R Dorfbach und Gemeindestrassen Oberdorf und Heugärten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

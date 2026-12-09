@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a9dd30-1c61-4242-bdc4-70cf5c5fa305-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Submission deadline: Umbau Bushaltestelle Ruopigen Zentrum gem. Beh
+ iG - Baumeisterarbeiten
+DESCRIPTION:Public buyer: Stadt Luzern\, Tiefbauamt\nSubmission deadline: 2
+ 9 Jan 2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/59a9dd30-1c61-4242-bdc4-70cf5c5fa305/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/59a9dd30-1c61-4242-bdc4-70cf5c5fa305
+URL:https://auftragsregister.ch/en/auftrag/59a9dd30-1c61-4242-bdc4-70cf5c5f
+ a305/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Umbau Bushaltestelle Ruopigen Zentrum gem.
+  BehiG - Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

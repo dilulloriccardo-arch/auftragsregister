@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b8de65fa-c7a8-4564-8d11-3702d476df1f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270122T100000Z
+SUMMARY:Délai de remise : Hörnlistrasse\, Sanierung Riethof-Hurnen
+DESCRIPTION:Acheteur public : Politische Gemeinde Eschlikon\nDélai de re
+ mise : 22.01.2027\, 11 h 00\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/b8de65fa-c7a8-4564-8d11-3702d476df1f/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/b8de65fa-c7a8-4564-8d1
+ 1-3702d476df1f
+URL:https://auftragsregister.ch/fr/auftrag/b8de65fa-c7a8-4564-8d11-3702d476
+ df1f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Hörnlistrasse\, Sanierung Riethof-Hurnen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

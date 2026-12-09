@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa6eb4bf-c187-4725-bed3-dd1fa39cbc02-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Eingabefrist: Appel d'offres public pour la destruction sécurisée
+  de supports de données numériques
+DESCRIPTION:Auftraggeber: Centrale commune d'achats (CCA)\nEingabefrist: 25
+ .01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /fa6eb4bf-c187-4725-bed3-dd1fa39cbc02/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/fa6eb4bf-c187-4725-bed3-dd1fa39cbc02
+URL:https://auftragsregister.ch/de/auftrag/fa6eb4bf-c187-4725-bed3-dd1fa39c
+ bc02/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Appel d'offres public pour la destruction sécuri
+ sée de supports de données numériques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

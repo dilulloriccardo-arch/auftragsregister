@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1ac9686-3b35-49fc-8837-5f6de6ca2a25-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270129T080000Z
+SUMMARY:Scadenza: IWB\, TBA Tiefbauarbeiten Paradieshofstrasse Nord
+DESCRIPTION:Ente pubblico: IWB Industrielle Werke Basel\nScadenza: 29.01.20
+ 27\, 09:00\nNel registro: https://auftragsregister.ch/it/auftrag/c1ac9686-
+ 3b35-49fc-8837-5f6de6ca2a25/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/c1ac9686-3b35-49fc-8837-5f6de6ca2a25
+URL:https://auftragsregister.ch/it/auftrag/c1ac9686-3b35-49fc-8837-5f6de6ca
+ 2a25/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: IWB\, TBA Tiefbauarbeiten Paradieshofstrasse Nord
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

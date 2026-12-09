@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:686b1092-aa76-4f87-ba39-57731e011479-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270126T225500Z
+SUMMARY:Délai de remise : 10906/11637 Geuensee\, K14\, école-chapelle\,
+  protection contre les inondations et revitalisation du Dorfbach et des ro
+ utes communales d'Oberdorf et de Heugärten
+DESCRIPTION:Acheteur public : Verkehr und Infrastruktur (vif)\, Planung S
+ trassen und Naturgefahren\nDélai de remise : 26.01.2027\, 23 h 55\n
+ Dans le registre : https://auftragsregister.ch/fr/auftrag/686b1092-aa76-
+ 4f87-ba39-57731e011479/\nPublication officielle : https://www.simap.ch/f
+ r/project-detail/686b1092-aa76-4f87-ba39-57731e011479
+URL:https://auftragsregister.ch/fr/auftrag/686b1092-aa76-4f87-ba39-57731e01
+ 1479/
+LOCATION:Emmenbrücke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 10906/11637 Geuensee\, K14\, école-chapel
+ le\, protection contre les inondations et revitalisation du Dorfbach et de
+ s routes communales d'Oberdorf et de Heugärten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

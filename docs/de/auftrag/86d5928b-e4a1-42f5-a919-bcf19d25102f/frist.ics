@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86d5928b-e4a1-42f5-a919-bcf19d25102f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Eingabefrist: ARA Briglina Realisierung - BKP 272.5 Beckenabdeckung
+ en
+DESCRIPTION:Auftraggeber: Zweckverband ARA Briglina – Ausbau und EMV (SPI
+ )\nEingabefrist: 27.01.2027\, 16.00 Uhr\nIm Register: https://auftragsreg
+ ister.ch/de/auftrag/86d5928b-e4a1-42f5-a919-bcf19d25102f/\nAmtliche Publik
+ ation: https://www.simap.ch/de/project-detail/86d5928b-e4a1-42f5-a919-bcf1
+ 9d25102f
+URL:https://auftragsregister.ch/de/auftrag/86d5928b-e4a1-42f5-a919-bcf19d25
+ 102f/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ARA Briglina Realisierung - BKP 272.5 Beckenabdec
+ kungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

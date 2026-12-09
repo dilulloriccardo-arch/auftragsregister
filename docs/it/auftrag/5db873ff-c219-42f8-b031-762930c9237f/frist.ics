@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5db873ff-c219-42f8-b031-762930c9237f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T160000Z
+SUMMARY:Scadenza: Kanalsanierung Busgarage Hagenholz
+DESCRIPTION:Ente pubblico: Verkehrsbetriebe Zürich (VBZ)\nScadenza: 25.01.
+ 2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/5db873f
+ f-c219-42f8-b031-762930c9237f/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/5db873ff-c219-42f8-b031-762930c9237f
+URL:https://auftragsregister.ch/it/auftrag/5db873ff-c219-42f8-b031-762930c9
+ 237f/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kanalsanierung Busgarage Hagenholz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

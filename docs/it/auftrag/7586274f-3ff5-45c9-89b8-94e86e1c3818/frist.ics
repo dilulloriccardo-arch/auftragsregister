@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7586274f-3ff5-45c9-89b8-94e86e1c3818-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270126T160000Z
+SUMMARY:Scadenza: Fernwärmenetz\, Ausbau Fernwärmenetz Stadt Bern: Aufwer
+ tungsmassnahmen im Strassenraum\, BKP 211 Baumeisterarbeiten/Eigerplatz
+DESCRIPTION:Ente pubblico: Fachstelle Beschaffungswesen Stadt Bern\nScadenz
+ a: 26.01.2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/7586274f-3ff5-45c9-89b8-94e86e1c3818/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/7586274f-3ff5-45c9-89b8-94e86e1c3818
+URL:https://auftragsregister.ch/it/auftrag/7586274f-3ff5-45c9-89b8-94e86e1c
+ 3818/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fernwärmenetz\, Ausbau Fernwärmenetz Stadt Bern: Au
+ fwertungsmassnahmen im Strassenraum\, BKP 211 Baumeisterarbeiten/Eigerplat
+ z
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

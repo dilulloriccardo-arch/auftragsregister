@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b6908e4-5650-4495-9b63-4615e3bfaa3d-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Délai de remise : Rahmenverträge Infusionstechnik - Klinik St. 
+ Anna und Hirslanden Klinik Meggen
+DESCRIPTION:Acheteur public : Hirslanden AG - Corporate Office\nDélai de
+  remise : 04.01.2027\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/7b6908e4-5650-4495-9b63-4615e3bfaa3d/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/7b6908e4-5650-4495-9b63-4615e3bfa
+ a3d
+URL:https://auftragsregister.ch/fr/auftrag/7b6908e4-5650-4495-9b63-4615e3bf
+ aa3d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rahmenverträge Infusionstechnik - Klinik 
+ St. Anna und Hirslanden Klinik Meggen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

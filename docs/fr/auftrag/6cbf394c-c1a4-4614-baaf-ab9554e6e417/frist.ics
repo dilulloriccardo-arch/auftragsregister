@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cbf394c-c1a4-4614-baaf-ab9554e6e417-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270120T080000Z
+SUMMARY:Délai de remise : IWB\, TBA Ingenieurdienstleistung Arnold Böck
+ lin-Strasse MP 3664
+DESCRIPTION:Acheteur public : IWB Industrielle Werke Basel\nDélai de rem
+ ise : 20.01.2027\, 9 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/6cbf394c-c1a4-4614-baaf-ab9554e6e417/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/6cbf394c-c1a4-4614-baaf-
+ ab9554e6e417
+URL:https://auftragsregister.ch/fr/auftrag/6cbf394c-c1a4-4614-baaf-ab9554e6
+ e417/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : IWB\, TBA Ingenieurdienstleistung Arnold B
+ öcklin-Strasse MP 3664
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cbf394c-c1a4-4614-baaf-ab9554e6e417-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270120T080000Z
+SUMMARY:Submission deadline: IWB\, TBA Ingenieurdienstleistung Arnold Böck
+ lin-Strasse MP 3664
+DESCRIPTION:Public buyer: IWB Industrielle Werke Basel\nSubmission deadline
+ : 20 Jan 2027\, 09:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/6cbf394c-c1a4-4614-baaf-ab9554e6e417/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/6cbf394c-c1a4-4614-baaf-ab9554e6e417
+URL:https://auftragsregister.ch/en/auftrag/6cbf394c-c1a4-4614-baaf-ab9554e6
+ e417/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IWB\, TBA Ingenieurdienstleistung Arnold B
+ öcklin-Strasse MP 3664
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

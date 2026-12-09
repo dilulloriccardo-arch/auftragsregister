@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5601f09b-fb55-4aa6-8fd4-b74357ef01e8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270217T140000Z
+SUMMARY:Submission deadline: Rahmenvertrag Projekterfassung und Nachführun
+ g im RIS Designer Region Mitte und Ost
+DESCRIPTION:Public buyer: Schweizerische Bundesbahnen SBB\, Infrastruktur -
+  Einkauf\, Supply Chain und Produktion - Einkauf Bauprojekte Region Mitte\
+ nSubmission deadline: 17 Feb 2027\, 15:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/5601f09b-fb55-4aa6-8fd4-b74357ef01e8/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/5601f09b-fb55-4aa6-8f
+ d4-b74357ef01e8
+URL:https://auftragsregister.ch/en/auftrag/5601f09b-fb55-4aa6-8fd4-b74357ef
+ 01e8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rahmenvertrag Projekterfassung und Nachfü
+ hrung im RIS Designer Region Mitte und Ost
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

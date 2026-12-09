@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b8a5414e-98b8-4aef-ab8e-44c974c88687-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Submission deadline: Contrat cadre pour l'acquisition de 5 fourgonn
+ ettes 4x4
+DESCRIPTION:Public buyer: Ville de Nyon (Hymexia Sàrl)\nSubmission deadlin
+ e: 5 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/b8a5414e-98b8-4aef-ab8e-44c974c88687/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/b8a5414e-98b8-4aef-ab8e-44c974c88687
+URL:https://auftragsregister.ch/en/auftrag/b8a5414e-98b8-4aef-ab8e-44c974c8
+ 8687/
+LOCATION:Nyon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Contrat cadre pour l'acquisition de 5 four
+ gonnettes 4x4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

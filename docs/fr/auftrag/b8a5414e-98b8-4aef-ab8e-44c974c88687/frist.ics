@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b8a5414e-98b8-4aef-ab8e-44c974c88687-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Délai de remise : Contrat cadre pour l'acquisition de 5 fourgonn
+ ettes 4x4
+DESCRIPTION:Acheteur public : Ville de Nyon (Hymexia Sàrl)\nDélai de re
+ mise : 05.02.2027\, 12 h 00\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/b8a5414e-98b8-4aef-ab8e-44c974c88687/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/b8a5414e-98b8-4aef-ab8
+ e-44c974c88687
+URL:https://auftragsregister.ch/fr/auftrag/b8a5414e-98b8-4aef-ab8e-44c974c8
+ 8687/
+LOCATION:Nyon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Contrat cadre pour l'acquisition de 5 four
+ gonnettes 4x4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

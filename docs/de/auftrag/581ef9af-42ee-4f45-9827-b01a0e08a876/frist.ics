@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:581ef9af-42ee-4f45-9827-b01a0e08a876-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Eingabefrist: Neubau Naturhistorisches Museum Basel und Staatsarchi
+ v Basel-Stadt\, Sicherheitsdienstleistungen Neubau NMB + StABS
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 04.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/581ef9af-42ee-4f45-9827-b01a0e08a876/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/581ef9af-42ee-4f45-9827-b01a0e08a876
+URL:https://auftragsregister.ch/de/auftrag/581ef9af-42ee-4f45-9827-b01a0e08
+ a876/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Naturhistorisches Museum Basel und Staatsa
+ rchiv Basel-Stadt\, Sicherheitsdienstleistungen Neubau NMB + StABS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

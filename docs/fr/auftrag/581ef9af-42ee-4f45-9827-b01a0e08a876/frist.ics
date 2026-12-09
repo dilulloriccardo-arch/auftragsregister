@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:581ef9af-42ee-4f45-9827-b01a0e08a876-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Délai de remise : Neubau Naturhistorisches Museum Basel und Staa
+ tsarchiv Basel-Stadt\, Sicherheitsdienstleistungen Neubau NMB + StABS
+DESCRIPTION:Acheteur public : Bau- und Verkehrsdepartement des Kantons Ba
+ sel-Stadt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n
+ Délai de remise : 04.02.2027\, 12 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/581ef9af-42ee-4f45-9827-b01a0e08a876/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/581ef9af-4
+ 2ee-4f45-9827-b01a0e08a876
+URL:https://auftragsregister.ch/fr/auftrag/581ef9af-42ee-4f45-9827-b01a0e08
+ a876/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Naturhistorisches Museum Basel und 
+ Staatsarchiv Basel-Stadt\, Sicherheitsdienstleistungen Neubau NMB + StABS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37e441cd-3a28-4f1c-b476-f3798d77ab58-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : Etudes de satisfaction et d’image
+DESCRIPTION:Acheteur public : Romande Energie SA\nDélai de remise : 01
+ .02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/37e441cd-3a28-4f1c-b476-f3798d77ab58/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/37e441cd-3a28-4f1c-b476-f3798d77a
+ b58
+URL:https://auftragsregister.ch/fr/auftrag/37e441cd-3a28-4f1c-b476-f3798d77
+ ab58/
+LOCATION:Morges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Etudes de satisfaction et d’image
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

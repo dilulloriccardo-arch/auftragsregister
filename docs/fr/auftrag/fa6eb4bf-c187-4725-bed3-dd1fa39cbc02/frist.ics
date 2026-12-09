@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa6eb4bf-c187-4725-bed3-dd1fa39cbc02-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : Appel d'offres public pour la destruction séc
+ urisée de supports de données numériques
+DESCRIPTION:Acheteur public : Centrale commune d'achats (CCA)\nDélai de 
+ remise : 25.01.2027\, 12 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/fa6eb4bf-c187-4725-bed3-dd1fa39cbc02/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/fa6eb4bf-c187-4725-b
+ ed3-dd1fa39cbc02
+URL:https://auftragsregister.ch/fr/auftrag/fa6eb4bf-c187-4725-bed3-dd1fa39c
+ bc02/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Appel d'offres public pour la destruction 
+ sécurisée de supports de données numériques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

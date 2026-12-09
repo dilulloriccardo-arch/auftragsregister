@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:298a7dac-c8c9-44a0-a380-d4eed519743c-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: Huberstrasse 18/20\, Gesamtsanierung\, BKP 242
+  Heizungsanlagen
+DESCRIPTION:Public buyer: Fachstelle Beschaffungswesen Stadt Bern\nSubmissi
+ on deadline: 29 Jan 2027\, 16:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/298a7dac-c8c9-44a0-a380-d4eed519743c/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/298a7dac-c8c9-44a0-a380-d4eed5
+ 19743c
+URL:https://auftragsregister.ch/en/auftrag/298a7dac-c8c9-44a0-a380-d4eed519
+ 743c/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Huberstrasse 18/20\, Gesamtsanierung\, BKP
+  242 Heizungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

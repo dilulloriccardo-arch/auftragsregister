@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dafc59bd-a6fa-4d48-abca-e81f39b349e5-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:Délai de remise : 46026.01 / 591-01 Architektur (Machbarkeitsstu
+ die)\, StaZH Y20 Staatsarchiv\, Erweiterung Bau 4
+DESCRIPTION:Acheteur public : Hochbauamt Baubereich A\nDélai de remise
+  : 11.01.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/dafc59bd-a6fa-4d48-abca-e81f39b349e5/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/dafc59bd-a6fa-4d48-abca-e8
+ 1f39b349e5
+URL:https://auftragsregister.ch/fr/auftrag/dafc59bd-a6fa-4d48-abca-e81f39b3
+ 49e5/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 46026.01 / 591-01 Architektur (Machbarkeit
+ sstudie)\, StaZH Y20 Staatsarchiv\, Erweiterung Bau 4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

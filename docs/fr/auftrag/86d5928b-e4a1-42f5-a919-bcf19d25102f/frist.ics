@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86d5928b-e4a1-42f5-a919-bcf19d25102f-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Délai de remise : ARA Briglina Realisierung - BKP 272.5 Beckenab
+ deckungen
+DESCRIPTION:Acheteur public : Zweckverband ARA Briglina – Ausbau und EM
+ V (SPI)\nDélai de remise : 27.01.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/86d5928b-e4a1-42f5-a919-bcf19d
+ 25102f/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /86d5928b-e4a1-42f5-a919-bcf19d25102f
+URL:https://auftragsregister.ch/fr/auftrag/86d5928b-e4a1-42f5-a919-bcf19d25
+ 102f/
+LOCATION:Gamsen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ARA Briglina Realisierung - BKP 272.5 Beck
+ enabdeckungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

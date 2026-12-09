@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f824634a-a3f8-448c-8d16-6d3643e937a8-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270106T100000Z
+SUMMARY:Scadenza: Ersatzneubau RES Lölimoos\, Rohrleger
+DESCRIPTION:Ente pubblico: Stadt Schlieren\, Abteilung Werke\, Versorgung u
+ nd Anlagen\nScadenza: 06.01.2027\, 11:00\nNel registro: https://auftragsre
+ gister.ch/it/auftrag/f824634a-a3f8-448c-8d16-6d3643e937a8/\nPubblicazione 
+ ufficiale: https://www.simap.ch/it/project-detail/f824634a-a3f8-448c-8d16-
+ 6d3643e937a8
+URL:https://auftragsregister.ch/it/auftrag/f824634a-a3f8-448c-8d16-6d3643e9
+ 37a8/
+LOCATION:Schlieren
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatzneubau RES Lölimoos\, Rohrleger
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

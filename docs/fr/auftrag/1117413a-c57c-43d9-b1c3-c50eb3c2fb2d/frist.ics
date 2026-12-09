@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1117413a-c57c-43d9-b1c3-c50eb3c2fb2d-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270118T103000Z
+SUMMARY:Délai de remise : Affaire 21-070 Rénovations chambres BH12-13-1
+ 4 Sud
+DESCRIPTION:Acheteur public : CHUV - Constructions ingénierie technique 
+ et sécurité (CIT-S)\nDélai de remise : 18.01.2027\, 11 h 30\nDans
+  le registre : https://auftragsregister.ch/fr/auftrag/1117413a-c57c-43d9
+ -b1c3-c50eb3c2fb2d/\nPublication officielle : https://www.simap.ch/fr/pr
+ oject-detail/1117413a-c57c-43d9-b1c3-c50eb3c2fb2d
+URL:https://auftragsregister.ch/fr/auftrag/1117413a-c57c-43d9-b1c3-c50eb3c2
+ fb2d/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Affaire 21-070 Rénovations chambres BH12-
+ 13-14 Sud
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

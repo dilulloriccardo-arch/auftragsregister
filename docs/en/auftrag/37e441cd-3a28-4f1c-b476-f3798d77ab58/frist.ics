@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37e441cd-3a28-4f1c-b476-f3798d77ab58-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: Etudes de satisfaction et d’image
+DESCRIPTION:Public buyer: Romande Energie SA\nSubmission deadline: 1 Feb 
+ 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/37e4
+ 41cd-3a28-4f1c-b476-f3798d77ab58/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/37e441cd-3a28-4f1c-b476-f3798d77ab58
+URL:https://auftragsregister.ch/en/auftrag/37e441cd-3a28-4f1c-b476-f3798d77
+ ab58/
+LOCATION:Morges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Etudes de satisfaction et d’image
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

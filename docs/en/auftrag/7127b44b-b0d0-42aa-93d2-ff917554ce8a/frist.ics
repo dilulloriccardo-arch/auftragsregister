@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7127b44b-b0d0-42aa-93d2-ff917554ce8a-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270303T140000Z
+SUMMARY:Submission deadline: PDAG: Ausschreibung Bauherrenunterstützung un
+ d -vertretung bei einem Design-Build-Verfahren\, Arealentwicklung Königsf
+ elden\, 5210 Windisch
+DESCRIPTION:Public buyer: Psychiatrische Dienste Aargau AG PDAG\nSubmission
+  deadline: 3 Mar 2027\, 15:00\nIn the register: https://auftragsregister
+ .ch/en/auftrag/7127b44b-b0d0-42aa-93d2-ff917554ce8a/\nOfficial publication
+ : https://www.simap.ch/en/project-detail/7127b44b-b0d0-42aa-93d2-ff917554c
+ e8a
+URL:https://auftragsregister.ch/en/auftrag/7127b44b-b0d0-42aa-93d2-ff917554
+ ce8a/
+LOCATION:Windisch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: PDAG: Ausschreibung Bauherrenunterstützun
+ g und -vertretung bei einem Design-Build-Verfahren\, Arealentwicklung Kön
+ igsfelden\, 5210 Windisch
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

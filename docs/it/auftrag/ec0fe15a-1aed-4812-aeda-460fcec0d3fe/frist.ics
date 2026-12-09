@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec0fe15a-1aed-4812-aeda-460fcec0d3fe-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270122T110000Z
+SUMMARY:Scadenza: ARA Reuss-Schachen\, E005 BKP 232 Elektroinstallationen
+DESCRIPTION:Ente pubblico: Abwasserverband Reuss-Schachen\nScadenza: 22.01.
+ 2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/ec0fe15
+ a-1aed-4812-aeda-460fcec0d3fe/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/ec0fe15a-1aed-4812-aeda-460fcec0d3fe
+URL:https://auftragsregister.ch/it/auftrag/ec0fe15a-1aed-4812-aeda-460fcec0
+ d3fe/
+LOCATION:Merenschwand
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Reuss-Schachen\, E005 BKP 232 Elektroinstallation
+ en
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8221d0de-d6b9-432a-9edd-41b5866c4f2e-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Délai de remise : MP 2700 - Wettsteinbrücke Instandsetzung\, In
+ genieurleistung
+DESCRIPTION:Acheteur public : Bau- und Verkehrsdepartement des Kantons Ba
+ sel-Stadt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n
+ Délai de remise : 10.02.2027\, 12 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/8221d0de-d6b9-432a-9edd-41b5866c4f2e/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/8221d0de-d
+ 6b9-432a-9edd-41b5866c4f2e
+URL:https://auftragsregister.ch/fr/auftrag/8221d0de-d6b9-432a-9edd-41b5866c
+ 4f2e/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP 2700 - Wettsteinbrücke Instandsetzung\
+ , Ingenieurleistung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

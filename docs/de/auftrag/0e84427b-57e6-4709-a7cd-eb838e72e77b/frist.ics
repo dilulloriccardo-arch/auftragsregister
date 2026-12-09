@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e84427b-57e6-4709-a7cd-eb838e72e77b-frist@auftragsregister.ch
+DTSTAMP:20261209T000000Z
+SEQUENCE:0
+DTSTART:20270121T110000Z
+SUMMARY:Eingabefrist: Sanierung Oberriedenstrasse West\, Gebenstorf
+DESCRIPTION:Auftraggeber: Gemeinde Gebenstorf (KSL Ingenieure AG)\nEingabef
+ rist: 21.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/0e84427b-57e6-4709-a7cd-eb838e72e77b/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/0e84427b-57e6-4709-a7cd-eb838e72e77b
+URL:https://auftragsregister.ch/de/auftrag/0e84427b-57e6-4709-a7cd-eb838e72
+ e77b/
+LOCATION:Gebenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Oberriedenstrasse West\, Gebenstorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
