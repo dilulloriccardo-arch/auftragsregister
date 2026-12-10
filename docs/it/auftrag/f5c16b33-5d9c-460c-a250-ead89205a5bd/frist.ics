@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5c16b33-5d9c-460c-a250-ead89205a5bd-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Scadenza: Umbau Wärme- und Kälteunterstationen Los 3 F2/F3/GAC\, 
+ BKP 242 Wärmeerzeugung und BKP 246 Kälteanlagen
+DESCRIPTION:Ente pubblico: Flughafen Zürich AG\nScadenza: 02.02.2027\, 12:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/f5c16b33-5d9c-460
+ c-a250-ead89205a5bd/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/f5c16b33-5d9c-460c-a250-ead89205a5bd
+URL:https://auftragsregister.ch/it/auftrag/f5c16b33-5d9c-460c-a250-ead89205
+ a5bd/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Umbau Wärme- und Kälteunterstationen Los 3 F2/F3/GA
+ C\, BKP 242 Wärmeerzeugung und BKP 246 Kälteanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecd2a379-35c8-4edd-a9f0-adc13a76c8ef-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Délai de remise : Outil de recouvrement en tant qu'application c
+ antonale
+DESCRIPTION:Acheteur public : Finanzverwaltung\nDélai de remise : 04.0
+ 2.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/ecd2a379-35c8-4edd-a9f0-adc13a76c8ef/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/ecd2a379-35c8-4edd-a9f0-adc13a76c8e
+ f
+URL:https://auftragsregister.ch/fr/auftrag/ecd2a379-35c8-4edd-a9f0-adc13a76
+ c8ef/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Outil de recouvrement en tant qu'applicati
+ on cantonale
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

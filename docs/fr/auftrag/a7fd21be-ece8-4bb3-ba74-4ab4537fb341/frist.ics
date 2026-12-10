@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7fd21be-ece8-4bb3-ba74-4ab4537fb341-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270113T150000Z
+SUMMARY:Délai de remise : Bau von Fernwärmeverteilleitungen und externe
+  Hausanschlüssen\; Los 924 Gartenstrasse
+DESCRIPTION:Acheteur public : St.Galler Stadtwerke\nDélai de remise : 
+ 13.01.2027\, 16 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/a7fd21be-ece8-4bb3-ba74-4ab4537fb341/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/a7fd21be-ece8-4bb3-ba74-4ab453
+ 7fb341
+URL:https://auftragsregister.ch/fr/auftrag/a7fd21be-ece8-4bb3-ba74-4ab4537f
+ b341/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bau von Fernwärmeverteilleitungen und ext
+ erne Hausanschlüssen\; Los 924 Gartenstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

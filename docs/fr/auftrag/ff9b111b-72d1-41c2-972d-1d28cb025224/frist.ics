@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff9b111b-72d1-41c2-972d-1d28cb025224-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Lieferung von Stomamaterialien und Logistikdie
+ nstleistungen
+DESCRIPTION:Acheteur public : Spitex Zürich AG\nDélai de remise : 29.
+ 01.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/ff9b111b-72d1-41c2-972d-1d28cb025224/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/ff9b111b-72d1-41c2-972d-1d28cb0252
+ 24
+URL:https://auftragsregister.ch/fr/auftrag/ff9b111b-72d1-41c2-972d-1d28cb02
+ 5224/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Lieferung von Stomamaterialien und Logisti
+ kdienstleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

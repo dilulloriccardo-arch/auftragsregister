@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8399020-b791-4214-b560-ffd812b2ccaf-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T130000Z
+SUMMARY:Eingabefrist: Risanamento e Ampliamento SE Tavesio – Comano – o
+ pere da pittore
+DESCRIPTION:Auftraggeber: Comune di Comano\nEingabefrist: 21.01.2027\, 14.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/a8399020-b791-
+ 4214-b560-ffd812b2ccaf/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/a8399020-b791-4214-b560-ffd812b2ccaf
+URL:https://auftragsregister.ch/de/auftrag/a8399020-b791-4214-b560-ffd812b2
+ ccaf/
+LOCATION:Comano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Risanamento e Ampliamento SE Tavesio – Comano 
+ – opere da pittore
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

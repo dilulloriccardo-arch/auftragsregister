@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Scadenza: H19 Punt Russein - Lumpegna Los 3.2\, Baumeisterarbeiten
+DESCRIPTION:Ente pubblico: Tiefbauamt Graubünden\nScadenza: 21.01.2027\, 2
+ 3:59\nNel registro: https://auftragsregister.ch/it/auftrag/1eacaa4a-cd03-4
+ e4b-ad82-9204d6c26ed4/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4
+URL:https://auftragsregister.ch/it/auftrag/1eacaa4a-cd03-4e4b-ad82-9204d6c2
+ 6ed4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: H19 Punt Russein - Lumpegna Los 3.2\, Baumeisterarbei
+ ten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

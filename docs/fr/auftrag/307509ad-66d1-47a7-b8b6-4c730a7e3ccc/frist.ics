@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:307509ad-66d1-47a7-b8b6-4c730a7e3ccc-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Délai de remise : 272.2 Garde-corps et mains courantes en métal
+DESCRIPTION:Acheteur public : Flughafen Zürich AG - ELP\nDélai de remis
+ e : 03.02.2027\, 12 h 00\nDans le registre : https://auftragsregis
+ ter.ch/fr/auftrag/307509ad-66d1-47a7-b8b6-4c730a7e3ccc/\nPublication offic
+ ielle : https://www.simap.ch/fr/project-detail/307509ad-66d1-47a7-b8b6-4
+ c730a7e3ccc
+URL:https://auftragsregister.ch/fr/auftrag/307509ad-66d1-47a7-b8b6-4c730a7e
+ 3ccc/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 272.2 Garde-corps et mains courantes en m
+ étal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

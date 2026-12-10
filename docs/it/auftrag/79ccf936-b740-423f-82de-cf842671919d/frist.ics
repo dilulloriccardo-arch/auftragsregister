@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79ccf936-b740-423f-82de-cf842671919d-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270115T080000Z
+SUMMARY:Scadenza: IWB\, TBA Tiefbauarbeiten Paracelsusstrasse MP 3377
+DESCRIPTION:Ente pubblico: IWB Industrielle Werke Basel\nScadenza: 15.01.20
+ 27\, 09:00\nNel registro: https://auftragsregister.ch/it/auftrag/79ccf936-
+ b740-423f-82de-cf842671919d/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/79ccf936-b740-423f-82de-cf842671919d
+URL:https://auftragsregister.ch/it/auftrag/79ccf936-b740-423f-82de-cf842671
+ 919d/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: IWB\, TBA Tiefbauarbeiten Paracelsusstrasse MP 3377
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

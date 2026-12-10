@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:741d0e56-17f8-4799-9754-af68af273d9c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270118T104500Z
+SUMMARY:Délai de remise : Umbau und Sanierung Turnhallengebäude Schulan
+ lage Kappelerhof
+DESCRIPTION:Acheteur public : Stadt Baden\, Bau\nDélai de remise : 18.
+ 01.2027\, 11 h 45\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/741d0e56-17f8-4799-9754-af68af273d9c/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/741d0e56-17f8-4799-9754-af68af273d
+ 9c
+URL:https://auftragsregister.ch/fr/auftrag/741d0e56-17f8-4799-9754-af68af27
+ 3d9c/
+LOCATION:Kornfeldweg 21\, Baden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Umbau und Sanierung Turnhallengebäude Sch
+ ulanlage Kappelerhof
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

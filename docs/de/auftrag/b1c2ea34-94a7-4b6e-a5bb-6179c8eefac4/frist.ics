@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1c2ea34-94a7-4b6e-a5bb-6179c8eefac4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:1
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: ODA Oracle Database Appliance für Briefsortierzentre
+ n
+DESCRIPTION:Auftraggeber: Schweizerische Post AG\nEingabefrist: 29.01.2027\
+ , 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/b1c2ea34
+ -94a7-4b6e-a5bb-6179c8eefac4/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/b1c2ea34-94a7-4b6e-a5bb-6179c8eefac4
+URL:https://auftragsregister.ch/de/auftrag/b1c2ea34-94a7-4b6e-a5bb-6179c8ee
+ fac4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ODA Oracle Database Appliance für Briefsortierze
+ ntren
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

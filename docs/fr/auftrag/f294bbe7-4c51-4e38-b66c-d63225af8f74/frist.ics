@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f294bbe7-4c51-4e38-b66c-d63225af8f74-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Délai de remise : 749.00\, Albulastrasse\, Bergün\, Crap Furo\,
+  Baumeisterarbeiten
+DESCRIPTION:Acheteur public : Tiefbauamt Graubünden\nDélai de remise 
+ : 22.01.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/f294bbe7-4c51-4e38-b66c-d63225af8f74/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/f294bbe7-4c51-4e38-b66c-d6322
+ 5af8f74
+URL:https://auftragsregister.ch/fr/auftrag/f294bbe7-4c51-4e38-b66c-d63225af
+ 8f74/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 749.00\, Albulastrasse\, Bergün\, Crap Fu
+ ro\, Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8572961e-57e0-40f8-b77b-fe8cd3f4b9ce-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Submission deadline: H29 SK Trasse Montebello - Bernina Suot\, Baul
+ os TR 2\, Baumeisterarbeiten
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 29 
+ Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag
+ /8572961e-57e0-40f8-b77b-fe8cd3f4b9ce/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/8572961e-57e0-40f8-b77b-fe8cd3f4b9ce
+URL:https://auftragsregister.ch/en/auftrag/8572961e-57e0-40f8-b77b-fe8cd3f4
+ b9ce/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: H29 SK Trasse Montebello - Bernina Suot\, 
+ Baulos TR 2\, Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de2f935c-29e6-4ba2-a001-0359a9c4bb7a-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Submission deadline: EPFL ASB – AO N°15 – INSTALLATIONS ELECTR
+ IQUES COURANT FORT
+DESCRIPTION:Public buyer: EPFL VPF ACHATS\nSubmission deadline: 2 Feb 202
+ 7\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/de2f935
+ c-29e6-4ba2-a001-0359a9c4bb7a/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/de2f935c-29e6-4ba2-a001-0359a9c4bb7a
+URL:https://auftragsregister.ch/en/auftrag/de2f935c-29e6-4ba2-a001-0359a9c4
+ bb7a/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: EPFL ASB – AO N°15 – INSTALLATIONS EL
+ ECTRIQUES COURANT FORT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

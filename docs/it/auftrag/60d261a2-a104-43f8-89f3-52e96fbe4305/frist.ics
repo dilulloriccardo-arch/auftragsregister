@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d261a2-a104-43f8-89f3-52e96fbe4305-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Scadenza: Rahmenvertragspartner UIPath
+DESCRIPTION:Ente pubblico: HOCH Health Ostschweiz\, Departement IT\nScadenz
+ a: 26.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/60d261a2-a104-43f8-89f3-52e96fbe4305/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/60d261a2-a104-43f8-89f3-52e96fbe4305
+URL:https://auftragsregister.ch/it/auftrag/60d261a2-a104-43f8-89f3-52e96fbe
+ 4305/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenvertragspartner UIPath
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

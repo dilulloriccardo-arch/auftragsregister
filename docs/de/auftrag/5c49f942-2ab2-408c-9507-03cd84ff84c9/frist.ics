@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c49f942-2ab2-408c-9507-03cd84ff84c9-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270115T153000Z
+SUMMARY:Eingabefrist: SCAV TRANSFORMATION ET ADAPTATION DES LABORATOIRES
+DESCRIPTION:Auftraggeber: Office cantonal des bâtiments OCBA\nEingabefrist
+ : 15.01.2027\, 16.30 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/5c49f942-2ab2-408c-9507-03cd84ff84c9/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/5c49f942-2ab2-408c-9507-03cd84ff84c9
+URL:https://auftragsregister.ch/de/auftrag/5c49f942-2ab2-408c-9507-03cd84ff
+ 84c9/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: SCAV TRANSFORMATION ET ADAPTATION DES LABORATOIRE
+ S
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

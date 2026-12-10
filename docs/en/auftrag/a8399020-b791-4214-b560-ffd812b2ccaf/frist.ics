@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8399020-b791-4214-b560-ffd812b2ccaf-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T130000Z
+SUMMARY:Submission deadline: Risanamento e Ampliamento SE Tavesio – Coman
+ o – opere da pittore
+DESCRIPTION:Public buyer: Comune di Comano\nSubmission deadline: 21 Jan 2
+ 027\, 14:00\nIn the register: https://auftragsregister.ch/en/auftrag/a8399
+ 020-b791-4214-b560-ffd812b2ccaf/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/a8399020-b791-4214-b560-ffd812b2ccaf
+URL:https://auftragsregister.ch/en/auftrag/a8399020-b791-4214-b560-ffd812b2
+ ccaf/
+LOCATION:Comano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Risanamento e Ampliamento SE Tavesio – C
+ omano – opere da pittore
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

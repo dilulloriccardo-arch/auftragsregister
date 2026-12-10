@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de2f935c-29e6-4ba2-a001-0359a9c4bb7a-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Délai de remise : EPFL ASB – AO N°15 – INSTALLATIONS ELECTR
+ IQUES COURANT FORT
+DESCRIPTION:Acheteur public : EPFL VPF ACHATS\nDélai de remise : 02.02
+ .2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/de2f935c-29e6-4ba2-a001-0359a9c4bb7a/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/de2f935c-29e6-4ba2-a001-0359a9c4bb7a
+URL:https://auftragsregister.ch/fr/auftrag/de2f935c-29e6-4ba2-a001-0359a9c4
+ bb7a/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : EPFL ASB – AO N°15 – INSTALLATIONS EL
+ ECTRIQUES COURANT FORT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

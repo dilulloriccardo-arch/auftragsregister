@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7343138b-4ac6-477c-b97c-545c640bc7a0-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Eingabefrist: H416 Galerie Val da Crusch\, Baumeisterarbeiten
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 28.01.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/7343138b
+ -4ac6-477c-b97c-545c640bc7a0/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/7343138b-4ac6-477c-b97c-545c640bc7a0
+URL:https://auftragsregister.ch/de/auftrag/7343138b-4ac6-477c-b97c-545c640b
+ c7a0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: H416 Galerie Val da Crusch\, Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

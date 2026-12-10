@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d261a2-a104-43f8-89f3-52e96fbe4305-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Délai de remise : Partenaire sous contrat-cadre UIPath
+DESCRIPTION:Acheteur public : HOCH Health Ostschweiz\, Departement IT\nD
+ élai de remise : 26.01.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/60d261a2-a104-43f8-89f3-52e96fbe4305/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/60d261a2-a1
+ 04-43f8-89f3-52e96fbe4305
+URL:https://auftragsregister.ch/fr/auftrag/60d261a2-a104-43f8-89f3-52e96fbe
+ 4305/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Partenaire sous contrat-cadre UIPath
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

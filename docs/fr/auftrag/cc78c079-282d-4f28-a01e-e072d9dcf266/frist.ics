@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc78c079-282d-4f28-a01e-e072d9dcf266-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Délai de remise : Assainissement Krähenbergstrasse Lengnau - We
+ rkleitungen + Strassenbau
+DESCRIPTION:Acheteur public : Einwohnergemeinde Lengnau\, Betriebs- und T
+ iefbauabteilung\nDélai de remise : 28.01.2027\, 17 h 00\nDans le re
+ gistre : https://auftragsregister.ch/fr/auftrag/cc78c079-282d-4f28-a01e-
+ e072d9dcf266/\nPublication officielle : https://www.simap.ch/fr/project-
+ detail/cc78c079-282d-4f28-a01e-e072d9dcf266
+URL:https://auftragsregister.ch/fr/auftrag/cc78c079-282d-4f28-a01e-e072d9dc
+ f266/
+LOCATION:Lengnau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Assainissement Krähenbergstrasse Lengnau 
+ - Werkleitungen + Strassenbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc78c079-282d-4f28-a01e-e072d9dcf266-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Eingabefrist: Sanierung Krähenbergstrasse Lengnau - Werkleitungen 
+ + Strassenbau
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Lengnau\, Betriebs- und Tiefbau
+ abteilung\nEingabefrist: 28.01.2027\, 17.00 Uhr\nIm Register: https://auf
+ tragsregister.ch/de/auftrag/cc78c079-282d-4f28-a01e-e072d9dcf266/\nAmtlich
+ e Publikation: https://www.simap.ch/de/project-detail/cc78c079-282d-4f28-a
+ 01e-e072d9dcf266
+URL:https://auftragsregister.ch/de/auftrag/cc78c079-282d-4f28-a01e-e072d9dc
+ f266/
+LOCATION:Lengnau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Krähenbergstrasse Lengnau - Werkleitun
+ gen + Strassenbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

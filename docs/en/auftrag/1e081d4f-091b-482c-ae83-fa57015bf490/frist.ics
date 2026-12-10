@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1e081d4f-091b-482c-ae83-fa57015bf490-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Submission deadline: Neubau Schule Safenwil I BKP Heizungsanlagen
+DESCRIPTION:Public buyer: Gemeinde Safenwil (Cockpit Projektmanagement AG)\
+ nSubmission deadline: 19 Feb 2027\, 12:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/1e081d4f-091b-482c-ae83-fa57015bf490/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/1e081d4f-091b-482c-ae
+ 83-fa57015bf490
+URL:https://auftragsregister.ch/en/auftrag/1e081d4f-091b-482c-ae83-fa57015b
+ f490/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Schule Safenwil I BKP Heizungsanlag
+ en
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

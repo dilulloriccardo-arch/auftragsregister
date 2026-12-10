@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80df5bbe-ac67-4e5b-8a03-c264bbf7b5e6-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Scadenza: PFA 4.OG Sanierung Gebäudetechnik
+DESCRIPTION:Ente pubblico: Universität Zürich - Bauprojektmanagement\nSca
+ denza: 19.01.2027\nNel registro: https://auftragsregister.ch/it/auftrag/80
+ df5bbe-ac67-4e5b-8a03-c264bbf7b5e6/\nPubblicazione ufficiale: https://www.
+ simap.ch/it/project-detail/80df5bbe-ac67-4e5b-8a03-c264bbf7b5e6
+URL:https://auftragsregister.ch/it/auftrag/80df5bbe-ac67-4e5b-8a03-c264bbf7
+ b5e6/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: PFA 4.OG Sanierung Gebäudetechnik
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

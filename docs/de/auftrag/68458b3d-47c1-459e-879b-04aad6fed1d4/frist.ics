@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68458b3d-47c1-459e-879b-04aad6fed1d4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270318T150000Z
+SUMMARY:Eingabefrist: USZ Campus MITTE 1|2 / BKP 231.22 Niederspannungsunte
+ rverteilungen (OV)
+DESCRIPTION:Auftraggeber: Universitätsspital Zürich\nEingabefrist: 18.03.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/684
+ 58b3d-47c1-459e-879b-04aad6fed1d4/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/68458b3d-47c1-459e-879b-04aad6fed1d4
+URL:https://auftragsregister.ch/de/auftrag/68458b3d-47c1-459e-879b-04aad6fe
+ d1d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: USZ Campus MITTE 1|2 / BKP 231.22 Niederspannungs
+ unterverteilungen (OV)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

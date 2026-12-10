@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7aced464-a4ef-4aa7-983e-2707b79403db-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Scadenza: (b26009-11) Neubau Interventionszentrum Zoll St. Margreth
+ en / BKP 261
+DESCRIPTION:Ente pubblico: Bundesamt für Bauten und Logistik BBL\nScadenza
+ : 29.01.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag
+ /7aced464-a4ef-4aa7-983e-2707b79403db/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/7aced464-a4ef-4aa7-983e-2707b79403db
+URL:https://auftragsregister.ch/it/auftrag/7aced464-a4ef-4aa7-983e-2707b794
+ 03db/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: (b26009-11) Neubau Interventionszentrum Zoll St. Marg
+ rethen / BKP 261
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:740c2e04-552c-467c-a396-eb708d622131-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270224T100000Z
+SUMMARY:Eingabefrist: RC170 Réfection complète des rues de la Jaluse et M
+ idi (yc giratoire des Envers)
+DESCRIPTION:Auftraggeber: Service des ponts et chaussées\nEingabefrist: 24
+ .02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /740c2e04-552c-467c-a396-eb708d622131/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/740c2e04-552c-467c-a396-eb708d622131
+URL:https://auftragsregister.ch/de/auftrag/740c2e04-552c-467c-a396-eb708d62
+ 2131/
+LOCATION:Le Locle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: RC170 Réfection complète des rues de la Jaluse 
+ et Midi (yc giratoire des Envers)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

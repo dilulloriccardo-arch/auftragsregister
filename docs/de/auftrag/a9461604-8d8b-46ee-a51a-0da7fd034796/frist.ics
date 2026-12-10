@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9461604-8d8b-46ee-a51a-0da7fd034796-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Eingabefrist: Rénovation du Poste HT-MT de la foretaille - Lot 28 
+ : Platreries Faux-plafonds Peintures-Phases 2 à 6
+DESCRIPTION:Auftraggeber: Services industriels de Genève (SIG) - Direction
+  Achats\nEingabefrist: 01.02.2027\, 12.00 Uhr\nIm Register: https://auftr
+ agsregister.ch/de/auftrag/a9461604-8d8b-46ee-a51a-0da7fd034796/\nAmtliche 
+ Publikation: https://www.simap.ch/de/project-detail/a9461604-8d8b-46ee-a51
+ a-0da7fd034796
+URL:https://auftragsregister.ch/de/auftrag/a9461604-8d8b-46ee-a51a-0da7fd03
+ 4796/
+LOCATION:Bellevue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rénovation du Poste HT-MT de la foretaille - Lot
+  28 : Platreries Faux-plafonds Peintures-Phases 2 à 6
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

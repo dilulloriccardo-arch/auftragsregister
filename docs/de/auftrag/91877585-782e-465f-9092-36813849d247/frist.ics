@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91877585-782e-465f-9092-36813849d247-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270212T090000Z
+SUMMARY:Eingabefrist: Submission Catering-Service für Tagesstrukturen
+DESCRIPTION:Auftraggeber: Stadt Wil\, Departement Bildung&Sport\nEingabefri
+ st: 12.02.2027\, 10.00 Uhr\nIm Register: https://auftragsregister.ch/de/a
+ uftrag/91877585-782e-465f-9092-36813849d247/\nAmtliche Publikation: https:
+ //www.simap.ch/de/project-detail/91877585-782e-465f-9092-36813849d247
+URL:https://auftragsregister.ch/de/auftrag/91877585-782e-465f-9092-36813849
+ d247/
+LOCATION:Wil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Submission Catering-Service für Tagesstrukturen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

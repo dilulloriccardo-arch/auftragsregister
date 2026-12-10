@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80df5bbe-ac67-4e5b-8a03-c264bbf7b5e6-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Eingabefrist: PFA 4.OG Sanierung Gebäudetechnik
+DESCRIPTION:Auftraggeber: Universität Zürich - Bauprojektmanagement\nEing
+ abefrist: 19.01.2027\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 80df5bbe-ac67-4e5b-8a03-c264bbf7b5e6/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/80df5bbe-ac67-4e5b-8a03-c264bbf7b5e6
+URL:https://auftragsregister.ch/de/auftrag/80df5bbe-ac67-4e5b-8a03-c264bbf7
+ b5e6/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PFA 4.OG Sanierung Gebäudetechnik
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

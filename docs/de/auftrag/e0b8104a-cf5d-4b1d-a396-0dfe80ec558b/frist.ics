@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0b8104a-cf5d-4b1d-a396-0dfe80ec558b-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T103000Z
+SUMMARY:Eingabefrist: Soulce : Alimentation en eau de la loge de Soulce et 
+ environs
+DESCRIPTION:Auftraggeber: Commune mixte de Haute-Sorne\nEingabefrist: 21.01
+ .2027\, 11.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e0
+ b8104a-cf5d-4b1d-a396-0dfe80ec558b/\nAmtliche Publikation: https://www.sim
+ ap.ch/de/project-detail/e0b8104a-cf5d-4b1d-a396-0dfe80ec558b
+URL:https://auftragsregister.ch/de/auftrag/e0b8104a-cf5d-4b1d-a396-0dfe80ec
+ 558b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Soulce : Alimentation en eau de la loge de Soulce
+  et environs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

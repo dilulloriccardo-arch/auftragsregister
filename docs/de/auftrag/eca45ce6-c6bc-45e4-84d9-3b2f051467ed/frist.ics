@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eca45ce6-c6bc-45e4-84d9-3b2f051467ed-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Eingabefrist: 720.13 Instandsetzung Holzbrücke Belfort\, Holzbauar
+ beiten
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 22.01.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/eca45ce6
+ -c6bc-45e4-84d9-3b2f051467ed/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/eca45ce6-c6bc-45e4-84d9-3b2f051467ed
+URL:https://auftragsregister.ch/de/auftrag/eca45ce6-c6bc-45e4-84d9-3b2f0514
+ 67ed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 720.13 Instandsetzung Holzbrücke Belfort\, Holzb
+ auarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

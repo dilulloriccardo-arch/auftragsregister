@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:019f8519-258e-4b58-b6ba-2f03f65d598c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T224500Z
+SUMMARY:Délai de remise : EBP-652_Isolationsarbeiten /-material
+DESCRIPTION:Acheteur public : Energie Wasser Bern\nDélai de remise : 2
+ 9.01.2027\, 23 h 45\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/019f8519-258e-4b58-b6ba-2f03f65d598c/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/019f8519-258e-4b58-b6ba-2f03f6
+ 5d598c
+URL:https://auftragsregister.ch/fr/auftrag/019f8519-258e-4b58-b6ba-2f03f65d
+ 598c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : EBP-652_Isolationsarbeiten /-material
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

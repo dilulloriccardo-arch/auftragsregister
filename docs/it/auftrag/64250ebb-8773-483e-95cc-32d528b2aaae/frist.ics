@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64250ebb-8773-483e-95cc-32d528b2aaae-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270201T090000Z
+SUMMARY:Scadenza: ARA Worblental\, Neubau EMV-Stufe\, Tableau inkl. Doppelb
+ oden
+DESCRIPTION:Ente pubblico: Gemeindeverband ARA Worblental\nScadenza: 01.02.
+ 2027\, 10:00\nNel registro: https://auftragsregister.ch/it/auftrag/64250eb
+ b-8773-483e-95cc-32d528b2aaae/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/64250ebb-8773-483e-95cc-32d528b2aaae
+URL:https://auftragsregister.ch/it/auftrag/64250ebb-8773-483e-95cc-32d528b2
+ aaae/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Worblental\, Neubau EMV-Stufe\, Tableau inkl. Dop
+ pelboden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

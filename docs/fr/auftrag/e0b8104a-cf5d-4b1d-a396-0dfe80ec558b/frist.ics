@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0b8104a-cf5d-4b1d-a396-0dfe80ec558b-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T103000Z
+SUMMARY:Délai de remise : Soulce : Alimentation en eau de la loge de Sou
+ lce et environs
+DESCRIPTION:Acheteur public : Commune mixte de Haute-Sorne\nDélai de rem
+ ise : 21.01.2027\, 11 h 30\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/e0b8104a-cf5d-4b1d-a396-0dfe80ec558b/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/e0b8104a-cf5d-4b1d-a396
+ -0dfe80ec558b
+URL:https://auftragsregister.ch/fr/auftrag/e0b8104a-cf5d-4b1d-a396-0dfe80ec
+ 558b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Soulce : Alimentation en eau de la loge de
+  Soulce et environs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

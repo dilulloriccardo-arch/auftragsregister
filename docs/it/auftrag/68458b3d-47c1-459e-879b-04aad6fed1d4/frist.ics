@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68458b3d-47c1-459e-879b-04aad6fed1d4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270318T150000Z
+SUMMARY:Scadenza: USZ Campus MITTE 1|2 / BKP 231.22 Niederspannungsunterver
+ teilungen (OV)
+DESCRIPTION:Ente pubblico: Universitätsspital Zürich\nScadenza: 18.03.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/68458b3d-4
+ 7c1-459e-879b-04aad6fed1d4/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/68458b3d-47c1-459e-879b-04aad6fed1d4
+URL:https://auftragsregister.ch/it/auftrag/68458b3d-47c1-459e-879b-04aad6fe
+ d1d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: USZ Campus MITTE 1|2 / BKP 231.22 Niederspannungsunte
+ rverteilungen (OV)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

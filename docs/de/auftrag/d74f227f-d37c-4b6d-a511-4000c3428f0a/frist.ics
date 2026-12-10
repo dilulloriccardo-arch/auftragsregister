@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d74f227f-d37c-4b6d-a511-4000c3428f0a-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Eingabefrist: ewz\, Netzelektriker EFZ Mittelbünden\, im Personalv
+ erleih 2027\, Optionen bis 2031
+DESCRIPTION:Auftraggeber: Elektrizitätswerk der Stadt Zürich (ewz)\nEinga
+ befrist: 01.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch
+ /de/auftrag/d74f227f-d37c-4b6d-a511-4000c3428f0a/\nAmtliche Publikation: h
+ ttps://www.simap.ch/de/project-detail/d74f227f-d37c-4b6d-a511-4000c3428f0a
+URL:https://auftragsregister.ch/de/auftrag/d74f227f-d37c-4b6d-a511-4000c342
+ 8f0a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: ewz\, Netzelektriker EFZ Mittelbünden\, im Perso
+ nalverleih 2027\, Optionen bis 2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

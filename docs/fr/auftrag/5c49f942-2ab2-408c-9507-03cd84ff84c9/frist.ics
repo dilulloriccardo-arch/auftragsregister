@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c49f942-2ab2-408c-9507-03cd84ff84c9-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270115T153000Z
+SUMMARY:Délai de remise : SCAV TRANSFORMATION ET ADAPTATION DES LABORATO
+ IRES
+DESCRIPTION:Acheteur public : Office cantonal des bâtiments OCBA\nDélai
+  de remise : 15.01.2027\, 16 h 30\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/5c49f942-2ab2-408c-9507-03cd84ff84c9/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/5c49f942-2ab2-40
+ 8c-9507-03cd84ff84c9
+URL:https://auftragsregister.ch/fr/auftrag/5c49f942-2ab2-408c-9507-03cd84ff
+ 84c9/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : SCAV TRANSFORMATION ET ADAPTATION DES LABO
+ RATOIRES
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

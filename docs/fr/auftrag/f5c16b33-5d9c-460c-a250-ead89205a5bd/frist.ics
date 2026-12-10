@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5c16b33-5d9c-460c-a250-ead89205a5bd-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Délai de remise : Conversion des sous-stations de chauffage et d
+ e refroidissement Lot 3 F2/F3/GAC\, BKP 242 Production de chaleur et BKP 2
+ 46 Systèmes de refroidissement
+DESCRIPTION:Acheteur public : Flughafen Zürich AG\nDélai de remise : 
+ 02.02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/f5c16b33-5d9c-460c-a250-ead89205a5bd/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/f5c16b33-5d9c-460c-a250-ead892
+ 05a5bd
+URL:https://auftragsregister.ch/fr/auftrag/f5c16b33-5d9c-460c-a250-ead89205
+ a5bd/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Conversion des sous-stations de chauffage 
+ et de refroidissement Lot 3 F2/F3/GAC\, BKP 242 Production de chaleur et B
+ KP 246 Systèmes de refroidissement
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

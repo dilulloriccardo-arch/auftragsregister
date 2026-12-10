@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24af1df5-95af-4257-9076-05eb67673cc5-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270215T210000Z
+SUMMARY:Submission deadline: VSZK - Ausschreibung BKP 237 Gebäudeautomatio
+ n
+DESCRIPTION:Public buyer: Hochbauamt Kanton Schwyz\nSubmission deadline: 15
+  Feb 2027\, 22:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/24af1df5-95af-4257-9076-05eb67673cc5/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/24af1df5-95af-4257-9076-05eb67673cc5
+URL:https://auftragsregister.ch/en/auftrag/24af1df5-95af-4257-9076-05eb6767
+ 3cc5/
+LOCATION:Schwyz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: VSZK - Ausschreibung BKP 237 Gebäudeautom
+ ation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

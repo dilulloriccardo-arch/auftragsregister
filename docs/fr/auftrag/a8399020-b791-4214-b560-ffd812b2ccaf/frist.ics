@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8399020-b791-4214-b560-ffd812b2ccaf-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T130000Z
+SUMMARY:Délai de remise : Risanamento e Ampliamento SE Tavesio – Coman
+ o – opere da pittore
+DESCRIPTION:Acheteur public : Comune di Comano\nDélai de remise : 21.0
+ 1.2027\, 14 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/a8399020-b791-4214-b560-ffd812b2ccaf/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/a8399020-b791-4214-b560-ffd812b2cca
+ f
+URL:https://auftragsregister.ch/fr/auftrag/a8399020-b791-4214-b560-ffd812b2
+ ccaf/
+LOCATION:Comano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Risanamento e Ampliamento SE Tavesio – C
+ omano – opere da pittore
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

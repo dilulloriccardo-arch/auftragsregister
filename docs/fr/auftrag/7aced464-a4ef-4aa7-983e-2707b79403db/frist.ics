@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7aced464-a4ef-4aa7-983e-2707b79403db-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Délai de remise : (b26009-11) Nouveau centre d’intervention de
+  la douane de St. Margrethen / CFC 261
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 29.01.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/7aced464-a4ef-4aa7-983e-2707b79403db/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/7aced464-a4ef
+ -4aa7-983e-2707b79403db
+URL:https://auftragsregister.ch/fr/auftrag/7aced464-a4ef-4aa7-983e-2707b794
+ 03db/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26009-11) Nouveau centre d’interventio
+ n de la douane de St. Margrethen / CFC 261
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

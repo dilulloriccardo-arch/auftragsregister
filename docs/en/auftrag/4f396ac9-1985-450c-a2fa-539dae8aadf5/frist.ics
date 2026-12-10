@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f396ac9-1985-450c-a2fa-539dae8aadf5-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Submission deadline: Neubau Schule Safenwil I BKP250 Sanitäranlage
+ n
+DESCRIPTION:Public buyer: Gemeinde Safenwil (Cockpit Projektmanagement AG)\
+ nSubmission deadline: 19 Feb 2027\, 12:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/4f396ac9-1985-450c-a2fa-539dae8aadf5/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/4f396ac9-1985-450c-a2
+ fa-539dae8aadf5
+URL:https://auftragsregister.ch/en/auftrag/4f396ac9-1985-450c-a2fa-539dae8a
+ adf5/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Schule Safenwil I BKP250 Sanitäran
+ lagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

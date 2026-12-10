@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9bff8ee-27a8-4b97-be96-ff5187c95193-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T130000Z
+SUMMARY:Eingabefrist: Risanamento e Ampliamento SE Tavesio – Comano – o
+ pere da rivestimenti in linoleum
+DESCRIPTION:Auftraggeber: Comune di Comano\nEingabefrist: 21.01.2027\, 14.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e9bff8ee-27a8-
+ 4b97-be96-ff5187c95193/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/e9bff8ee-27a8-4b97-be96-ff5187c95193
+URL:https://auftragsregister.ch/de/auftrag/e9bff8ee-27a8-4b97-be96-ff5187c9
+ 5193/
+LOCATION:Comano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Risanamento e Ampliamento SE Tavesio – Comano 
+ – opere da rivestimenti in linoleum
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

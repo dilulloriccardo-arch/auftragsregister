@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9256aa96-d530-4fd4-9f31-2360aa2a0bec-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270126T225900Z
+SUMMARY:Eingabefrist: Contrat cadre Menuiserie - EVAM-2026-I-MEN
+DESCRIPTION:Auftraggeber: Etablissement Vaudois d'Accueil des Migrants (EVA
+ M)\nEingabefrist: 26.01.2027\, 23.59 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/9256aa96-d530-4fd4-9f31-2360aa2a0bec/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/9256aa96-d530-4fd4-9f31-236
+ 0aa2a0bec
+URL:https://auftragsregister.ch/de/auftrag/9256aa96-d530-4fd4-9f31-2360aa2a
+ 0bec/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Contrat cadre Menuiserie - EVAM-2026-I-MEN
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

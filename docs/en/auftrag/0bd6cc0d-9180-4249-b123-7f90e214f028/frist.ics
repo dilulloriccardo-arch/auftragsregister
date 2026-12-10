@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0bd6cc0d-9180-4249-b123-7f90e214f028-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Submission deadline: Audio/Video-Installation und Programmierung
+DESCRIPTION:Public buyer: ETH Zürich - Abt. Procurement Services VPIN\nSub
+ mission deadline: 22 Jan 2027\, 23:59\nIn the register: https://auftrags
+ register.ch/en/auftrag/0bd6cc0d-9180-4249-b123-7f90e214f028/\nOfficial pub
+ lication: https://www.simap.ch/en/project-detail/0bd6cc0d-9180-4249-b123-7
+ f90e214f028
+URL:https://auftragsregister.ch/en/auftrag/0bd6cc0d-9180-4249-b123-7f90e214
+ f028/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Audio/Video-Installation und Programmierun
+ g
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

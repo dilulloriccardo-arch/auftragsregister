@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Submission deadline: H19 Punt Russein - Lumpegna Los 3.2\, Baumeist
+ erarbeiten
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 21 
+ Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag
+ /1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4
+URL:https://auftragsregister.ch/en/auftrag/1eacaa4a-cd03-4e4b-ad82-9204d6c2
+ 6ed4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: H19 Punt Russein - Lumpegna Los 3.2\, Baum
+ eisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f76d9d2f-d05d-4e77-9bdd-4acbabc06a05-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270209T110000Z
+SUMMARY:Délai de remise : Programme PACTE « Renforcer les capacités de
+  gestion et de reporting financiers de l’EVAM et simplifier les mécanis
+ mes financiers avec le Canton »
+DESCRIPTION:Acheteur public : EVAM - Direction\nDélai de remise : 09.0
+ 2.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/f76d9d2f-d05d-4e77-9bdd-4acbabc06a05/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/f76d9d2f-d05d-4e77-9bdd-4acbabc06a0
+ 5
+URL:https://auftragsregister.ch/fr/auftrag/f76d9d2f-d05d-4e77-9bdd-4acbabc0
+ 6a05/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Programme PACTE « Renforcer les capacité
+ s de gestion et de reporting financiers de l’EVAM et simplifier les méc
+ anismes financiers avec le Canton »
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

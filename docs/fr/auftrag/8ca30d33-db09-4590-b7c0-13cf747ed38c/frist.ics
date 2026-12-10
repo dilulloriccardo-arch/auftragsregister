@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ca30d33-db09-4590-b7c0-13cf747ed38c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : Acquisition d'un broyeur
+DESCRIPTION:Acheteur public : VADEC SA (Hymexia Sàrl)\nDélai de remise
+  : 25.01.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/8ca30d33-db09-4590-b7c0-13cf747ed38c/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/8ca30d33-db09-4590-b7c0-13
+ cf747ed38c
+URL:https://auftragsregister.ch/fr/auftrag/8ca30d33-db09-4590-b7c0-13cf747e
+ d38c/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Acquisition d'un broyeur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

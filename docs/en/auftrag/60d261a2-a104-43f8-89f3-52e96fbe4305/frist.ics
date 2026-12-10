@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d261a2-a104-43f8-89f3-52e96fbe4305-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Submission deadline: Rahmenvertragspartner UIPath
+DESCRIPTION:Public buyer: HOCH Health Ostschweiz\, Departement IT\nSubmissi
+ on deadline: 26 Jan 2027\, 12:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/60d261a2-a104-43f8-89f3-52e96fbe4305/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/60d261a2-a104-43f8-89f3-52e96f
+ be4305
+URL:https://auftragsregister.ch/en/auftrag/60d261a2-a104-43f8-89f3-52e96fbe
+ 4305/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rahmenvertragspartner UIPath
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

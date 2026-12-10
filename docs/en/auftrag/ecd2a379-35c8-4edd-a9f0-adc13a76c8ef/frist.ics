@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecd2a379-35c8-4edd-a9f0-adc13a76c8ef-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270204T110000Z
+SUMMARY:Submission deadline: Inkassotool als Kantonsapplikation
+DESCRIPTION:Public buyer: Finanzverwaltung\nSubmission deadline: 4 Feb 20
+ 27\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/ecd2a3
+ 79-35c8-4edd-a9f0-adc13a76c8ef/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/ecd2a379-35c8-4edd-a9f0-adc13a76c8ef
+URL:https://auftragsregister.ch/en/auftrag/ecd2a379-35c8-4edd-a9f0-adc13a76
+ c8ef/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Inkassotool als Kantonsapplikation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

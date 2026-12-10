@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e29a50e9-56d1-4e35-814e-896c28012398-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270119T120000Z
+SUMMARY:Délai de remise : Fourniture des licences VMware par Broadcom
+DESCRIPTION:Acheteur public : Università della Svizzera italiana\nDélai
+  de remise : 19.01.2027\, 13 h 00\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/e29a50e9-56d1-4e35-814e-896c28012398/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/e29a50e9-56d1-4e
+ 35-814e-896c28012398
+URL:https://auftragsregister.ch/fr/auftrag/e29a50e9-56d1-4e35-814e-896c2801
+ 2398/
+LOCATION:Lugano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Fourniture des licences VMware par Broadco
+ m
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

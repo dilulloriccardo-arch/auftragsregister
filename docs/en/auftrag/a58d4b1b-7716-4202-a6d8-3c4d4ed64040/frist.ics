@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a58d4b1b-7716-4202-a6d8-3c4d4ed64040-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Submission deadline: Instandsetzung Oberalpstrasse Disentis inneror
+ ts\, Baumeisterarbeiten
+DESCRIPTION:Public buyer: Gemeinde Disentis/Mustér\nSubmission deadline: 2
+ 2 Jan 2027\nIn the register: https://auftragsregister.ch/en/auftrag/a58d
+ 4b1b-7716-4202-a6d8-3c4d4ed64040/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/a58d4b1b-7716-4202-a6d8-3c4d4ed64040
+URL:https://auftragsregister.ch/en/auftrag/a58d4b1b-7716-4202-a6d8-3c4d4ed6
+ 4040/
+LOCATION:Disentis/Mustér
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Instandsetzung Oberalpstrasse Disentis inn
+ erorts\, Baumeisterarbeiten
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

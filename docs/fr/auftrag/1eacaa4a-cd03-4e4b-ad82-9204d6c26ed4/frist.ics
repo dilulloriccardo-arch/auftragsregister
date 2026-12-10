@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Délai de remise : H19 Punt Russein - Lumegna Los 3.2\, Baumeiste
+ rarbeiten
+DESCRIPTION:Acheteur public : Tiefbauamt Graubünden\nDélai de remise 
+ : 21.01.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/1eacaa4a-cd03-4e4b-ad82-9204d6c26ed4/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/1eacaa4a-cd03-4e4b-ad82-9204d
+ 6c26ed4
+URL:https://auftragsregister.ch/fr/auftrag/1eacaa4a-cd03-4e4b-ad82-9204d6c2
+ 6ed4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : H19 Punt Russein - Lumegna Los 3.2\, Baume
+ isterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

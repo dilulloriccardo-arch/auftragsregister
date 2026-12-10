@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0bd6cc0d-9180-4249-b123-7f90e214f028-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Délai de remise : Installation audio/vidéo et programmation
+DESCRIPTION:Acheteur public : ETH Zürich - Abt. Procurement Services VPI
+ N\nDélai de remise : 22.01.2027\, 23 h 59\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/0bd6cc0d-9180-4249-b123-7f90e214f028/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/0bd6cc0
+ d-9180-4249-b123-7f90e214f028
+URL:https://auftragsregister.ch/fr/auftrag/0bd6cc0d-9180-4249-b123-7f90e214
+ f028/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Installation audio/vidéo et programmation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

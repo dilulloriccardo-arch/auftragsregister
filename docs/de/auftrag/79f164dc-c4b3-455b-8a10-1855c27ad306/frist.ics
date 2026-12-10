@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79f164dc-c4b3-455b-8a10-1855c27ad306-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270111T123000Z
+SUMMARY:Eingabefrist: Neubau Kraftwerk Bächital\, Luchsingen – Lieferung
+  Druckleitungsrohre und Formstücke
+DESCRIPTION:Auftraggeber: Technische Betriebe Glarus\nEingabefrist: 11.01.2
+ 027\, 13.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/79f1
+ 64dc-c4b3-455b-8a10-1855c27ad306/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/79f164dc-c4b3-455b-8a10-1855c27ad306
+URL:https://auftragsregister.ch/de/auftrag/79f164dc-c4b3-455b-8a10-1855c27a
+ d306/
+LOCATION:Luchsingen Glarus Süd
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Kraftwerk Bächital\, Luchsingen – Liefe
+ rung Druckleitungsrohre und Formstücke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

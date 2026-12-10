@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c026586-7bb4-4d60-858b-886b2a316847-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : ewz\, Projektleiter Leitungs- und Stationenbau
+  Mittelbünden\, im Personalverleih\, 2027 Optionen bis 2031
+DESCRIPTION:Acheteur public : Elektrizitätswerk der Stadt Zürich (ewz)\
+ nDélai de remise : 25.01.2027\, 12 h 00\nDans le registre : https
+ ://auftragsregister.ch/fr/auftrag/3c026586-7bb4-4d60-858b-886b2a316847/\nP
+ ublication officielle : https://www.simap.ch/fr/project-detail/3c026586-
+ 7bb4-4d60-858b-886b2a316847
+URL:https://auftragsregister.ch/fr/auftrag/3c026586-7bb4-4d60-858b-886b2a31
+ 6847/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ewz\, Projektleiter Leitungs- und Statione
+ nbau Mittelbünden\, im Personalverleih\, 2027 Optionen bis 2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

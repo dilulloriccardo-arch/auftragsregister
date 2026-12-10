@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e29a50e9-56d1-4e35-814e-896c28012398-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270119T120000Z
+SUMMARY:Eingabefrist: Fourniture des licences VMware par Broadcom
+DESCRIPTION:Auftraggeber: Università della Svizzera italiana\nEingabefrist
+ : 19.01.2027\, 13.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/e29a50e9-56d1-4e35-814e-896c28012398/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/e29a50e9-56d1-4e35-814e-896c28012398
+URL:https://auftragsregister.ch/de/auftrag/e29a50e9-56d1-4e35-814e-896c2801
+ 2398/
+LOCATION:Lugano
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fourniture des licences VMware par Broadcom
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4da79688-3f7e-44ee-8e47-d2129657bde5-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270120T140000Z
+SUMMARY:Submission deadline: Bildungszentrum Wald Maienfeld / BKP 230 Elekt
+ roanlagen / Leuchtenersatz
+DESCRIPTION:Public buyer: Hochbauamt Graubünden\nSubmission deadline: 20 
+ Jan 2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auftrag
+ /4da79688-3f7e-44ee-8e47-d2129657bde5/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/4da79688-3f7e-44ee-8e47-d2129657bde5
+URL:https://auftragsregister.ch/en/auftrag/4da79688-3f7e-44ee-8e47-d2129657
+ bde5/
+LOCATION:Maienfeld
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bildungszentrum Wald Maienfeld / BKP 230 E
+ lektroanlagen / Leuchtenersatz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

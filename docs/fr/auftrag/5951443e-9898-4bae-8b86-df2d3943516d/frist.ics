@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5951443e-9898-4bae-8b86-df2d3943516d-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Délai de remise : Neubau Schule Safenwil I BKP230 Elektroanlagen
+DESCRIPTION:Acheteur public : Gemeinde Safenwil (Cockpit Projektmanagemen
+ t AG)\nDélai de remise : 19.02.2027\, 12 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/5951443e-9898-4bae-8b86-df2d394351
+ 6d/\nPublication officielle : https://www.simap.ch/fr/project-detail/595
+ 1443e-9898-4bae-8b86-df2d3943516d
+URL:https://auftragsregister.ch/fr/auftrag/5951443e-9898-4bae-8b86-df2d3943
+ 516d/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Schule Safenwil I BKP230 Elektroanl
+ agen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

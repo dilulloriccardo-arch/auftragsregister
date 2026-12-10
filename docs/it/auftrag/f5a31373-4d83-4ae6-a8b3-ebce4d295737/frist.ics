@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5a31373-4d83-4ae6-a8b3-ebce4d295737-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Scadenza: Mandat d’ingénierie Renouvellement de voie Vuadens-Sud
+  – Planchy
+DESCRIPTION:Ente pubblico: Transports publics fribourgeois Infrastructure (
+ TPF INFRA) SA\nScadenza: 03.02.2027\, 23:59\nNel registro: https://auftrag
+ sregister.ch/it/auftrag/f5a31373-4d83-4ae6-a8b3-ebce4d295737/\nPubblicazio
+ ne ufficiale: https://www.simap.ch/it/project-detail/f5a31373-4d83-4ae6-a8
+ b3-ebce4d295737
+URL:https://auftragsregister.ch/it/auftrag/f5a31373-4d83-4ae6-a8b3-ebce4d29
+ 5737/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mandat d’ingénierie Renouvellement de voie Vuadens
+ -Sud – Planchy
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

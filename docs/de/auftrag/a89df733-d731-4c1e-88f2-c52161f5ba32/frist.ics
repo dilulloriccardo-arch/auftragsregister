@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a89df733-d731-4c1e-88f2-c52161f5ba32-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Eingabefrist: H3a Julierstrasse\, Trasseesanierung Valbella Nord\, 
+ Baumeister- und Belagsarbeiten
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 01.02.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/a89df733
+ -d731-4c1e-88f2-c52161f5ba32/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/a89df733-d731-4c1e-88f2-c52161f5ba32
+URL:https://auftragsregister.ch/de/auftrag/a89df733-d731-4c1e-88f2-c52161f5
+ ba32/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: H3a Julierstrasse\, Trasseesanierung Valbella Nor
+ d\, Baumeister- und Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

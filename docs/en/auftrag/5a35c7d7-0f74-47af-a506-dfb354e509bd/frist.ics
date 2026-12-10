@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a35c7d7-0f74-47af-a506-dfb354e509bd-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Submission deadline: Procurement of a Linear Accelerator with CBCT-
+ Based Online Adaptive Radiotherapy (OART)
+DESCRIPTION:Public buyer: Kantonsspital Baden AG\nSubmission deadline: 8 F
+ eb 2027\, 10:00\nIn the register: https://auftragsregister.ch/en/auftrag/
+ 5a35c7d7-0f74-47af-a506-dfb354e509bd/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/5a35c7d7-0f74-47af-a506-dfb354e509bd
+URL:https://auftragsregister.ch/en/auftrag/5a35c7d7-0f74-47af-a506-dfb354e5
+ 09bd/
+LOCATION:Baden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Procurement of a Linear Accelerator with C
+ BCT-Based Online Adaptive Radiotherapy (OART)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

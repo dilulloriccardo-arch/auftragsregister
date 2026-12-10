@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7343138b-4ac6-477c-b97c-545c640bc7a0-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Délai de remise : H416 Galerie Val da Crusch\, Baumeisterarbeite
+ n
+DESCRIPTION:Acheteur public : Tiefbauamt Graubünden\nDélai de remise 
+ : 28.01.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/7343138b-4ac6-477c-b97c-545c640bc7a0/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/7343138b-4ac6-477c-b97c-545c6
+ 40bc7a0
+URL:https://auftragsregister.ch/fr/auftrag/7343138b-4ac6-477c-b97c-545c640b
+ c7a0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : H416 Galerie Val da Crusch\, Baumeisterarb
+ eiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

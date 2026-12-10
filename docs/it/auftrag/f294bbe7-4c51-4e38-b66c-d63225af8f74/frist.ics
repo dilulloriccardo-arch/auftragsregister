@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f294bbe7-4c51-4e38-b66c-d63225af8f74-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Scadenza: 749.00\, Albulastrasse\, Bergün\, Crap Furo\, Baumeister
+ arbeiten
+DESCRIPTION:Ente pubblico: Tiefbauamt Graubünden\nScadenza: 22.01.2027\, 2
+ 3:59\nNel registro: https://auftragsregister.ch/it/auftrag/f294bbe7-4c51-4
+ e38-b66c-d63225af8f74/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/f294bbe7-4c51-4e38-b66c-d63225af8f74
+URL:https://auftragsregister.ch/it/auftrag/f294bbe7-4c51-4e38-b66c-d63225af
+ 8f74/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 749.00\, Albulastrasse\, Bergün\, Crap Furo\, Baumei
+ sterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

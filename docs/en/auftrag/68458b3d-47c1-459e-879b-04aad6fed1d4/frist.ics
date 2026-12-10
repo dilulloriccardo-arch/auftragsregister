@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68458b3d-47c1-459e-879b-04aad6fed1d4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270318T150000Z
+SUMMARY:Submission deadline: USZ Campus MITTE 1|2 / BKP 231.22 Niederspannu
+ ngsunterverteilungen (OV)
+DESCRIPTION:Public buyer: Universitätsspital Zürich\nSubmission deadline:
+  18 Mar 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/68458b3d-47c1-459e-879b-04aad6fed1d4/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/68458b3d-47c1-459e-879b-04aad6fed1d4
+URL:https://auftragsregister.ch/en/auftrag/68458b3d-47c1-459e-879b-04aad6fe
+ d1d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: USZ Campus MITTE 1|2 / BKP 231.22 Niedersp
+ annungsunterverteilungen (OV)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

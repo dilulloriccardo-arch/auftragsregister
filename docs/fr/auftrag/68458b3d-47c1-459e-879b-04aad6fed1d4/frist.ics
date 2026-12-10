@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68458b3d-47c1-459e-879b-04aad6fed1d4-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270318T150000Z
+SUMMARY:Délai de remise : USZ Campus MITTE 1|2 / CVC 231.22 Sous-répart
+ iteurs basse tension
+DESCRIPTION:Acheteur public : Universitätsspital Zürich\nDélai de remi
+ se : 18.03.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/68458b3d-47c1-459e-879b-04aad6fed1d4/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/68458b3d-47c1-459e-879b-
+ 04aad6fed1d4
+URL:https://auftragsregister.ch/fr/auftrag/68458b3d-47c1-459e-879b-04aad6fe
+ d1d4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : USZ Campus MITTE 1|2 / CVC 231.22 Sous-ré
+ partiteurs basse tension
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

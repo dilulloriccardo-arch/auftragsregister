@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5a31373-4d83-4ae6-a8b3-ebce4d295737-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Délai de remise : Mandat d’ingénierie Renouvellement de voie 
+ Vuadens-Sud – Planchy
+DESCRIPTION:Acheteur public : Transports publics fribourgeois Infrastruct
+ ure (TPF INFRA) SA\nDélai de remise : 03.02.2027\, 23 h 59\nDans le
+  registre : https://auftragsregister.ch/fr/auftrag/f5a31373-4d83-4ae6-a8
+ b3-ebce4d295737/\nPublication officielle : https://www.simap.ch/fr/proje
+ ct-detail/f5a31373-4d83-4ae6-a8b3-ebce4d295737
+URL:https://auftragsregister.ch/fr/auftrag/f5a31373-4d83-4ae6-a8b3-ebce4d29
+ 5737/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Mandat d’ingénierie Renouvellement de v
+ oie Vuadens-Sud – Planchy
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

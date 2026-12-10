@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff9b111b-72d1-41c2-972d-1d28cb025224-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Submission deadline: Supply of stoma care products and logistics se
+ rvices
+DESCRIPTION:Public buyer: Spitex Zürich AG\nSubmission deadline: 29 Jan 
+ 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/ff9b
+ 111b-72d1-41c2-972d-1d28cb025224/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/ff9b111b-72d1-41c2-972d-1d28cb025224
+URL:https://auftragsregister.ch/en/auftrag/ff9b111b-72d1-41c2-972d-1d28cb02
+ 5224/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Supply of stoma care products and logistic
+ s services
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

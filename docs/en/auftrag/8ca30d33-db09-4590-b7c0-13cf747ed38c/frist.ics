@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ca30d33-db09-4590-b7c0-13cf747ed38c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Submission deadline: Acquisition d'un broyeur
+DESCRIPTION:Public buyer: VADEC SA (Hymexia Sàrl)\nSubmission deadline: 25
+  Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/8ca30d33-db09-4590-b7c0-13cf747ed38c/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/8ca30d33-db09-4590-b7c0-13cf747ed38c
+URL:https://auftragsregister.ch/en/auftrag/8ca30d33-db09-4590-b7c0-13cf747e
+ d38c/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Acquisition d'un broyeur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

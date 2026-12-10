@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21d50ddc-eb72-4128-a02b-516a5540989a-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Scadenza: Pionierfahrzeug / Feuerwehr - Rüstwagen (RW2\; > 7.5 t)
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Lostorf (Feuerwehr Wartenfels)
+ \nScadenza: 22.02.2027\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/21d50ddc-eb72-4128-a02b-516a5540989a/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/21d50ddc-eb72-4128-a02b-516a5540989a
+URL:https://auftragsregister.ch/it/auftrag/21d50ddc-eb72-4128-a02b-516a5540
+ 989a/
+LOCATION:Lostorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Pionierfahrzeug / Feuerwehr - Rüstwagen (RW2\; > 7.5
+  t)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cefa18b5-cd23-42d3-91a9-f3b5a0a098c8-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Submission deadline: 726.071 Cavadurastrasse\, Grüsch Cavadura\, L
+ os 5 Baumeisterarbeiten
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 5 F
+ eb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/
+ cefa18b5-cd23-42d3-91a9-f3b5a0a098c8/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/cefa18b5-cd23-42d3-91a9-f3b5a0a098c8
+URL:https://auftragsregister.ch/en/auftrag/cefa18b5-cd23-42d3-91a9-f3b5a0a0
+ 98c8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 726.071 Cavadurastrasse\, Grüsch Cavadura
+ \, Los 5 Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:307509ad-66d1-47a7-b8b6-4c730a7e3ccc-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Scadenza: 272.2 Geländer und Handläufe aus Metall
+DESCRIPTION:Ente pubblico: Flughafen Zürich AG - ELP\nScadenza: 03.02.2027
+ \, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/307509ad-66
+ d1-47a7-b8b6-4c730a7e3ccc/\nPubblicazione ufficiale: https://www.simap.ch/
+ it/project-detail/307509ad-66d1-47a7-b8b6-4c730a7e3ccc
+URL:https://auftragsregister.ch/it/auftrag/307509ad-66d1-47a7-b8b6-4c730a7e
+ 3ccc/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 272.2 Geländer und Handläufe aus Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9b92e57-6d21-482c-a9db-bf611467c155-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Submission deadline: Sanierung Schwimmbad Büren a. Aare – Genera
+ lplaner SIA-Phasen 32-53
+DESCRIPTION:Public buyer: Einwohnergemeinde Büren an der Aare\nSubmission 
+ deadline: 10 Feb 2027\, 16:00\nIn the register: https://auftragsregister
+ .ch/en/auftrag/d9b92e57-6d21-482c-a9db-bf611467c155/\nOfficial publication
+ : https://www.simap.ch/en/project-detail/d9b92e57-6d21-482c-a9db-bf611467c
+ 155
+URL:https://auftragsregister.ch/en/auftrag/d9b92e57-6d21-482c-a9db-bf611467
+ c155/
+LOCATION:Büren an der Aare
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Schwimmbad Büren a. Aare – Ge
+ neralplaner SIA-Phasen 32-53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

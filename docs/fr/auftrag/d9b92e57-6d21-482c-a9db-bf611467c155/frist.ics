@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9b92e57-6d21-482c-a9db-bf611467c155-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Délai de remise : Rénovation de la piscine de Büren an der Aar
+ e – Planificateur général pour les phases SIA 32 à 53
+DESCRIPTION:Acheteur public : Einwohnergemeinde Büren an der Aare\nDéla
+ i de remise : 10.02.2027\, 16 h 00\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/d9b92e57-6d21-482c-a9db-bf611467c155/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/d9b92e57-6d21-4
+ 82c-a9db-bf611467c155
+URL:https://auftragsregister.ch/fr/auftrag/d9b92e57-6d21-482c-a9db-bf611467
+ c155/
+LOCATION:Büren an der Aare
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation de la piscine de Büren an der
+  Aare – Planificateur général pour les phases SIA 32 à 53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

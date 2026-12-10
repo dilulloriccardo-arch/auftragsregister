@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f294bbe7-4c51-4e38-b66c-d63225af8f74-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Submission deadline: 749.00\, Albulastrasse\, Bergün\, Crap Furo\,
+  Baumeisterarbeiten
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 22 
+ Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag
+ /f294bbe7-4c51-4e38-b66c-d63225af8f74/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/f294bbe7-4c51-4e38-b66c-d63225af8f74
+URL:https://auftragsregister.ch/en/auftrag/f294bbe7-4c51-4e38-b66c-d63225af
+ 8f74/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 749.00\, Albulastrasse\, Bergün\, Crap Fu
+ ro\, Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

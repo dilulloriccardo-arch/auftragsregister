@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8bb09fb-2baa-414a-bd68-6a42562b82fc-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Eingabefrist: Neubau Kantonsschule Stein - BKP 931 Geräte Apparate
+  Bühnentechnik
+DESCRIPTION:Auftraggeber: Kanton Aargau - Departement Finanzen und Resource
+ n - Immobilien Aargau\nEingabefrist: 29.01.2027\, 15.00 Uhr\nIm Register:
+  https://auftragsregister.ch/de/auftrag/c8bb09fb-2baa-414a-bd68-6a42562b82
+ fc/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/c8bb09fb
+ -2baa-414a-bd68-6a42562b82fc
+URL:https://auftragsregister.ch/de/auftrag/c8bb09fb-2baa-414a-bd68-6a42562b
+ 82fc/
+LOCATION:Stein (AG)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Kantonsschule Stein - BKP 931 Geräte Appa
+ rate Bühnentechnik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

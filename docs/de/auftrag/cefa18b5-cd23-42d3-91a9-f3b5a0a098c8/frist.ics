@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cefa18b5-cd23-42d3-91a9-f3b5a0a098c8-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Eingabefrist: 726.071 Cavadurastrasse\, Grüsch Cavadura\, Los 5 Ba
+ umeisterarbeiten
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 05.02.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/cefa18b5
+ -cd23-42d3-91a9-f3b5a0a098c8/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/cefa18b5-cd23-42d3-91a9-f3b5a0a098c8
+URL:https://auftragsregister.ch/de/auftrag/cefa18b5-cd23-42d3-91a9-f3b5a0a0
+ 98c8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 726.071 Cavadurastrasse\, Grüsch Cavadura\, Los 
+ 5 Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

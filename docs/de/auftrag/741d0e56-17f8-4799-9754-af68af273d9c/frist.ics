@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:741d0e56-17f8-4799-9754-af68af273d9c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270118T104500Z
+SUMMARY:Eingabefrist: Umbau und Sanierung Turnhallengebäude Schulanlage Ka
+ ppelerhof
+DESCRIPTION:Auftraggeber: Stadt Baden\, Bau\nEingabefrist: 18.01.2027\, 11.
+ 45 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/741d0e56-17f8
+ -4799-9754-af68af273d9c/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/741d0e56-17f8-4799-9754-af68af273d9c
+URL:https://auftragsregister.ch/de/auftrag/741d0e56-17f8-4799-9754-af68af27
+ 3d9c/
+LOCATION:Kornfeldweg 21\, Baden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Umbau und Sanierung Turnhallengebäude Schulanlag
+ e Kappelerhof
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

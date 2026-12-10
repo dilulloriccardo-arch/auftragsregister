@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0c668a5-2a55-48f8-be6d-18cc3f67fa04-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270219T110000Z
+SUMMARY:Scadenza: Neubau Schule Safenwil I BKP244 Lüftungsanlagen
+DESCRIPTION:Ente pubblico: Gemeinde Safenwil (Cockpit Projektmanagement AG)
+ \nScadenza: 19.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/
+ it/auftrag/e0c668a5-2a55-48f8-be6d-18cc3f67fa04/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/e0c668a5-2a55-48f8-be6d-18cc3f67fa
+ 04
+URL:https://auftragsregister.ch/it/auftrag/e0c668a5-2a55-48f8-be6d-18cc3f67
+ fa04/
+LOCATION:Safenwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Schule Safenwil I BKP244 Lüftungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a35c7d7-0f74-47af-a506-dfb354e509bd-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Délai de remise : Beschaffung eines Linearbeschleunigers mit CBC
+ T-basierter online adaptiver Radiotherapie (OART)
+DESCRIPTION:Acheteur public : Kantonsspital Baden AG\nDélai de remise 
+ : 08.02.2027\, 10 h 00\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/5a35c7d7-0f74-47af-a506-dfb354e509bd/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/5a35c7d7-0f74-47af-a506-dfb35
+ 4e509bd
+URL:https://auftragsregister.ch/fr/auftrag/5a35c7d7-0f74-47af-a506-dfb354e5
+ 09bd/
+LOCATION:Baden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung eines Linearbeschleunigers mit
+  CBCT-basierter online adaptiver Radiotherapie (OART)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

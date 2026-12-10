@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de2f935c-29e6-4ba2-a001-0359a9c4bb7a-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Eingabefrist: EPFL ASB – AO N°15 – INSTALLATIONS ELECTRIQUES C
+ OURANT FORT
+DESCRIPTION:Auftraggeber: EPFL VPF ACHATS\nEingabefrist: 02.02.2027\, 16.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/de2f935c-29e6-4
+ ba2-a001-0359a9c4bb7a/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/de2f935c-29e6-4ba2-a001-0359a9c4bb7a
+URL:https://auftragsregister.ch/de/auftrag/de2f935c-29e6-4ba2-a001-0359a9c4
+ bb7a/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: EPFL ASB – AO N°15 – INSTALLATIONS ELECTRIQU
+ ES COURANT FORT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:019f8519-258e-4b58-b6ba-2f03f65d598c-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270129T224500Z
+SUMMARY:Scadenza: EBP-652_Isolationsarbeiten /-material
+DESCRIPTION:Ente pubblico: Energie Wasser Bern\nScadenza: 29.01.2027\, 23:4
+ 5\nNel registro: https://auftragsregister.ch/it/auftrag/019f8519-258e-4b58
+ -b6ba-2f03f65d598c/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/019f8519-258e-4b58-b6ba-2f03f65d598c
+URL:https://auftragsregister.ch/it/auftrag/019f8519-258e-4b58-b6ba-2f03f65d
+ 598c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: EBP-652_Isolationsarbeiten /-material
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

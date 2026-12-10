@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d261a2-a104-43f8-89f3-52e96fbe4305-frist@auftragsregister.ch
+DTSTAMP:20261210T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Eingabefrist: Rahmenvertragspartner UIPath
+DESCRIPTION:Auftraggeber: HOCH Health Ostschweiz\, Departement IT\nEingabef
+ rist: 26.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/60d261a2-a104-43f8-89f3-52e96fbe4305/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/60d261a2-a104-43f8-89f3-52e96fbe4305
+URL:https://auftragsregister.ch/de/auftrag/60d261a2-a104-43f8-89f3-52e96fbe
+ 4305/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rahmenvertragspartner UIPath
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
