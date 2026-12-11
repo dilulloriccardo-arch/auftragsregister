@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36b9fc07-4cc0-488a-8767-81f6284afbe5-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Délai de remise : Sanierung Primarschule Kleinhüningen - BKP 27
+ 2.2 allgemeine Metallbauarbeiten
+DESCRIPTION:Acheteur public : Bau- und Verkehrsdepartement des Kantons Ba
+ sel-Stadt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n
+ Délai de remise : 19.01.2027\, 12 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/36b9fc07-4cc0-488a-8767-81f6284afbe5/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/36b9fc07-4
+ cc0-488a-8767-81f6284afbe5
+URL:https://auftragsregister.ch/fr/auftrag/36b9fc07-4cc0-488a-8767-81f6284a
+ fbe5/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Primarschule Kleinhüningen - BK
+ P 272.2 allgemeine Metallbauarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ee12494-d345-456d-98c9-1609ef3639c1-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Scadenza: Heilpädagogisches Zentrum\, 6276 Hohenrain\, BKP 231.5 P
+ V-Anlage Windmühle
+DESCRIPTION:Ente pubblico: Kanton Luzern\, Dienststelle Immobilien\nScadenz
+ a: 19.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/7ee12494-d345-456d-98c9-1609ef3639c1/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/7ee12494-d345-456d-98c9-1609ef3639c1
+URL:https://auftragsregister.ch/it/auftrag/7ee12494-d345-456d-98c9-1609ef36
+ 39c1/
+LOCATION:Hohenrain
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Heilpädagogisches Zentrum\, 6276 Hohenrain\, BKP 231
+ .5 PV-Anlage Windmühle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

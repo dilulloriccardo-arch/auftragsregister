@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc2a4566-d7c1-4ab0-9fbf-d36ddbb64394-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Délai de remise : Construction du Campus EDHEA et Ecole de coutu
+ re du Valais à Sierre - CFC 281.6
+DESCRIPTION:Acheteur public : Service immobilier et patrimoine / Dienstst
+ elle für Immobilien und Bauliches Erbe - Investissements / Investitionen\
+ nDélai de remise : 29.01.2027\, 23 h 59\nDans le registre : https
+ ://auftragsregister.ch/fr/auftrag/dc2a4566-d7c1-4ab0-9fbf-d36ddbb64394/\nP
+ ublication officielle : https://www.simap.ch/fr/project-detail/dc2a4566-
+ d7c1-4ab0-9fbf-d36ddbb64394
+URL:https://auftragsregister.ch/fr/auftrag/dc2a4566-d7c1-4ab0-9fbf-d36ddbb6
+ 4394/
+LOCATION:Sierre
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction du Campus EDHEA et Ecole de c
+ outure du Valais à Sierre - CFC 281.6
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

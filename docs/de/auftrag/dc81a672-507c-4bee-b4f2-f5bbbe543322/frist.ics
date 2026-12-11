@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc81a672-507c-4bee-b4f2-f5bbbe543322-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270122T080000Z
+SUMMARY:Eingabefrist: IWB\, TBA Ingenieurdienstleistung Blochmonterstrasse-
+ Bernerring MP3341
+DESCRIPTION:Auftraggeber: IWB Industrielle Werke Basel\nEingabefrist: 22.01
+ .2027\, 9.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/dc8
+ 1a672-507c-4bee-b4f2-f5bbbe543322/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/dc81a672-507c-4bee-b4f2-f5bbbe543322
+URL:https://auftragsregister.ch/de/auftrag/dc81a672-507c-4bee-b4f2-f5bbbe54
+ 3322/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: IWB\, TBA Ingenieurdienstleistung Blochmonterstra
+ sse-Bernerring MP3341
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

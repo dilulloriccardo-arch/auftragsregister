@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42fd2db2-6ff2-42a2-93bc-3607cc9fcb2b-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Submission deadline: MP-230045 Werkhof Sprengi\, Erweiterung und en
+ ergetische Sanierung / Generalplaner Phase MK/AP-IBN
+DESCRIPTION:Public buyer: Eidgenössisches Departement für Umwelt\, Verkeh
+ r\, Energie und Kommunikation - Bundesamt für Strassen ASTRA -Abteilung S
+ trasseninfrastruktur-Ost - F3\nSubmission deadline: 26 Feb 2027\, 23:59\
+ nIn the register: https://auftragsregister.ch/en/auftrag/42fd2db2-6ff2-42a
+ 2-93bc-3607cc9fcb2b/\nOfficial publication: https://www.simap.ch/en/projec
+ t-detail/42fd2db2-6ff2-42a2-93bc-3607cc9fcb2b
+URL:https://auftragsregister.ch/en/auftrag/42fd2db2-6ff2-42a2-93bc-3607cc9f
+ cb2b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: MP-230045 Werkhof Sprengi\, Erweiterung un
+ d energetische Sanierung / Generalplaner Phase MK/AP-IBN
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:214b9e00-45f6-4789-8a19-8da0f8fb0ad4-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Scadenza: MP-260000 Gesamterneuerung Osttangente Basel / Projektver
+ fasser Bau
+DESCRIPTION:Ente pubblico: Eidgenössisches Departement für Umwelt\, Verke
+ hr\, Energie und Kommunikation - Bundesamt für Strassen ASTRA -Abteilung 
+ Strasseninfrastruktur-Ost - F3\nScadenza: 15.02.2027\, 23:59\nNel registro
+ : https://auftragsregister.ch/it/auftrag/214b9e00-45f6-4789-8a19-8da0f8fb0
+ ad4/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/214b
+ 9e00-45f6-4789-8a19-8da0f8fb0ad4
+URL:https://auftragsregister.ch/it/auftrag/214b9e00-45f6-4789-8a19-8da0f8fb
+ 0ad4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: MP-260000 Gesamterneuerung Osttangente Basel / Projek
+ tverfasser Bau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

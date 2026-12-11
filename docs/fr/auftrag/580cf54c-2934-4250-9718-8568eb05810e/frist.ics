@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:580cf54c-2934-4250-9718-8568eb05810e-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Délai de remise : Affeltrangen\, H466\, Sanierung Ortsdurchfahrt
+  Märwil
+DESCRIPTION:Acheteur public : Kanton Thurgau\, Kantonales Tiefbauamt\nDé
+ lai de remise : 05.02.2027\, 10 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/580cf54c-2934-4250-9718-8568eb05810e/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/580cf54c-2934
+ -4250-9718-8568eb05810e
+URL:https://auftragsregister.ch/fr/auftrag/580cf54c-2934-4250-9718-8568eb05
+ 810e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Affeltrangen\, H466\, Sanierung Ortsdurchf
+ ahrt Märwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

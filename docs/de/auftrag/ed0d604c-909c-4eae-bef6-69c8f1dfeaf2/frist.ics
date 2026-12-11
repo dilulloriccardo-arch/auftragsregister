@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed0d604c-909c-4eae-bef6-69c8f1dfeaf2-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Eingabefrist: Schulmanagement-Software Gemeinde Ostermundigen
+DESCRIPTION:Auftraggeber: Bildung Kultur Sport Ostermundigen\nEingabefrist:
+  26.02.2027\nIm Register: https://auftragsregister.ch/de/auftrag/ed0d604c-
+ 909c-4eae-bef6-69c8f1dfeaf2/\nAmtliche Publikation: https://www.simap.ch/d
+ e/project-detail/ed0d604c-909c-4eae-bef6-69c8f1dfeaf2
+URL:https://auftragsregister.ch/de/auftrag/ed0d604c-909c-4eae-bef6-69c8f1df
+ eaf2/
+LOCATION:Ostermundigen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schulmanagement-Software Gemeinde Ostermundigen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d76807ae-5231-4e3c-a7db-1bf4350d08d3-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270115T100000Z
+SUMMARY:Submission deadline: Sanierung Biggelstrasse
+DESCRIPTION:Public buyer: Stadt Kloten\, Planung/Infrastruktur + Forst\nSub
+ mission deadline: 15 Jan 2027\, 11:00\nIn the register: https://auftrags
+ register.ch/en/auftrag/d76807ae-5231-4e3c-a7db-1bf4350d08d3/\nOfficial pub
+ lication: https://www.simap.ch/en/project-detail/d76807ae-5231-4e3c-a7db-1
+ bf4350d08d3
+URL:https://auftragsregister.ch/en/auftrag/d76807ae-5231-4e3c-a7db-1bf4350d
+ 08d3/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Biggelstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

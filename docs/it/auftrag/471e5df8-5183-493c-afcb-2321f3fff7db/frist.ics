@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:471e5df8-5183-493c-afcb-2321f3fff7db-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Scadenza: Affaire n°20-094\, Cery Bâtiment de laboratoires\, site
+  de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en pierre artifici
+ elle
+DESCRIPTION:Ente pubblico: CHUV-Construction Ingénierie Technique et Sécu
+ rité (CIT-S) - Diserens Maurel Architectes\nScadenza: 29.01.2027\, 11:30\
+ nNel registro: https://auftragsregister.ch/it/auftrag/471e5df8-5183-493c-a
+ fcb-2321f3fff7db/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/471e5df8-5183-493c-afcb-2321f3fff7db
+URL:https://auftragsregister.ch/it/auftrag/471e5df8-5183-493c-afcb-2321f3ff
+ f7db/
+LOCATION:Prilly
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Affaire n°20-094\, Cery Bâtiment de laboratoires\, 
+ site de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en pierre arti
+ ficielle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

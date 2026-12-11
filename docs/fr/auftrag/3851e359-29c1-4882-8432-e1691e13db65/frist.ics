@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3851e359-29c1-4882-8432-e1691e13db65-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T140000Z
+SUMMARY:Délai de remise : Benannte Stelle / Benannte beauftragte Stelle 
+ Zimmerberg-Basistunnel 2 und Ausbau Baar – Zug
+DESCRIPTION:Acheteur public : Schweizerische Bundesbahnen SBB\, Infrastru
+ ktur – Einkauf\, Supply Chain und Produktion\, Einkauf Bauprojekte Regio
+ n Ost\nDélai de remise : 26.02.2027\, 15 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/3851e359-29c1-4882-8432-e1691e13db
+ 65/\nPublication officielle : https://www.simap.ch/fr/project-detail/385
+ 1e359-29c1-4882-8432-e1691e13db65
+URL:https://auftragsregister.ch/fr/auftrag/3851e359-29c1-4882-8432-e1691e13
+ db65/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Benannte Stelle / Benannte beauftragte Ste
+ lle Zimmerberg-Basistunnel 2 und Ausbau Baar – Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

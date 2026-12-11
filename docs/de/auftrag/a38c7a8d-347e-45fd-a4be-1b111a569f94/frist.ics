@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a38c7a8d-347e-45fd-a4be-1b111a569f94-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Eingabefrist: 16.0249 - Langenthal\, Sanierung und Erweiterung Beru
+ fsfachschule: 213 Montagebau in Stahl
+DESCRIPTION:Auftraggeber: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nEingabefrist: 09.02.2027\, 23.59 Uhr\nIm Register: https://auft
+ ragsregister.ch/de/auftrag/a38c7a8d-347e-45fd-a4be-1b111a569f94/\nAmtliche
+  Publikation: https://www.simap.ch/de/project-detail/a38c7a8d-347e-45fd-a4
+ be-1b111a569f94
+URL:https://auftragsregister.ch/de/auftrag/a38c7a8d-347e-45fd-a4be-1b111a56
+ 9f94/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 16.0249 - Langenthal\, Sanierung und Erweiterung 
+ Berufsfachschule: 213 Montagebau in Stahl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

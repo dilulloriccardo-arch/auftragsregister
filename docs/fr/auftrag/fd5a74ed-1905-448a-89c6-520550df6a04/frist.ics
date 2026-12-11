@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd5a74ed-1905-448a-89c6-520550df6a04-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Délai de remise : APPEL D’OFFRES PUBLIC POUR DES LICENCES OMNI
+ SSA
+DESCRIPTION:Acheteur public : Centrale commune d'achats (CCA)\nDélai de 
+ remise : 10.02.2027\, 12 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/fd5a74ed-1905-448a-89c6-520550df6a04/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/fd5a74ed-1905-448a-8
+ 9c6-520550df6a04
+URL:https://auftragsregister.ch/fr/auftrag/fd5a74ed-1905-448a-89c6-520550df
+ 6a04/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : APPEL D’OFFRES PUBLIC POUR DES LICENCES 
+ OMNISSA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

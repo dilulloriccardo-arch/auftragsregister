@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aad992e4-e9bf-4428-9289-c62a59177015-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: AO Maintenance Oracle DISTIC 2027-30
+DESCRIPTION:Public buyer: Service de conseil et de soutien pour les marché
+ s publics de l'Université de Genève\nSubmission deadline: 1 Feb 2027\,
+  12:00\nIn the register: https://auftragsregister.ch/en/auftrag/aad992e4-e
+ 9bf-4428-9289-c62a59177015/\nOfficial publication: https://www.simap.ch/en
+ /project-detail/aad992e4-e9bf-4428-9289-c62a59177015
+URL:https://auftragsregister.ch/en/auftrag/aad992e4-e9bf-4428-9289-c62a5917
+ 7015/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: AO Maintenance Oracle DISTIC 2027-30
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:665abc4d-0ce1-4e28-9b4a-be6bb743c22f-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Délai de remise : Travaux de menuiserie intérieure et de revêt
+ ements en bois pour la construction d’une école et d’un accueil extra
+ scolaire.
+DESCRIPTION:Acheteur public : Commune de Broc (Pont12 architectes SA)\nD
+ élai de remise : 12.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/665abc4d-0ce1-4e28-9b4a-be6bb743c22f/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/665abc4d-0c
+ e1-4e28-9b4a-be6bb743c22f
+URL:https://auftragsregister.ch/fr/auftrag/665abc4d-0ce1-4e28-9b4a-be6bb743
+ c22f/
+LOCATION:Broc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Travaux de menuiserie intérieure et de re
+ vêtements en bois pour la construction d’une école et d’un accueil e
+ xtrascolaire.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

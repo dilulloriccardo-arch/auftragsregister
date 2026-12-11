@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a66b59c5-e466-40e6-a300-9d2289e42993-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:1
+DTSTART:20270129T100000Z
+SUMMARY:Submission deadline: Création d'une gare de croisement à Six-Font
+ aines - Prestations d’ingénierie et de montage de ligne de contact
+DESCRIPTION:Public buyer: TRAVYS SA\nSubmission deadline: 29 Jan 2027\, 1
+ 1:00\nIn the register: https://auftragsregister.ch/en/auftrag/a66b59c5-e46
+ 6-40e6-a300-9d2289e42993/\nOfficial publication: https://www.simap.ch/en/p
+ roject-detail/a66b59c5-e466-40e6-a300-9d2289e42993
+URL:https://auftragsregister.ch/en/auftrag/a66b59c5-e466-40e6-a300-9d2289e4
+ 2993/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Création d'une gare de croisement à Six-
+ Fontaines - Prestations d’ingénierie et de montage de ligne de contact
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

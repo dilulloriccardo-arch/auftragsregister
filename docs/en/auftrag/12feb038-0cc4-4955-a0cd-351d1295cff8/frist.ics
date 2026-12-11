@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12feb038-0cc4-4955-a0cd-351d1295cff8-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270120T225500Z
+SUMMARY:Submission deadline: Thun\, Schulhaus Lerchenfeld\, Sanierung und E
+ rweiterung\, BKP 122 Provisorium
+DESCRIPTION:Public buyer: Stadt Thun\, Amt für Stadtliegenschaften\nSubmis
+ sion deadline: 20 Jan 2027\, 23:55\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/12feb038-0cc4-4955-a0cd-351d1295cff8/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/12feb038-0cc4-4955-a0cd-351d
+ 1295cff8
+URL:https://auftragsregister.ch/en/auftrag/12feb038-0cc4-4955-a0cd-351d1295
+ cff8/
+LOCATION:Thun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Thun\, Schulhaus Lerchenfeld\, Sanierung u
+ nd Erweiterung\, BKP 122 Provisorium
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

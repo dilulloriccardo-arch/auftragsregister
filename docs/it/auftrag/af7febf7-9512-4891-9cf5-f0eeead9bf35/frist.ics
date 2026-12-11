@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af7febf7-9512-4891-9cf5-f0eeead9bf35-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: K / 8 Instandsetzung Bohrpfahlwände Spissi\, Schwyz
+DESCRIPTION:Ente pubblico: Tiefbauamt Kanton Schwyz\nScadenza: 12.02.2027\,
+  23:59\nNel registro: https://auftragsregister.ch/it/auftrag/af7febf7-9512
+ -4891-9cf5-f0eeead9bf35/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/af7febf7-9512-4891-9cf5-f0eeead9bf35
+URL:https://auftragsregister.ch/it/auftrag/af7febf7-9512-4891-9cf5-f0eeead9
+ bf35/
+LOCATION:Schwyz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: K / 8 Instandsetzung Bohrpfahlwände Spissi\, Schwyz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

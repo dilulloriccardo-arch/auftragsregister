@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6dc64468-cb44-46dc-9101-128c4880ccca-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270126T103000Z
+SUMMARY:Eingabefrist: PrestImp_B2 / Impression et finition de brochures\, d
+ épliants et flyers
+DESCRIPTION:Auftraggeber: Centrale municipale d'achat et d'impression de la
+  Ville de Genève\nEingabefrist: 26.01.2027\, 11.30 Uhr\nIm Register: htt
+ ps://auftragsregister.ch/de/auftrag/6dc64468-cb44-46dc-9101-128c4880ccca/\
+ nAmtliche Publikation: https://www.simap.ch/de/project-detail/6dc64468-cb4
+ 4-46dc-9101-128c4880ccca
+URL:https://auftragsregister.ch/de/auftrag/6dc64468-cb44-46dc-9101-128c4880
+ ccca/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PrestImp_B2 / Impression et finition de brochures
+ \, dépliants et flyers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

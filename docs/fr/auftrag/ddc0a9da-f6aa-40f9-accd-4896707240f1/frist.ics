@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddc0a9da-f6aa-40f9-accd-4896707240f1-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Délai de remise : Stadlerstrasse\, de la Frauenfelderstrasse jus
+ qu’au numéro 56 de la Stadlerstrasse\, travaux de construction routièr
+ e et de canalisation\, prestations d’ingénierie pour les phases d’ét
+ ude et de réalisation.
+DESCRIPTION:Acheteur public : Tiefbauamt Stadt Winterthur\nDélai de remi
+ se : 25.01.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/ddc0a9da-f6aa-40f9-accd-4896707240f1/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/ddc0a9da-f6aa-40f9-accd-
+ 4896707240f1
+URL:https://auftragsregister.ch/fr/auftrag/ddc0a9da-f6aa-40f9-accd-48967072
+ 40f1/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Stadlerstrasse\, de la Frauenfelderstrasse
+  jusqu’au numéro 56 de la Stadlerstrasse\, travaux de construction rout
+ ière et de canalisation\, prestations d’ingénierie pour les phases d
+ ’étude et de réalisation.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

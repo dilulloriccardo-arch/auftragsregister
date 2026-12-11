@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c6e5fea-2358-46ff-a7ea-741849aad89b-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270127T160000Z
+SUMMARY:Submission deadline: Gesamtsanierung Schulanlage Pestalozzi Stans\,
+  BKP 228.3 Sonnenschutz Markisen
+DESCRIPTION:Public buyer: Politische Gemeinde Stans\nSubmission deadline: 2
+ 7 Jan 2027\, 17:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/4c6e5fea-2358-46ff-a7ea-741849aad89b/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/4c6e5fea-2358-46ff-a7ea-741849aad89b
+URL:https://auftragsregister.ch/en/auftrag/4c6e5fea-2358-46ff-a7ea-741849aa
+ d89b/
+LOCATION:Stans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gesamtsanierung Schulanlage Pestalozzi Sta
+ ns\, BKP 228.3 Sonnenschutz Markisen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

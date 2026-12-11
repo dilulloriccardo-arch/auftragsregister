@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9633fecf-0a46-4691-87a9-152ea7acab61-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: Démolition et construction d'un EMS à Bex. Peinture
+ s.
+DESCRIPTION:Auftraggeber: Fondation des Maisons de Retraites du District d'
+ Aigle. EMS Résidence Grande Fontaine (bureau d'architecte counson archite
+ cte sarl).\nEingabefrist: 29.01.2027\, 12.00 Uhr\nIm Register: https://au
+ ftragsregister.ch/de/auftrag/9633fecf-0a46-4691-87a9-152ea7acab61/\nAmtlic
+ he Publikation: https://www.simap.ch/de/project-detail/9633fecf-0a46-4691-
+ 87a9-152ea7acab61
+URL:https://auftragsregister.ch/de/auftrag/9633fecf-0a46-4691-87a9-152ea7ac
+ ab61/
+LOCATION:Bex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Démolition et construction d'un EMS à Bex. Pein
+ tures.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

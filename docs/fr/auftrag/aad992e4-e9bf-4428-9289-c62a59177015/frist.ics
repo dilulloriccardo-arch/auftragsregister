@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aad992e4-e9bf-4428-9289-c62a59177015-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : AO Maintenance Oracle DISTIC 2027-30
+DESCRIPTION:Acheteur public : Service de conseil et de soutien pour les m
+ archés publics de l'Université de Genève\nDélai de remise : 01.02.20
+ 27\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/aad992e4-e9bf-4428-9289-c62a59177015/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/aad992e4-e9bf-4428-9289-c62a59177015
+URL:https://auftragsregister.ch/fr/auftrag/aad992e4-e9bf-4428-9289-c62a5917
+ 7015/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : AO Maintenance Oracle DISTIC 2027-30
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

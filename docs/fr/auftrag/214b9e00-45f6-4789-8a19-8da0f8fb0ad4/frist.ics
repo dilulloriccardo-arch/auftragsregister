@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:214b9e00-45f6-4789-8a19-8da0f8fb0ad4-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Délai de remise : MP-260000 renouvellement complet de la Osttang
+ ente de Bâle / auteur de projet de construction
+DESCRIPTION:Acheteur public : Eidgenössisches Departement für Umwelt\, 
+ Verkehr\, Energie und Kommunikation - Bundesamt für Strassen ASTRA -Abtei
+ lung Strasseninfrastruktur-Ost - F3\nDélai de remise : 15.02.2027\, 23
+  h 59\nDans le registre : https://auftragsregister.ch/fr/auftrag/214
+ b9e00-45f6-4789-8a19-8da0f8fb0ad4/\nPublication officielle : https://www
+ .simap.ch/fr/project-detail/214b9e00-45f6-4789-8a19-8da0f8fb0ad4
+URL:https://auftragsregister.ch/fr/auftrag/214b9e00-45f6-4789-8a19-8da0f8fb
+ 0ad4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP-260000 renouvellement complet de la Ost
+ tangente de Bâle / auteur de projet de construction
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

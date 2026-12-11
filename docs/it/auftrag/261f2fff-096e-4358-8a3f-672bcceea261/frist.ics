@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:261f2fff-096e-4358-8a3f-672bcceea261-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Scadenza: Grande salle de Chardonne
+DESCRIPTION:Ente pubblico: Commune de Chardonne / Jenny Architectes SA\nSca
+ denza: 26.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/au
+ ftrag/261f2fff-096e-4358-8a3f-672bcceea261/\nPubblicazione ufficiale: http
+ s://www.simap.ch/it/project-detail/261f2fff-096e-4358-8a3f-672bcceea261
+URL:https://auftragsregister.ch/it/auftrag/261f2fff-096e-4358-8a3f-672bccee
+ a261/
+LOCATION:Chardonne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Grande salle de Chardonne
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

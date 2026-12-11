@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddc0a9da-f6aa-40f9-accd-4896707240f1-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Eingabefrist: Stadlerstrasse\, Frauenfelderstrasse bis Stadlerstras
+ se 56\, Strassenbau und Kanalbau\, Ingenieurleistungen für Projektierung 
+ und Realisierung
+DESCRIPTION:Auftraggeber: Tiefbauamt Stadt Winterthur\nEingabefrist: 25.01.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/ddc
+ 0a9da-f6aa-40f9-accd-4896707240f1/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/ddc0a9da-f6aa-40f9-accd-4896707240f1
+URL:https://auftragsregister.ch/de/auftrag/ddc0a9da-f6aa-40f9-accd-48967072
+ 40f1/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Stadlerstrasse\, Frauenfelderstrasse bis Stadlers
+ trasse 56\, Strassenbau und Kanalbau\, Ingenieurleistungen für Projektier
+ ung und Realisierung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

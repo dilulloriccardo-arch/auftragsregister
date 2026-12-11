@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2fdcdb7c-45df-417f-9ef3-415fd595c453-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Scadenza: Submission Kanal-TV-Aufnahmen Gemeinde Kirchdorf
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Kirchdorf\nScadenza: 05.02.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/2fdcdb7c-4
+ 5df-417f-9ef3-415fd595c453/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/2fdcdb7c-45df-417f-9ef3-415fd595c453
+URL:https://auftragsregister.ch/it/auftrag/2fdcdb7c-45df-417f-9ef3-415fd595
+ c453/
+LOCATION:Kirchdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Submission Kanal-TV-Aufnahmen Gemeinde Kirchdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3851e359-29c1-4882-8432-e1691e13db65-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T140000Z
+SUMMARY:Scadenza: Benannte Stelle und Benannte beauftragte Stelle Zimmerber
+ g-Basistunnel 2 und Ausbau Baar – Zug
+DESCRIPTION:Ente pubblico: Schweizerische Bundesbahnen SBB\, Infrastruktur 
+ – Einkauf\, Supply Chain und Produktion\, Einkauf Bauprojekte Region Ost
+ \nScadenza: 26.02.2027\, 15:00\nNel registro: https://auftragsregister.ch/
+ it/auftrag/3851e359-29c1-4882-8432-e1691e13db65/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/3851e359-29c1-4882-8432-e1691e13db
+ 65
+URL:https://auftragsregister.ch/it/auftrag/3851e359-29c1-4882-8432-e1691e13
+ db65/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Benannte Stelle und Benannte beauftragte Stelle Zimme
+ rberg-Basistunnel 2 und Ausbau Baar – Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c386e6ff-28b7-480f-967e-bbeeafed7c90-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Délai de remise : Kloster Kappel\, Leistungen Bauherrenvertretun
+ g
+DESCRIPTION:Acheteur public : Reformierte Kirche Kanton Zürich\nDélai d
+ e remise : 21.01.2027\, 16 h 00\nDans le registre : https://auftra
+ gsregister.ch/fr/auftrag/c386e6ff-28b7-480f-967e-bbeeafed7c90/\nPublicatio
+ n officielle : https://www.simap.ch/fr/project-detail/c386e6ff-28b7-480f
+ -967e-bbeeafed7c90
+URL:https://auftragsregister.ch/fr/auftrag/c386e6ff-28b7-480f-967e-bbeeafed
+ 7c90/
+LOCATION:Kappel am Albis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kloster Kappel\, Leistungen Bauherrenvertr
+ etung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aae40e0e-1767-4028-b358-a03aca43b5f7-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Délai de remise : Aadorf / Bichelsee-Balterswil\, K28\, Sanierun
+ g Hauptstrasse Guntershausen
+DESCRIPTION:Acheteur public : Kanton Thurgau\, Kantonales Tiefbauamt\nDé
+ lai de remise : 05.02.2027\, 10 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/aae40e0e-1767-4028-b358-a03aca43b5f7/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/aae40e0e-1767
+ -4028-b358-a03aca43b5f7
+URL:https://auftragsregister.ch/fr/auftrag/aae40e0e-1767-4028-b358-a03aca43
+ b5f7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Aadorf / Bichelsee-Balterswil\, K28\, Sani
+ erung Hauptstrasse Guntershausen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2fdcdb7c-45df-417f-9ef3-415fd595c453-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : Submission Kanal-TV-Aufnahmen Gemeinde Kirchdo
+ rf
+DESCRIPTION:Acheteur public : Einwohnergemeinde Kirchdorf\nDélai de remi
+ se : 05.02.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/2fdcdb7c-45df-417f-9ef3-415fd595c453/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/2fdcdb7c-45df-417f-9ef3-
+ 415fd595c453
+URL:https://auftragsregister.ch/fr/auftrag/2fdcdb7c-45df-417f-9ef3-415fd595
+ c453/
+LOCATION:Kirchdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Submission Kanal-TV-Aufnahmen Gemeinde Kir
+ chdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

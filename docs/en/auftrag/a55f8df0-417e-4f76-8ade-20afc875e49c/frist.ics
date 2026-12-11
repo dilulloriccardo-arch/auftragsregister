@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a55f8df0-417e-4f76-8ade-20afc875e49c-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Submission deadline: Energiezentrale Opfikon Fachplanung Elektro
+DESCRIPTION:Public buyer: Energie Opfikon AG\nSubmission deadline: 25 Jan
+  2027\, 23:55\nIn the register: https://auftragsregister.ch/en/auftrag/a5
+ 5f8df0-417e-4f76-8ade-20afc875e49c/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/a55f8df0-417e-4f76-8ade-20afc875e49c
+URL:https://auftragsregister.ch/en/auftrag/a55f8df0-417e-4f76-8ade-20afc875
+ e49c/
+LOCATION:Opfikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Energiezentrale Opfikon Fachplanung Elektr
+ o
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

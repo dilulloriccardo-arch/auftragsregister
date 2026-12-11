@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3851e359-29c1-4882-8432-e1691e13db65-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T140000Z
+SUMMARY:Submission deadline: Benannte Stelle und Benannte beauftragte Stell
+ e Zimmerberg-Basistunnel 2 und Ausbau Baar – Zug
+DESCRIPTION:Public buyer: Schweizerische Bundesbahnen SBB\, Infrastruktur 
+ – Einkauf\, Supply Chain und Produktion\, Einkauf Bauprojekte Region Ost
+ \nSubmission deadline: 26 Feb 2027\, 15:00\nIn the register: https://auf
+ tragsregister.ch/en/auftrag/3851e359-29c1-4882-8432-e1691e13db65/\nOfficia
+ l publication: https://www.simap.ch/en/project-detail/3851e359-29c1-4882-8
+ 432-e1691e13db65
+URL:https://auftragsregister.ch/en/auftrag/3851e359-29c1-4882-8432-e1691e13
+ db65/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Benannte Stelle und Benannte beauftragte S
+ telle Zimmerberg-Basistunnel 2 und Ausbau Baar – Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

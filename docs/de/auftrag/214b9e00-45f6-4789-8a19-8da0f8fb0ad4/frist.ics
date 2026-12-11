@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:214b9e00-45f6-4789-8a19-8da0f8fb0ad4-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Eingabefrist: MP-260000 Gesamterneuerung Osttangente Basel / Projek
+ tverfasser Bau
+DESCRIPTION:Auftraggeber: Eidgenössisches Departement für Umwelt\, Verkeh
+ r\, Energie und Kommunikation - Bundesamt für Strassen ASTRA -Abteilung S
+ trasseninfrastruktur-Ost - F3\nEingabefrist: 15.02.2027\, 23.59 Uhr\nIm R
+ egister: https://auftragsregister.ch/de/auftrag/214b9e00-45f6-4789-8a19-8d
+ a0f8fb0ad4/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/
+ 214b9e00-45f6-4789-8a19-8da0f8fb0ad4
+URL:https://auftragsregister.ch/de/auftrag/214b9e00-45f6-4789-8a19-8da0f8fb
+ 0ad4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MP-260000 Gesamterneuerung Osttangente Basel / Pr
+ ojektverfasser Bau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

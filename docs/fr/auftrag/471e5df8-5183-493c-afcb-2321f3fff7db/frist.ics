@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:471e5df8-5183-493c-afcb-2321f3fff7db-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Délai de remise : Affaire n°20-094\, Cery Bâtiment de laborato
+ ires\, site de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en pier
+ re artificielle
+DESCRIPTION:Acheteur public : CHUV-Construction Ingénierie Technique et 
+ Sécurité (CIT-S) - Diserens Maurel Architectes\nDélai de remise : 29.
+ 01.2027\, 11 h 30\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/471e5df8-5183-493c-afcb-2321f3fff7db/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/471e5df8-5183-493c-afcb-2321f3fff7
+ db
+URL:https://auftragsregister.ch/fr/auftrag/471e5df8-5183-493c-afcb-2321f3ff
+ f7db/
+LOCATION:Prilly
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Affaire n°20-094\, Cery Bâtiment de labo
+ ratoires\, site de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en 
+ pierre artificielle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

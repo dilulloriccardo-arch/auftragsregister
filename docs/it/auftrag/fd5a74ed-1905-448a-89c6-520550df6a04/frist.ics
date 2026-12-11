@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd5a74ed-1905-448a-89c6-520550df6a04-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Scadenza: APPEL D’OFFRES PUBLIC POUR DES LICENCES OMNISSA
+DESCRIPTION:Ente pubblico: Centrale commune d'achats (CCA)\nScadenza: 10.02
+ .2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/fd5a74
+ ed-1905-448a-89c6-520550df6a04/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/fd5a74ed-1905-448a-89c6-520550df6a04
+URL:https://auftragsregister.ch/it/auftrag/fd5a74ed-1905-448a-89c6-520550df
+ 6a04/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: APPEL D’OFFRES PUBLIC POUR DES LICENCES OMNISSA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

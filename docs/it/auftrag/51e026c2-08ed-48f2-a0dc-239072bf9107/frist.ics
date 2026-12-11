@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51e026c2-08ed-48f2-a0dc-239072bf9107-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270215T220000Z
+SUMMARY:Scadenza: Neubau Recyclinghof Biel - BKP 421 Gärtnerarbeiten
+DESCRIPTION:Ente pubblico: Stadt Biel - Hochbau\nScadenza: 15.02.2027\, 23:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/51e026c2-08ed-48f
+ 2-a0dc-239072bf9107/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/51e026c2-08ed-48f2-a0dc-239072bf9107
+URL:https://auftragsregister.ch/it/auftrag/51e026c2-08ed-48f2-a0dc-239072bf
+ 9107/
+LOCATION:Biel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Recyclinghof Biel - BKP 421 Gärtnerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f7b771f-8ace-4684-8797-ef183408aba7-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270308T110000Z
+SUMMARY:Scadenza: ewz Dreiphasen-Reguliertransformatoren 50-MVA für UW-SIF
+  und UW-AUB
+DESCRIPTION:Ente pubblico: Elektrizitätswerk der Stadt Zürich (ewz)\nScad
+ enza: 08.03.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auf
+ trag/0f7b771f-8ace-4684-8797-ef183408aba7/\nPubblicazione ufficiale: https
+ ://www.simap.ch/it/project-detail/0f7b771f-8ace-4684-8797-ef183408aba7
+URL:https://auftragsregister.ch/it/auftrag/0f7b771f-8ace-4684-8797-ef183408
+ aba7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ewz Dreiphasen-Reguliertransformatoren 50-MVA für UW
+ -SIF und UW-AUB
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:400e3483-0a2e-4d30-82da-1137d681937d-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Eingabefrist: Fremdwasser - Messnetz ZASE
+DESCRIPTION:Auftraggeber: ZASE (Zweckverband der Abwasserregion Solothurn-E
+ mme)\nEingabefrist: 20.01.2027\nIm Register: https://auftragsregister.ch/d
+ e/auftrag/400e3483-0a2e-4d30-82da-1137d681937d/\nAmtliche Publikation: htt
+ ps://www.simap.ch/de/project-detail/400e3483-0a2e-4d30-82da-1137d681937d
+URL:https://auftragsregister.ch/de/auftrag/400e3483-0a2e-4d30-82da-1137d681
+ 937d/
+LOCATION:ZUCHWIL
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fremdwasser - Messnetz ZASE
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

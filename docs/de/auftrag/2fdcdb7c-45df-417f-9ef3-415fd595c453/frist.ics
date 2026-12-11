@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2fdcdb7c-45df-417f-9ef3-415fd595c453-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Eingabefrist: Submission Kanal-TV-Aufnahmen Gemeinde Kirchdorf
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Kirchdorf\nEingabefrist: 05.02.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/2fd
+ cdb7c-45df-417f-9ef3-415fd595c453/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/2fdcdb7c-45df-417f-9ef3-415fd595c453
+URL:https://auftragsregister.ch/de/auftrag/2fdcdb7c-45df-417f-9ef3-415fd595
+ c453/
+LOCATION:Kirchdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Submission Kanal-TV-Aufnahmen Gemeinde Kirchdorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

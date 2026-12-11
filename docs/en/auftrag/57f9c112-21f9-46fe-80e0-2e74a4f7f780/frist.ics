@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57f9c112-21f9-46fe-80e0-2e74a4f7f780-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270209T110000Z
+SUMMARY:Submission deadline: Rénovation école du Bosson - Carrelage et fa
+ ïences
+DESCRIPTION:Public buyer: Ville d'Onex (Bureau d'architectes Burckhardt Arc
+ hitecture SA)\nSubmission deadline: 9 Feb 2027\, 12:00\nIn the register:
+  https://auftragsregister.ch/en/auftrag/57f9c112-21f9-46fe-80e0-2e74a4f7f7
+ 80/\nOfficial publication: https://www.simap.ch/en/project-detail/57f9c112
+ -21f9-46fe-80e0-2e74a4f7f780
+URL:https://auftragsregister.ch/en/auftrag/57f9c112-21f9-46fe-80e0-2e74a4f7
+ f780/
+LOCATION:Onex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rénovation école du Bosson - Carrelage e
+ t faïences
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

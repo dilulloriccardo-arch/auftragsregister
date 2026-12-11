@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d798711-8b65-46bb-884c-d79baf16f829-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:Scadenza: Ausbauprojekt 2027-2034 WVG 3\, Untere Erlenstrasse\, Gla
+ rus
+DESCRIPTION:Ente pubblico: Technische Betriebe Glarus\nScadenza: 11.01.2027
+ \, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/6d798711-8b
+ 65-46bb-884c-d79baf16f829/\nPubblicazione ufficiale: https://www.simap.ch/
+ it/project-detail/6d798711-8b65-46bb-884c-d79baf16f829
+URL:https://auftragsregister.ch/it/auftrag/6d798711-8b65-46bb-884c-d79baf16
+ f829/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausbauprojekt 2027-2034 WVG 3\, Untere Erlenstrasse\,
+  Glarus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

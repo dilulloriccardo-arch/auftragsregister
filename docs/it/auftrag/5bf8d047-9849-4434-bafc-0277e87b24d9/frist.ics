@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bf8d047-9849-4434-bafc-0277e87b24d9-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Scadenza: Erweiterung Hebelschule\, BKP 228.3 Sonnenschutzeinrichtu
+ ngen
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Riehen\nScadenza: 29.01.2027\,
+  12:00\nNel registro: https://auftragsregister.ch/it/auftrag/5bf8d047-9849
+ -4434-bafc-0277e87b24d9/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/5bf8d047-9849-4434-bafc-0277e87b24d9
+URL:https://auftragsregister.ch/it/auftrag/5bf8d047-9849-4434-bafc-0277e87b
+ 24d9/
+LOCATION:Riehen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erweiterung Hebelschule\, BKP 228.3 Sonnenschutzeinri
+ chtungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

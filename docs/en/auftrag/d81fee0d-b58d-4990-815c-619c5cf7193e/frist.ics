@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d81fee0d-b58d-4990-815c-619c5cf7193e-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erweiteru
+ ng Berufsfachschule: 214.2 Ingenieurholzbau
+DESCRIPTION:Public buyer: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nSubmission deadline: 9 Feb 2027\, 23:59\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/d81fee0d-b58d-4990-815c-619c5cf7193e/\n
+ Official publication: https://www.simap.ch/en/project-detail/d81fee0d-b58d
+ -4990-815c-619c5cf7193e
+URL:https://auftragsregister.ch/en/auftrag/d81fee0d-b58d-4990-815c-619c5cf7
+ 193e/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erwei
+ terung Berufsfachschule: 214.2 Ingenieurholzbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

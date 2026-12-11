@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51e026c2-08ed-48f2-a0dc-239072bf9107-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270215T220000Z
+SUMMARY:Délai de remise : Construction d’un nouveau centre de recyclag
+ e à Bienne - CFC 421 Travaux de jardinage
+DESCRIPTION:Acheteur public : Stadt Biel - Hochbau\nDélai de remise : 
+ 15.02.2027\, 23 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/51e026c2-08ed-48f2-a0dc-239072bf9107/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/51e026c2-08ed-48f2-a0dc-239072
+ bf9107
+URL:https://auftragsregister.ch/fr/auftrag/51e026c2-08ed-48f2-a0dc-239072bf
+ 9107/
+LOCATION:Biel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction d’un nouveau centre de recy
+ clage à Bienne - CFC 421 Travaux de jardinage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

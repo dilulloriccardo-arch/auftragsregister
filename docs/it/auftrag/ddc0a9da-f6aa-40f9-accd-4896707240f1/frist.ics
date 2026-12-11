@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddc0a9da-f6aa-40f9-accd-4896707240f1-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Scadenza: Stadlerstrasse\, Frauenfelderstrasse bis Stadlerstrasse 5
+ 6\, Strassenbau und Kanalbau\, Ingenieurleistungen für Projektierung und 
+ Realisierung
+DESCRIPTION:Ente pubblico: Tiefbauamt Stadt Winterthur\nScadenza: 25.01.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/ddc0a9da-f
+ 6aa-40f9-accd-4896707240f1/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/ddc0a9da-f6aa-40f9-accd-4896707240f1
+URL:https://auftragsregister.ch/it/auftrag/ddc0a9da-f6aa-40f9-accd-48967072
+ 40f1/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Stadlerstrasse\, Frauenfelderstrasse bis Stadlerstras
+ se 56\, Strassenbau und Kanalbau\, Ingenieurleistungen für Projektierung 
+ und Realisierung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

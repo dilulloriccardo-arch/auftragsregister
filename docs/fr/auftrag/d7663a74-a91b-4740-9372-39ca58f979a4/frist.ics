@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7663a74-a91b-4740-9372-39ca58f979a4-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : 297_Groupe scolaire des Grands Esserts_CFC 283
+ .7 Plafonds métalliques
+DESCRIPTION:Acheteur public : Commune de Veyrier (Esposito + Javet arch.)
+ \nDélai de remise : 25.01.2027\, 12 h 00\nDans le registre : http
+ s://auftragsregister.ch/fr/auftrag/d7663a74-a91b-4740-9372-39ca58f979a4/\n
+ Publication officielle : https://www.simap.ch/fr/project-detail/d7663a74
+ -a91b-4740-9372-39ca58f979a4
+URL:https://auftragsregister.ch/fr/auftrag/d7663a74-a91b-4740-9372-39ca58f9
+ 79a4/
+LOCATION:Veyrier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 297_Groupe scolaire des Grands Esserts_CFC
+  283.7 Plafonds métalliques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

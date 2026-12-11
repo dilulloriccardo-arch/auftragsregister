@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11440bb2-8191-47cb-9874-05acd3c30f59-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Délai de remise : BAV 80926 SA Entlisberg\, Erweiterung – CFC 
+ 271 Plâtrerie
+DESCRIPTION:Acheteur public : HBD - Amt für Hochbauten (AHB)\nDélai de 
+ remise : 10.02.2027\, 16 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/11440bb2-8191-47cb-9874-05acd3c30f59/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/11440bb2-8191-47cb-9
+ 874-05acd3c30f59
+URL:https://auftragsregister.ch/fr/auftrag/11440bb2-8191-47cb-9874-05acd3c3
+ 0f59/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BAV 80926 SA Entlisberg\, Erweiterung – 
+ CFC 271 Plâtrerie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

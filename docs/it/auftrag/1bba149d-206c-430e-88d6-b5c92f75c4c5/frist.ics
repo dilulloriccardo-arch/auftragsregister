@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1bba149d-206c-430e-88d6-b5c92f75c4c5-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Scadenza: Neugestaltung Schlösslistrasse
+DESCRIPTION:Ente pubblico: Stadt Biel / Direktion Bau\, Energie und Umwelt\
+ ,\nScadenza: 25.01.2027\, 23:59\nNel registro: https://auftragsregister.ch
+ /it/auftrag/1bba149d-206c-430e-88d6-b5c92f75c4c5/\nPubblicazione ufficiale
+ : https://www.simap.ch/it/project-detail/1bba149d-206c-430e-88d6-b5c92f75c
+ 4c5
+URL:https://auftragsregister.ch/it/auftrag/1bba149d-206c-430e-88d6-b5c92f75
+ c4c5/
+LOCATION:Biel / Schlösslistrasse
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neugestaltung Schlösslistrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

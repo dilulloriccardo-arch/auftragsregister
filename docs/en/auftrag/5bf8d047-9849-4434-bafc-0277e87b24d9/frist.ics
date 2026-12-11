@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bf8d047-9849-4434-bafc-0277e87b24d9-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Submission deadline: Erweiterung Hebelschule\, BKP 228.3 Sonnenschu
+ tzeinrichtungen
+DESCRIPTION:Public buyer: Einwohnergemeinde Riehen\nSubmission deadline: 29
+  Jan 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/5bf8d047-9849-4434-bafc-0277e87b24d9/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/5bf8d047-9849-4434-bafc-0277e87b24d9
+URL:https://auftragsregister.ch/en/auftrag/5bf8d047-9849-4434-bafc-0277e87b
+ 24d9/
+LOCATION:Riehen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Erweiterung Hebelschule\, BKP 228.3 Sonnen
+ schutzeinrichtungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

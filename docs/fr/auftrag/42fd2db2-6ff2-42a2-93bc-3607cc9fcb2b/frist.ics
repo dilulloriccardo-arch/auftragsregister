@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42fd2db2-6ff2-42a2-93bc-3607cc9fcb2b-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Délai de remise : MP-230045 Centre d’entretien de Sprengi\, ex
+ tension et réfection énergétique / planification générale pour les ph
+ ases allant du concept d’intervention / projet définitif à la mise en 
+ service
+DESCRIPTION:Acheteur public : Eidgenössisches Departement für Umwelt\, 
+ Verkehr\, Energie und Kommunikation - Bundesamt für Strassen ASTRA -Abtei
+ lung Strasseninfrastruktur-Ost - F3\nDélai de remise : 26.02.2027\, 23
+  h 59\nDans le registre : https://auftragsregister.ch/fr/auftrag/42f
+ d2db2-6ff2-42a2-93bc-3607cc9fcb2b/\nPublication officielle : https://www
+ .simap.ch/fr/project-detail/42fd2db2-6ff2-42a2-93bc-3607cc9fcb2b
+URL:https://auftragsregister.ch/fr/auftrag/42fd2db2-6ff2-42a2-93bc-3607cc9f
+ cb2b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP-230045 Centre d’entretien de Sprengi\
+ , extension et réfection énergétique / planification générale pour le
+ s phases allant du concept d’intervention / projet définitif à la mise
+  en service
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

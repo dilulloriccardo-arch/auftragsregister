@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3851e359-29c1-4882-8432-e1691e13db65-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270226T140000Z
+SUMMARY:Eingabefrist: Benannte Stelle und Benannte beauftragte Stelle Zimme
+ rberg-Basistunnel 2 und Ausbau Baar – Zug
+DESCRIPTION:Auftraggeber: Schweizerische Bundesbahnen SBB\, Infrastruktur 
+ – Einkauf\, Supply Chain und Produktion\, Einkauf Bauprojekte Region Ost
+ \nEingabefrist: 26.02.2027\, 15.00 Uhr\nIm Register: https://auftragsregi
+ ster.ch/de/auftrag/3851e359-29c1-4882-8432-e1691e13db65/\nAmtliche Publika
+ tion: https://www.simap.ch/de/project-detail/3851e359-29c1-4882-8432-e1691
+ e13db65
+URL:https://auftragsregister.ch/de/auftrag/3851e359-29c1-4882-8432-e1691e13
+ db65/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Benannte Stelle und Benannte beauftragte Stelle Z
+ immerberg-Basistunnel 2 und Ausbau Baar – Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

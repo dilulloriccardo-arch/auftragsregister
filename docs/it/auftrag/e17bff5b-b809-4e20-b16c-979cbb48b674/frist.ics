@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e17bff5b-b809-4e20-b16c-979cbb48b674-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270222T110000Z
+SUMMARY:Scadenza: Baumeisterarbeiten punktueller Gleisersatz\, Effinger- un
+ d Freiburgstrasse
+DESCRIPTION:Ente pubblico: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nS
+ cadenza: 22.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/e17bff5b-b809-4e20-b16c-979cbb48b674/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/e17bff5b-b809-4e20-b16c-979cbb48b674
+URL:https://auftragsregister.ch/it/auftrag/e17bff5b-b809-4e20-b16c-979cbb48
+ b674/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Baumeisterarbeiten punktueller Gleisersatz\, Effinger
+ - und Freiburgstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

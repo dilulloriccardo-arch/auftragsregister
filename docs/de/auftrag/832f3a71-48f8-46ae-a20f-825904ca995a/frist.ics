@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:832f3a71-48f8-46ae-a20f-825904ca995a-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270120T090000Z
+SUMMARY:Eingabefrist: Planerleistungen Architektur und Bauleitung Sanierung
+  und Erweiterung Schulanlage Sedrun
+DESCRIPTION:Auftraggeber: Gemeinde Tujetsch\nEingabefrist: 20.01.2027\, 10.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/832f3a71-48f8
+ -46ae-a20f-825904ca995a/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/832f3a71-48f8-46ae-a20f-825904ca995a
+URL:https://auftragsregister.ch/de/auftrag/832f3a71-48f8-46ae-a20f-825904ca
+ 995a/
+LOCATION:Sedrun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Planerleistungen Architektur und Bauleitung Sanie
+ rung und Erweiterung Schulanlage Sedrun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

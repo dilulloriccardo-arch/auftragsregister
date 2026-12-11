@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3dce6378-a7d1-471c-93cd-4e8dad128cac-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270127T160000Z
+SUMMARY:Scadenza: Gesamtsanierung Schulanlage Pestalozzi Stans\, BKP 224 Be
+ dachungsarbeiten
+DESCRIPTION:Ente pubblico: Politische Gemeinde Stans\nScadenza: 27.01.2027\
+ , 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/3dce6378-a7d
+ 1-471c-93cd-4e8dad128cac/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/3dce6378-a7d1-471c-93cd-4e8dad128cac
+URL:https://auftragsregister.ch/it/auftrag/3dce6378-a7d1-471c-93cd-4e8dad12
+ 8cac/
+LOCATION:Stans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Gesamtsanierung Schulanlage Pestalozzi Stans\, BKP 22
+ 4 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

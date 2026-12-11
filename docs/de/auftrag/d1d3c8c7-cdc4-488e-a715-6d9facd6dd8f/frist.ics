@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1d3c8c7-cdc4-488e-a715-6d9facd6dd8f-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Eingabefrist: Conduite d'eau potable de Derborence - Travaux de ren
+ ouvellement Courtenaz - Motelon - Lot Génie Civil 2027-2028
+DESCRIPTION:Auftraggeber: Consortage des eaux de Motelon et Service de la M
+ obilité\, Arrondissement 2\, 1950 Sion\nEingabefrist: 25.01.2027\, 12.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/d1d3c8c7-cdc4-4
+ 88e-a715-6d9facd6dd8f/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/d1d3c8c7-cdc4-488e-a715-6d9facd6dd8f
+URL:https://auftragsregister.ch/de/auftrag/d1d3c8c7-cdc4-488e-a715-6d9facd6
+ dd8f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Conduite d'eau potable de Derborence - Travaux de
+  renouvellement Courtenaz - Motelon - Lot Génie Civil 2027-2028
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

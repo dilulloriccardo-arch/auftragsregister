@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af7febf7-9512-4891-9cf5-f0eeead9bf35-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : K / 8 Instandsetzung Bohrpfahlwände Spissi\, 
+ Schwyz
+DESCRIPTION:Acheteur public : Tiefbauamt Kanton Schwyz\nDélai de remise
+  : 12.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/af7febf7-9512-4891-9cf5-f0eeead9bf35/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/af7febf7-9512-4891-9cf5-f0
+ eeead9bf35
+URL:https://auftragsregister.ch/fr/auftrag/af7febf7-9512-4891-9cf5-f0eeead9
+ bf35/
+LOCATION:Schwyz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : K / 8 Instandsetzung Bohrpfahlwände Spiss
+ i\, Schwyz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

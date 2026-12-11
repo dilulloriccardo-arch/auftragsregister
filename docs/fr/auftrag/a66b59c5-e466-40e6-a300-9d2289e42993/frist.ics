@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a66b59c5-e466-40e6-a300-9d2289e42993-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:1
+DTSTART:20270129T100000Z
+SUMMARY:Délai de remise : Création d'une gare de croisement à Six-Font
+ aines - Prestations d’ingénierie et de montage de ligne de contact
+DESCRIPTION:Acheteur public : TRAVYS SA\nDélai de remise : 29.01.2027\
+ , 11 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag
+ /a66b59c5-e466-40e6-a300-9d2289e42993/\nPublication officielle : https:/
+ /www.simap.ch/fr/project-detail/a66b59c5-e466-40e6-a300-9d2289e42993
+URL:https://auftragsregister.ch/fr/auftrag/a66b59c5-e466-40e6-a300-9d2289e4
+ 2993/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Création d'une gare de croisement à Six-
+ Fontaines - Prestations d’ingénierie et de montage de ligne de contact
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

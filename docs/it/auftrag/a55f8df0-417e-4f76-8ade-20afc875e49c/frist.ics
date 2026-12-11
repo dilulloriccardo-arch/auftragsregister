@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a55f8df0-417e-4f76-8ade-20afc875e49c-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Scadenza: Energiezentrale Opfikon Fachplanung Elektro
+DESCRIPTION:Ente pubblico: Energie Opfikon AG\nScadenza: 25.01.2027\, 23:55
+ \nNel registro: https://auftragsregister.ch/it/auftrag/a55f8df0-417e-4f76-
+ 8ade-20afc875e49c/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/a55f8df0-417e-4f76-8ade-20afc875e49c
+URL:https://auftragsregister.ch/it/auftrag/a55f8df0-417e-4f76-8ade-20afc875
+ e49c/
+LOCATION:Opfikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Energiezentrale Opfikon Fachplanung Elektro
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

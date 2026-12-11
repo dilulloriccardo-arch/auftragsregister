@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:400e3483-0a2e-4d30-82da-1137d681937d-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Délai de remise : Fremdwasser - Messnetz ZASE
+DESCRIPTION:Acheteur public : ZASE (Zweckverband der Abwasserregion Solot
+ hurn-Emme)\nDélai de remise : 20.01.2027\nDans le registre : https://
+ auftragsregister.ch/fr/auftrag/400e3483-0a2e-4d30-82da-1137d681937d/\nPubl
+ ication officielle : https://www.simap.ch/fr/project-detail/400e3483-0a2
+ e-4d30-82da-1137d681937d
+URL:https://auftragsregister.ch/fr/auftrag/400e3483-0a2e-4d30-82da-1137d681
+ 937d/
+LOCATION:ZUCHWIL
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Fremdwasser - Messnetz ZASE
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

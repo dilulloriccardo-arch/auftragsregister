@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d81fee0d-b58d-4990-815c-619c5cf7193e-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Berufsfa
+ chschule: 214.2 Ingenieurholzbau
+DESCRIPTION:Ente pubblico: Amt für Grundstücke und Gebäude des Kantons B
+ ern (AGG)\nScadenza: 09.02.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/d81fee0d-b58d-4990-815c-619c5cf7193e/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/d81fee0d-b58d-4990-815c-6
+ 19c5cf7193e
+URL:https://auftragsregister.ch/it/auftrag/d81fee0d-b58d-4990-815c-619c5cf7
+ 193e/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Beru
+ fsfachschule: 214.2 Ingenieurholzbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

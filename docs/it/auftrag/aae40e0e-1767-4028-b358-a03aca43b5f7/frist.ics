@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aae40e0e-1767-4028-b358-a03aca43b5f7-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Scadenza: Aadorf / Bichelsee-Balterswil\, K28\, Sanierung Hauptstra
+ sse Guntershausen
+DESCRIPTION:Ente pubblico: Kanton Thurgau\, Kantonales Tiefbauamt\nScadenza
+ : 05.02.2027\, 10:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /aae40e0e-1767-4028-b358-a03aca43b5f7/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/aae40e0e-1767-4028-b358-a03aca43b5f7
+URL:https://auftragsregister.ch/it/auftrag/aae40e0e-1767-4028-b358-a03aca43
+ b5f7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Aadorf / Bichelsee-Balterswil\, K28\, Sanierung Haupt
+ strasse Guntershausen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

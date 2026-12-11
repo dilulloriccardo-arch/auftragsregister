@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:580cf54c-2934-4250-9718-8568eb05810e-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Scadenza: Affeltrangen\, H466\, Sanierung Ortsdurchfahrt Märwil
+DESCRIPTION:Ente pubblico: Kanton Thurgau\, Kantonales Tiefbauamt\nScadenza
+ : 05.02.2027\, 10:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /580cf54c-2934-4250-9718-8568eb05810e/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/580cf54c-2934-4250-9718-8568eb05810e
+URL:https://auftragsregister.ch/it/auftrag/580cf54c-2934-4250-9718-8568eb05
+ 810e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Affeltrangen\, H466\, Sanierung Ortsdurchfahrt Märwi
+ l
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d798711-8b65-46bb-884c-d79baf16f829-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:Eingabefrist: Ausbauprojekt 2027-2034 WVG 3\, Untere Erlenstrasse\,
+  Glarus
+DESCRIPTION:Auftraggeber: Technische Betriebe Glarus\nEingabefrist: 11.01.2
+ 027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/6d79
+ 8711-8b65-46bb-884c-d79baf16f829/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/6d798711-8b65-46bb-884c-d79baf16f829
+URL:https://auftragsregister.ch/de/auftrag/6d798711-8b65-46bb-884c-d79baf16
+ f829/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausbauprojekt 2027-2034 WVG 3\, Untere Erlenstras
+ se\, Glarus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

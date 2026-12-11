@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3dce6378-a7d1-471c-93cd-4e8dad128cac-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270127T160000Z
+SUMMARY:Délai de remise : Gesamtsanierung Schulanlage Pestalozzi Stans\,
+  CFC 224 Couverture
+DESCRIPTION:Acheteur public : Politische Gemeinde Stans\nDélai de remise
+  : 27.01.2027\, 17 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/3dce6378-a7d1-471c-93cd-4e8dad128cac/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/3dce6378-a7d1-471c-93cd-4e
+ 8dad128cac
+URL:https://auftragsregister.ch/fr/auftrag/3dce6378-a7d1-471c-93cd-4e8dad12
+ 8cac/
+LOCATION:Stans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gesamtsanierung Schulanlage Pestalozzi Sta
+ ns\, CFC 224 Couverture
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

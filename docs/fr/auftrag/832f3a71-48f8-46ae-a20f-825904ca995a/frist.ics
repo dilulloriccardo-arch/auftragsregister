@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:832f3a71-48f8-46ae-a20f-825904ca995a-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270120T090000Z
+SUMMARY:Délai de remise : Planerleistungen Architektur und Bauleitung Sa
+ nierung und Erweiterung Schulanlage Sedrun
+DESCRIPTION:Acheteur public : Gemeinde Tujetsch\nDélai de remise : 20.
+ 01.2027\, 10 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/832f3a71-48f8-46ae-a20f-825904ca995a/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/832f3a71-48f8-46ae-a20f-825904ca99
+ 5a
+URL:https://auftragsregister.ch/fr/auftrag/832f3a71-48f8-46ae-a20f-825904ca
+ 995a/
+LOCATION:Sedrun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Planerleistungen Architektur und Bauleitun
+ g Sanierung und Erweiterung Schulanlage Sedrun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

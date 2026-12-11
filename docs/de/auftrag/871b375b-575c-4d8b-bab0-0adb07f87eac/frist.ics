@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:871b375b-575c-4d8b-bab0-0adb07f87eac-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Eingabefrist: KH3 Emmetten\, Anhebung Kantonsstrasse Dürrensee\, 3
+ . Etappe Endausbau
+DESCRIPTION:Auftraggeber: Amt für Mobilität\nEingabefrist: 25.01.2027\, 1
+ 6.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/871b375b-57
+ 5c-4d8b-bab0-0adb07f87eac/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/871b375b-575c-4d8b-bab0-0adb07f87eac
+URL:https://auftragsregister.ch/de/auftrag/871b375b-575c-4d8b-bab0-0adb07f8
+ 7eac/
+LOCATION:Emmetten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: KH3 Emmetten\, Anhebung Kantonsstrasse Dürrensee
+ \, 3. Etappe Endausbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

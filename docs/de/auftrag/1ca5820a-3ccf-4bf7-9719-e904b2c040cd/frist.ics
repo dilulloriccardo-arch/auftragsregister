@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ca5820a-3ccf-4bf7-9719-e904b2c040cd-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Eingabefrist: Ausbau Werkstatt Thermische Fahrzeuge\, Fahrleitungs-
+  und Verriegelungssteuerung
+DESCRIPTION:Auftraggeber: Rhätische Bahn AG\nEingabefrist: 10.02.2027\, 23
+ .59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/1ca5820a-3cc
+ f-4bf7-9719-e904b2c040cd/\nAmtliche Publikation: https://www.simap.ch/de/p
+ roject-detail/1ca5820a-3ccf-4bf7-9719-e904b2c040cd
+URL:https://auftragsregister.ch/de/auftrag/1ca5820a-3ccf-4bf7-9719-e904b2c0
+ 40cd/
+LOCATION:Landquart
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausbau Werkstatt Thermische Fahrzeuge\, Fahrleitu
+ ngs- und Verriegelungssteuerung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f7b771f-8ace-4684-8797-ef183408aba7-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270308T110000Z
+SUMMARY:Submission deadline: ewz Dreiphasen-Reguliertransformatoren 50-MVA 
+ für UW-SIF und UW-AUB
+DESCRIPTION:Public buyer: Elektrizitätswerk der Stadt Zürich (ewz)\nSubmi
+ ssion deadline: 8 Mar 2027\, 12:00\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/0f7b771f-8ace-4684-8797-ef183408aba7/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/0f7b771f-8ace-4684-8797-ef18
+ 3408aba7
+URL:https://auftragsregister.ch/en/auftrag/0f7b771f-8ace-4684-8797-ef183408
+ aba7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ewz Dreiphasen-Reguliertransformatoren 50-
+ MVA für UW-SIF und UW-AUB
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

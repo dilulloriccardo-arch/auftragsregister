@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b10d8e52-b67b-4fb6-8eb9-c80392b91e95-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270122T103000Z
+SUMMARY:Eingabefrist: MobPoly_B2 / tables pliables et empilables pour les r
+ éfectoires et les salles parascolaires
+DESCRIPTION:Auftraggeber: Centrale municipale d'achat et d'impression de la
+  Ville de Genève\nEingabefrist: 22.01.2027\, 11.30 Uhr\nIm Register: htt
+ ps://auftragsregister.ch/de/auftrag/b10d8e52-b67b-4fb6-8eb9-c80392b91e95/\
+ nAmtliche Publikation: https://www.simap.ch/de/project-detail/b10d8e52-b67
+ b-4fb6-8eb9-c80392b91e95
+URL:https://auftragsregister.ch/de/auftrag/b10d8e52-b67b-4fb6-8eb9-c80392b9
+ 1e95/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MobPoly_B2 / tables pliables et empilables pour l
+ es réfectoires et les salles parascolaires
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

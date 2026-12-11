@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9fd8f06-b618-40c5-b20a-b44e9ede44ac-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Délai de remise : Tschalunstrasse / Belagssanierung Oberiberg
+DESCRIPTION:Acheteur public : Tiefbauamt Kanton Schwyz\nDélai de remise
+  : 03.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/e9fd8f06-b618-40c5-b20a-b44e9ede44ac/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/e9fd8f06-b618-40c5-b20a-b4
+ 4e9ede44ac
+URL:https://auftragsregister.ch/fr/auftrag/e9fd8f06-b618-40c5-b20a-b44e9ede
+ 44ac/
+LOCATION:Oberiberg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Tschalunstrasse / Belagssanierung Oberiber
+ g
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

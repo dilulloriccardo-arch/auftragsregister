@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12feb038-0cc4-4955-a0cd-351d1295cff8-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270120T225500Z
+SUMMARY:Délai de remise : Thoune\, collège Lerchenfeld\, rénovation et
+  extension\, CFC 122 aménagements provisoires
+DESCRIPTION:Acheteur public : Stadt Thun\, Amt für Stadtliegenschaften\n
+ Délai de remise : 20.01.2027\, 23 h 55\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/12feb038-0cc4-4955-a0cd-351d1295cff8/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/12feb038-0
+ cc4-4955-a0cd-351d1295cff8
+URL:https://auftragsregister.ch/fr/auftrag/12feb038-0cc4-4955-a0cd-351d1295
+ cff8/
+LOCATION:Thun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Thoune\, collège Lerchenfeld\, rénovatio
+ n et extension\, CFC 122 aménagements provisoires
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

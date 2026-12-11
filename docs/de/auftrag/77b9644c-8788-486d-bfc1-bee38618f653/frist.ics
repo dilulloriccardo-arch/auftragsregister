@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77b9644c-8788-486d-bfc1-bee38618f653-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270225T140000Z
+SUMMARY:Eingabefrist: Neubau Klinikum 2\, Phase 1\, SKP 358\, Schreinerarbe
+ iten - Office Küchen und allg. Einbaumöbel
+DESCRIPTION:Auftraggeber: Universitätsspital Basel\nEingabefrist: 25.02.20
+ 27\, 15.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/77b96
+ 44c-8788-486d-bfc1-bee38618f653/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/77b9644c-8788-486d-bfc1-bee38618f653
+URL:https://auftragsregister.ch/de/auftrag/77b9644c-8788-486d-bfc1-bee38618
+ f653/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Klinikum 2\, Phase 1\, SKP 358\, Schreiner
+ arbeiten - Office Küchen und allg. Einbaumöbel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

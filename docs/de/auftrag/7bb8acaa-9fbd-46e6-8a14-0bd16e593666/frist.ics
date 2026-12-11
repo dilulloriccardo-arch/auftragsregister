@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bb8acaa-9fbd-46e6-8a14-0bd16e593666-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Eingabefrist: NOSTRAL - Station de traitement d'eau potable du Col 
+ du Lein - Génie civil
+DESCRIPTION:Auftraggeber: ALTIS Groupe SA\nEingabefrist: 25.01.2027\, 11.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/7bb8acaa-9fbd-4
+ 6e6-8a14-0bd16e593666/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/7bb8acaa-9fbd-46e6-8a14-0bd16e593666
+URL:https://auftragsregister.ch/de/auftrag/7bb8acaa-9fbd-46e6-8a14-0bd16e59
+ 3666/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: NOSTRAL - Station de traitement d'eau potable du 
+ Col du Lein - Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

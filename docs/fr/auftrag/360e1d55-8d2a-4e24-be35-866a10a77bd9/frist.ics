@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:360e1d55-8d2a-4e24-be35-866a10a77bd9-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+SUMMARY:Délai de remise : Sanierung Stromversorgung Binntal
+DESCRIPTION:Acheteur public : KW Rhone Binna AG (SRP Ingenieur AG)\nDéla
+ i de remise : 22.01.2027\, 17 h 00\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/360e1d55-8d2a-4e24-be35-866a10a77bd9/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/360e1d55-8d2a-4
+ e24-be35-866a10a77bd9
+URL:https://auftragsregister.ch/fr/auftrag/360e1d55-8d2a-4e24-be35-866a10a7
+ 7bd9/
+LOCATION:Binn
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Stromversorgung Binntal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

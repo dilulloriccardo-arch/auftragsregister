@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ee12494-d345-456d-98c9-1609ef3639c1-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270119T110000Z
+SUMMARY:Submission deadline: Heilpädagogisches Zentrum\, 6276 Hohenrain\, 
+ BKP 231.5 PV-Anlage Windmühle
+DESCRIPTION:Public buyer: Kanton Luzern\, Dienststelle Immobilien\nSubmissi
+ on deadline: 19 Jan 2027\, 12:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/7ee12494-d345-456d-98c9-1609ef3639c1/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/7ee12494-d345-456d-98c9-1609ef
+ 3639c1
+URL:https://auftragsregister.ch/en/auftrag/7ee12494-d345-456d-98c9-1609ef36
+ 39c1/
+LOCATION:Hohenrain
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Heilpädagogisches Zentrum\, 6276 Hohenrai
+ n\, BKP 231.5 PV-Anlage Windmühle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

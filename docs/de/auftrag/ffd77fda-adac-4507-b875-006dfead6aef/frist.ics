@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ffd77fda-adac-4507-b875-006dfead6aef-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270111T110000Z
+SUMMARY:Eingabefrist: Ausbauprojekt 2027-2034 WVG 3\, Schwertgasse\, Glarus
+DESCRIPTION:Auftraggeber: Technische Betriebe Glarus\nEingabefrist: 11.01.2
+ 027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/ffd7
+ 7fda-adac-4507-b875-006dfead6aef/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/ffd77fda-adac-4507-b875-006dfead6aef
+URL:https://auftragsregister.ch/de/auftrag/ffd77fda-adac-4507-b875-006dfead
+ 6aef/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausbauprojekt 2027-2034 WVG 3\, Schwertgasse\, Gl
+ arus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

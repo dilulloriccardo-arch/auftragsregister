@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11440bb2-8191-47cb-9874-05acd3c30f59-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Eingabefrist: BAV 80926 SA Entlisberg\, Erweiterung – BKP 271 Gip
+ serarbeiten (inkl. Verarbeitung Lehmplatten mit Kalkputzaufbau)
+DESCRIPTION:Auftraggeber: HBD - Amt für Hochbauten (AHB)\nEingabefrist: 10
+ .02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /11440bb2-8191-47cb-9874-05acd3c30f59/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/11440bb2-8191-47cb-9874-05acd3c30f59
+URL:https://auftragsregister.ch/de/auftrag/11440bb2-8191-47cb-9874-05acd3c3
+ 0f59/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BAV 80926 SA Entlisberg\, Erweiterung – BKP 271
+  Gipserarbeiten (inkl. Verarbeitung Lehmplatten mit Kalkputzaufbau)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

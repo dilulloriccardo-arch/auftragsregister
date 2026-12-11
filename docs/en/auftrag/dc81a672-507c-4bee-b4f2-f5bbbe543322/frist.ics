@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc81a672-507c-4bee-b4f2-f5bbbe543322-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270122T080000Z
+SUMMARY:Submission deadline: IWB\, TBA Ingenieurdienstleistung Blochmonters
+ trasse-Bernerring MP3341
+DESCRIPTION:Public buyer: IWB Industrielle Werke Basel\nSubmission deadline
+ : 22 Jan 2027\, 09:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/dc81a672-507c-4bee-b4f2-f5bbbe543322/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/dc81a672-507c-4bee-b4f2-f5bbbe543322
+URL:https://auftragsregister.ch/en/auftrag/dc81a672-507c-4bee-b4f2-f5bbbe54
+ 3322/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IWB\, TBA Ingenieurdienstleistung Blochmon
+ terstrasse-Bernerring MP3341
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

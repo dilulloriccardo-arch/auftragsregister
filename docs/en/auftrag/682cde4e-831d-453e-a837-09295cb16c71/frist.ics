@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:682cde4e-831d-453e-a837-09295cb16c71-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270315T140000Z
+SUMMARY:Submission deadline: Gare de Lausanne / Estacade des Saugettes / G
+ énie civil
+DESCRIPTION:Public buyer: I-ESP-EI-RWT\nSubmission deadline: 15 Mar 2027\
+ , 15:00\nIn the register: https://auftragsregister.ch/en/auftrag/682cde4e-
+ 831d-453e-a837-09295cb16c71/\nOfficial publication: https://www.simap.ch/e
+ n/project-detail/682cde4e-831d-453e-a837-09295cb16c71
+URL:https://auftragsregister.ch/en/auftrag/682cde4e-831d-453e-a837-09295cb1
+ 6c71/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gare de Lausanne / Estacade des Saugettes 
+ / Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

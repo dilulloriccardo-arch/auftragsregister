@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ca5820a-3ccf-4bf7-9719-e904b2c040cd-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Délai de remise : Ausbau Werkstatt Thermische Fahrzeuge\, Fahrle
+ itungs- und Verriegelungssteuerung
+DESCRIPTION:Acheteur public : Rhätische Bahn AG\nDélai de remise : 10
+ .02.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/1ca5820a-3ccf-4bf7-9719-e904b2c040cd/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/1ca5820a-3ccf-4bf7-9719-e904b2c04
+ 0cd
+URL:https://auftragsregister.ch/fr/auftrag/1ca5820a-3ccf-4bf7-9719-e904b2c0
+ 40cd/
+LOCATION:Landquart
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausbau Werkstatt Thermische Fahrzeuge\, Fa
+ hrleitungs- und Verriegelungssteuerung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

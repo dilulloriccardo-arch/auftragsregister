@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6dc64468-cb44-46dc-9101-128c4880ccca-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270126T103000Z
+SUMMARY:Délai de remise : PrestImp_B2 / Impression et finition de brochu
+ res\, dépliants et flyers
+DESCRIPTION:Acheteur public : Centrale municipale d'achat et d'impression
+  de la Ville de Genève\nDélai de remise : 26.01.2027\, 11 h 30\nDa
+ ns le registre : https://auftragsregister.ch/fr/auftrag/6dc64468-cb44-46
+ dc-9101-128c4880ccca/\nPublication officielle : https://www.simap.ch/fr/
+ project-detail/6dc64468-cb44-46dc-9101-128c4880ccca
+URL:https://auftragsregister.ch/fr/auftrag/6dc64468-cb44-46dc-9101-128c4880
+ ccca/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : PrestImp_B2 / Impression et finition de br
+ ochures\, dépliants et flyers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

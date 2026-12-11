@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bf8d047-9849-4434-bafc-0277e87b24d9-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Erweiterung Hebelschule\, BKP 228.3 Sonnenschu
+ tzeinrichtungen
+DESCRIPTION:Acheteur public : Einwohnergemeinde Riehen\nDélai de remise
+  : 29.01.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/5bf8d047-9849-4434-bafc-0277e87b24d9/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/5bf8d047-9849-4434-bafc-02
+ 77e87b24d9
+URL:https://auftragsregister.ch/fr/auftrag/5bf8d047-9849-4434-bafc-0277e87b
+ 24d9/
+LOCATION:Riehen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erweiterung Hebelschule\, BKP 228.3 Sonnen
+ schutzeinrichtungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

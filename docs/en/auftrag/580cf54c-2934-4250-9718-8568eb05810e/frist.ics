@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:580cf54c-2934-4250-9718-8568eb05810e-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270205T090000Z
+SUMMARY:Submission deadline: Affeltrangen\, H466\, Sanierung Ortsdurchfahrt
+  Märwil
+DESCRIPTION:Public buyer: Kanton Thurgau\, Kantonales Tiefbauamt\nSubmissio
+ n deadline: 5 Feb 2027\, 10:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/580cf54c-2934-4250-9718-8568eb05810e/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/580cf54c-2934-4250-9718-8568eb05
+ 810e
+URL:https://auftragsregister.ch/en/auftrag/580cf54c-2934-4250-9718-8568eb05
+ 810e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Affeltrangen\, H466\, Sanierung Ortsdurchf
+ ahrt Märwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3dce6378-a7d1-471c-93cd-4e8dad128cac-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270127T160000Z
+SUMMARY:Eingabefrist: Gesamtsanierung Schulanlage Pestalozzi Stans\, BKP 22
+ 4 Bedachungsarbeiten
+DESCRIPTION:Auftraggeber: Politische Gemeinde Stans\nEingabefrist: 27.01.20
+ 27\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/3dce6
+ 378-a7d1-471c-93cd-4e8dad128cac/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/3dce6378-a7d1-471c-93cd-4e8dad128cac
+URL:https://auftragsregister.ch/de/auftrag/3dce6378-a7d1-471c-93cd-4e8dad12
+ 8cac/
+LOCATION:Stans
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Gesamtsanierung Schulanlage Pestalozzi Stans\, BK
+ P 224 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

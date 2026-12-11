@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d76807ae-5231-4e3c-a7db-1bf4350d08d3-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270115T100000Z
+SUMMARY:Délai de remise : Sanierung Biggelstrasse
+DESCRIPTION:Acheteur public : Stadt Kloten\, Planung/Infrastruktur + Fors
+ t\nDélai de remise : 15.01.2027\, 11 h 00\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/d76807ae-5231-4e3c-a7db-1bf4350d08d3/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/d76807a
+ e-5231-4e3c-a7db-1bf4350d08d3
+URL:https://auftragsregister.ch/fr/auftrag/d76807ae-5231-4e3c-a7db-1bf4350d
+ 08d3/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Biggelstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

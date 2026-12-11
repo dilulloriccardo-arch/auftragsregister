@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:682cde4e-831d-453e-a837-09295cb16c71-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270315T140000Z
+SUMMARY:Délai de remise : Gare de Lausanne / Estacade des Saugettes / G
+ énie civil
+DESCRIPTION:Acheteur public : I-ESP-EI-RWT\nDélai de remise : 15.03.20
+ 27\, 15 h 00\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/682cde4e-831d-453e-a837-09295cb16c71/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/682cde4e-831d-453e-a837-09295cb16c71
+URL:https://auftragsregister.ch/fr/auftrag/682cde4e-831d-453e-a837-09295cb1
+ 6c71/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gare de Lausanne / Estacade des Saugettes 
+ / Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

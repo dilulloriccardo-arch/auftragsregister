@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57f9c112-21f9-46fe-80e0-2e74a4f7f780-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270209T110000Z
+SUMMARY:Délai de remise : Rénovation école du Bosson - Carrelage et fa
+ ïences
+DESCRIPTION:Acheteur public : Ville d'Onex (Bureau d'architectes Burckhar
+ dt Architecture SA)\nDélai de remise : 09.02.2027\, 12 h 00\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/57f9c112-21f9-46fe-8
+ 0e0-2e74a4f7f780/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/57f9c112-21f9-46fe-80e0-2e74a4f7f780
+URL:https://auftragsregister.ch/fr/auftrag/57f9c112-21f9-46fe-80e0-2e74a4f7
+ f780/
+LOCATION:Onex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation école du Bosson - Carrelage e
+ t faïences
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

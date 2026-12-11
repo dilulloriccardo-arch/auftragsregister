@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:471e5df8-5183-493c-afcb-2321f3fff7db-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270129T103000Z
+SUMMARY:Submission deadline: Affaire n°20-094\, Cery Bâtiment de laborato
+ ires\, site de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en pier
+ re artificielle
+DESCRIPTION:Public buyer: CHUV-Construction Ingénierie Technique et Sécur
+ ité (CIT-S) - Diserens Maurel Architectes\nSubmission deadline: 29 Jan 
+ 2027\, 11:30\nIn the register: https://auftragsregister.ch/en/auftrag/471e
+ 5df8-5183-493c-afcb-2321f3fff7db/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/471e5df8-5183-493c-afcb-2321f3fff7db
+URL:https://auftragsregister.ch/en/auftrag/471e5df8-5183-493c-afcb-2321f3ff
+ f7db/
+LOCATION:Prilly
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Affaire n°20-094\, Cery Bâtiment de labo
+ ratoires\, site de Cery nord à Prilly\, CFC 281.5 Revêtements de sol en 
+ pierre artificielle
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

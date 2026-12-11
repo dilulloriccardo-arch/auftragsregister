@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f7b771f-8ace-4684-8797-ef183408aba7-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270308T110000Z
+SUMMARY:Délai de remise : ewz Dreiphasen-Reguliertransformatoren 50-MVA 
+ für UW-SIF und UW-AUB
+DESCRIPTION:Acheteur public : Elektrizitätswerk der Stadt Zürich (ewz)\
+ nDélai de remise : 08.03.2027\, 12 h 00\nDans le registre : https
+ ://auftragsregister.ch/fr/auftrag/0f7b771f-8ace-4684-8797-ef183408aba7/\nP
+ ublication officielle : https://www.simap.ch/fr/project-detail/0f7b771f-
+ 8ace-4684-8797-ef183408aba7
+URL:https://auftragsregister.ch/fr/auftrag/0f7b771f-8ace-4684-8797-ef183408
+ aba7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ewz Dreiphasen-Reguliertransformatoren 50-
+ MVA für UW-SIF und UW-AUB
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

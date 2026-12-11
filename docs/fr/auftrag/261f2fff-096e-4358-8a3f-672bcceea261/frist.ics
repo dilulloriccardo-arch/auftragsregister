@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:261f2fff-096e-4358-8a3f-672bcceea261-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Délai de remise : Grande salle de Chardonne
+DESCRIPTION:Acheteur public : Commune de Chardonne / Jenny Architectes SA
+ \nDélai de remise : 26.01.2027\, 12 h 00\nDans le registre : http
+ s://auftragsregister.ch/fr/auftrag/261f2fff-096e-4358-8a3f-672bcceea261/\n
+ Publication officielle : https://www.simap.ch/fr/project-detail/261f2fff
+ -096e-4358-8a3f-672bcceea261
+URL:https://auftragsregister.ch/fr/auftrag/261f2fff-096e-4358-8a3f-672bccee
+ a261/
+LOCATION:Chardonne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Grande salle de Chardonne
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

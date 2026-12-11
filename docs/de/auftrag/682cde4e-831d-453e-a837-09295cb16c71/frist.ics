@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:682cde4e-831d-453e-a837-09295cb16c71-frist@auftragsregister.ch
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+DTSTART:20270315T140000Z
+SUMMARY:Eingabefrist: Gare de Lausanne / Estacade des Saugettes / Génie ci
+ vil
+DESCRIPTION:Auftraggeber: I-ESP-EI-RWT\nEingabefrist: 15.03.2027\, 15.00 U
+ hr\nIm Register: https://auftragsregister.ch/de/auftrag/682cde4e-831d-453e
+ -a837-09295cb16c71/\nAmtliche Publikation: https://www.simap.ch/de/project
+ -detail/682cde4e-831d-453e-a837-09295cb16c71
+URL:https://auftragsregister.ch/de/auftrag/682cde4e-831d-453e-a837-09295cb1
+ 6c71/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Gare de Lausanne / Estacade des Saugettes / Géni
+ e civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
