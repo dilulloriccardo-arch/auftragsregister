@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a918c62e-7a8f-4c26-9d4f-1ea4689200cc-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270122T130000Z
+SUMMARY:Scadenza: Baumeisterarbeiten Strassenbau und Werkleitungsbau Weinga
+ rtenstrasse Weingartenrain Wädenswil
+DESCRIPTION:Ente pubblico: Stadt Wädenswil\, Planen und Bauen\nScadenza: 2
+ 2.01.2027\, 14:00\nNel registro: https://auftragsregister.ch/it/auftrag/a9
+ 18c62e-7a8f-4c26-9d4f-1ea4689200cc/\nPubblicazione ufficiale: https://www.
+ simap.ch/it/project-detail/a918c62e-7a8f-4c26-9d4f-1ea4689200cc
+URL:https://auftragsregister.ch/it/auftrag/a918c62e-7a8f-4c26-9d4f-1ea46892
+ 00cc/
+LOCATION:Wädenswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Baumeisterarbeiten Strassenbau und Werkleitungsbau We
+ ingartenstrasse Weingartenrain Wädenswil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9384b258-22bc-4fdc-aeb6-58dc1a5aed7a-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270111T160000Z
+SUMMARY:Scadenza: Rénovation du bassin de natation du Grand-Saconnex\, Lot
+  11: installation technique piscine
+DESCRIPTION:Ente pubblico: Ville du Grand-Saconnex (EMA Eric Maria Architec
+ tes Associés SA)\nScadenza: 11.01.2027\, 17:00\nNel registro: https://auf
+ tragsregister.ch/it/auftrag/9384b258-22bc-4fdc-aeb6-58dc1a5aed7a/\nPubblic
+ azione ufficiale: https://www.simap.ch/it/project-detail/9384b258-22bc-4fd
+ c-aeb6-58dc1a5aed7a
+URL:https://auftragsregister.ch/it/auftrag/9384b258-22bc-4fdc-aeb6-58dc1a5a
+ ed7a/
+LOCATION:Le Grand-Saconnex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rénovation du bassin de natation du Grand-Saconnex\,
+  Lot 11: installation technique piscine
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16c1b535-3071-4069-b1ac-6740b979d656-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270113T100000Z
+SUMMARY:Submission deadline: Lohstrasse / Haldenstrasse\, Sanierung 8362 Ba
+ lterswil
+DESCRIPTION:Public buyer: Politische Gemeinde Bichelsee-Balterswil\nSubmiss
+ ion deadline: 13 Jan 2027\, 11:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/16c1b535-3071-4069-b1ac-6740b979d656/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/16c1b535-3071-4069-b1ac-6740b
+ 979d656
+URL:https://auftragsregister.ch/en/auftrag/16c1b535-3071-4069-b1ac-6740b979
+ d656/
+LOCATION:Balterswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lohstrasse / Haldenstrasse\, Sanierung 836
+ 2 Balterswil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

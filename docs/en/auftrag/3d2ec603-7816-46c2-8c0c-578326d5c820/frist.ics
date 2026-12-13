@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d2ec603-7816-46c2-8c0c-578326d5c820-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Submission deadline: HUG - UMSCOM CFC 25 Sanitaire
+DESCRIPTION:Public buyer: Centrale d'achats et d'ingénierie biomédicale V
+ aud-Genève (CAIB)\nSubmission deadline: 29 Jan 2027\, 15:00\nIn the reg
+ ister: https://auftragsregister.ch/en/auftrag/3d2ec603-7816-46c2-8c0c-5783
+ 26d5c820/\nOfficial publication: https://www.simap.ch/en/project-detail/3d
+ 2ec603-7816-46c2-8c0c-578326d5c820
+URL:https://auftragsregister.ch/en/auftrag/3d2ec603-7816-46c2-8c0c-578326d5
+ c820/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: HUG - UMSCOM CFC 25 Sanitaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16c1b535-3071-4069-b1ac-6740b979d656-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270113T100000Z
+SUMMARY:Eingabefrist: Lohstrasse / Haldenstrasse\, Sanierung 8362 Balterswi
+ l
+DESCRIPTION:Auftraggeber: Politische Gemeinde Bichelsee-Balterswil\nEingabe
+ frist: 13.01.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/d
+ e/auftrag/16c1b535-3071-4069-b1ac-6740b979d656/\nAmtliche Publikation: htt
+ ps://www.simap.ch/de/project-detail/16c1b535-3071-4069-b1ac-6740b979d656
+URL:https://auftragsregister.ch/de/auftrag/16c1b535-3071-4069-b1ac-6740b979
+ d656/
+LOCATION:Balterswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Lohstrasse / Haldenstrasse\, Sanierung 8362 Balte
+ rswil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

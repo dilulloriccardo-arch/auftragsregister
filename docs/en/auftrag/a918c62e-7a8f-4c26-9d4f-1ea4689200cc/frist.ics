@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a918c62e-7a8f-4c26-9d4f-1ea4689200cc-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270122T130000Z
+SUMMARY:Submission deadline: Baumeisterarbeiten Strassenbau und Werkleitung
+ sbau Weingartenstrasse Weingartenrain Wädenswil
+DESCRIPTION:Public buyer: Stadt Wädenswil\, Planen und Bauen\nSubmission d
+ eadline: 22 Jan 2027\, 14:00\nIn the register: https://auftragsregister.
+ ch/en/auftrag/a918c62e-7a8f-4c26-9d4f-1ea4689200cc/\nOfficial publication:
+  https://www.simap.ch/en/project-detail/a918c62e-7a8f-4c26-9d4f-1ea4689200
+ cc
+URL:https://auftragsregister.ch/en/auftrag/a918c62e-7a8f-4c26-9d4f-1ea46892
+ 00cc/
+LOCATION:Wädenswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Baumeisterarbeiten Strassenbau und Werklei
+ tungsbau Weingartenstrasse Weingartenrain Wädenswil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

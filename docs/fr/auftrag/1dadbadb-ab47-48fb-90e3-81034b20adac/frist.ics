@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1dadbadb-ab47-48fb-90e3-81034b20adac-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270325T140000Z
+SUMMARY:Délai de remise : Construction du nouveau centre hospitalier 2\,
+  phase 1\, SKP 281.2\, sols en matériau synthétique
+DESCRIPTION:Acheteur public : Universitätsspital Basel\nDélai de remise
+  : 25.03.2027\, 15 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/1dadbadb-ab47-48fb-90e3-81034b20adac/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/1dadbadb-ab47-48fb-90e3-81
+ 034b20adac
+URL:https://auftragsregister.ch/fr/auftrag/1dadbadb-ab47-48fb-90e3-81034b20
+ adac/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Construction du nouveau centre hospitalier
+  2\, phase 1\, SKP 281.2\, sols en matériau synthétique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e96489b-62d5-4fcb-963a-ce362632bc92-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Délai de remise : Oberrohrdorf Gesamtsanierung Luxmattenstrasse
+DESCRIPTION:Acheteur public : Gemeinde Oberrohrdorf\nDélai de remise :
+  29.01.2027\nDans le registre : https://auftragsregister.ch/fr/auftrag/2
+ e96489b-62d5-4fcb-963a-ce362632bc92/\nPublication officielle : https://w
+ ww.simap.ch/fr/project-detail/2e96489b-62d5-4fcb-963a-ce362632bc92
+URL:https://auftragsregister.ch/fr/auftrag/2e96489b-62d5-4fcb-963a-ce362632
+ bc92/
+LOCATION:Oberrohrdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Oberrohrdorf Gesamtsanierung Luxmattenstra
+ sse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

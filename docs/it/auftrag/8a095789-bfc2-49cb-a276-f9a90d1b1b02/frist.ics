@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a095789-bfc2-49cb-a276-f9a90d1b1b02-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Scadenza: Zentralbibliothek\, Sanierung Altbau A02-A70 | BKP 225.41
+  Brandschutzbekleidungen
+DESCRIPTION:Ente pubblico: Zentralbibliothek Zürich\, öffentlich Stiftung
+ \nScadenza: 21.01.2027\, 16:00\nNel registro: https://auftragsregister.ch/
+ it/auftrag/8a095789-bfc2-49cb-a276-f9a90d1b1b02/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/8a095789-bfc2-49cb-a276-f9a90d1b1b
+ 02
+URL:https://auftragsregister.ch/it/auftrag/8a095789-bfc2-49cb-a276-f9a90d1b
+ 1b02/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Zentralbibliothek\, Sanierung Altbau A02-A70 | BKP 22
+ 5.41 Brandschutzbekleidungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

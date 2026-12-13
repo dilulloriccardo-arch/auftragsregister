@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f66d0f72-9ac4-429c-81ab-9bff349eb003-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270124T225500Z
+SUMMARY:Scadenza: Wärmeverbund Breite - Bau Heizzentrale Breite - Planungs
+ leistungen
+DESCRIPTION:Ente pubblico: SH Power\, Abteilung WWK\nScadenza: 24.01.2027\,
+  23:55\nNel registro: https://auftragsregister.ch/it/auftrag/f66d0f72-9ac4
+ -429c-81ab-9bff349eb003/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/f66d0f72-9ac4-429c-81ab-9bff349eb003
+URL:https://auftragsregister.ch/it/auftrag/f66d0f72-9ac4-429c-81ab-9bff349e
+ b003/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Wärmeverbund Breite - Bau Heizzentrale Breite - Plan
+ ungsleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

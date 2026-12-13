@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22146117-1d46-4607-9317-285d4a9a7f80-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270118T160000Z
+SUMMARY:Submission deadline: Entretien des espaces vert pour le patrimoine 
+ privé communal
+DESCRIPTION:Public buyer: Ville d'Yverdon-les-Bains - Service des bâtiment
+ s (BAT)\nSubmission deadline: 18 Jan 2027\, 17:00\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/22146117-1d46-4607-9317-285d4a9a7f80/\n
+ Official publication: https://www.simap.ch/en/project-detail/22146117-1d46
+ -4607-9317-285d4a9a7f80
+URL:https://auftragsregister.ch/en/auftrag/22146117-1d46-4607-9317-285d4a9a
+ 7f80/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Entretien des espaces vert pour le patrimo
+ ine privé communal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

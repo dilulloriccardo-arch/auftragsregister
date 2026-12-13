@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9693d158-8e92-4b2f-b057-21541f33135b-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270203T170000Z
+SUMMARY:Submission deadline: Design\, build\, content migration\, training 
+ and maintenance of a new content management system for the UPU website
+DESCRIPTION:Public buyer: Union postale universelle\nSubmission deadline: 3
+  Feb 2027\, 18:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/9693d158-8e92-4b2f-b057-21541f33135b/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/9693d158-8e92-4b2f-b057-21541f33135b
+URL:https://auftragsregister.ch/en/auftrag/9693d158-8e92-4b2f-b057-21541f33
+ 135b/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Design\, build\, content migration\, train
+ ing and maintenance of a new content management system for the UPU website
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

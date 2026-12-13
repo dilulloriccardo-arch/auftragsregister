@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:695ef4d6-e6cf-48ac-a3a0-ff38e4e5cc1a-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270208T110000Z
+SUMMARY:Eingabefrist: JSD - Lieferung Uniform Rettung in 2 Losen
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 08.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/695ef4d6-e6cf-48ac-a3a0-ff38e4e5cc1a/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/695ef4d6-e6cf-48ac-a3a0-ff38e4e5cc1a
+URL:https://auftragsregister.ch/de/auftrag/695ef4d6-e6cf-48ac-a3a0-ff38e4e5
+ cc1a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: JSD - Lieferung Uniform Rettung in 2 Losen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

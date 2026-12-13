@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b75b0aad-363b-4057-8a34-c227707c3084-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Eingabefrist: Kindergarten Palmenweg\, Ausschreibung BKP 221 Fenste
+ r\, Aussentüre\, Tore (Holz-Metall)
+DESCRIPTION:Auftraggeber: VSG Schulgemeinde Tägerwilen (MVP Architects Gmb
+ H)\nEingabefrist: 22.01.2027\, 23.59 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/b75b0aad-363b-4057-8a34-c227707c3084/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/b75b0aad-363b-4057-8a34-c22
+ 7707c3084
+URL:https://auftragsregister.ch/de/auftrag/b75b0aad-363b-4057-8a34-c227707c
+ 3084/
+LOCATION:Tägerwilen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kindergarten Palmenweg\, Ausschreibung BKP 221 Fe
+ nster\, Aussentüre\, Tore (Holz-Metall)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

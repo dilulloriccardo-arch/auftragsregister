@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5a197a8-9263-4507-81a7-1bcd15c075e5-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270107T150000Z
+SUMMARY:Submission deadline: Werkleitungssanierung Stettemerstrasse Etappe 
+ 3 - Los 1
+DESCRIPTION:Public buyer: Schaffhausen - SH POWER\nSubmission deadline: 7 
+ Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag
+ /c5a197a8-9263-4507-81a7-1bcd15c075e5/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/c5a197a8-9263-4507-81a7-1bcd15c075e5
+URL:https://auftragsregister.ch/en/auftrag/c5a197a8-9263-4507-81a7-1bcd15c0
+ 75e5/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Werkleitungssanierung Stettemerstrasse Eta
+ ppe 3 - Los 1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

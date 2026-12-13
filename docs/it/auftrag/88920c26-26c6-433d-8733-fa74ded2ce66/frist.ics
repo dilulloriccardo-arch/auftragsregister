@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88920c26-26c6-433d-8733-fa74ded2ce66-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Scadenza: 963_421 Umgebungsarbeiten\, Erweiterung SH Loreto Zug
+DESCRIPTION:Ente pubblico: Baudepartement Stadt Zug\, Submission Hochbau\nS
+ cadenza: 03.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/88920c26-26c6-433d-8733-fa74ded2ce66/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/88920c26-26c6-433d-8733-fa74ded2ce66
+URL:https://auftragsregister.ch/it/auftrag/88920c26-26c6-433d-8733-fa74ded2
+ ce66/
+LOCATION:Zug
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 963_421 Umgebungsarbeiten\, Erweiterung SH Loreto Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

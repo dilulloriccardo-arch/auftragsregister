@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1291e0b-cf88-4ff2-b20c-7a69e7e32242-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Submission deadline: BKP 421 Gärtnerarbeiten
+DESCRIPTION:Public buyer: Gemeinde Ebikon (Jung Meyerhans AG)\nSubmission d
+ eadline: 10 Feb 2027\, 12:00\nIn the register: https://auftragsregister.
+ ch/en/auftrag/c1291e0b-cf88-4ff2-b20c-7a69e7e32242/\nOfficial publication:
+  https://www.simap.ch/en/project-detail/c1291e0b-cf88-4ff2-b20c-7a69e7e322
+ 42
+URL:https://auftragsregister.ch/en/auftrag/c1291e0b-cf88-4ff2-b20c-7a69e7e3
+ 2242/
+LOCATION:Ebikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 421 Gärtnerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

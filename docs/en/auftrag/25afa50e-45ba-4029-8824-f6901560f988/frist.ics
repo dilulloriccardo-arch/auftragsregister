@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25afa50e-45ba-4029-8824-f6901560f988-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Submission deadline: Werkleitungssanierung Adlergut\, Glarus
+DESCRIPTION:Public buyer: tb.glarus - Technische Betriebe Glarus\nSubmissio
+ n deadline: 15 Jan 2027\, 16:00\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/25afa50e-45ba-4029-8824-f6901560f988/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/25afa50e-45ba-4029-8824-f690156
+ 0f988
+URL:https://auftragsregister.ch/en/auftrag/25afa50e-45ba-4029-8824-f6901560
+ f988/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Werkleitungssanierung Adlergut\, Glarus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

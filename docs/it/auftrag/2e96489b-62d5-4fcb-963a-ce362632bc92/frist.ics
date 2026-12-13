@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e96489b-62d5-4fcb-963a-ce362632bc92-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Scadenza: Oberrohrdorf Gesamtsanierung Luxmattenstrasse
+DESCRIPTION:Ente pubblico: Gemeinde Oberrohrdorf\nScadenza: 29.01.2027\nNel
+  registro: https://auftragsregister.ch/it/auftrag/2e96489b-62d5-4fcb-963a-
+ ce362632bc92/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/2e96489b-62d5-4fcb-963a-ce362632bc92
+URL:https://auftragsregister.ch/it/auftrag/2e96489b-62d5-4fcb-963a-ce362632
+ bc92/
+LOCATION:Oberrohrdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Oberrohrdorf Gesamtsanierung Luxmattenstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a095789-bfc2-49cb-a276-f9a90d1b1b02-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+SUMMARY:Submission deadline: Zentralbibliothek\, Sanierung Altbau A02-A70 |
+  BKP 225.41 Brandschutzbekleidungen
+DESCRIPTION:Public buyer: Zentralbibliothek Zürich\, öffentlich Stiftung\
+ nSubmission deadline: 21 Jan 2027\, 16:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/8a095789-bfc2-49cb-a276-f9a90d1b1b02/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/8a095789-bfc2-49cb-a2
+ 76-f9a90d1b1b02
+URL:https://auftragsregister.ch/en/auftrag/8a095789-bfc2-49cb-a276-f9a90d1b
+ 1b02/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Zentralbibliothek\, Sanierung Altbau A02-A
+ 70 | BKP 225.41 Brandschutzbekleidungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

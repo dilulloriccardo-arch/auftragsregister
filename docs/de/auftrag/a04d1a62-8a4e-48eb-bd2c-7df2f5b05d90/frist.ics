@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a04d1a62-8a4e-48eb-bd2c-7df2f5b05d90-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270202T170000Z
+SUMMARY:Eingabefrist: Design\, build\, content migration\, training and mai
+ ntenance of a new content management system for the UPU website
+DESCRIPTION:Auftraggeber: Union postale universelle\nEingabefrist: 02.02.20
+ 27\, 18.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/a04d1
+ a62-8a4e-48eb-bd2c-7df2f5b05d90/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/a04d1a62-8a4e-48eb-bd2c-7df2f5b05d90
+URL:https://auftragsregister.ch/de/auftrag/a04d1a62-8a4e-48eb-bd2c-7df2f5b0
+ 5d90/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Design\, build\, content migration\, training and
+  maintenance of a new content management system for the UPU website
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

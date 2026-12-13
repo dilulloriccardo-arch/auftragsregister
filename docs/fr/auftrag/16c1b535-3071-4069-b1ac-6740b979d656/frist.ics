@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16c1b535-3071-4069-b1ac-6740b979d656-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270113T100000Z
+SUMMARY:Délai de remise : Lohstrasse / Haldenstrasse\, Sanierung 8362 Ba
+ lterswil
+DESCRIPTION:Acheteur public : Politische Gemeinde Bichelsee-Balterswil\nD
+ élai de remise : 13.01.2027\, 11 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/16c1b535-3071-4069-b1ac-6740b979d656/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/16c1b535-30
+ 71-4069-b1ac-6740b979d656
+URL:https://auftragsregister.ch/fr/auftrag/16c1b535-3071-4069-b1ac-6740b979
+ d656/
+LOCATION:Balterswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Lohstrasse / Haldenstrasse\, Sanierung 836
+ 2 Balterswil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

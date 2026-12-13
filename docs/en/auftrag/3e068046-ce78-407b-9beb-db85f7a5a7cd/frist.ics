@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e068046-ce78-407b-9beb-db85f7a5a7cd-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Submission deadline: Correction et élargissement de la route au li
+ eu-dit "La Paule" : Travaux de génie civil - Etape 3
+DESCRIPTION:Public buyer: Office des ponts et chaussées du canton de Berne
+ \nSubmission deadline: 12 Feb 2027\, 23:59\nIn the register: https://auf
+ tragsregister.ch/en/auftrag/3e068046-ce78-407b-9beb-db85f7a5a7cd/\nOfficia
+ l publication: https://www.simap.ch/en/project-detail/3e068046-ce78-407b-9
+ beb-db85f7a5a7cd
+URL:https://auftragsregister.ch/en/auftrag/3e068046-ce78-407b-9beb-db85f7a5
+ a7cd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Correction et élargissement de la route a
+ u lieu-dit "La Paule" : Travaux de génie civil - Etape 3
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

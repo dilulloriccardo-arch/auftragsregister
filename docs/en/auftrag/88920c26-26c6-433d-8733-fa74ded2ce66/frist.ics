@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88920c26-26c6-433d-8733-fa74ded2ce66-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Submission deadline: 963_421 Umgebungsarbeiten\, Erweiterung SH Lor
+ eto Zug
+DESCRIPTION:Public buyer: Baudepartement Stadt Zug\, Submission Hochbau\nSu
+ bmission deadline: 3 Feb 2027\, 12:00\nIn the register: https://auftrags
+ register.ch/en/auftrag/88920c26-26c6-433d-8733-fa74ded2ce66/\nOfficial pub
+ lication: https://www.simap.ch/en/project-detail/88920c26-26c6-433d-8733-f
+ a74ded2ce66
+URL:https://auftragsregister.ch/en/auftrag/88920c26-26c6-433d-8733-fa74ded2
+ ce66/
+LOCATION:Zug
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 963_421 Umgebungsarbeiten\, Erweiterung SH
+  Loreto Zug
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

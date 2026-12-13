@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3cfeb303-5e0f-4082-b1bc-c27bb7f44fa9-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Délai de remise : Bestandesaufnahme der Brutvögel im Kanton Zü
+ rich
+DESCRIPTION:Acheteur public : BirdLife Zürich\nDélai de remise : 26.0
+ 1.2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/3cfeb303-5e0f-4082-b1bc-c27bb7f44fa9/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/3cfeb303-5e0f-4082-b1bc-c27bb7f44fa
+ 9
+URL:https://auftragsregister.ch/fr/auftrag/3cfeb303-5e0f-4082-b1bc-c27bb7f4
+ 4fa9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bestandesaufnahme der Brutvögel im Kanton
+  Zürich
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

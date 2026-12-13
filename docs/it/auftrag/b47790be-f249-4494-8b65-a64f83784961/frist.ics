@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b47790be-f249-4494-8b65-a64f83784961-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270209T100000Z
+SUMMARY:Scadenza: 596 Gymnase d'Echallens CFC 281 - Chapes et revêtement d
+ e sols sans joints
+DESCRIPTION:Ente pubblico: Direction générale des immeubles et du patrimo
+ ine – DGIP\nScadenza: 09.02.2027\, 11:00\nNel registro: https://auftrags
+ register.ch/it/auftrag/b47790be-f249-4494-8b65-a64f83784961/\nPubblicazion
+ e ufficiale: https://www.simap.ch/it/project-detail/b47790be-f249-4494-8b6
+ 5-a64f83784961
+URL:https://auftragsregister.ch/it/auftrag/b47790be-f249-4494-8b65-a64f8378
+ 4961/
+LOCATION:Echallens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 596 Gymnase d'Echallens CFC 281 - Chapes et revêteme
+ nt de sols sans joints
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

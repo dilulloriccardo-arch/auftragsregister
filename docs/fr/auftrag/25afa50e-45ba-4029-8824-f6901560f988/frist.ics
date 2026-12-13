@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25afa50e-45ba-4029-8824-f6901560f988-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270115T150000Z
+SUMMARY:Délai de remise : Werkleitungssanierung Adlergut\, Glarus
+DESCRIPTION:Acheteur public : tb.glarus - Technische Betriebe Glarus\nDé
+ lai de remise : 15.01.2027\, 16 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/25afa50e-45ba-4029-8824-f6901560f988/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/25afa50e-45ba
+ -4029-8824-f6901560f988
+URL:https://auftragsregister.ch/fr/auftrag/25afa50e-45ba-4029-8824-f6901560
+ f988/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Werkleitungssanierung Adlergut\, Glarus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

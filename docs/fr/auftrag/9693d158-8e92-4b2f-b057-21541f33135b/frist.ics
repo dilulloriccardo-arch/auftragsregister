@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9693d158-8e92-4b2f-b057-21541f33135b-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270203T170000Z
+SUMMARY:Délai de remise : Design\, build\, content migration\, training 
+ and maintenance of a new content management system for the UPU website
+DESCRIPTION:Acheteur public : Union postale universelle\nDélai de remise
+  : 03.02.2027\, 18 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/9693d158-8e92-4b2f-b057-21541f33135b/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/9693d158-8e92-4b2f-b057-21
+ 541f33135b
+URL:https://auftragsregister.ch/fr/auftrag/9693d158-8e92-4b2f-b057-21541f33
+ 135b/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Design\, build\, content migration\, train
+ ing and maintenance of a new content management system for the UPU website
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

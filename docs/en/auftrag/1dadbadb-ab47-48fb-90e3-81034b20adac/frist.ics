@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1dadbadb-ab47-48fb-90e3-81034b20adac-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270325T140000Z
+SUMMARY:Submission deadline: Neubau Klinikum 2\, Phase 1\, SKP 281.2\, Böd
+ en Kunststoff
+DESCRIPTION:Public buyer: Universitätsspital Basel\nSubmission deadline: 2
+ 5 Mar 2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/1dadbadb-ab47-48fb-90e3-81034b20adac/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/1dadbadb-ab47-48fb-90e3-81034b20adac
+URL:https://auftragsregister.ch/en/auftrag/1dadbadb-ab47-48fb-90e3-81034b20
+ adac/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Klinikum 2\, Phase 1\, SKP 281.2\, 
+ Böden Kunststoff
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

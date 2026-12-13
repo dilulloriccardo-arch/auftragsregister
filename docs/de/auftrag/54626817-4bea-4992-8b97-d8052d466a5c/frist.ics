@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54626817-4bea-4992-8b97-d8052d466a5c-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270127T110000Z
+SUMMARY:Eingabefrist: BKP 281.7 Bodenbeläge aus Holz
+DESCRIPTION:Auftraggeber: Gemeinde Ebikon (Jung Meyerhans AG)\nEingabefrist
+ : 27.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/54626817-4bea-4992-8b97-d8052d466a5c/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/54626817-4bea-4992-8b97-d8052d466a5c
+URL:https://auftragsregister.ch/de/auftrag/54626817-4bea-4992-8b97-d8052d46
+ 6a5c/
+LOCATION:Ebikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 281.7 Bodenbeläge aus Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

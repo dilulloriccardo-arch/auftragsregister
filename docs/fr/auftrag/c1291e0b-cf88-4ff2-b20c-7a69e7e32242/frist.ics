@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1291e0b-cf88-4ff2-b20c-7a69e7e32242-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Délai de remise : CFC 421 Travaux de jardinage
+DESCRIPTION:Acheteur public : Gemeinde Ebikon (Jung Meyerhans AG)\nDélai
+  de remise : 10.02.2027\, 12 h 00\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/c1291e0b-cf88-4ff2-b20c-7a69e7e32242/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/c1291e0b-cf88-4f
+ f2-b20c-7a69e7e32242
+URL:https://auftragsregister.ch/fr/auftrag/c1291e0b-cf88-4ff2-b20c-7a69e7e3
+ 2242/
+LOCATION:Ebikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 421 Travaux de jardinage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

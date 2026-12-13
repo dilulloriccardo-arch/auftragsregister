@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1dadbadb-ab47-48fb-90e3-81034b20adac-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270325T140000Z
+SUMMARY:Scadenza: Neubau Klinikum 2\, Phase 1\, SKP 281.2\, Böden Kunststo
+ ff
+DESCRIPTION:Ente pubblico: Universitätsspital Basel\nScadenza: 25.03.2027\
+ , 15:00\nNel registro: https://auftragsregister.ch/it/auftrag/1dadbadb-ab4
+ 7-48fb-90e3-81034b20adac/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/1dadbadb-ab47-48fb-90e3-81034b20adac
+URL:https://auftragsregister.ch/it/auftrag/1dadbadb-ab47-48fb-90e3-81034b20
+ adac/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Klinikum 2\, Phase 1\, SKP 281.2\, Böden Kuns
+ tstoff
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

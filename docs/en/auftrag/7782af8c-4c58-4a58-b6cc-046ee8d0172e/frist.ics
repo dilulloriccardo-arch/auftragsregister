@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7782af8c-4c58-4a58-b6cc-046ee8d0172e-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Submission deadline: ZHAW WIN CT\, TL Neubau und Ersatzneubau\, 713
+ -06 Rasterelektronenmikroskop (REM)
+DESCRIPTION:Public buyer: Hochbauamt Kanton Zürich\, Baubereich C\nSubmiss
+ ion deadline: 19 Feb 2027\, 16:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/7782af8c-4c58-4a58-b6cc-046ee8d0172e/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/7782af8c-4c58-4a58-b6cc-046ee
+ 8d0172e
+URL:https://auftragsregister.ch/en/auftrag/7782af8c-4c58-4a58-b6cc-046ee8d0
+ 172e/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ZHAW WIN CT\, TL Neubau und Ersatzneubau\,
+  713-06 Rasterelektronenmikroskop (REM)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

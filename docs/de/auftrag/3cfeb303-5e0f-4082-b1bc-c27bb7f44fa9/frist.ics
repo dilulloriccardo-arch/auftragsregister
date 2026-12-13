@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3cfeb303-5e0f-4082-b1bc-c27bb7f44fa9-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+SUMMARY:Eingabefrist: Bestandesaufnahme der Brutvögel im Kanton Zürich
+DESCRIPTION:Auftraggeber: BirdLife Zürich\nEingabefrist: 26.01.2027\, 16.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/3cfeb303-5e0f-
+ 4082-b1bc-c27bb7f44fa9/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/3cfeb303-5e0f-4082-b1bc-c27bb7f44fa9
+URL:https://auftragsregister.ch/de/auftrag/3cfeb303-5e0f-4082-b1bc-c27bb7f4
+ 4fa9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bestandesaufnahme der Brutvögel im Kanton Züric
+ h
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

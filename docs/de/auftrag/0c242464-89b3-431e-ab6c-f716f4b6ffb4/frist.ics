@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c242464-89b3-431e-ab6c-f716f4b6ffb4-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270121T160000Z
+SUMMARY:Eingabefrist: Sanierung Primarschulhaus Wiedlisbach - BKP 254 Sanit
+ ärleitungen
+DESCRIPTION:Auftraggeber: Gemeinde Wiedlisbach (Müller + Partner dipl. Arc
+ hitekten HTL/STV AG)\nEingabefrist: 21.01.2027\, 17.00 Uhr\nIm Register: 
+ https://auftragsregister.ch/de/auftrag/0c242464-89b3-431e-ab6c-f716f4b6ffb
+ 4/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/0c242464-
+ 89b3-431e-ab6c-f716f4b6ffb4
+URL:https://auftragsregister.ch/de/auftrag/0c242464-89b3-431e-ab6c-f716f4b6
+ ffb4/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Primarschulhaus Wiedlisbach - BKP 254 S
+ anitärleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

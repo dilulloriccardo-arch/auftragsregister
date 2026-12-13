@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7782af8c-4c58-4a58-b6cc-046ee8d0172e-frist@auftragsregister.ch
+DTSTAMP:20261212T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Scadenza: ZHAW WIN CT\, TL Neubau und Ersatzneubau\, 713-06 Rastere
+ lektronenmikroskop (REM)
+DESCRIPTION:Ente pubblico: Hochbauamt Kanton Zürich\, Baubereich C\nScaden
+ za: 19.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/7782af8c-4c58-4a58-b6cc-046ee8d0172e/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/7782af8c-4c58-4a58-b6cc-046ee8d0172e
+URL:https://auftragsregister.ch/it/auftrag/7782af8c-4c58-4a58-b6cc-046ee8d0
+ 172e/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ZHAW WIN CT\, TL Neubau und Ersatzneubau\, 713-06 Ras
+ terelektronenmikroskop (REM)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
