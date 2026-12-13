@@ -60,6 +60,18 @@ SITE = _lines[0].strip().rstrip("/")
 _SC = ROOT / "search-console.txt"
 VERIFY = (f'<meta name="google-site-verification" content="{_SC.read_text().strip()}">\n'
           if _SC.exists() and _SC.read_text().strip() else "")
+# PostHog (13.12.2026, sì di Riccardo): visite senza cookie (persistence memory), IP anonimi, niente profili.
+POSTHOG = ('<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){'
+           'var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}'
+           '(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,'
+           'p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",'
+           '(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",'
+           'u.people=u.people||[],n="capture identify reset register opt_out_capturing".split(" "),o=0;o<n.length;o++)g(u,n[o]);'
+           'e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);'
+           'posthog.init("phc_Cosc98wE9WvZ5znw4Q95y3LARrgAh2vCaZJVvEx23PEX",{api_host:"https://eu.i.posthog.com",'
+           'persistence:"memory",person_profiles:"identified_only",disable_session_recording:true,autocapture:false});'
+           '</script>\n')
+VERIFY = VERIFY + POSTHOG
 BASE = (_lines[1].strip().rstrip("/") if len(_lines) > 1 else "")
 # Every absolute URL the site declares about itself — canonical, hreflang, breadcrumb
 # item, sitemap <loc> — has to carry the base path too. Using SITE alone published
