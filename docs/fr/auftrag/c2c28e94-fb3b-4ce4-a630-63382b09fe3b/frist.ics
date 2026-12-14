@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2c28e94-fb3b-4ce4-a630-63382b09fe3b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Délai de remise : Kirchgemeindehaus Wipkingen CFC 272 Ouvrages m
+ étalliques
+DESCRIPTION:Acheteur public : Vollenweider Baurealisation GmbH\nDélai de
+  remise : 20.01.2027\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/c2c28e94-fb3b-4ce4-a630-63382b09fe3b/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/c2c28e94-fb3b-4ce4-a630-63382b09f
+ e3b
+URL:https://auftragsregister.ch/fr/auftrag/c2c28e94-fb3b-4ce4-a630-63382b09
+ fe3b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kirchgemeindehaus Wipkingen CFC 272 Ouvrag
+ es métalliques
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

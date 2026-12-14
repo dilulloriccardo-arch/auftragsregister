@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6466cb7e-95a4-4aaf-8d53-6f1d31a0987c-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:1
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: 11636.3 Bündelung Bushaltekanten BehiG\, Bündel Nr. 3\,
+  Planerleistungen
+DESCRIPTION:Ente pubblico: Kanton Luzern\, Verkehr und Infrastruktur (vif)\
+ nScadenza: 05.02.2027\, 23:59\nNel registro: https://auftragsregister.ch/i
+ t/auftrag/6466cb7e-95a4-4aaf-8d53-6f1d31a0987c/\nPubblicazione ufficiale: 
+ https://www.simap.ch/it/project-detail/6466cb7e-95a4-4aaf-8d53-6f1d31a0987
+ c
+URL:https://auftragsregister.ch/it/auftrag/6466cb7e-95a4-4aaf-8d53-6f1d31a0
+ 987c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 11636.3 Bündelung Bushaltekanten BehiG\, Bündel Nr.
+  3\, Planerleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

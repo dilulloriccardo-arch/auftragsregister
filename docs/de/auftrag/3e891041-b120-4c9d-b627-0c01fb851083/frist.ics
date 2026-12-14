@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e891041-b120-4c9d-b627-0c01fb851083-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270120T140000Z
+SUMMARY:Eingabefrist: Kirchgemeindehaus Wipkingen BKP 283 Akustikdecke (Saa
+ ldecke)
+DESCRIPTION:Auftraggeber: Vollenweider Baurealisation GmbH\nEingabefrist: 2
+ 0.01.2027\, 15.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftra
+ g/3e891041-b120-4c9d-b627-0c01fb851083/\nAmtliche Publikation: https://www
+ .simap.ch/de/project-detail/3e891041-b120-4c9d-b627-0c01fb851083
+URL:https://auftragsregister.ch/de/auftrag/3e891041-b120-4c9d-b627-0c01fb85
+ 1083/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kirchgemeindehaus Wipkingen BKP 283 Akustikdecke 
+ (Saaldecke)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

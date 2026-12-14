@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a583166-141e-468c-91c2-5360cd621393-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Délai de remise : École cantonale de Sursee\, extension phase I
+ I\, CFC 221.6 Portes extérieures et portails métalliques
+DESCRIPTION:Acheteur public : Kanton Luzern\, Dienststelle Immobilien\nD
+ élai de remise : 02.02.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/7a583166-141e-468c-91c2-5360cd621393/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/7a583166-14
+ 1e-468c-91c2-5360cd621393
+URL:https://auftragsregister.ch/fr/auftrag/7a583166-141e-468c-91c2-5360cd62
+ 1393/
+LOCATION:Sursee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : École cantonale de Sursee\, extension pha
+ se II\, CFC 221.6 Portes extérieures et portails métalliques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

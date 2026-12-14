@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01879f04-8ac6-4310-b4be-374bfe90264e-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Scadenza: Integratorleistungen Microsoft Teams Phone mit ergänzend
+ er Drittkomponente
+DESCRIPTION:Ente pubblico: Kanton St.Gallen Bildungsdepartement Generalsekr
+ etariat Dienst für Finanzen und Informatik\nScadenza: 01.02.2027\, 12:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/01879f04-8ac6-4310-b
+ 4be-374bfe90264e/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/01879f04-8ac6-4310-b4be-374bfe90264e
+URL:https://auftragsregister.ch/it/auftrag/01879f04-8ac6-4310-b4be-374bfe90
+ 264e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Integratorleistungen Microsoft Teams Phone mit ergän
+ zender Drittkomponente
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

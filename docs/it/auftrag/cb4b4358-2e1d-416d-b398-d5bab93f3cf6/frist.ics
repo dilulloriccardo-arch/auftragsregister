@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb4b4358-2e1d-416d-b398-d5bab93f3cf6-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270222T090000Z
+SUMMARY:Scadenza: Opfikon\, Schaffhauserstrasse\, Instandsetzung Brücke\, 
+ Planerleistungen\, Kd/et/CS
+DESCRIPTION:Ente pubblico: Baudirektion Kanton Zürich\, Tiefbauamt\, Abt. 
+ Projektieren und Realisieren\nScadenza: 22.02.2027\, 10:00\nNel registro: 
+ https://auftragsregister.ch/it/auftrag/cb4b4358-2e1d-416d-b398-d5bab93f3cf
+ 6/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/cb4b43
+ 58-2e1d-416d-b398-d5bab93f3cf6
+URL:https://auftragsregister.ch/it/auftrag/cb4b4358-2e1d-416d-b398-d5bab93f
+ 3cf6/
+LOCATION:Opfikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Opfikon\, Schaffhauserstrasse\, Instandsetzung Brück
+ e\, Planerleistungen\, Kd/et/CS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

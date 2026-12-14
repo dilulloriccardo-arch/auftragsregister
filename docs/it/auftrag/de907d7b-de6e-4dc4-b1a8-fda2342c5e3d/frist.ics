@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de907d7b-de6e-4dc4-b1a8-fda2342c5e3d-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Scadenza: Fourniture de compteurs d'eau froide et de gaz
+DESCRIPTION:Ente pubblico: Services industriels de Genève (SIG) - Directio
+ n Achats\nScadenza: 29.01.2027\, 17:00\nNel registro: https://auftragsregi
+ ster.ch/it/auftrag/de907d7b-de6e-4dc4-b1a8-fda2342c5e3d/\nPubblicazione uf
+ ficiale: https://www.simap.ch/it/project-detail/de907d7b-de6e-4dc4-b1a8-fd
+ a2342c5e3d
+URL:https://auftragsregister.ch/it/auftrag/de907d7b-de6e-4dc4-b1a8-fda2342c
+ 5e3d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fourniture de compteurs d'eau froide et de gaz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

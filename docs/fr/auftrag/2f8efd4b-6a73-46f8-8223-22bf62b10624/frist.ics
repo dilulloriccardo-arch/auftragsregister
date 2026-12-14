@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f8efd4b-6a73-46f8-8223-22bf62b10624-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Délai de remise : (b26055-14) Berne\, Monbijoustr. 40\, rénovat
+ ion totale / CFC 233
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 03.02.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/2f8efd4b-6a73-46f8-8223-22bf62b10624/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/2f8efd4b-6a73
+ -46f8-8223-22bf62b10624
+URL:https://auftragsregister.ch/fr/auftrag/2f8efd4b-6a73-46f8-8223-22bf62b1
+ 0624/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26055-14) Berne\, Monbijoustr. 40\, rén
+ ovation totale / CFC 233
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

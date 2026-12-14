@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7204aeaf-eef0-4f1a-8624-e5e55d18cd2c-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Délai de remise : ETH Zürich\, ZUE - Gesamtsanierung
+DESCRIPTION:Acheteur public : ETH Zürich - Abt. Procurement Services VPI
+ N\nDélai de remise : 02.02.2027\, 23 h 59\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/7204aeaf-eef0-4f1a-8624-e5e55d18cd2c/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/7204aea
+ f-eef0-4f1a-8624-e5e55d18cd2c
+URL:https://auftragsregister.ch/fr/auftrag/7204aeaf-eef0-4f1a-8624-e5e55d18
+ cd2c/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ETH Zürich\, ZUE - Gesamtsanierung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

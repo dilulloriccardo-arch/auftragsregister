@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b313f2df-28b5-4c85-aaaf-9646fd144062-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Submission deadline: Kantonsschule Sursee\, Erweiterung Etappe II\,
+  BKP 272.0 Innentüren aus Metall
+DESCRIPTION:Public buyer: Kanton Luzern\, Dienststelle Immobilien\nSubmissi
+ on deadline: 2 Feb 2027\, 12:00\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/b313f2df-28b5-4c85-aaaf-9646fd144062/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/b313f2df-28b5-4c85-aaaf-9646fd1
+ 44062
+URL:https://auftragsregister.ch/en/auftrag/b313f2df-28b5-4c85-aaaf-9646fd14
+ 4062/
+LOCATION:Sursee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kantonsschule Sursee\, Erweiterung Etappe 
+ II\, BKP 272.0 Innentüren aus Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

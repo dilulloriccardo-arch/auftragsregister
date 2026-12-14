@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3bb1a187-fe8e-41b4-b825-7933f86d0051-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Submission deadline: Collecte des déchets du Nord Vaudois
+DESCRIPTION:Public buyer: STRID SA\nSubmission deadline: 15 Feb 2027\, 12
+ :00\nIn the register: https://auftragsregister.ch/en/auftrag/3bb1a187-fe8e
+ -41b4-b825-7933f86d0051/\nOfficial publication: https://www.simap.ch/en/pr
+ oject-detail/3bb1a187-fe8e-41b4-b825-7933f86d0051
+URL:https://auftragsregister.ch/en/auftrag/3bb1a187-fe8e-41b4-b825-7933f86d
+ 0051/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Collecte des déchets du Nord Vaudois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

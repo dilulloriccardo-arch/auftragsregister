@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03cf7858-cfdb-4eca-b77e-da557309baf0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Submission deadline: Universität St. Gallen | Erneuerung Wärme- u
+ nd Kälteerzeugung - BKP 242 Heizungs- / Kälteanlagen
+DESCRIPTION:Public buyer: Kanton St.Gallen\, Bau- und Umweltdepartement\, H
+ ochbauamt\nSubmission deadline: 21 Jan 2027\, 23:59\nIn the register: ht
+ tps://auftragsregister.ch/en/auftrag/03cf7858-cfdb-4eca-b77e-da557309baf0/
+ \nOfficial publication: https://www.simap.ch/en/project-detail/03cf7858-cf
+ db-4eca-b77e-da557309baf0
+URL:https://auftragsregister.ch/en/auftrag/03cf7858-cfdb-4eca-b77e-da557309
+ baf0/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Universität St. Gallen | Erneuerung Wärm
+ e- und Kälteerzeugung - BKP 242 Heizungs- / Kälteanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

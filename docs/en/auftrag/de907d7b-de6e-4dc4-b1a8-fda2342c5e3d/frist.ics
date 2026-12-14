@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de907d7b-de6e-4dc4-b1a8-fda2342c5e3d-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Submission deadline: Fourniture de compteurs d'eau froide et de gaz
+DESCRIPTION:Public buyer: Services industriels de Genève (SIG) - Direction
+  Achats\nSubmission deadline: 29 Jan 2027\, 17:00\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/de907d7b-de6e-4dc4-b1a8-fda2342c5e3d/\n
+ Official publication: https://www.simap.ch/en/project-detail/de907d7b-de6e
+ -4dc4-b1a8-fda2342c5e3d
+URL:https://auftragsregister.ch/en/auftrag/de907d7b-de6e-4dc4-b1a8-fda2342c
+ 5e3d/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Fourniture de compteurs d'eau froide et de
+  gaz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

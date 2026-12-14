@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ce37b7f-a884-4030-a65e-67acec294f7b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Délai de remise : Conception\, réalisation et gestion de projet
+  de la campagne de prévention de l’Assurance immobilière Berne (AIB)
+DESCRIPTION:Acheteur public : Gebäudeversicherung Bern (GVB)\nDélai de 
+ remise : 25.01.2027\, 23 h 59\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/1ce37b7f-a884-4030-a65e-67acec294f7b/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/1ce37b7f-a884-4030-a
+ 65e-67acec294f7b
+URL:https://auftragsregister.ch/fr/auftrag/1ce37b7f-a884-4030-a65e-67acec29
+ 4f7b/
+LOCATION:Ittigen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Conception\, réalisation et gestion de pr
+ ojet de la campagne de prévention de l’Assurance immobilière Berne (AI
+ B)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

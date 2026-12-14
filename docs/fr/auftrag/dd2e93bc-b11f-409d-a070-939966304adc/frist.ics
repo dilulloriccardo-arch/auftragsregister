@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd2e93bc-b11f-409d-a070-939966304adc-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270118T133000Z
+SUMMARY:Délai de remise : Moosstrasse 2-18 / Speerweg\, Rüti ZH
+DESCRIPTION:Acheteur public : Gemeindewerke Rüti (ZH)\nDélai de remise
+  : 18.01.2027\, 14 h 30\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/dd2e93bc-b11f-409d-a070-939966304adc/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/dd2e93bc-b11f-409d-a070-93
+ 9966304adc
+URL:https://auftragsregister.ch/fr/auftrag/dd2e93bc-b11f-409d-a070-93996630
+ 4adc/
+LOCATION:Rüti
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Moosstrasse 2-18 / Speerweg\, Rüti ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

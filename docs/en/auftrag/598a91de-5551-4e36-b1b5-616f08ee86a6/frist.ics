@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:598a91de-5551-4e36-b1b5-616f08ee86a6-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270115T225500Z
+SUMMARY:Submission deadline: WN Leukerbad - Rorhleitungsbau Fernwärme E14 
+ Goppenstrasse
+DESCRIPTION:Public buyer: IMION AG\nSubmission deadline: 15 Jan 2027\, 23
+ :55\nIn the register: https://auftragsregister.ch/en/auftrag/598a91de-5551
+ -4e36-b1b5-616f08ee86a6/\nOfficial publication: https://www.simap.ch/en/pr
+ oject-detail/598a91de-5551-4e36-b1b5-616f08ee86a6
+URL:https://auftragsregister.ch/en/auftrag/598a91de-5551-4e36-b1b5-616f08ee
+ 86a6/
+LOCATION:Leukerbad
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: WN Leukerbad - Rorhleitungsbau Fernwärme 
+ E14 Goppenstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

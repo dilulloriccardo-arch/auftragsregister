@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e947ab1a-b45f-4bd3-9515-5bf1f68959b0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T140000Z
+SUMMARY:Submission deadline: Ultrasonic Water Meter for Wasserversorgung K
+ üssnacht
+DESCRIPTION:Public buyer: Wasserversorgung Küssnacht Genossenschaft (Kempt
+ er Meile AG\, Engineering Leitsysteme)\nSubmission deadline: 15 Feb 2027
+ \, 15:00\nIn the register: https://auftragsregister.ch/en/auftrag/e947ab1a
+ -b45f-4bd3-9515-5bf1f68959b0/\nOfficial publication: https://www.simap.ch/
+ en/project-detail/e947ab1a-b45f-4bd3-9515-5bf1f68959b0
+URL:https://auftragsregister.ch/en/auftrag/e947ab1a-b45f-4bd3-9515-5bf1f689
+ 59b0/
+LOCATION:Küssnacht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ultrasonic Water Meter for Wasserversorgun
+ g Küssnacht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

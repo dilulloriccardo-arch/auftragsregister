@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5d32c66-9ae9-45e5-9b02-62c816f9d68a-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Scadenza: Bauarbeiten für Projekt K 0 FFF Kompensation in Alberswi
+ l Parz. Nr. 304\, Abschnitt/Teil 2
+DESCRIPTION:Ente pubblico: Dienststelle Verkehr und Infrastruktur (vif)\, P
+ lanung Strassen\nScadenza: 02.02.2027\, 16:00\nNel registro: https://auftr
+ agsregister.ch/it/auftrag/c5d32c66-9ae9-45e5-9b02-62c816f9d68a/\nPubblicaz
+ ione ufficiale: https://www.simap.ch/it/project-detail/c5d32c66-9ae9-45e5-
+ 9b02-62c816f9d68a
+URL:https://auftragsregister.ch/it/auftrag/c5d32c66-9ae9-45e5-9b02-62c816f9
+ d68a/
+LOCATION:Alberswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Bauarbeiten für Projekt K 0 FFF Kompensation in Albe
+ rswil Parz. Nr. 304\, Abschnitt/Teil 2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:71039ef8-9ca4-48cc-8c3c-c3c912987e32-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270127T140000Z
+SUMMARY:Délai de remise : Reinach – Centre technique K1 TBA\, renforce
+ ment structurel et réfection de la toiture / revêtement en béton dur / 
+ nouvel appel d’offres
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle\nDélai de remi
+ se : 27.01.2027\, 15 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/71039ef8-9ca4-48cc-8c3c-c3c912987e32/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/71039ef8-9ca4-48cc-8c3c-
+ c3c912987e32
+URL:https://auftragsregister.ch/fr/auftrag/71039ef8-9ca4-48cc-8c3c-c3c91298
+ 7e32/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Reinach – Centre technique K1 TBA\, renf
+ orcement structurel et réfection de la toiture / revêtement en béton du
+ r / nouvel appel d’offres
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd2e93bc-b11f-409d-a070-939966304adc-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270118T133000Z
+SUMMARY:Scadenza: Moosstrasse 2-18 / Speerweg\, Rüti ZH
+DESCRIPTION:Ente pubblico: Gemeindewerke Rüti (ZH)\nScadenza: 18.01.2027\,
+  14:30\nNel registro: https://auftragsregister.ch/it/auftrag/dd2e93bc-b11f
+ -409d-a070-939966304adc/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/dd2e93bc-b11f-409d-a070-939966304adc
+URL:https://auftragsregister.ch/it/auftrag/dd2e93bc-b11f-409d-a070-93996630
+ 4adc/
+LOCATION:Rüti
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Moosstrasse 2-18 / Speerweg\, Rüti ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

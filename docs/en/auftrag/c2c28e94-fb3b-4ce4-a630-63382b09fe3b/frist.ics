@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2c28e94-fb3b-4ce4-a630-63382b09fe3b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Submission deadline: Kirchgemeindehaus Wipkingen BKP 272 Schlossera
+ rbeiten - Treppen\, Geländer und dgl.
+DESCRIPTION:Public buyer: Vollenweider Baurealisation GmbH\nSubmission dead
+ line: 20 Jan 2027\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/c2c28e94-fb3b-4ce4-a630-63382b09fe3b/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/c2c28e94-fb3b-4ce4-a630-63382b09fe3b
+URL:https://auftragsregister.ch/en/auftrag/c2c28e94-fb3b-4ce4-a630-63382b09
+ fe3b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kirchgemeindehaus Wipkingen BKP 272 Schlos
+ serarbeiten - Treppen\, Geländer und dgl.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

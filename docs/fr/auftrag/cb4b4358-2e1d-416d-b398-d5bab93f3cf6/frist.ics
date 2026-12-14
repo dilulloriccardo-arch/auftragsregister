@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb4b4358-2e1d-416d-b398-d5bab93f3cf6-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270222T090000Z
+SUMMARY:Délai de remise : Opfikon\, Schaffhauserstrasse\, réfection d'u
+ n pont\, prestations de conception\, Kd/et/C
+DESCRIPTION:Acheteur public : Baudirektion Kanton Zürich\, Tiefbauamt\, 
+ Abt. Projektieren und Realisieren\nDélai de remise : 22.02.2027\, 10 
+ h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/cb4b43
+ 58-2e1d-416d-b398-d5bab93f3cf6/\nPublication officielle : https://www.si
+ map.ch/fr/project-detail/cb4b4358-2e1d-416d-b398-d5bab93f3cf6
+URL:https://auftragsregister.ch/fr/auftrag/cb4b4358-2e1d-416d-b398-d5bab93f
+ 3cf6/
+LOCATION:Opfikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Opfikon\, Schaffhauserstrasse\, réfection
+  d'un pont\, prestations de conception\, Kd/et/C
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

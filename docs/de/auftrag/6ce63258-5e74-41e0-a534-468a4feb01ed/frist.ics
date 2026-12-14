@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ce63258-5e74-41e0-a534-468a4feb01ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T090000Z
+SUMMARY:Eingabefrist: Schlieren\, Ueberlandstrasse\, Instandsetzung Brücke
+ \, Planerleistungen\, et/Kd/CS
+DESCRIPTION:Auftraggeber: Baudirektion Kanton Zürich\, Tiefbauamt\, Abt. P
+ rojektieren und Realisieren\nEingabefrist: 15.02.2027\, 10.00 Uhr\nIm Reg
+ ister: https://auftragsregister.ch/de/auftrag/6ce63258-5e74-41e0-a534-468a
+ 4feb01ed/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/6c
+ e63258-5e74-41e0-a534-468a4feb01ed
+URL:https://auftragsregister.ch/de/auftrag/6ce63258-5e74-41e0-a534-468a4feb
+ 01ed/
+LOCATION:Schlieren
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schlieren\, Ueberlandstrasse\, Instandsetzung Br
+ ücke\, Planerleistungen\, et/Kd/CS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

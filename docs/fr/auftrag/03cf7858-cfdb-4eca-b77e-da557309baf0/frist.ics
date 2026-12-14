@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03cf7858-cfdb-4eca-b77e-da557309baf0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Délai de remise : Université de Saint-Gall | Rénovation des in
+ stallations de chauffage et de climatisation - CFC 242 Installations de ch
+ auffage et de climatisation
+DESCRIPTION:Acheteur public : Kanton St.Gallen\, Bau- und Umweltdeparteme
+ nt\, Hochbauamt\nDélai de remise : 21.01.2027\, 23 h 59\nDans le re
+ gistre : https://auftragsregister.ch/fr/auftrag/03cf7858-cfdb-4eca-b77e-
+ da557309baf0/\nPublication officielle : https://www.simap.ch/fr/project-
+ detail/03cf7858-cfdb-4eca-b77e-da557309baf0
+URL:https://auftragsregister.ch/fr/auftrag/03cf7858-cfdb-4eca-b77e-da557309
+ baf0/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Université de Saint-Gall | Rénovation de
+ s installations de chauffage et de climatisation - CFC 242 Installations d
+ e chauffage et de climatisation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

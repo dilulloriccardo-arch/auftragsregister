@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f8efd4b-6a73-46f8-8223-22bf62b10624-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Eingabefrist: (b26055-14) Bern\, Monbijoustrasse 40\, Gesamtsanieru
+ ng / BKP 233
+DESCRIPTION:Auftraggeber: Bundesamt für Bauten und Logistik BBL\nEingabefr
+ ist: 03.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/2f8efd4b-6a73-46f8-8223-22bf62b10624/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/2f8efd4b-6a73-46f8-8223-22bf62b10624
+URL:https://auftragsregister.ch/de/auftrag/2f8efd4b-6a73-46f8-8223-22bf62b1
+ 0624/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (b26055-14) Bern\, Monbijoustrasse 40\, Gesamtsan
+ ierung / BKP 233
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

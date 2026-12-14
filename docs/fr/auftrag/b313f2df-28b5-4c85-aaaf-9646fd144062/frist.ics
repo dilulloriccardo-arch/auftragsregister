@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b313f2df-28b5-4c85-aaaf-9646fd144062-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Délai de remise : École cantonale de Sursee\, extension phase I
+ I\, BKP 272.0 Portes intérieures en métal
+DESCRIPTION:Acheteur public : Kanton Luzern\, Dienststelle Immobilien\nD
+ élai de remise : 02.02.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/b313f2df-28b5-4c85-aaaf-9646fd144062/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/b313f2df-28
+ b5-4c85-aaaf-9646fd144062
+URL:https://auftragsregister.ch/fr/auftrag/b313f2df-28b5-4c85-aaaf-9646fd14
+ 4062/
+LOCATION:Sursee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : École cantonale de Sursee\, extension pha
+ se II\, BKP 272.0 Portes intérieures en métal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

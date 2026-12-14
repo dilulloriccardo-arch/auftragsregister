@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0da6f373-0e86-4c1a-bedb-f0d1a5d8f586-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Scadenza: Personentransport mit Car
+DESCRIPTION:Ente pubblico: Bundesamt für Rüstung armasuisse\nScadenza: 02
+ .02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/0da
+ 6f373-0e86-4c1a-bedb-f0d1a5d8f586/\nPubblicazione ufficiale: https://www.s
+ imap.ch/it/project-detail/0da6f373-0e86-4c1a-bedb-f0d1a5d8f586
+URL:https://auftragsregister.ch/it/auftrag/0da6f373-0e86-4c1a-bedb-f0d1a5d8
+ f586/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Personentransport mit Car
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c6e8eabd-6215-41eb-9258-4716da353444-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270122T173000Z
+SUMMARY:Eingabefrist: Construction école + salle de sport - Massonnens - 
+ Électricité - Installations (2e appel d'offres)
+DESCRIPTION:Auftraggeber: ASCGM - (Rmoved SA)\nEingabefrist: 22.01.2027\, 1
+ 8.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/c6e8eabd-62
+ 15-41eb-9258-4716da353444/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/c6e8eabd-6215-41eb-9258-4716da353444
+URL:https://auftragsregister.ch/de/auftrag/c6e8eabd-6215-41eb-9258-4716da35
+ 3444/
+LOCATION:Au Village 8\, 1692 Massonnens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Construction école + salle de sport - Massonnens
+  - Électricité - Installations (2e appel d'offres)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

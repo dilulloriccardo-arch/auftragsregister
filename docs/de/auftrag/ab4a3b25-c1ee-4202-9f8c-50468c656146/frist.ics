@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab4a3b25-c1ee-4202-9f8c-50468c656146-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270226T150000Z
+SUMMARY:Eingabefrist: PHC.004080 Poste 40 kV Le Day - Nouvelles liaisons c
+ âblées 72.5 kV
+DESCRIPTION:Auftraggeber: Romande Energie SA\nEingabefrist: 26.02.2027\, 16
+ .00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/ab4a3b25-c1e
+ e-4202-9f8c-50468c656146/\nAmtliche Publikation: https://www.simap.ch/de/p
+ roject-detail/ab4a3b25-c1ee-4202-9f8c-50468c656146
+URL:https://auftragsregister.ch/de/auftrag/ab4a3b25-c1ee-4202-9f8c-50468c65
+ 6146/
+LOCATION:Vallorbe
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PHC.004080 Poste 40 kV Le Day - Nouvelles liaison
+ s câblées 72.5 kV
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

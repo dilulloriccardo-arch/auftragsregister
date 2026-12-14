@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e947ab1a-b45f-4bd3-9515-5bf1f68959b0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T140000Z
+SUMMARY:Délai de remise : Ultraschall-Wasserzähler für die Wasserverso
+ rgung Küssnacht
+DESCRIPTION:Acheteur public : Wasserversorgung Küssnacht Genossenschaft 
+ (Kempter Meile AG\, Engineering Leitsysteme)\nDélai de remise : 15.02.2
+ 027\, 15 h 00\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/e947ab1a-b45f-4bd3-9515-5bf1f68959b0/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/e947ab1a-b45f-4bd3-9515-5bf1f68959b0
+URL:https://auftragsregister.ch/fr/auftrag/e947ab1a-b45f-4bd3-9515-5bf1f689
+ 59b0/
+LOCATION:Küssnacht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ultraschall-Wasserzähler für die Wasserv
+ ersorgung Küssnacht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

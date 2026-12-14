@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ce63258-5e74-41e0-a534-468a4feb01ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T090000Z
+SUMMARY:Délai de remise : Schlieren\, Ueberlandstrasse\, Réparation de 
+ pont\, prestations de conception\, et/Kd/CS
+DESCRIPTION:Acheteur public : Baudirektion Kanton Zürich\, Tiefbauamt\, 
+ Abt. Projektieren und Realisieren\nDélai de remise : 15.02.2027\, 10 
+ h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/6ce632
+ 58-5e74-41e0-a534-468a4feb01ed/\nPublication officielle : https://www.si
+ map.ch/fr/project-detail/6ce63258-5e74-41e0-a534-468a4feb01ed
+URL:https://auftragsregister.ch/fr/auftrag/6ce63258-5e74-41e0-a534-468a4feb
+ 01ed/
+LOCATION:Schlieren
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Schlieren\, Ueberlandstrasse\, Réparation
+  de pont\, prestations de conception\, et/Kd/CS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

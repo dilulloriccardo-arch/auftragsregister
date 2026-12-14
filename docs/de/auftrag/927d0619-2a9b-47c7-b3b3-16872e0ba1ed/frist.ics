@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:927d0619-2a9b-47c7-b3b3-16872e0ba1ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Eingabefrist: Baumeisterarbeiten Erneuerung Fahrlauigraben-Brücke
+DESCRIPTION:Auftraggeber: Tiefbauamt des Kantons Bern\nEingabefrist: 29.01.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/927
+ d0619-2a9b-47c7-b3b3-16872e0ba1ed/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/927d0619-2a9b-47c7-b3b3-16872e0ba1ed
+URL:https://auftragsregister.ch/de/auftrag/927d0619-2a9b-47c7-b3b3-16872e0b
+ a1ed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Baumeisterarbeiten Erneuerung Fahrlauigraben-Brü
+ cke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01879f04-8ac6-4310-b4be-374bfe90264e-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : Prestations d'intégration Microsoft Teams Pho
+ ne avec composant tiers complémentaire
+DESCRIPTION:Acheteur public : Kanton St.Gallen Bildungsdepartement Genera
+ lsekretariat Dienst für Finanzen und Informatik\nDélai de remise : 01.
+ 02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/01879f04-8ac6-4310-b4be-374bfe90264e/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/01879f04-8ac6-4310-b4be-374bfe9026
+ 4e
+URL:https://auftragsregister.ch/fr/auftrag/01879f04-8ac6-4310-b4be-374bfe90
+ 264e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Prestations d'intégration Microsoft Teams
+  Phone avec composant tiers complémentaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

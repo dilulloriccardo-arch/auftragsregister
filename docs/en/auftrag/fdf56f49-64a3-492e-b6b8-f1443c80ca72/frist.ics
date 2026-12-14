@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdf56f49-64a3-492e-b6b8-f1443c80ca72-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270219T153000Z
+SUMMARY:Submission deadline: Ecole Secondaire Noëlla Rouget à Meyrin\, co
+ nstruction d'un groupe scolaire et de salles omnisport - Lot 43 C - menuis
+ erie courante 1C agencement dégagements
+DESCRIPTION:Public buyer: Etat de Genève\, Département du Territoire - DT
+ \, Office Cantonal des Bâtiments\nSubmission deadline: 19 Feb 2027\, 16
+ :30\nIn the register: https://auftragsregister.ch/en/auftrag/fdf56f49-64a3
+ -492e-b6b8-f1443c80ca72/\nOfficial publication: https://www.simap.ch/en/pr
+ oject-detail/fdf56f49-64a3-492e-b6b8-f1443c80ca72
+URL:https://auftragsregister.ch/en/auftrag/fdf56f49-64a3-492e-b6b8-f1443c80
+ ca72/
+LOCATION:Meyrin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ecole Secondaire Noëlla Rouget à Meyrin\
+ , construction d'un groupe scolaire et de salles omnisport - Lot 43 C - me
+ nuiserie courante 1C agencement dégagements
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e947ab1a-b45f-4bd3-9515-5bf1f68959b0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T140000Z
+SUMMARY:Eingabefrist: Ultraschall-Wasserzähler für die Wasserversorgung K
+ üssnacht
+DESCRIPTION:Auftraggeber: Wasserversorgung Küssnacht Genossenschaft (Kempt
+ er Meile AG\, Engineering Leitsysteme)\nEingabefrist: 15.02.2027\, 15.00 
+ Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e947ab1a-b45f-4bd
+ 3-9515-5bf1f68959b0/\nAmtliche Publikation: https://www.simap.ch/de/projec
+ t-detail/e947ab1a-b45f-4bd3-9515-5bf1f68959b0
+URL:https://auftragsregister.ch/de/auftrag/e947ab1a-b45f-4bd3-9515-5bf1f689
+ 59b0/
+LOCATION:Küssnacht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ultraschall-Wasserzähler für die Wasserversorgu
+ ng Küssnacht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

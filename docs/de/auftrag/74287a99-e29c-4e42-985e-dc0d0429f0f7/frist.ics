@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74287a99-e29c-4e42-985e-dc0d0429f0f7-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270120T153000Z
+SUMMARY:Eingabefrist: Sanierung Fahrgasse
+DESCRIPTION:Auftraggeber: Politische Gemeinde Widnau\nEingabefrist: 20.01.2
+ 027\, 16.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/7428
+ 7a99-e29c-4e42-985e-dc0d0429f0f7/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/74287a99-e29c-4e42-985e-dc0d0429f0f7
+URL:https://auftragsregister.ch/de/auftrag/74287a99-e29c-4e42-985e-dc0d0429
+ f0f7/
+LOCATION:Widnau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Fahrgasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f8efd4b-6a73-46f8-8223-22bf62b10624-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Submission deadline: (b26055-14) Bern\, Monbijoustrasse 40\, Gesamt
+ sanierung / BKP 233
+DESCRIPTION:Public buyer: Bundesamt für Bauten und Logistik BBL\nSubmissio
+ n deadline: 3 Feb 2027\, 23:59\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/2f8efd4b-6a73-46f8-8223-22bf62b10624/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/2f8efd4b-6a73-46f8-8223-22bf62b1
+ 0624
+URL:https://auftragsregister.ch/en/auftrag/2f8efd4b-6a73-46f8-8223-22bf62b1
+ 0624/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (b26055-14) Bern\, Monbijoustrasse 40\, Ge
+ samtsanierung / BKP 233
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

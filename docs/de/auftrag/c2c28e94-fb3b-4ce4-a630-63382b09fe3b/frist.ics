@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2c28e94-fb3b-4ce4-a630-63382b09fe3b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Eingabefrist: Kirchgemeindehaus Wipkingen BKP 272 Schlosserarbeiten
+  - Treppen\, Geländer und dgl.
+DESCRIPTION:Auftraggeber: Vollenweider Baurealisation GmbH\nEingabefrist: 2
+ 0.01.2027\nIm Register: https://auftragsregister.ch/de/auftrag/c2c28e94-fb
+ 3b-4ce4-a630-63382b09fe3b/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/c2c28e94-fb3b-4ce4-a630-63382b09fe3b
+URL:https://auftragsregister.ch/de/auftrag/c2c28e94-fb3b-4ce4-a630-63382b09
+ fe3b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kirchgemeindehaus Wipkingen BKP 272 Schlosserarbe
+ iten - Treppen\, Geländer und dgl.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a583166-141e-468c-91c2-5360cd621393-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Scadenza: Kantonsschule Sursee\, Erweiterung Etappe II\, BKP 221.6 
+ Aussentüren und Tore in Metall
+DESCRIPTION:Ente pubblico: Kanton Luzern\, Dienststelle Immobilien\nScadenz
+ a: 02.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/7a583166-141e-468c-91c2-5360cd621393/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/7a583166-141e-468c-91c2-5360cd621393
+URL:https://auftragsregister.ch/it/auftrag/7a583166-141e-468c-91c2-5360cd62
+ 1393/
+LOCATION:Sursee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kantonsschule Sursee\, Erweiterung Etappe II\, BKP 22
+ 1.6 Aussentüren und Tore in Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

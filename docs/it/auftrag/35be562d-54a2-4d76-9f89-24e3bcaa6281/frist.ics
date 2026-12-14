@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35be562d-54a2-4d76-9f89-24e3bcaa6281-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Scadenza: PU ARA-Eulenweg Au-Heerbrugg
+DESCRIPTION:Ente pubblico: Politische Gemeinde Au\nScadenza: 12.02.2027\nNe
+ l registro: https://auftragsregister.ch/it/auftrag/35be562d-54a2-4d76-9f89
+ -24e3bcaa6281/\nPubblicazione ufficiale: https://www.simap.ch/it/project-d
+ etail/35be562d-54a2-4d76-9f89-24e3bcaa6281
+URL:https://auftragsregister.ch/it/auftrag/35be562d-54a2-4d76-9f89-24e3bcaa
+ 6281/
+LOCATION:Au
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: PU ARA-Eulenweg Au-Heerbrugg
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

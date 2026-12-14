@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:71039ef8-9ca4-48cc-8c3c-c3c912987e32-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270127T140000Z
+SUMMARY:Eingabefrist: Reinach - Werkhof K1 TBA\, Statische Ertüchtigung un
+ d Dachsanierung / Hartbetonbelag / Neuausschreibung
+DESCRIPTION:Auftraggeber: Zentrale Beschaffungsstelle\nEingabefrist: 27.01.
+ 2027\, 15.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/710
+ 39ef8-9ca4-48cc-8c3c-c3c912987e32/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/71039ef8-9ca4-48cc-8c3c-c3c912987e32
+URL:https://auftragsregister.ch/de/auftrag/71039ef8-9ca4-48cc-8c3c-c3c91298
+ 7e32/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Reinach - Werkhof K1 TBA\, Statische Ertüchtigun
+ g und Dachsanierung / Hartbetonbelag / Neuausschreibung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

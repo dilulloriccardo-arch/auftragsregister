@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0cccfa54-1326-4f6d-a7c6-e4ffaeaf56b5-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Submission deadline: Kantonsschule Sursee\, Erweiterung Etappe II\,
+  BKP 273.0 Innentüren aus Holz
+DESCRIPTION:Public buyer: Kanton Luzern\, Dienststelle Immobilien\nSubmissi
+ on deadline: 2 Feb 2027\, 12:00\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/0cccfa54-1326-4f6d-a7c6-e4ffaeaf56b5/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/0cccfa54-1326-4f6d-a7c6-e4ffaea
+ f56b5
+URL:https://auftragsregister.ch/en/auftrag/0cccfa54-1326-4f6d-a7c6-e4ffaeaf
+ 56b5/
+LOCATION:Sursee
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kantonsschule Sursee\, Erweiterung Etappe 
+ II\, BKP 273.0 Innentüren aus Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

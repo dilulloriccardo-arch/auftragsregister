@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:927d0619-2a9b-47c7-b3b3-16872e0ba1ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Submission deadline: Baumeisterarbeiten Erneuerung Fahrlauigraben-B
+ rücke
+DESCRIPTION:Public buyer: Tiefbauamt des Kantons Bern\nSubmission deadline:
+  29 Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/927d0619-2a9b-47c7-b3b3-16872e0ba1ed/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/927d0619-2a9b-47c7-b3b3-16872e0ba1ed
+URL:https://auftragsregister.ch/en/auftrag/927d0619-2a9b-47c7-b3b3-16872e0b
+ a1ed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Baumeisterarbeiten Erneuerung Fahrlauigrab
+ en-Brücke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

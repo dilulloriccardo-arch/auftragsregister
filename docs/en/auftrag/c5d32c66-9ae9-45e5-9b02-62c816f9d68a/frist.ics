@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5d32c66-9ae9-45e5-9b02-62c816f9d68a-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Submission deadline: Bauarbeiten für Projekt K 0 FFF Kompensation 
+ in Alberswil Parz. Nr. 304\, Abschnitt/Teil 2
+DESCRIPTION:Public buyer: Dienststelle Verkehr und Infrastruktur (vif)\, Pl
+ anung Strassen\nSubmission deadline: 2 Feb 2027\, 16:00\nIn the register
+ : https://auftragsregister.ch/en/auftrag/c5d32c66-9ae9-45e5-9b02-62c816f9d
+ 68a/\nOfficial publication: https://www.simap.ch/en/project-detail/c5d32c6
+ 6-9ae9-45e5-9b02-62c816f9d68a
+URL:https://auftragsregister.ch/en/auftrag/c5d32c66-9ae9-45e5-9b02-62c816f9
+ d68a/
+LOCATION:Alberswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bauarbeiten für Projekt K 0 FFF Kompensat
+ ion in Alberswil Parz. Nr. 304\, Abschnitt/Teil 2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62bad537-d807-4443-b471-e82d091b6478-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Délai de remise : VEB Verdrängungen B10 / B - BKP 246 Gewerblic
+ he Kälte
+DESCRIPTION:Acheteur public : Flughafen Zürich AG\nDélai de remise : 
+ 05.02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/62bad537-d807-4443-b471-e82d091b6478/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/62bad537-d807-4443-b471-e82d09
+ 1b6478
+URL:https://auftragsregister.ch/fr/auftrag/62bad537-d807-4443-b471-e82d091b
+ 6478/
+LOCATION:Zürich Flughafen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : VEB Verdrängungen B10 / B - BKP 246 Gewer
+ bliche Kälte
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:927d0619-2a9b-47c7-b3b3-16872e0ba1ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Scadenza: Baumeisterarbeiten Erneuerung Fahrlauigraben-Brücke
+DESCRIPTION:Ente pubblico: Tiefbauamt des Kantons Bern\nScadenza: 29.01.202
+ 7\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/927d0619-2
+ a9b-47c7-b3b3-16872e0ba1ed/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/927d0619-2a9b-47c7-b3b3-16872e0ba1ed
+URL:https://auftragsregister.ch/it/auftrag/927d0619-2a9b-47c7-b3b3-16872e0b
+ a1ed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Baumeisterarbeiten Erneuerung Fahrlauigraben-Brücke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

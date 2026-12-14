@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0da6f373-0e86-4c1a-bedb-f0d1a5d8f586-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Eingabefrist: Personentransport mit Car
+DESCRIPTION:Auftraggeber: Bundesamt für Rüstung armasuisse\nEingabefrist:
+  02.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auft
+ rag/0da6f373-0e86-4c1a-bedb-f0d1a5d8f586/\nAmtliche Publikation: https://w
+ ww.simap.ch/de/project-detail/0da6f373-0e86-4c1a-bedb-f0d1a5d8f586
+URL:https://auftragsregister.ch/de/auftrag/0da6f373-0e86-4c1a-bedb-f0d1a5d8
+ f586/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Personentransport mit Car
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

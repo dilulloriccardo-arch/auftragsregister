@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ce37b7f-a884-4030-a65e-67acec294f7b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Eingabefrist: Konzeption\, Umsetzung und Projektführung der Präve
+ ntionskampagne der Gebäudeversicherung Bern (GVB)
+DESCRIPTION:Auftraggeber: Gebäudeversicherung Bern (GVB)\nEingabefrist: 25
+ .01.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /1ce37b7f-a884-4030-a65e-67acec294f7b/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/1ce37b7f-a884-4030-a65e-67acec294f7b
+URL:https://auftragsregister.ch/de/auftrag/1ce37b7f-a884-4030-a65e-67acec29
+ 4f7b/
+LOCATION:Ittigen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Konzeption\, Umsetzung und Projektführung der Pr
+ äventionskampagne der Gebäudeversicherung Bern (GVB)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

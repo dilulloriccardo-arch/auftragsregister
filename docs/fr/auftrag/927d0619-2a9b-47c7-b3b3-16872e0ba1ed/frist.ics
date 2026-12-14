@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:927d0619-2a9b-47c7-b3b3-16872e0ba1ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Délai de remise : Baumeisterarbeiten Erneuerung Fahrlauigraben-B
+ rücke
+DESCRIPTION:Acheteur public : Tiefbauamt des Kantons Bern\nDélai de remi
+ se : 29.01.2027\, 23 h 59\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/927d0619-2a9b-47c7-b3b3-16872e0ba1ed/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/927d0619-2a9b-47c7-b3b3-
+ 16872e0ba1ed
+URL:https://auftragsregister.ch/fr/auftrag/927d0619-2a9b-47c7-b3b3-16872e0b
+ a1ed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Baumeisterarbeiten Erneuerung Fahrlauigrab
+ en-Brücke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

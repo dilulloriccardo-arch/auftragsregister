@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01879f04-8ac6-4310-b4be-374bfe90264e-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: Integratorleistungen Microsoft Teams Phone mit
+  ergänzender Drittkomponente
+DESCRIPTION:Public buyer: Kanton St.Gallen Bildungsdepartement Generalsekre
+ tariat Dienst für Finanzen und Informatik\nSubmission deadline: 1 Feb 2
+ 027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/01879
+ f04-8ac6-4310-b4be-374bfe90264e/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/01879f04-8ac6-4310-b4be-374bfe90264e
+URL:https://auftragsregister.ch/en/auftrag/01879f04-8ac6-4310-b4be-374bfe90
+ 264e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Integratorleistungen Microsoft Teams Phone
+  mit ergänzender Drittkomponente
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

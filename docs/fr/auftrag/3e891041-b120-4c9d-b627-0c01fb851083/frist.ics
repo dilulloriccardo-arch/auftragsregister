@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e891041-b120-4c9d-b627-0c01fb851083-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270120T140000Z
+SUMMARY:Délai de remise : Kirchgemeindehaus Wipkingen CFC 283 Plafond ac
+ oustique (plafond de salle)
+DESCRIPTION:Acheteur public : Vollenweider Baurealisation GmbH\nDélai de
+  remise : 20.01.2027\, 15 h 00\nDans le registre : https://auftrag
+ sregister.ch/fr/auftrag/3e891041-b120-4c9d-b627-0c01fb851083/\nPublication
+  officielle : https://www.simap.ch/fr/project-detail/3e891041-b120-4c9d-
+ b627-0c01fb851083
+URL:https://auftragsregister.ch/fr/auftrag/3e891041-b120-4c9d-b627-0c01fb85
+ 1083/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kirchgemeindehaus Wipkingen CFC 283 Plafon
+ d acoustique (plafond de salle)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

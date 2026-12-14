@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7204aeaf-eef0-4f1a-8624-e5e55d18cd2c-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Submission deadline: ETH Zürich\, ZUE - Gesamtsanierung
+DESCRIPTION:Public buyer: ETH Zürich - Abt. Procurement Services VPIN\nSub
+ mission deadline: 2 Feb 2027\, 23:59\nIn the register: https://auftragsr
+ egister.ch/en/auftrag/7204aeaf-eef0-4f1a-8624-e5e55d18cd2c/\nOfficial publ
+ ication: https://www.simap.ch/en/project-detail/7204aeaf-eef0-4f1a-8624-e5
+ e55d18cd2c
+URL:https://auftragsregister.ch/en/auftrag/7204aeaf-eef0-4f1a-8624-e5e55d18
+ cd2c/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ETH Zürich\, ZUE - Gesamtsanierung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

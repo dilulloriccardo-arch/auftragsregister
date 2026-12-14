@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03cf7858-cfdb-4eca-b77e-da557309baf0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Scadenza: Universität St. Gallen | Erneuerung Wärme- und Kälteer
+ zeugung - BKP 242 Heizungs- / Kälteanlagen
+DESCRIPTION:Ente pubblico: Kanton St.Gallen\, Bau- und Umweltdepartement\, 
+ Hochbauamt\nScadenza: 21.01.2027\, 23:59\nNel registro: https://auftragsre
+ gister.ch/it/auftrag/03cf7858-cfdb-4eca-b77e-da557309baf0/\nPubblicazione 
+ ufficiale: https://www.simap.ch/it/project-detail/03cf7858-cfdb-4eca-b77e-
+ da557309baf0
+URL:https://auftragsregister.ch/it/auftrag/03cf7858-cfdb-4eca-b77e-da557309
+ baf0/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Universität St. Gallen | Erneuerung Wärme- und Käl
+ teerzeugung - BKP 242 Heizungs- / Kälteanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

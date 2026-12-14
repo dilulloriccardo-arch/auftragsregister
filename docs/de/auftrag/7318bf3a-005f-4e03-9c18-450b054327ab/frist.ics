@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7318bf3a-005f-4e03-9c18-450b054327ab-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: PV-Anlage Recyclingzentrum Juch-Areal
+DESCRIPTION:Auftraggeber: Elektrizitätswerk der Stadt Zürich (ewz)\nEinga
+ befrist: 05.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch
+ /de/auftrag/7318bf3a-005f-4e03-9c18-450b054327ab/\nAmtliche Publikation: h
+ ttps://www.simap.ch/de/project-detail/7318bf3a-005f-4e03-9c18-450b054327ab
+URL:https://auftragsregister.ch/de/auftrag/7318bf3a-005f-4e03-9c18-450b0543
+ 27ab/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: PV-Anlage Recyclingzentrum Juch-Areal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

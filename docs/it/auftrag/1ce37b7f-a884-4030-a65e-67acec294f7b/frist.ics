@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ce37b7f-a884-4030-a65e-67acec294f7b-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Scadenza: Konzeption\, Umsetzung und Projektführung der Präventio
+ nskampagne der Gebäudeversicherung Bern (GVB)
+DESCRIPTION:Ente pubblico: Gebäudeversicherung Bern (GVB)\nScadenza: 25.01
+ .2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/1ce37b
+ 7f-a884-4030-a65e-67acec294f7b/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/1ce37b7f-a884-4030-a65e-67acec294f7b
+URL:https://auftragsregister.ch/it/auftrag/1ce37b7f-a884-4030-a65e-67acec29
+ 4f7b/
+LOCATION:Ittigen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Konzeption\, Umsetzung und Projektführung der Präve
+ ntionskampagne der Gebäudeversicherung Bern (GVB)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

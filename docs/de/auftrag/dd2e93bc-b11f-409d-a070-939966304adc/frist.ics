@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd2e93bc-b11f-409d-a070-939966304adc-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270118T133000Z
+SUMMARY:Eingabefrist: Moosstrasse 2-18 / Speerweg\, Rüti ZH
+DESCRIPTION:Auftraggeber: Gemeindewerke Rüti (ZH)\nEingabefrist: 18.01.202
+ 7\, 14.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/dd2e93
+ bc-b11f-409d-a070-939966304adc/\nAmtliche Publikation: https://www.simap.c
+ h/de/project-detail/dd2e93bc-b11f-409d-a070-939966304adc
+URL:https://auftragsregister.ch/de/auftrag/dd2e93bc-b11f-409d-a070-93996630
+ 4adc/
+LOCATION:Rüti
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Moosstrasse 2-18 / Speerweg\, Rüti ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ce63258-5e74-41e0-a534-468a4feb01ed-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T090000Z
+SUMMARY:Scadenza: Schlieren\, Ueberlandstrasse\, Instandsetzung Brücke\, P
+ lanerleistungen\, et/Kd/CS
+DESCRIPTION:Ente pubblico: Baudirektion Kanton Zürich\, Tiefbauamt\, Abt. 
+ Projektieren und Realisieren\nScadenza: 15.02.2027\, 10:00\nNel registro: 
+ https://auftragsregister.ch/it/auftrag/6ce63258-5e74-41e0-a534-468a4feb01e
+ d/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/6ce632
+ 58-5e74-41e0-a534-468a4feb01ed
+URL:https://auftragsregister.ch/it/auftrag/6ce63258-5e74-41e0-a534-468a4feb
+ 01ed/
+LOCATION:Schlieren
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schlieren\, Ueberlandstrasse\, Instandsetzung Brücke
+ \, Planerleistungen\, et/Kd/CS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

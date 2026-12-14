@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3f6f7b6-52e1-45f7-830a-96c4ae3ae3ef-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270308T110000Z
+SUMMARY:Eingabefrist: 2026-004 KI-Basisinfrastruktur
+DESCRIPTION:Auftraggeber: Kanton Luzern Dienststelle Informatik\nEingabefri
+ st: 08.03.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/a
+ uftrag/b3f6f7b6-52e1-45f7-830a-96c4ae3ae3ef/\nAmtliche Publikation: https:
+ //www.simap.ch/de/project-detail/b3f6f7b6-52e1-45f7-830a-96c4ae3ae3ef
+URL:https://auftragsregister.ch/de/auftrag/b3f6f7b6-52e1-45f7-830a-96c4ae3a
+ e3ef/
+LOCATION:Emmenbrücke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 2026-004 KI-Basisinfrastruktur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

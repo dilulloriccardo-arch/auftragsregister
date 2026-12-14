@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e947ab1a-b45f-4bd3-9515-5bf1f68959b0-frist@auftragsregister.ch
+DTSTAMP:20261214T000000Z
+SEQUENCE:0
+DTSTART:20270215T140000Z
+SUMMARY:Scadenza: Ultraschall-Wasserzähler für die Wasserversorgung Küss
+ nacht
+DESCRIPTION:Ente pubblico: Wasserversorgung Küssnacht Genossenschaft (Kemp
+ ter Meile AG\, Engineering Leitsysteme)\nScadenza: 15.02.2027\, 15:00\nNel
+  registro: https://auftragsregister.ch/it/auftrag/e947ab1a-b45f-4bd3-9515-
+ 5bf1f68959b0/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/e947ab1a-b45f-4bd3-9515-5bf1f68959b0
+URL:https://auftragsregister.ch/it/auftrag/e947ab1a-b45f-4bd3-9515-5bf1f689
+ 59b0/
+LOCATION:Küssnacht
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ultraschall-Wasserzähler für die Wasserversorgung K
+ üssnacht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
