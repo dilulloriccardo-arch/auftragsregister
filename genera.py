@@ -61,7 +61,10 @@ _SC = ROOT / "search-console.txt"
 VERIFY = (f'<meta name="google-site-verification" content="{_SC.read_text().strip()}">\n'
           if _SC.exists() and _SC.read_text().strip() else "")
 # PostHog (13.12.2026, sì di Riccardo): visite senza cookie (persistence memory), IP anonimi, niente profili.
-POSTHOG = ('<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){'
+# Since 15.12.2026 the loader is one cached file, /ph.js, not 1.2 KB inline on each of the ~107,000 pages:
+# inline it cost ~130 MB of the 1 GB GitHub Pages limit. defer keeps it ahead of /stand.js (document order),
+# so js/piani.js still finds window.posthog.
+POSTHOG_JS = ('!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){'
            'var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}'
            '(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,'
            'p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",'
@@ -70,14 +73,16 @@ POSTHOG = ('<script>!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[]
            'e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);'
            'posthog.init("phc_Cosc98wE9WvZ5znw4Q95y3LARrgAh2vCaZJVvEx23PEX",{api_host:"https://eu.i.posthog.com",'
            'persistence:"memory",person_profiles:"identified_only",disable_session_recording:true,autocapture:false});'
-           '</script>\n')
-VERIFY = VERIFY + POSTHOG
+           '\n')
+PIANI = False  # the waitlist boxes of the paid plans (js/piani.js): off for now
 BASE = (_lines[1].strip().rstrip("/") if len(_lines) > 1 else "")
 # Every absolute URL the site declares about itself — canonical, hreflang, breadcrumb
 # item, sitemap <loc> — has to carry the base path too. Using SITE alone published
 # 75,141 canonicals and 375,705 hreflang alternates pointing at 404s, which would have
 # made a Search Console submission return "not found" for the entire site.
 ORIGIN = SITE + BASE
+POSTHOG = f'<script src="{BASE}/ph.js" defer></script>\n'
+VERIFY = VERIFY + POSTHOG
 DISCLAIMER = lingue.PROSE["disclaimer"]["de"]   # prescribed verbatim by simap's terms
 LANG = "de"                                     # set per pass by main()
 
@@ -7197,6 +7202,9 @@ JS_WORDS = {
     "alle": ("rate_flag", "per_firm", "fx_amount", "not_published"),
     # the home's map read-out (step 4); dec: the decimal sign of the language; the 'neu' badge's words (fix round 6:
     # from /stand.js, the home is the only page that has the badge)
+    # the waitlist test of the paid plans (js/piani.js, 15.12.2026)
+    "piani": ("pz_soon", "pz_b_h", "pz_b_t", "pz_b_p", "pz_b_s", "pz_v_h", "pz_v_t", "pz_v_p", "pz_v_s", "pz_btn",
+              "pz_ok", "pz_mail", "pz_note"),
     "home": ("map_rank", "map_share", "map_lit", "open_1", "open_n", "dec", "map_go", "new_today", "new_today_1",
              "new_yday", "new_yday_1"),
 }
@@ -7237,7 +7245,7 @@ def js_module(name: str) -> str:
     return src.replace("__L__", json.dumps(words, ensure_ascii=False, separators=(",", ":")), 1)
 
 
-JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle")
+JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle", "piani")
 JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
                        + (JS_DIR / "stand.js").read_bytes()).hexdigest()[:8]
           if (JS_DIR / "stand.js").exists() else "0"]
@@ -7245,7 +7253,7 @@ JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
 
 def write_scripts() -> None:
     """/stand.js (the day's data and the core) and /js/<module>.js."""
-    data = {"iso": DATA_DATE, "t": {}, "B": BASE, "v": JS_VER[0],
+    data = {"iso": DATA_DATE, "t": {}, "B": BASE, "v": JS_VER[0], "pz": 1 if PIANI else 0,
             "mo": list(lingue.MONTHS["en"][0]),
             # the nearest deadline of the open tenders (minutes since 1970): until it passes, every count of open
             # tenders on a page is still the build's and /stand.js recounts nothing (fix round 1)
@@ -7263,6 +7271,7 @@ def write_scripts() -> None:
     src = js_min((JS_DIR / "stand.js").read_text(encoding="utf-8"))
     assert src.count("__DATA__") == 1
     write("/stand.js", src.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")), 1))
+    write("/ph.js", POSTHOG_JS)
     for m in JS_MODULES:
         write(f"/js/{m}.js", js_module(m))
 

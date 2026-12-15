@@ -3908,3 +3908,42 @@ for _l, _v in UEBER.items():
             assert " — " not in _x, (_id, _l, _x)
             if _l == "fr":
                 assert not _re.search(r" [:;?!]", _x), (_id, _x)
+
+# The waitlist test of the two paid plans (js/piani.js, 15.12.2026): nothing is sold, the box says so.
+JS["pz_soon"] = {"de": "Bald", "fr": "Bientôt", "it": "In arrivo", "en": "Coming soon"}
+JS["pz_b_h"] = {"de": "Ausschreibungen Pro", "fr": "Appels d’offres Pro", "it": "Bandi Pro", "en": "Tenders Pro"}
+JS["pz_b_t"] = {"de": "Feinere Auswahl nach CPV-Code und Stichwörtern, Hinweise auf Berichtigungen und nahe Fristen, "
+                      "beliebig viele Ausschreibungen pro E-Mail, Export als CSV.",
+                "fr": "Sélection plus fine par code CPV et mots-clés, alertes sur les rectificatifs et les délais proches, "
+                      "nombre illimité d’appels d’offres par e-mail, export CSV.",
+                "it": "Scelta più fine per codice CPV e parole chiave, avvisi su rettifiche e scadenze vicine, "
+                      "bandi senza limite in ogni e-mail, export CSV.",
+                "en": "Finer choice by CPV code and keywords, alerts on corrections and near deadlines, "
+                      "any number of tenders per e-mail, CSV export."}
+JS["pz_b_p"] = {"de": "CHF 290 pro Jahr oder CHF 29 pro Monat", "fr": "CHF 290 par an ou CHF 29 par mois",
+                "it": "CHF 290 all’anno o CHF 29 al mese", "en": "CHF 290 a year or CHF 29 a month"}
+JS["pz_b_s"] = {"de": "Warteliste Ausschreibungen Pro", "fr": "Liste d’attente Appels d’offres Pro",
+                "it": "Lista d’attesa Bandi Pro", "en": "Waitlist Tenders Pro"}
+JS["pz_v_h"] = {"de": "Neue Zuschläge jede Woche", "fr": "Nouvelles adjudications chaque semaine",
+                "it": "Nuovi vincitori ogni settimana", "en": "New winners every week"}
+JS["pz_v_t"] = {"de": "Jeden Montag die Firmen, die neu einen öffentlichen Auftrag gewonnen haben, nach Kanton, Branche "
+                      "und Betrag, als E-Mail und CSV. Für alle, die diesen Firmen verkaufen.",
+                "fr": "Chaque lundi, les entreprises qui viennent de remporter un marché public, par canton, secteur "
+                      "et montant, par e-mail et en CSV. Pour ceux qui vendent à ces entreprises.",
+                "it": "Ogni lunedì le aziende che hanno appena vinto un appalto pubblico, per cantone, settore "
+                      "e importo, via e-mail e in CSV. Per chi vende a queste aziende.",
+                "en": "Every Monday the companies that have just won a public contract, by canton, sector "
+                      "and amount, by e-mail and as CSV. For anyone who sells to them."}
+JS["pz_v_p"] = {"de": "CHF 490 pro Jahr oder CHF 49 pro Monat", "fr": "CHF 490 par an ou CHF 49 par mois",
+                "it": "CHF 490 all’anno o CHF 49 al mese", "en": "CHF 490 a year or CHF 49 a month"}
+JS["pz_v_s"] = {"de": "Warteliste Neue Zuschläge", "fr": "Liste d’attente Nouvelles adjudications",
+                "it": "Lista d’attesa Nuovi vincitori", "en": "Waitlist New winners"}
+JS["pz_btn"] = {"de": "Interessiert", "fr": "Ça m’intéresse", "it": "Mi interessa", "en": "I’m interested"}
+JS["pz_ok"] = {"de": "Danke. Für die Warteliste:", "fr": "Merci. Pour la liste d’attente :",
+               "it": "Grazie. Per la lista d’attesa:", "en": "Thank you. To join the waitlist:"}
+JS["pz_mail"] = {"de": "E-Mail an abo@auftragsregister.ch", "fr": "e-mail à abo@auftragsregister.ch",
+                 "it": "scrivi ad abo@auftragsregister.ch", "en": "e-mail abo@auftragsregister.ch"}
+JS["pz_note"] = {"de": "Noch nichts zu bezahlen: Wir melden uns, wenn es startet.",
+                 "fr": "Rien à payer pour l’instant : nous vous écrirons au lancement.",
+                 "it": "Per ora non si paga nulla: ti scriviamo quando parte.",
+                 "en": "Nothing to pay yet: we will write when it starts."}
