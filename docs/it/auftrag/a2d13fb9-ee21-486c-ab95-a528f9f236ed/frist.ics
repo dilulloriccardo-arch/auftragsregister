@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2d13fb9-ee21-486c-ab95-a528f9f236ed-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T220000Z
+SUMMARY:Scadenza: Schwimmbad Fohrbach\, BKP 273.3 Allgemeine Schreinerarbei
+ ten
+DESCRIPTION:Ente pubblico: Gemeinde Zollikon (BGS & Partner Architekten AG)
+ \nScadenza: 25.01.2027\, 23:00\nNel registro: https://auftragsregister.ch/
+ it/auftrag/a2d13fb9-ee21-486c-ab95-a528f9f236ed/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/a2d13fb9-ee21-486c-ab95-a528f9f236
+ ed
+URL:https://auftragsregister.ch/it/auftrag/a2d13fb9-ee21-486c-ab95-a528f9f2
+ 36ed/
+LOCATION:Zollikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schwimmbad Fohrbach\, BKP 273.3 Allgemeine Schreinera
+ rbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

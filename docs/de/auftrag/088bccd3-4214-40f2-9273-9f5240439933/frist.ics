@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:088bccd3-4214-40f2-9273-9f5240439933-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Eingabefrist: Fourniture de plaques pour la production de plaques d
+ ’immatriculation
+DESCRIPTION:Auftraggeber: Service de l'application des peines et mesures / 
+ Dienststelle für Straf- und Massnahmenvollzug\nEingabefrist: 24.01.2027\n
+ Im Register: https://auftragsregister.ch/de/auftrag/088bccd3-4214-40f2-927
+ 3-9f5240439933/\nAmtliche Publikation: https://www.simap.ch/de/project-det
+ ail/088bccd3-4214-40f2-9273-9f5240439933
+URL:https://auftragsregister.ch/de/auftrag/088bccd3-4214-40f2-9273-9f524043
+ 9933/
+LOCATION:Granges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fourniture de plaques pour la production de plaqu
+ es d’immatriculation
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

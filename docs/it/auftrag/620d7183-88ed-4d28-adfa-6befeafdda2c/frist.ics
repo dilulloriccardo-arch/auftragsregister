@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:620d7183-88ed-4d28-adfa-6befeafdda2c-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Scadenza: Décanalisation et renaturation du Nant d'Avril (Km 2.9 
+ à 3.3)
+DESCRIPTION:Ente pubblico: Office cantonal de l'eau (OCEau) - SAEP\nScadenz
+ a: 15.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/620d7183-88ed-4d28-adfa-6befeafdda2c/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/620d7183-88ed-4d28-adfa-6befeafdda2c
+URL:https://auftragsregister.ch/it/auftrag/620d7183-88ed-4d28-adfa-6befeafd
+ da2c/
+LOCATION:Entre la route du Mandement et la route de Satigny
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Décanalisation et renaturation du Nant d'Avril (Km 2
+ .9 à 3.3)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

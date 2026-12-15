@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a750f0ec-7bcb-4fe5-9922-71885c8cada0-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270129T120000Z
+SUMMARY:Délai de remise : Elektroinstallationen - Neubau Notwohnungen Bu
+ chs ZH
+DESCRIPTION:Acheteur public : Gemeinde Buchs ZH\nDélai de remise : 29.
+ 01.2027\, 13 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/a750f0ec-7bcb-4fe5-9922-71885c8cada0/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/a750f0ec-7bcb-4fe5-9922-71885c8cad
+ a0
+URL:https://auftragsregister.ch/fr/auftrag/a750f0ec-7bcb-4fe5-9922-71885c8c
+ ada0/
+LOCATION:Buchs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Elektroinstallationen - Neubau Notwohnunge
+ n Buchs ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

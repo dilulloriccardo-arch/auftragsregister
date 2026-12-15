@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df04c2f4-de4b-4f84-8356-350b1bb3d478-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Submission deadline: Remplacement des tables élévatrices du Templ
+ e du Bas à Neuchâtel
+DESCRIPTION:Public buyer: Ville de Neuchâtel - Service du patrimoine bâti
+ \nSubmission deadline: 25 Jan 2027\, 12:00\nIn the register: https://auf
+ tragsregister.ch/en/auftrag/df04c2f4-de4b-4f84-8356-350b1bb3d478/\nOfficia
+ l publication: https://www.simap.ch/en/project-detail/df04c2f4-de4b-4f84-8
+ 356-350b1bb3d478
+URL:https://auftragsregister.ch/en/auftrag/df04c2f4-de4b-4f84-8356-350b1bb3
+ d478/
+LOCATION:Neuchâtel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Remplacement des tables élévatrices du T
+ emple du Bas à Neuchâtel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6eb93038-4b6d-44d4-b644-f3a87be41382-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270324T150000Z
+SUMMARY:Submission deadline: Grimsel 4 Pumped-Storage Power Station\, upstr
+ eam ball valve
+DESCRIPTION:Public buyer: Kraftwerke Oberhasli AG\nSubmission deadline: 24
+  Mar 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/6eb93038-4b6d-44d4-b644-f3a87be41382/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/6eb93038-4b6d-44d4-b644-f3a87be41382
+URL:https://auftragsregister.ch/en/auftrag/6eb93038-4b6d-44d4-b644-f3a87be4
+ 1382/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Grimsel 4 Pumped-Storage Power Station\, u
+ pstream ball valve
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

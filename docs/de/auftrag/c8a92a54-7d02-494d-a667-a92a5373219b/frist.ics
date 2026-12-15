@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8a92a54-7d02-494d-a667-a92a5373219b-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Eingabefrist: Werkleitungssanierung Gewerbegebiet\, Wiedlisbach
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Wiedlisbach (W+H AG)\nEingabefr
+ ist: 25.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/c8a92a54-7d02-494d-a667-a92a5373219b/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/c8a92a54-7d02-494d-a667-a92a5373219b
+URL:https://auftragsregister.ch/de/auftrag/c8a92a54-7d02-494d-a667-a92a5373
+ 219b/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Werkleitungssanierung Gewerbegebiet\, Wiedlisbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

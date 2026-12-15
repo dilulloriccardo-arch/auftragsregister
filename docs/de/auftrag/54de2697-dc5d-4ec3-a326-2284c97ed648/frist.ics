@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54de2697-dc5d-4ec3-a326-2284c97ed648-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270122T100000Z
+SUMMARY:Eingabefrist: Av. Vulliemin - Renouvellement réseaux enterrés
+DESCRIPTION:Auftraggeber: Ville de Lausanne – SE - Service de l’eau (EA
+ U) - Réseaux\nEingabefrist: 22.01.2027\, 11.00 Uhr\nIm Register: https:/
+ /auftragsregister.ch/de/auftrag/54de2697-dc5d-4ec3-a326-2284c97ed648/\nAmt
+ liche Publikation: https://www.simap.ch/de/project-detail/54de2697-dc5d-4e
+ c3-a326-2284c97ed648
+URL:https://auftragsregister.ch/de/auftrag/54de2697-dc5d-4ec3-a326-2284c97e
+ d648/
+LOCATION:Avenue Vulliemin Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Av. Vulliemin - Renouvellement réseaux enterrés
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

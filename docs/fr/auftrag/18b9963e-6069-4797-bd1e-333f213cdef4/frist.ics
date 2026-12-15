@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18b9963e-6069-4797-bd1e-333f213cdef4-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Délai de remise : 10013 Neubau LUKS Wolhusen\, B 5.09c SKP 273.3
+  Allg. Schreinerarbeiten Teil 3
+DESCRIPTION:Acheteur public : LUKS Immobilien AG\nDélai de remise : 11
+ .02.2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/18b9963e-6069-4797-bd1e-333f213cdef4/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/18b9963e-6069-4797-bd1e-333f213cd
+ ef4
+URL:https://auftragsregister.ch/fr/auftrag/18b9963e-6069-4797-bd1e-333f213c
+ def4/
+LOCATION:Wolhusen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 10013 Neubau LUKS Wolhusen\, B 5.09c SKP 2
+ 73.3 Allg. Schreinerarbeiten Teil 3
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

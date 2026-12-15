@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4c7adb5-e81f-4d22-a773-c4925a8b2e96-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270125T140000Z
+SUMMARY:Délai de remise : Contrôle des mâts d’antenne et petits trav
+ aux d’entretien courant
+DESCRIPTION:Acheteur public : SBB AG\nDélai de remise : 25.01.2027\, 1
+ 5 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/e4
+ c7adb5-e81f-4d22-a773-c4925a8b2e96/\nPublication officielle : https://ww
+ w.simap.ch/fr/project-detail/e4c7adb5-e81f-4d22-a773-c4925a8b2e96
+URL:https://auftragsregister.ch/fr/auftrag/e4c7adb5-e81f-4d22-a773-c4925a8b
+ 2e96/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Contrôle des mâts d’antenne et petits 
+ travaux d’entretien courant
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

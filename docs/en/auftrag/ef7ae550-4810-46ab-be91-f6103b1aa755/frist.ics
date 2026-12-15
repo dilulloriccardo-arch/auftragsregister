@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef7ae550-4810-46ab-be91-f6103b1aa755-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270225T100000Z
+SUMMARY:Submission deadline: Thônex - Ecole Marcelly remplacement de lumin
+ aires intérieurs par des Leds
+DESCRIPTION:Public buyer: Ville de Thônex - MMDConsulting\nSubmission dead
+ line: 25 Feb 2027\, 11:00\nIn the register: https://auftragsregister.ch/
+ en/auftrag/ef7ae550-4810-46ab-be91-f6103b1aa755/\nOfficial publication: ht
+ tps://www.simap.ch/en/project-detail/ef7ae550-4810-46ab-be91-f6103b1aa755
+URL:https://auftragsregister.ch/en/auftrag/ef7ae550-4810-46ab-be91-f6103b1a
+ a755/
+LOCATION:Thônex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Thônex - Ecole Marcelly remplacement de l
+ uminaires intérieurs par des Leds
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

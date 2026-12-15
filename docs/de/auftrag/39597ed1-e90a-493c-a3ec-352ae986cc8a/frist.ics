@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39597ed1-e90a-493c-a3ec-352ae986cc8a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270318T225959Z
+SUMMARY:Eingabefrist: Telco 2.0 - Telecom-Standardleistungen
+DESCRIPTION:Auftraggeber: eOperations Schweiz AG\nEingabefrist: 18.03.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/39597ed1
+ -e90a-493c-a3ec-352ae986cc8a/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/39597ed1-e90a-493c-a3ec-352ae986cc8a
+URL:https://auftragsregister.ch/de/auftrag/39597ed1-e90a-493c-a3ec-352ae986
+ cc8a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Telco 2.0 - Telecom-Standardleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

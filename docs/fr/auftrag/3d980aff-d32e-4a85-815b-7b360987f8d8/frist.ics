@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d980aff-d32e-4a85-815b-7b360987f8d8-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270111T100000Z
+SUMMARY:Délai de remise : Freibad Sennwald_Ausschreibung_BKP 420_Umgebun
+ gsarbeiten
+DESCRIPTION:Acheteur public : Politische Gemeinde Sennwald (Beck Schwimmb
+ adbau AG)\nDélai de remise : 11.01.2027\, 11 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/3d980aff-d32e-4a85-815b-7b3609
+ 87f8d8/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /3d980aff-d32e-4a85-815b-7b360987f8d8
+URL:https://auftragsregister.ch/fr/auftrag/3d980aff-d32e-4a85-815b-7b360987
+ f8d8/
+LOCATION:Salez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Freibad Sennwald_Ausschreibung_BKP 420_Umg
+ ebungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

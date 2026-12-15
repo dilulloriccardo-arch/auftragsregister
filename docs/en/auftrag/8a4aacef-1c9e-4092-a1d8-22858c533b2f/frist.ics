@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a4aacef-1c9e-4092-a1d8-22858c533b2f-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270222T160000Z
+SUMMARY:Submission deadline: 100355 New Construction of the Triemli Rehabil
+ itation Clinic\, Zurich - BKP 259 Prefabricated Wet Rooms
+DESCRIPTION:Public buyer: Stiftung Kliniken Valens (Baulink AG)\nSubmission
+  deadline: 22 Feb 2027\, 17:00\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/8a4aacef-1c9e-4092-a1d8-22858c533b2f/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/8a4aacef-1c9e-4092-a1d8-22858c53
+ 3b2f
+URL:https://auftragsregister.ch/en/auftrag/8a4aacef-1c9e-4092-a1d8-22858c53
+ 3b2f/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 100355 New Construction of the Triemli Reh
+ abilitation Clinic\, Zurich - BKP 259 Prefabricated Wet Rooms
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

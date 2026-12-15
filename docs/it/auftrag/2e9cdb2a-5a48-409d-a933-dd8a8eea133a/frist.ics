@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e9cdb2a-5a48-409d-a933-dd8a8eea133a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Scadenza: Sofortmassnahmen Deponie Sass Grand
+DESCRIPTION:Ente pubblico: Region Maloja\nScadenza: 26.02.2027\, 23:59\nNel
+  registro: https://auftragsregister.ch/it/auftrag/2e9cdb2a-5a48-409d-a933-
+ dd8a8eea133a/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/2e9cdb2a-5a48-409d-a933-dd8a8eea133a
+URL:https://auftragsregister.ch/it/auftrag/2e9cdb2a-5a48-409d-a933-dd8a8eea
+ 133a/
+LOCATION:Bever
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sofortmassnahmen Deponie Sass Grand
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

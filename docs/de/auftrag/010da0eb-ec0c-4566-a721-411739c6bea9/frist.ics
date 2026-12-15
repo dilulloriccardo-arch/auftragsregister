@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:010da0eb-ec0c-4566-a721-411739c6bea9-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Eingabefrist: Beschaffung von Hämodialysemaschinen\, Wasseraufbere
+ itung & Zubehör
+DESCRIPTION:Auftraggeber: Spital Männedorf AG\nEingabefrist: 25.01.2027\, 
+ 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/010da0eb-e
+ c0c-4566-a721-411739c6bea9/\nAmtliche Publikation: https://www.simap.ch/de
+ /project-detail/010da0eb-ec0c-4566-a721-411739c6bea9
+URL:https://auftragsregister.ch/de/auftrag/010da0eb-ec0c-4566-a721-411739c6
+ bea9/
+LOCATION:Männedorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung von Hämodialysemaschinen\, Wasserauf
+ bereitung & Zubehör
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

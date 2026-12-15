@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74afb9b1-48a5-44fb-abc1-cfe833565dd2-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Submission deadline: EBP-699 BHU AFW und WRG+
+DESCRIPTION:Public buyer: Energie Wasser Bern\nSubmission deadline: 25 Jan
+  2027\, 23:55\nIn the register: https://auftragsregister.ch/en/auftrag/74
+ afb9b1-48a5-44fb-abc1-cfe833565dd2/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/74afb9b1-48a5-44fb-abc1-cfe833565dd2
+URL:https://auftragsregister.ch/en/auftrag/74afb9b1-48a5-44fb-abc1-cfe83356
+ 5dd2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: EBP-699 BHU AFW und WRG+
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6eb93038-4b6d-44d4-b644-f3a87be41382-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270324T150000Z
+SUMMARY:Délai de remise : Pumpspeicherwerk Grimsel 4\, Los OW-Kugelschie
+ ber
+DESCRIPTION:Acheteur public : Kraftwerke Oberhasli AG\nDélai de remise
+  : 24.03.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/6eb93038-4b6d-44d4-b644-f3a87be41382/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/6eb93038-4b6d-44d4-b644-f3
+ a87be41382
+URL:https://auftragsregister.ch/fr/auftrag/6eb93038-4b6d-44d4-b644-f3a87be4
+ 1382/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Pumpspeicherwerk Grimsel 4\, Los OW-Kugels
+ chieber
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

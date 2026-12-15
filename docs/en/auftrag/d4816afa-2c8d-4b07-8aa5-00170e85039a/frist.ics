@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4816afa-2c8d-4b07-8aa5-00170e85039a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270212T110000Z
+SUMMARY:Submission deadline: Acquisition d'un camion BOM électrique avec g
+ rue
+DESCRIPTION:Public buyer: Ville de Neuchâtel (Hymexia Sàrl)\nSubmission d
+ eadline: 12 Feb 2027\, 12:00\nIn the register: https://auftragsregister.
+ ch/en/auftrag/d4816afa-2c8d-4b07-8aa5-00170e85039a/\nOfficial publication:
+  https://www.simap.ch/en/project-detail/d4816afa-2c8d-4b07-8aa5-00170e8503
+ 9a
+URL:https://auftragsregister.ch/en/auftrag/d4816afa-2c8d-4b07-8aa5-00170e85
+ 039a/
+LOCATION:Neuchâtel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Acquisition d'un camion BOM électrique av
+ ec grue
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

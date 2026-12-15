@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0003292b-bd1f-45f6-90f2-8c31ddceea90-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Délai de remise : Gesamtinstandsetzung Birmensdorferstrasse 191 
+ - Submission Fenster aus Holz - Metall
+DESCRIPTION:Acheteur public : Stiftung Einfach Wohnen (SEW)\nDélai de re
+ mise : 22.01.2027\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/0003292b-bd1f-45f6-90f2-8c31ddceea90/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/0003292b-bd1f-45f6-90f2-8c31ddceea90
+URL:https://auftragsregister.ch/fr/auftrag/0003292b-bd1f-45f6-90f2-8c31ddce
+ ea90/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gesamtinstandsetzung Birmensdorferstrasse 
+ 191 - Submission Fenster aus Holz - Metall
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

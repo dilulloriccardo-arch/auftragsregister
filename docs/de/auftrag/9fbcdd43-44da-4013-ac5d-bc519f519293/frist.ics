@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9fbcdd43-44da-4013-ac5d-bc519f519293-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270217T100000Z
+SUMMARY:Eingabefrist: Croix-Verte des Pâquis (M378TI) Mandat pluridiscipli
+ naire - architecte et/ou architecte paysagiste\, ingénieur civil\, ingén
+ ieur transport
+DESCRIPTION:Auftraggeber: Unité soumissions - Département de l'aménageme
+ nt\, des constructions et de la mobilité (DACM) de la Ville de Genève\nE
+ ingabefrist: 17.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/9fbcdd43-44da-4013-ac5d-bc519f519293/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/9fbcdd43-44da-4013-ac5d-bc519f51
+ 9293
+URL:https://auftragsregister.ch/de/auftrag/9fbcdd43-44da-4013-ac5d-bc519f51
+ 9293/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Croix-Verte des Pâquis (M378TI) Mandat pluridisc
+ iplinaire - architecte et/ou architecte paysagiste\, ingénieur civil\, in
+ génieur transport
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

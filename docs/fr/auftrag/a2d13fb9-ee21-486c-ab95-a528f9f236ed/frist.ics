@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2d13fb9-ee21-486c-ab95-a528f9f236ed-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T220000Z
+SUMMARY:Délai de remise : Schwimmbad Fohrbach\, BKP 273.3 Allgemeine Sch
+ reinerarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Zollikon (BGS & Partner Architekte
+ n AG)\nDélai de remise : 25.01.2027\, 23 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/a2d13fb9-ee21-486c-ab95-a528f9f236
+ ed/\nPublication officielle : https://www.simap.ch/fr/project-detail/a2d
+ 13fb9-ee21-486c-ab95-a528f9f236ed
+URL:https://auftragsregister.ch/fr/auftrag/a2d13fb9-ee21-486c-ab95-a528f9f2
+ 36ed/
+LOCATION:Zollikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Schwimmbad Fohrbach\, BKP 273.3 Allgemeine
+  Schreinerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

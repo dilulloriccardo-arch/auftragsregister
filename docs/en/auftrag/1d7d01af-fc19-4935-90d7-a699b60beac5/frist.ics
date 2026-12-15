@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d7d01af-fc19-4935-90d7-a699b60beac5-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Submission deadline: Réaménagement des espaces extérieurs de l'E
+ cole de la Vigne Rouge - travaux de jardinage
+DESCRIPTION:Public buyer: Ville de Carouge - Service des bâtiments (Studio
+ Map)\nSubmission deadline: 25 Jan 2027\, 11:00\nIn the register: https:/
+ /auftragsregister.ch/en/auftrag/1d7d01af-fc19-4935-90d7-a699b60beac5/\nOff
+ icial publication: https://www.simap.ch/en/project-detail/1d7d01af-fc19-49
+ 35-90d7-a699b60beac5
+URL:https://auftragsregister.ch/en/auftrag/1d7d01af-fc19-4935-90d7-a699b60b
+ eac5/
+LOCATION:Carouge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Réaménagement des espaces extérieurs de
+  l'Ecole de la Vigne Rouge - travaux de jardinage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

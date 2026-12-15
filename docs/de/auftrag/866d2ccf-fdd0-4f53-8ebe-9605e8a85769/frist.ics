@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:866d2ccf-fdd0-4f53-8ebe-9605e8a85769-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270222T225902Z
+SUMMARY:Eingabefrist: (b26057-5) Affoltern a. A.\, Lindenmoosstrasse\, Etap
+ pe 2\, Erweiterung Sammlungszentrum SNM / BKP 233
+DESCRIPTION:Auftraggeber: Bundesamt für Bauten und Logistik BBL\nEingabefr
+ ist: 22.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/866d2ccf-fdd0-4f53-8ebe-9605e8a85769/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/866d2ccf-fdd0-4f53-8ebe-9605e8a85769
+URL:https://auftragsregister.ch/de/auftrag/866d2ccf-fdd0-4f53-8ebe-9605e8a8
+ 5769/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (b26057-5) Affoltern a. A.\, Lindenmoosstrasse\, 
+ Etappe 2\, Erweiterung Sammlungszentrum SNM / BKP 233
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:518387d0-24b8-43a7-848e-f8e45040d035-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Submission deadline: Ersatz Wasserzähler Gemeinde Seengen
+DESCRIPTION:Public buyer: Einwohnergemeinde Seengen\nSubmission deadline: 3
+  Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/518387d0-24b8-43a7-848e-f8e45040d035/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/518387d0-24b8-43a7-848e-f8e45040d035
+URL:https://auftragsregister.ch/en/auftrag/518387d0-24b8-43a7-848e-f8e45040
+ d035/
+LOCATION:Seengen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ersatz Wasserzähler Gemeinde Seengen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

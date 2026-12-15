@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18ac7ead-602c-411d-8af7-5c5f39caf1d3-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270211T225900Z
+SUMMARY:Eingabefrist: 16.0249 - Langenthal\, Sanierung und Erweiterung Beru
+ fsfachschule: 211.1 Gerüst
+DESCRIPTION:Auftraggeber: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nEingabefrist: 11.02.2027\, 23.59 Uhr\nIm Register: https://auft
+ ragsregister.ch/de/auftrag/18ac7ead-602c-411d-8af7-5c5f39caf1d3/\nAmtliche
+  Publikation: https://www.simap.ch/de/project-detail/18ac7ead-602c-411d-8a
+ f7-5c5f39caf1d3
+URL:https://auftragsregister.ch/de/auftrag/18ac7ead-602c-411d-8af7-5c5f39ca
+ f1d3/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 16.0249 - Langenthal\, Sanierung und Erweiterung 
+ Berufsfachschule: 211.1 Gerüst
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18ac7ead-602c-411d-8af7-5c5f39caf1d3-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270211T225900Z
+SUMMARY:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erweiteru
+ ng Berufsfachschule: 211.1 Gerüst
+DESCRIPTION:Public buyer: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nSubmission deadline: 11 Feb 2027\, 23:59\nIn the register: htt
+ ps://auftragsregister.ch/en/auftrag/18ac7ead-602c-411d-8af7-5c5f39caf1d3/\
+ nOfficial publication: https://www.simap.ch/en/project-detail/18ac7ead-602
+ c-411d-8af7-5c5f39caf1d3
+URL:https://auftragsregister.ch/en/auftrag/18ac7ead-602c-411d-8af7-5c5f39ca
+ f1d3/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erwei
+ terung Berufsfachschule: 211.1 Gerüst
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

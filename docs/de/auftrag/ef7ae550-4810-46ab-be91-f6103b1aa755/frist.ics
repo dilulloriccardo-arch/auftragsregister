@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef7ae550-4810-46ab-be91-f6103b1aa755-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270225T100000Z
+SUMMARY:Eingabefrist: Thônex - Ecole Marcelly remplacement de luminaires i
+ ntérieurs par des Leds
+DESCRIPTION:Auftraggeber: Ville de Thônex - MMDConsulting\nEingabefrist: 2
+ 5.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftra
+ g/ef7ae550-4810-46ab-be91-f6103b1aa755/\nAmtliche Publikation: https://www
+ .simap.ch/de/project-detail/ef7ae550-4810-46ab-be91-f6103b1aa755
+URL:https://auftragsregister.ch/de/auftrag/ef7ae550-4810-46ab-be91-f6103b1a
+ a755/
+LOCATION:Thônex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Thônex - Ecole Marcelly remplacement de luminair
+ es intérieurs par des Leds
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

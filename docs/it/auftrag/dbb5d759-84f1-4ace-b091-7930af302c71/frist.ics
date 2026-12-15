@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dbb5d759-84f1-4ace-b091-7930af302c71-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270223T140000Z
+SUMMARY:Scadenza: Wartung und Kalibrierung Messgleise
+DESCRIPTION:Ente pubblico: Schweizerische Bundesbahnen SBB Division Produkt
+ ion Personenverkehr\nScadenza: 23.02.2027\, 15:00\nNel registro: https://a
+ uftragsregister.ch/it/auftrag/dbb5d759-84f1-4ace-b091-7930af302c71/\nPubbl
+ icazione ufficiale: https://www.simap.ch/it/project-detail/dbb5d759-84f1-4
+ ace-b091-7930af302c71
+URL:https://auftragsregister.ch/it/auftrag/dbb5d759-84f1-4ace-b091-7930af30
+ 2c71/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Wartung und Kalibrierung Messgleise
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

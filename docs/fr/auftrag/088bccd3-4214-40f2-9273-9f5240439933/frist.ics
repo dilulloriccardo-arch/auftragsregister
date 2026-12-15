@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:088bccd3-4214-40f2-9273-9f5240439933-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Délai de remise : Fourniture de plaques pour la production de pl
+ aques d’immatriculation
+DESCRIPTION:Acheteur public : Service de l'application des peines et mesu
+ res / Dienststelle für Straf- und Massnahmenvollzug\nDélai de remise :
+  24.01.2027\nDans le registre : https://auftragsregister.ch/fr/auftrag/0
+ 88bccd3-4214-40f2-9273-9f5240439933/\nPublication officielle : https://w
+ ww.simap.ch/fr/project-detail/088bccd3-4214-40f2-9273-9f5240439933
+URL:https://auftragsregister.ch/fr/auftrag/088bccd3-4214-40f2-9273-9f524043
+ 9933/
+LOCATION:Granges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Fourniture de plaques pour la production d
+ e plaques d’immatriculation
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

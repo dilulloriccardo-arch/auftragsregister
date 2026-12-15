@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:620d7183-88ed-4d28-adfa-6befeafdda2c-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Délai de remise : Décanalisation et renaturation du Nant d'Avri
+ l (Km 2.9 à 3.3)
+DESCRIPTION:Acheteur public : Office cantonal de l'eau (OCEau) - SAEP\nD
+ élai de remise : 15.02.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/620d7183-88ed-4d28-adfa-6befeafdda2c/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/620d7183-88
+ ed-4d28-adfa-6befeafdda2c
+URL:https://auftragsregister.ch/fr/auftrag/620d7183-88ed-4d28-adfa-6befeafd
+ da2c/
+LOCATION:Entre la route du Mandement et la route de Satigny
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Décanalisation et renaturation du Nant d'
+ Avril (Km 2.9 à 3.3)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cd548de5-9ee8-4ce2-9066-265c96765015-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270127T090000Z
+SUMMARY:Scadenza: Mettmenstetten\, Rad Gehweg\, Planerleistungen SIA Phasen
+  41-53\, bf/ta
+DESCRIPTION:Ente pubblico: Baudirektion Kanton Zürich\, Tiefbauamt\, Abt. 
+ Projektieren und Realisieren\nScadenza: 27.01.2027\, 10:00\nNel registro: 
+ https://auftragsregister.ch/it/auftrag/cd548de5-9ee8-4ce2-9066-265c9676501
+ 5/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/cd548d
+ e5-9ee8-4ce2-9066-265c96765015
+URL:https://auftragsregister.ch/it/auftrag/cd548de5-9ee8-4ce2-9066-265c9676
+ 5015/
+LOCATION:Mettmenstetten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mettmenstetten\, Rad Gehweg\, Planerleistungen SIA Ph
+ asen 41-53\, bf/ta
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

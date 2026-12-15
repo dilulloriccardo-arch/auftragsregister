@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2930e98f-2a7e-4097-8e36-278d120afedb-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270115T225500Z
+SUMMARY:Scadenza: Flembrücke Breil/Brigels
+DESCRIPTION:Ente pubblico: Gemeinde Breil/Brigels\nScadenza: 15.01.2027\, 2
+ 3:55\nNel registro: https://auftragsregister.ch/it/auftrag/2930e98f-2a7e-4
+ 097-8e36-278d120afedb/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/2930e98f-2a7e-4097-8e36-278d120afedb
+URL:https://auftragsregister.ch/it/auftrag/2930e98f-2a7e-4097-8e36-278d120a
+ fedb/
+LOCATION:Breil/Brigels
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Flembrücke Breil/Brigels
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

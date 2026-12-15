@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d7d01af-fc19-4935-90d7-a699b60beac5-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T100000Z
+SUMMARY:Scadenza: Réaménagement des espaces extérieurs de l'Ecole de la 
+ Vigne Rouge - travaux de jardinage
+DESCRIPTION:Ente pubblico: Ville de Carouge - Service des bâtiments (Studi
+ oMap)\nScadenza: 25.01.2027\, 11:00\nNel registro: https://auftragsregiste
+ r.ch/it/auftrag/1d7d01af-fc19-4935-90d7-a699b60beac5/\nPubblicazione uffic
+ iale: https://www.simap.ch/it/project-detail/1d7d01af-fc19-4935-90d7-a699b
+ 60beac5
+URL:https://auftragsregister.ch/it/auftrag/1d7d01af-fc19-4935-90d7-a699b60b
+ eac5/
+LOCATION:Carouge
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Réaménagement des espaces extérieurs de l'Ecole de
+  la Vigne Rouge - travaux de jardinage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

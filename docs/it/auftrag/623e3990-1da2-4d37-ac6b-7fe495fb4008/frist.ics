@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:623e3990-1da2-4d37-ac6b-7fe495fb4008-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270222T160000Z
+SUMMARY:Scadenza: 100355 Neubau Rehaklinik Triemli\, Zürich - BKP 261 Aufz
+ üge
+DESCRIPTION:Ente pubblico: Stiftung Kliniken Valens (Baulink AG)\nScadenza:
+  22.02.2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/
+ 623e3990-1da2-4d37-ac6b-7fe495fb4008/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/623e3990-1da2-4d37-ac6b-7fe495fb4008
+URL:https://auftragsregister.ch/it/auftrag/623e3990-1da2-4d37-ac6b-7fe495fb
+ 4008/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 100355 Neubau Rehaklinik Triemli\, Zürich - BKP 261 
+ Aufzüge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

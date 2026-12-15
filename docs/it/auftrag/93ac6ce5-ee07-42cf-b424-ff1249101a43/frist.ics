@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93ac6ce5-ee07-42cf-b424-ff1249101a43-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270209T150000Z
+SUMMARY:Scadenza: Erweiterung Alterszentrum Bärenmatt: BKP 421 Gärtnerarb
+ eiten
+DESCRIPTION:Ente pubblico: HSSP AG\nScadenza: 09.02.2027\, 16:00\nNel regis
+ tro: https://auftragsregister.ch/it/auftrag/93ac6ce5-ee07-42cf-b424-ff1249
+ 101a43/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/9
+ 3ac6ce5-ee07-42cf-b424-ff1249101a43
+URL:https://auftragsregister.ch/it/auftrag/93ac6ce5-ee07-42cf-b424-ff124910
+ 1a43/
+LOCATION:Bremgarten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erweiterung Alterszentrum Bärenmatt: BKP 421 Gärtne
+ rarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

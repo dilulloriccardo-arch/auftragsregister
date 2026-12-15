@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74afb9b1-48a5-44fb-abc1-cfe833565dd2-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Scadenza: EBP-699 BHU AFW und WRG+
+DESCRIPTION:Ente pubblico: Energie Wasser Bern\nScadenza: 25.01.2027\, 23:5
+ 5\nNel registro: https://auftragsregister.ch/it/auftrag/74afb9b1-48a5-44fb
+ -abc1-cfe833565dd2/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/74afb9b1-48a5-44fb-abc1-cfe833565dd2
+URL:https://auftragsregister.ch/it/auftrag/74afb9b1-48a5-44fb-abc1-cfe83356
+ 5dd2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: EBP-699 BHU AFW und WRG+
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

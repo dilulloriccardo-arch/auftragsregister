@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8a92a54-7d02-494d-a667-a92a5373219b-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Délai de remise : Werkleitungssanierung Gewerbegebiet\, Wiedlisb
+ ach
+DESCRIPTION:Acheteur public : Einwohnergemeinde Wiedlisbach (W+H AG)\nDé
+ lai de remise : 25.01.2027\, 12 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/c8a92a54-7d02-494d-a667-a92a5373219b/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/c8a92a54-7d02
+ -494d-a667-a92a5373219b
+URL:https://auftragsregister.ch/fr/auftrag/c8a92a54-7d02-494d-a667-a92a5373
+ 219b/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Werkleitungssanierung Gewerbegebiet\, Wied
+ lisbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

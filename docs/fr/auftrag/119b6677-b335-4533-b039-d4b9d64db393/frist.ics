@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:119b6677-b335-4533-b039-d4b9d64db393-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : Ausbau Lötschberg Basistunnel - Umweltbaubegl
+ eitung LBT
+DESCRIPTION:Acheteur public : BLS AG - Finance & SCM - Strategische Besch
+ affung\nDélai de remise : 05.02.2027\, 23 h 59\nDans le registre 
+ : https://auftragsregister.ch/fr/auftrag/119b6677-b335-4533-b039-d4b9d64db
+ 393/\nPublication officielle : https://www.simap.ch/fr/project-detail/11
+ 9b6677-b335-4533-b039-d4b9d64db393
+URL:https://auftragsregister.ch/fr/auftrag/119b6677-b335-4533-b039-d4b9d64d
+ b393/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausbau Lötschberg Basistunnel - Umweltbau
+ begleitung LBT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

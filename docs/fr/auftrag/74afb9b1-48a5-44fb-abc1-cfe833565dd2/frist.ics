@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74afb9b1-48a5-44fb-abc1-cfe833565dd2-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Délai de remise : EBP-699 BHU AFW und WRG+
+DESCRIPTION:Acheteur public : Energie Wasser Bern\nDélai de remise : 2
+ 5.01.2027\, 23 h 55\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/74afb9b1-48a5-44fb-abc1-cfe833565dd2/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/74afb9b1-48a5-44fb-abc1-cfe833
+ 565dd2
+URL:https://auftragsregister.ch/fr/auftrag/74afb9b1-48a5-44fb-abc1-cfe83356
+ 5dd2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : EBP-699 BHU AFW und WRG+
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

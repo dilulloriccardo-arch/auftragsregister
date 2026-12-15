@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2f82ae3-437c-41e6-a61e-7b4950a7aca3-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270212T100000Z
+SUMMARY:Eingabefrist: CENTRALE DE CHAUFFAGE URBAIN À COLDRERIO – TRAVAUX
+  D'ISOLATION DE LA CENTRALE
+DESCRIPTION:Auftraggeber: TERIS SA - Teleriscaldamento del Bellinzonese\nEi
+ ngabefrist: 12.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/d2f82ae3-437c-41e6-a61e-7b4950a7aca3/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/d2f82ae3-437c-41e6-a61e-7b4950a7a
+ ca3
+URL:https://auftragsregister.ch/de/auftrag/d2f82ae3-437c-41e6-a61e-7b4950a7
+ aca3/
+LOCATION:Coldrerio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: CENTRALE DE CHAUFFAGE URBAIN À COLDRERIO – TRA
+ VAUX D'ISOLATION DE LA CENTRALE
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

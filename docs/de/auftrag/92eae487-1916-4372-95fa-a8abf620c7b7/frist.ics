@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:92eae487-1916-4372-95fa-a8abf620c7b7-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Eingabefrist: Bau von Fernwärmeverteilleitungen und externen Hausa
+ nschlüssen\; Los 425 Kleinberg-/Flurhofstrasse
+DESCRIPTION:Auftraggeber: St.Galler Stadtwerke\nEingabefrist: 18.01.2027\, 
+ 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/92eae487-1
+ 916-4372-95fa-a8abf620c7b7/\nAmtliche Publikation: https://www.simap.ch/de
+ /project-detail/92eae487-1916-4372-95fa-a8abf620c7b7
+URL:https://auftragsregister.ch/de/auftrag/92eae487-1916-4372-95fa-a8abf620
+ c7b7/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bau von Fernwärmeverteilleitungen und externen H
+ ausanschlüssen\; Los 425 Kleinberg-/Flurhofstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

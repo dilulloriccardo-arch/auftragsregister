@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dbb5d759-84f1-4ace-b091-7930af302c71-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270223T140000Z
+SUMMARY:Délai de remise : Entretien et calibrage des voies de mesure
+DESCRIPTION:Acheteur public : Schweizerische Bundesbahnen SBB Division Pr
+ oduktion Personenverkehr\nDélai de remise : 23.02.2027\, 15 h 00\nD
+ ans le registre : https://auftragsregister.ch/fr/auftrag/dbb5d759-84f1-4
+ ace-b091-7930af302c71/\nPublication officielle : https://www.simap.ch/fr
+ /project-detail/dbb5d759-84f1-4ace-b091-7930af302c71
+URL:https://auftragsregister.ch/fr/auftrag/dbb5d759-84f1-4ace-b091-7930af30
+ 2c71/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Entretien et calibrage des voies de mesure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

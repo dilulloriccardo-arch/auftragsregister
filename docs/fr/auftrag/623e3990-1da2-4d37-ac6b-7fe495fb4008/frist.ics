@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:623e3990-1da2-4d37-ac6b-7fe495fb4008-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270222T160000Z
+SUMMARY:Délai de remise : 100355 Neubau Rehaklinik Triemli\, Zürich - B
+ KP 261 Aufzüge
+DESCRIPTION:Acheteur public : Stiftung Kliniken Valens (Baulink AG)\nDél
+ ai de remise : 22.02.2027\, 17 h 00\nDans le registre : https://au
+ ftragsregister.ch/fr/auftrag/623e3990-1da2-4d37-ac6b-7fe495fb4008/\nPublic
+ ation officielle : https://www.simap.ch/fr/project-detail/623e3990-1da2-
+ 4d37-ac6b-7fe495fb4008
+URL:https://auftragsregister.ch/fr/auftrag/623e3990-1da2-4d37-ac6b-7fe495fb
+ 4008/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 100355 Neubau Rehaklinik Triemli\, Zürich
+  - BKP 261 Aufzüge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

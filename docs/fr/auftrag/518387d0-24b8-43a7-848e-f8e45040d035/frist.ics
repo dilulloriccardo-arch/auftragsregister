@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:518387d0-24b8-43a7-848e-f8e45040d035-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Délai de remise : Ersatz Wasserzähler Gemeinde Seengen
+DESCRIPTION:Acheteur public : Einwohnergemeinde Seengen\nDélai de remise
+  : 03.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/518387d0-24b8-43a7-848e-f8e45040d035/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/518387d0-24b8-43a7-848e-f8
+ e45040d035
+URL:https://auftragsregister.ch/fr/auftrag/518387d0-24b8-43a7-848e-f8e45040
+ d035/
+LOCATION:Seengen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ersatz Wasserzähler Gemeinde Seengen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

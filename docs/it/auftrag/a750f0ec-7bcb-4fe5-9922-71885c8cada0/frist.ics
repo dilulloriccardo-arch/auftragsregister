@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a750f0ec-7bcb-4fe5-9922-71885c8cada0-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270129T120000Z
+SUMMARY:Scadenza: Elektroinstallationen - Neubau Notwohnungen Buchs ZH
+DESCRIPTION:Ente pubblico: Gemeinde Buchs ZH\nScadenza: 29.01.2027\, 13:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/a750f0ec-7bcb-4fe5-9
+ 922-71885c8cada0/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/a750f0ec-7bcb-4fe5-9922-71885c8cada0
+URL:https://auftragsregister.ch/it/auftrag/a750f0ec-7bcb-4fe5-9922-71885c8c
+ ada0/
+LOCATION:Buchs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Elektroinstallationen - Neubau Notwohnungen Buchs ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

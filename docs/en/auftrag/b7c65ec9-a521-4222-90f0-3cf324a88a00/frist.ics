@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b7c65ec9-a521-4222-90f0-3cf324a88a00-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Submission deadline: Umbau Rezeption
+DESCRIPTION:Public buyer: Schlosshotel Leuk (giger architektur)\nSubmission
+  deadline: 14 Jan 2027\nIn the register: https://auftragsregister.ch/en/
+ auftrag/b7c65ec9-a521-4222-90f0-3cf324a88a00/\nOfficial publication: https
+ ://www.simap.ch/en/project-detail/b7c65ec9-a521-4222-90f0-3cf324a88a00
+URL:https://auftragsregister.ch/en/auftrag/b7c65ec9-a521-4222-90f0-3cf324a8
+ 8a00/
+LOCATION:Leuk
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Umbau Rezeption
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:119b6677-b335-4533-b039-d4b9d64db393-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: Ausbau Lötschberg Basistunnel - Umweltbaubegleitung LBT
+DESCRIPTION:Ente pubblico: BLS AG - Finance & SCM - Strategische Beschaffun
+ g\nScadenza: 05.02.2027\, 23:59\nNel registro: https://auftragsregister.ch
+ /it/auftrag/119b6677-b335-4533-b039-d4b9d64db393/\nPubblicazione ufficiale
+ : https://www.simap.ch/it/project-detail/119b6677-b335-4533-b039-d4b9d64db
+ 393
+URL:https://auftragsregister.ch/it/auftrag/119b6677-b335-4533-b039-d4b9d64d
+ b393/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausbau Lötschberg Basistunnel - Umweltbaubegleitung 
+ LBT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

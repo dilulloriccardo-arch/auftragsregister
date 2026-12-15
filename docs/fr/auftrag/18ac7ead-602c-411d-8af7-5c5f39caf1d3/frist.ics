@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18ac7ead-602c-411d-8af7-5c5f39caf1d3-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270211T225900Z
+SUMMARY:Délai de remise : 16.0249 - Langenthal\, rénovation et extensio
+ n de l’école professionnelle : 211.1 Échafaudage
+DESCRIPTION:Acheteur public : Amt für Grundstücke und Gebäude des Kant
+ ons Bern (AGG)\nDélai de remise : 11.02.2027\, 23 h 59\nDans le reg
+ istre : https://auftragsregister.ch/fr/auftrag/18ac7ead-602c-411d-8af7-5
+ c5f39caf1d3/\nPublication officielle : https://www.simap.ch/fr/project-d
+ etail/18ac7ead-602c-411d-8af7-5c5f39caf1d3
+URL:https://auftragsregister.ch/fr/auftrag/18ac7ead-602c-411d-8af7-5c5f39ca
+ f1d3/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 16.0249 - Langenthal\, rénovation et exte
+ nsion de l’école professionnelle : 211.1 Échafaudage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

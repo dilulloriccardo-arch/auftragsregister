@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dbb5d759-84f1-4ace-b091-7930af302c71-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270223T140000Z
+SUMMARY:Eingabefrist: Wartung und Kalibrierung Messgleise
+DESCRIPTION:Auftraggeber: Schweizerische Bundesbahnen SBB Division Produkti
+ on Personenverkehr\nEingabefrist: 23.02.2027\, 15.00 Uhr\nIm Register: ht
+ tps://auftragsregister.ch/de/auftrag/dbb5d759-84f1-4ace-b091-7930af302c71/
+ \nAmtliche Publikation: https://www.simap.ch/de/project-detail/dbb5d759-84
+ f1-4ace-b091-7930af302c71
+URL:https://auftragsregister.ch/de/auftrag/dbb5d759-84f1-4ace-b091-7930af30
+ 2c71/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Wartung und Kalibrierung Messgleise
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

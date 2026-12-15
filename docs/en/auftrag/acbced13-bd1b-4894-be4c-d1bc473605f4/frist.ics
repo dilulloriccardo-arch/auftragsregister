@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acbced13-bd1b-4894-be4c-d1bc473605f4-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Submission deadline: Entretien courant des espaces verts de la MRPS
+  2027-2030 et mesures ponctuelles
+DESCRIPTION:Public buyer: Maison de Retraite du Petit-Saconnex (MRPS) - ATN
+ P\nSubmission deadline: 29 Jan 2027\, 17:00\nIn the register: https://au
+ ftragsregister.ch/en/auftrag/acbced13-bd1b-4894-be4c-d1bc473605f4/\nOffici
+ al publication: https://www.simap.ch/en/project-detail/acbced13-bd1b-4894-
+ be4c-d1bc473605f4
+URL:https://auftragsregister.ch/en/auftrag/acbced13-bd1b-4894-be4c-d1bc4736
+ 05f4/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Entretien courant des espaces verts de la 
+ MRPS 2027-2030 et mesures ponctuelles
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

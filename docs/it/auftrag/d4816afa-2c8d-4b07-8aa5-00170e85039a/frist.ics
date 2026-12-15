@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4816afa-2c8d-4b07-8aa5-00170e85039a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270212T110000Z
+SUMMARY:Scadenza: Acquisition d'un camion BOM électrique avec grue
+DESCRIPTION:Ente pubblico: Ville de Neuchâtel (Hymexia Sàrl)\nScadenza: 1
+ 2.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/d4
+ 816afa-2c8d-4b07-8aa5-00170e85039a/\nPubblicazione ufficiale: https://www.
+ simap.ch/it/project-detail/d4816afa-2c8d-4b07-8aa5-00170e85039a
+URL:https://auftragsregister.ch/it/auftrag/d4816afa-2c8d-4b07-8aa5-00170e85
+ 039a/
+LOCATION:Neuchâtel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Acquisition d'un camion BOM électrique avec grue
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

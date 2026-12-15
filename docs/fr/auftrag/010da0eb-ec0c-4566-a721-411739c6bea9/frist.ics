@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:010da0eb-ec0c-4566-a721-411739c6bea9-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Délai de remise : Beschaffung von Hämodialysemaschinen\, Wasser
+ aufbereitung & Zubehör
+DESCRIPTION:Acheteur public : Spital Männedorf AG\nDélai de remise : 
+ 25.01.2027\, 16 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/010da0eb-ec0c-4566-a721-411739c6bea9/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/010da0eb-ec0c-4566-a721-411739
+ c6bea9
+URL:https://auftragsregister.ch/fr/auftrag/010da0eb-ec0c-4566-a721-411739c6
+ bea9/
+LOCATION:Männedorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung von Hämodialysemaschinen\, Wa
+ sseraufbereitung & Zubehör
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c83eadef-f338-47e8-9b46-e2c744dbce6a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Délai de remise : Gesamtinstandsetzung Birmensdorferstrasse 191 
+ - Submission Aussenwärmedämmung
+DESCRIPTION:Acheteur public : Stiftung Einfach Wohnen (SEW)\nDélai de re
+ mise : 22.01.2027\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/c83eadef-f338-47e8-9b46-e2c744dbce6a/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/c83eadef-f338-47e8-9b46-e2c744dbce6a
+URL:https://auftragsregister.ch/fr/auftrag/c83eadef-f338-47e8-9b46-e2c744db
+ ce6a/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gesamtinstandsetzung Birmensdorferstrasse 
+ 191 - Submission Aussenwärmedämmung
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

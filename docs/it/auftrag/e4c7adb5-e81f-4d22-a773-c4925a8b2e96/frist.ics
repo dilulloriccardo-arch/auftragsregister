@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4c7adb5-e81f-4d22-a773-c4925a8b2e96-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270125T140000Z
+SUMMARY:Scadenza: Prüfung Antennenmasten und kleinere Wartungsarbeiten
+DESCRIPTION:Ente pubblico: SBB AG\nScadenza: 25.01.2027\, 15:00\nNel regist
+ ro: https://auftragsregister.ch/it/auftrag/e4c7adb5-e81f-4d22-a773-c4925a8
+ b2e96/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/e4
+ c7adb5-e81f-4d22-a773-c4925a8b2e96
+URL:https://auftragsregister.ch/it/auftrag/e4c7adb5-e81f-4d22-a773-c4925a8b
+ 2e96/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Prüfung Antennenmasten und kleinere Wartungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:518387d0-24b8-43a7-848e-f8e45040d035-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270203T225900Z
+SUMMARY:Scadenza: Ersatz Wasserzähler Gemeinde Seengen
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Seengen\nScadenza: 03.02.2027\
+ , 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/518387d0-24b
+ 8-43a7-848e-f8e45040d035/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/518387d0-24b8-43a7-848e-f8e45040d035
+URL:https://auftragsregister.ch/it/auftrag/518387d0-24b8-43a7-848e-f8e45040
+ d035/
+LOCATION:Seengen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatz Wasserzähler Gemeinde Seengen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

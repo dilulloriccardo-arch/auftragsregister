@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39597ed1-e90a-493c-a3ec-352ae986cc8a-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270318T225959Z
+SUMMARY:Délai de remise : Telco 2.0 - Telecom-Standardleistungen
+DESCRIPTION:Acheteur public : eOperations Schweiz AG\nDélai de remise 
+ : 18.03.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/39597ed1-e90a-493c-a3ec-352ae986cc8a/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/39597ed1-e90a-493c-a3ec-352ae
+ 986cc8a
+URL:https://auftragsregister.ch/fr/auftrag/39597ed1-e90a-493c-a3ec-352ae986
+ cc8a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Telco 2.0 - Telecom-Standardleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

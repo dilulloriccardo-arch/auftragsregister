@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4c7adb5-e81f-4d22-a773-c4925a8b2e96-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270125T140000Z
+SUMMARY:Submission deadline: Prüfung Antennenmasten und kleinere Wartungsa
+ rbeiten
+DESCRIPTION:Public buyer: SBB AG\nSubmission deadline: 25 Jan 2027\, 15:0
+ 0\nIn the register: https://auftragsregister.ch/en/auftrag/e4c7adb5-e81f-4
+ d22-a773-c4925a8b2e96/\nOfficial publication: https://www.simap.ch/en/proj
+ ect-detail/e4c7adb5-e81f-4d22-a773-c4925a8b2e96
+URL:https://auftragsregister.ch/en/auftrag/e4c7adb5-e81f-4d22-a773-c4925a8b
+ 2e96/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Prüfung Antennenmasten und kleinere Wartu
+ ngsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

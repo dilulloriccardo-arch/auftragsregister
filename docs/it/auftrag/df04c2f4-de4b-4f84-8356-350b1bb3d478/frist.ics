@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df04c2f4-de4b-4f84-8356-350b1bb3d478-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Scadenza: Remplacement des tables élévatrices du Temple du Bas à
+  Neuchâtel
+DESCRIPTION:Ente pubblico: Ville de Neuchâtel - Service du patrimoine bât
+ i\nScadenza: 25.01.2027\, 12:00\nNel registro: https://auftragsregister.ch
+ /it/auftrag/df04c2f4-de4b-4f84-8356-350b1bb3d478/\nPubblicazione ufficiale
+ : https://www.simap.ch/it/project-detail/df04c2f4-de4b-4f84-8356-350b1bb3d
+ 478
+URL:https://auftragsregister.ch/it/auftrag/df04c2f4-de4b-4f84-8356-350b1bb3
+ d478/
+LOCATION:Neuchâtel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Remplacement des tables élévatrices du Temple du Ba
+ s à Neuchâtel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

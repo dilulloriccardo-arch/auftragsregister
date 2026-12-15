@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d980aff-d32e-4a85-815b-7b360987f8d8-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270111T100000Z
+SUMMARY:Submission deadline: Freibad Sennwald_Ausschreibung_BKP 420_Umgebun
+ gsarbeiten
+DESCRIPTION:Public buyer: Politische Gemeinde Sennwald (Beck Schwimmbadbau 
+ AG)\nSubmission deadline: 11 Jan 2027\, 11:00\nIn the register: https://
+ auftragsregister.ch/en/auftrag/3d980aff-d32e-4a85-815b-7b360987f8d8/\nOffi
+ cial publication: https://www.simap.ch/en/project-detail/3d980aff-d32e-4a8
+ 5-815b-7b360987f8d8
+URL:https://auftragsregister.ch/en/auftrag/3d980aff-d32e-4a85-815b-7b360987
+ f8d8/
+LOCATION:Salez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Freibad Sennwald_Ausschreibung_BKP 420_Umg
+ ebungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

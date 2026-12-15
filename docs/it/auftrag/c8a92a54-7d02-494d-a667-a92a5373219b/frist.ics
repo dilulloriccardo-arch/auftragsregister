@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8a92a54-7d02-494d-a667-a92a5373219b-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:0
+DTSTART:20270125T110000Z
+SUMMARY:Scadenza: Werkleitungssanierung Gewerbegebiet\, Wiedlisbach
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Wiedlisbach (W+H AG)\nScadenza
+ : 25.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /c8a92a54-7d02-494d-a667-a92a5373219b/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/c8a92a54-7d02-494d-a667-a92a5373219b
+URL:https://auftragsregister.ch/it/auftrag/c8a92a54-7d02-494d-a667-a92a5373
+ 219b/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Werkleitungssanierung Gewerbegebiet\, Wiedlisbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

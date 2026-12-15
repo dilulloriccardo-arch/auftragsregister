@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:119b6677-b335-4533-b039-d4b9d64db393-frist@auftragsregister.ch
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
+DTSTART:20270205T225900Z
+SUMMARY:Eingabefrist: Ausbau Lötschberg Basistunnel - Umweltbaubegleitung 
+ LBT
+DESCRIPTION:Auftraggeber: BLS AG - Finance & SCM - Strategische Beschaffung
+ \nEingabefrist: 05.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregi
+ ster.ch/de/auftrag/119b6677-b335-4533-b039-d4b9d64db393/\nAmtliche Publika
+ tion: https://www.simap.ch/de/project-detail/119b6677-b335-4533-b039-d4b9d
+ 64db393
+URL:https://auftragsregister.ch/de/auftrag/119b6677-b335-4533-b039-d4b9d64d
+ b393/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausbau Lötschberg Basistunnel - Umweltbaubegleit
+ ung LBT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
