@@ -7197,6 +7197,9 @@ JS_WORDS = {
     "alle": ("rate_flag", "per_firm", "fx_amount", "not_published"),
     # the home's map read-out (step 4); dec: the decimal sign of the language; the 'neu' badge's words (fix round 6:
     # from /stand.js, the home is the only page that has the badge)
+    # the waitlist test of the paid plans (js/piani.js, 15.12.2026)
+    "piani": ("pz_soon", "pz_b_h", "pz_b_t", "pz_b_p", "pz_b_s", "pz_v_h", "pz_v_t", "pz_v_p", "pz_v_s", "pz_btn",
+              "pz_ok", "pz_mail", "pz_note"),
     "home": ("map_rank", "map_share", "map_lit", "open_1", "open_n", "dec", "map_go", "new_today", "new_today_1",
              "new_yday", "new_yday_1"),
 }
@@ -7237,7 +7240,7 @@ def js_module(name: str) -> str:
     return src.replace("__L__", json.dumps(words, ensure_ascii=False, separators=(",", ":")), 1)
 
 
-JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle")
+JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle", "piani")
 JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
                        + (JS_DIR / "stand.js").read_bytes()).hexdigest()[:8]
           if (JS_DIR / "stand.js").exists() else "0"]

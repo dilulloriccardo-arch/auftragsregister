@@ -571,4 +571,6 @@
   A = window.AR;
   A.oc = counts();
   later();
+  // the waitlist of the paid plans (15.12.2026): a company page and the alert page only
+  if (/\/(unternehmen\/[^/]+|ausschreibungen\/abo)\/$/.test(location.pathname)) load('piani');
 })();
