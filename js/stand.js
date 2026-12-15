@@ -571,4 +571,7 @@
   A = window.AR;
   A.oc = counts();
   later();
+  // the waitlist of the paid plans (15.12.2026): a company page and the alert page only, and only once
+  // genera.PIANI is on (D.pz; off until EFG's written yes)
+  if (D.pz && /\/(unternehmen\/[^/]+|ausschreibungen\/abo)\/$/.test(location.pathname)) load('piani');
 })();
