@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ac5329f-0651-49f0-a3fe-895e90a507a9-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Submission deadline: EBP-711 KVA Ersatz Seitenwände Feuerraum
+DESCRIPTION:Public buyer: Energie Wasser Bern\nSubmission deadline: 25 Jan
+  2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/1a
+ c5329f-0651-49f0-a3fe-895e90a507a9/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/1ac5329f-0651-49f0-a3fe-895e90a507a9
+URL:https://auftragsregister.ch/en/auftrag/1ac5329f-0651-49f0-a3fe-895e90a5
+ 07a9/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: EBP-711 KVA Ersatz Seitenwände Feuerraum
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

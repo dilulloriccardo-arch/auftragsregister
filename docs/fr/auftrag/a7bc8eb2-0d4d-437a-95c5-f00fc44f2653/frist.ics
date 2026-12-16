@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7bc8eb2-0d4d-437a-95c5-f00fc44f2653-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Délai de remise : VS Stöckacker\, Gesamtsanierung\, 221.0 Fenst
+ er in Holz
+DESCRIPTION:Acheteur public : Fachstelle Beschaffungswesen Stadt Bern\nD
+ élai de remise : 11.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/a7bc8eb2-0d4d-437a-95c5-f00fc44f2653/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/a7bc8eb2-0d
+ 4d-437a-95c5-f00fc44f2653
+URL:https://auftragsregister.ch/fr/auftrag/a7bc8eb2-0d4d-437a-95c5-f00fc44f
+ 2653/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : VS Stöckacker\, Gesamtsanierung\, 221.0 F
+ enster in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

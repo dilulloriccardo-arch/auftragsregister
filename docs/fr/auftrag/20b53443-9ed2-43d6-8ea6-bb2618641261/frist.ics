@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20b53443-9ed2-43d6-8ea6-bb2618641261-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270124T225900Z
+SUMMARY:Délai de remise : Äussere Bekleidung in Holz
+DESCRIPTION:Acheteur public : Gemeindeverwaltung Horw\nDélai de remise
+  : 24.01.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/20b53443-9ed2-43d6-8ea6-bb2618641261/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/20b53443-9ed2-43d6-8ea6-bb
+ 2618641261
+URL:https://auftragsregister.ch/fr/auftrag/20b53443-9ed2-43d6-8ea6-bb261864
+ 1261/
+LOCATION:Horw
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Äussere Bekleidung in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

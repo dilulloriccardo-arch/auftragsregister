@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0019f6cf-4a31-46ed-80ed-d66ff2399bd4-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Submission deadline: VS Stöckacker\, Gesamtsanierung\, 224 Spengle
+ r-/Bedachungsarbeiten
+DESCRIPTION:Public buyer: Fachstelle Beschaffungswesen Stadt Bern\nSubmissi
+ on deadline: 11 Feb 2027\, 16:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/0019f6cf-4a31-46ed-80ed-d66ff2399bd4/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/0019f6cf-4a31-46ed-80ed-d66ff2
+ 399bd4
+URL:https://auftragsregister.ch/en/auftrag/0019f6cf-4a31-46ed-80ed-d66ff239
+ 9bd4/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: VS Stöckacker\, Gesamtsanierung\, 224 Spe
+ ngler-/Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

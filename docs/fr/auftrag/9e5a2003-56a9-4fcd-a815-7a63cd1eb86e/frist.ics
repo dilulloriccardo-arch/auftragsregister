@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e5a2003-56a9-4fcd-a815-7a63cd1eb86e-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Délai de remise : Gränichen\, FutureLIEBEGG - Campus\, CFC 201 
+ Travaux de terrassement\, de démolition et de démontage
+DESCRIPTION:Acheteur public : Kanton Aargau\, Departement Finanzen und Re
+ ssourcen\, Immobilien Aargau\nDélai de remise : 28.01.2027\, 16 h 0
+ 0\nDans le registre : https://auftragsregister.ch/fr/auftrag/9e5a2003-56
+ a9-4fcd-a815-7a63cd1eb86e/\nPublication officielle : https://www.simap.c
+ h/fr/project-detail/9e5a2003-56a9-4fcd-a815-7a63cd1eb86e
+URL:https://auftragsregister.ch/fr/auftrag/9e5a2003-56a9-4fcd-a815-7a63cd1e
+ b86e/
+LOCATION:Gränichen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gränichen\, FutureLIEBEGG - Campus\, CFC 
+ 201 Travaux de terrassement\, de démolition et de démontage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

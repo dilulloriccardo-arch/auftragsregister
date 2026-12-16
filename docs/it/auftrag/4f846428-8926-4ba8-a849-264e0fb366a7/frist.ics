@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f846428-8926-4ba8-a849-264e0fb366a7-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270209T150000Z
+SUMMARY:Scadenza: Erweiterung Alterszentrum Bärenmatt: BKP 358 Gastroküch
+ e
+DESCRIPTION:Ente pubblico: HSSP AG\nScadenza: 09.02.2027\, 16:00\nNel regis
+ tro: https://auftragsregister.ch/it/auftrag/4f846428-8926-4ba8-a849-264e0f
+ b366a7/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/4
+ f846428-8926-4ba8-a849-264e0fb366a7
+URL:https://auftragsregister.ch/it/auftrag/4f846428-8926-4ba8-a849-264e0fb3
+ 66a7/
+LOCATION:Bremgarten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erweiterung Alterszentrum Bärenmatt: BKP 358 Gastrok
+ üche
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

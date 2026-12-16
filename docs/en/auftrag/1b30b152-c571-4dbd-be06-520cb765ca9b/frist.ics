@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b30b152-c571-4dbd-be06-520cb765ca9b-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270212T110000Z
+SUMMARY:Submission deadline: Neubau Verwaltungsgebäude Tafers FR - BKP 23 
+ Elektroanlagen
+DESCRIPTION:Public buyer: Gemeinde Tafers\nSubmission deadline: 12 Feb 20
+ 27\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/1b30b1
+ 52-c571-4dbd-be06-520cb765ca9b/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/1b30b152-c571-4dbd-be06-520cb765ca9b
+URL:https://auftragsregister.ch/en/auftrag/1b30b152-c571-4dbd-be06-520cb765
+ ca9b/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Verwaltungsgebäude Tafers FR - BKP
+  23 Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

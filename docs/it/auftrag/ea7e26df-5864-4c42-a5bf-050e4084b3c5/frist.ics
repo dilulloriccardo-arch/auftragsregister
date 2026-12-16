@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea7e26df-5864-4c42-a5bf-050e4084b3c5-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270122T100000Z
+SUMMARY:Scadenza: Av. Jurigoz - travaux de renouvellement réseaux enterré
+ s
+DESCRIPTION:Ente pubblico: Ville de Lausanne – SE - Service de l’eau (E
+ AU) - Réseaux\nScadenza: 22.01.2027\, 11:00\nNel registro: https://auftra
+ gsregister.ch/it/auftrag/ea7e26df-5864-4c42-a5bf-050e4084b3c5/\nPubblicazi
+ one ufficiale: https://www.simap.ch/it/project-detail/ea7e26df-5864-4c42-a
+ 5bf-050e4084b3c5
+URL:https://auftragsregister.ch/it/auftrag/ea7e26df-5864-4c42-a5bf-050e4084
+ b3c5/
+LOCATION:Avenue de Jurigoz - Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Av. Jurigoz - travaux de renouvellement réseaux ente
+ rrés
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

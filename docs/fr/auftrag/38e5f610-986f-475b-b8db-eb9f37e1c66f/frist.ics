@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38e5f610-986f-475b-b8db-eb9f37e1c66f-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Délai de remise : Transformation de la gare de Vernayaz
+DESCRIPTION:Acheteur public : Achats - TMR SA\nDélai de remise : 15.02
+ .2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/38e5f610-986f-475b-b8db-eb9f37e1c66f/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/38e5f610-986f-475b-b8db-eb9f37e1c66f
+URL:https://auftragsregister.ch/fr/auftrag/38e5f610-986f-475b-b8db-eb9f37e1
+ c66f/
+LOCATION:Vernayaz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Transformation de la gare de Vernayaz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

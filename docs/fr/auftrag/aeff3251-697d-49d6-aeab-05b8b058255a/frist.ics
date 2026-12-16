@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeff3251-697d-49d6-aeab-05b8b058255a-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Délai de remise : Security Operations Center
+DESCRIPTION:Acheteur public : Kantonsspital Baden\nDélai de remise : 1
+ 2.01.2027\nDans le registre : https://auftragsregister.ch/fr/auftrag/aef
+ f3251-697d-49d6-aeab-05b8b058255a/\nPublication officielle : https://www
+ .simap.ch/fr/project-detail/aeff3251-697d-49d6-aeab-05b8b058255a
+URL:https://auftragsregister.ch/fr/auftrag/aeff3251-697d-49d6-aeab-05b8b058
+ 255a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Security Operations Center
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

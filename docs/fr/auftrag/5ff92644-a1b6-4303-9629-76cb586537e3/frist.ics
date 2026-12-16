@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ff92644-a1b6-4303-9629-76cb586537e3-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270218T100000Z
+SUMMARY:Délai de remise : ITSMnext
+DESCRIPTION:Acheteur public : HOCH Health Ostschweiz\, Departement IT\nD
+ élai de remise : 18.02.2027\, 11 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/5ff92644-a1b6-4303-9629-76cb586537e3/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/5ff92644-a1
+ b6-4303-9629-76cb586537e3
+URL:https://auftragsregister.ch/fr/auftrag/5ff92644-a1b6-4303-9629-76cb5865
+ 37e3/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ITSMnext
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

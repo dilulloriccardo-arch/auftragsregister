@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0f70903-6e00-4e6a-99ac-6c68b5c7b609-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270216T140000Z
+SUMMARY:Scadenza: Rahmenvertrag Überspannungsableiter für 16.7 - 50Hz / 1
+ 5 - 132kV
+DESCRIPTION:Ente pubblico: SBB CFF FFS Infra-Energie\nScadenza: 16.02.2027\
+ , 15:00\nNel registro: https://auftragsregister.ch/it/auftrag/a0f70903-6e0
+ 0-4e6a-99ac-6c68b5c7b609/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/a0f70903-6e00-4e6a-99ac-6c68b5c7b609
+URL:https://auftragsregister.ch/it/auftrag/a0f70903-6e00-4e6a-99ac-6c68b5c7
+ b609/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenvertrag Überspannungsableiter für 16.7 - 50Hz
+  / 15 - 132kV
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4998c164-839b-4f22-979f-8e3d23cc8443-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270129T080000Z
+SUMMARY:Scadenza: IWB\, TBA Tiefbauarbeiten Karl Jaspers-Allee MP 3328
+DESCRIPTION:Ente pubblico: IWB Industrielle Werke Basel\nScadenza: 29.01.20
+ 27\, 09:00\nNel registro: https://auftragsregister.ch/it/auftrag/4998c164-
+ 839b-4f22-979f-8e3d23cc8443/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/4998c164-839b-4f22-979f-8e3d23cc8443
+URL:https://auftragsregister.ch/it/auftrag/4998c164-839b-4f22-979f-8e3d23cc
+ 8443/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: IWB\, TBA Tiefbauarbeiten Karl Jaspers-Allee MP 3328
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

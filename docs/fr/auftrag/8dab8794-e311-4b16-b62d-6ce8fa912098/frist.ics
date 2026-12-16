@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dab8794-e311-4b16-b62d-6ce8fa912098-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Délai de remise : Natursteinarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Flawil\nDélai de remise : 18.01
+ .2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/8dab8794-e311-4b16-b62d-6ce8fa912098/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/8dab8794-e311-4b16-b62d-6ce8fa912098
+URL:https://auftragsregister.ch/fr/auftrag/8dab8794-e311-4b16-b62d-6ce8fa91
+ 2098/
+LOCATION:Flawil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Natursteinarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

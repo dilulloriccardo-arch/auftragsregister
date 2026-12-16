@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73177ffa-0214-43d5-93df-8fa0910b3a1d-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270128T150008Z
+SUMMARY:Eingabefrist: Gränichen\, FutureLIEBEGG - Campus\, BKP 159 Werklei
+ tungen
+DESCRIPTION:Auftraggeber: Kanton Aargau\, Departement Finanzen und Ressourc
+ en\, Immobilien Aargau\nEingabefrist: 28.01.2027\, 16.00 Uhr\nIm Register
+ : https://auftragsregister.ch/de/auftrag/73177ffa-0214-43d5-93df-8fa0910b3
+ a1d/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/73177ff
+ a-0214-43d5-93df-8fa0910b3a1d
+URL:https://auftragsregister.ch/de/auftrag/73177ffa-0214-43d5-93df-8fa0910b
+ 3a1d/
+LOCATION:Gränichen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Gränichen\, FutureLIEBEGG - Campus\, BKP 159 Wer
+ kleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

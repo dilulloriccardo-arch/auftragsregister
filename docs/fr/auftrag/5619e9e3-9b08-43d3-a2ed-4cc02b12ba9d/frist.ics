@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5619e9e3-9b08-43d3-a2ed-4cc02b12ba9d-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270125T160000Z
+SUMMARY:Délai de remise : Aussensanierung Reformierte Kirche Kloten
+DESCRIPTION:Acheteur public : Reformierte Kirche Kloten (Streiff Architek
+ ten GmbH)\nDélai de remise : 25.01.2027\, 17 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/5619e9e3-9b08-43d3-a2ed-4cc02b
+ 12ba9d/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /5619e9e3-9b08-43d3-a2ed-4cc02b12ba9d
+URL:https://auftragsregister.ch/fr/auftrag/5619e9e3-9b08-43d3-a2ed-4cc02b12
+ ba9d/
+LOCATION:Kloten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Aussensanierung Reformierte Kirche Kloten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

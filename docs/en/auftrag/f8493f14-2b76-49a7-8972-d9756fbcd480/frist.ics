@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8493f14-2b76-49a7-8972-d9756fbcd480-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270302T150000Z
+SUMMARY:Submission deadline: Framework Agreement for the Manufacture of Ove
+ rhead Contact Line Masts
+DESCRIPTION:Public buyer: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nSu
+ bmission deadline: 2 Mar 2027\, 16:00\nIn the register: https://auftrags
+ register.ch/en/auftrag/f8493f14-2b76-49a7-8972-d9756fbcd480/\nOfficial pub
+ lication: https://www.simap.ch/en/project-detail/f8493f14-2b76-49a7-8972-d
+ 9756fbcd480
+URL:https://auftragsregister.ch/en/auftrag/f8493f14-2b76-49a7-8972-d9756fbc
+ d480/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Framework Agreement for the Manufacture of
+  Overhead Contact Line Masts
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

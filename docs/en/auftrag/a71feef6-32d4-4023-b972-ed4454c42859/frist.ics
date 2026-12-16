@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a71feef6-32d4-4023-b972-ed4454c42859-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erweiteru
+ ng Berufsfachschule: 261 Aufzüge
+DESCRIPTION:Public buyer: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nSubmission deadline: 10 Feb 2027\, 23:59\nIn the register: htt
+ ps://auftragsregister.ch/en/auftrag/a71feef6-32d4-4023-b972-ed4454c42859/\
+ nOfficial publication: https://www.simap.ch/en/project-detail/a71feef6-32d
+ 4-4023-b972-ed4454c42859
+URL:https://auftragsregister.ch/en/auftrag/a71feef6-32d4-4023-b972-ed4454c4
+ 2859/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erwei
+ terung Berufsfachschule: 261 Aufzüge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd5fe956-3897-46cc-9d15-a796cbf997f7-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Scadenza: Rénovation globale du Casino Théâtre (2390TI) peinture
+ s intérieure et extérieure
+DESCRIPTION:Ente pubblico: Unité soumissions - Département de l'aménagem
+ ent\, des constructions et de la mobilité (DACM) de la Ville de Genève\n
+ Scadenza: 10.02.2027\, 11:00\nNel registro: https://auftragsregister.ch/it
+ /auftrag/fd5fe956-3897-46cc-9d15-a796cbf997f7/\nPubblicazione ufficiale: h
+ ttps://www.simap.ch/it/project-detail/fd5fe956-3897-46cc-9d15-a796cbf997f7
+URL:https://auftragsregister.ch/it/auftrag/fd5fe956-3897-46cc-9d15-a796cbf9
+ 97f7/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rénovation globale du Casino Théâtre (2390TI) pein
+ tures intérieure et extérieure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

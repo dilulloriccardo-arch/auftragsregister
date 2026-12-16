@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8493f14-2b76-49a7-8972-d9756fbcd480-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270302T150000Z
+SUMMARY:Scadenza: Rahmenvertrag Herstellung Fahrleitungsmasten
+DESCRIPTION:Ente pubblico: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nS
+ cadenza: 02.03.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/
+ auftrag/f8493f14-2b76-49a7-8972-d9756fbcd480/\nPubblicazione ufficiale: ht
+ tps://www.simap.ch/it/project-detail/f8493f14-2b76-49a7-8972-d9756fbcd480
+URL:https://auftragsregister.ch/it/auftrag/f8493f14-2b76-49a7-8972-d9756fbc
+ d480/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenvertrag Herstellung Fahrleitungsmasten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8eb22f01-f77f-4cf4-bb5f-44cb1e8668e7-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Scadenza: Via Principala\, Strassensanierung 2027\, Verkehrskonzept
+DESCRIPTION:Ente pubblico: Gemeinde Laax\nScadenza: 03.02.2027\nNel registr
+ o: https://auftragsregister.ch/it/auftrag/8eb22f01-f77f-4cf4-bb5f-44cb1e86
+ 68e7/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/8eb
+ 22f01-f77f-4cf4-bb5f-44cb1e8668e7
+URL:https://auftragsregister.ch/it/auftrag/8eb22f01-f77f-4cf4-bb5f-44cb1e86
+ 68e7/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Via Principala\, Strassensanierung 2027\, Verkehrskon
+ zept
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

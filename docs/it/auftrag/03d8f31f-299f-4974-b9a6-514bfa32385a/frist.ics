@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03d8f31f-299f-4974-b9a6-514bfa32385a-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Berufsfa
+ chschule: 214.1 Zimmerarbeiten
+DESCRIPTION:Ente pubblico: Amt für Grundstücke und Gebäude des Kantons B
+ ern (AGG)\nScadenza: 09.02.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/03d8f31f-299f-4974-b9a6-514bfa32385a/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/03d8f31f-299f-4974-b9a6-5
+ 14bfa32385a
+URL:https://auftragsregister.ch/it/auftrag/03d8f31f-299f-4974-b9a6-514bfa32
+ 385a/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Beru
+ fsfachschule: 214.1 Zimmerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

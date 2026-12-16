@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55f6cea8-5101-43a3-b66a-6067eafd530b-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erweiteru
+ ng Berufsfachschule: 909 Aulabestuhlung
+DESCRIPTION:Public buyer: Amt für Grundstücke und Gebäude des Kantons Be
+ rn (AGG)\nSubmission deadline: 9 Feb 2027\, 23:59\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/55f6cea8-5101-43a3-b66a-6067eafd530b/\n
+ Official publication: https://www.simap.ch/en/project-detail/55f6cea8-5101
+ -43a3-b66a-6067eafd530b
+URL:https://auftragsregister.ch/en/auftrag/55f6cea8-5101-43a3-b66a-6067eafd
+ 530b/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 16.0249 - Langenthal\, Sanierung und Erwei
+ terung Berufsfachschule: 909 Aulabestuhlung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

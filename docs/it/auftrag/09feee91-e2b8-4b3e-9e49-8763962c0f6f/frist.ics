@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09feee91-e2b8-4b3e-9e49-8763962c0f6f-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Scadenza: Instandsetzung SBB-Überführung Rheinaustrasse\, Buchs
+DESCRIPTION:Ente pubblico: Stadt Buchs\nScadenza: 05.02.2027\nNel registro:
+  https://auftragsregister.ch/it/auftrag/09feee91-e2b8-4b3e-9e49-8763962c0f
+ 6f/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/09fee
+ e91-e2b8-4b3e-9e49-8763962c0f6f
+URL:https://auftragsregister.ch/it/auftrag/09feee91-e2b8-4b3e-9e49-8763962c
+ 0f6f/
+LOCATION:Buchs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Instandsetzung SBB-Überführung Rheinaustrasse\, Buc
+ hs
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

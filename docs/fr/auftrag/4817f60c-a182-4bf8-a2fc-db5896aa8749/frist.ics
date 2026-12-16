@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4817f60c-a182-4bf8-a2fc-db5896aa8749-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Délai de remise : Trin: Unterführung Felsbach
+DESCRIPTION:Acheteur public : Gemeinde Trin (Grünenfelder und Partner AG
+ )\nDélai de remise : 18.01.2027\, 23 h 59\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/4817f60c-a182-4bf8-a2fc-db5896aa8749/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/4817f60
+ c-a182-4bf8-a2fc-db5896aa8749
+URL:https://auftragsregister.ch/fr/auftrag/4817f60c-a182-4bf8-a2fc-db5896aa
+ 8749/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Trin: Unterführung Felsbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

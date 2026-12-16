@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4db7c8bd-9a50-4479-8d4e-c438f7d8b4ff-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Scadenza: Gränichen\, FutureLIEBEGG - Campus\, BKP 811 Trafostatio
+ n (Elektro)
+DESCRIPTION:Ente pubblico: Kanton Aargau\, Departement Finanzen und Ressour
+ cen\, Immobilien Aargau\nScadenza: 28.01.2027\, 16:00\nNel registro: https
+ ://auftragsregister.ch/it/auftrag/4db7c8bd-9a50-4479-8d4e-c438f7d8b4ff/\nP
+ ubblicazione ufficiale: https://www.simap.ch/it/project-detail/4db7c8bd-9a
+ 50-4479-8d4e-c438f7d8b4ff
+URL:https://auftragsregister.ch/it/auftrag/4db7c8bd-9a50-4479-8d4e-c438f7d8
+ b4ff/
+LOCATION:Gränichen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Gränichen\, FutureLIEBEGG - Campus\, BKP 811 Trafost
+ ation (Elektro)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

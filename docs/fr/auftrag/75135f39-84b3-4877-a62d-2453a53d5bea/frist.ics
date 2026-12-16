@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75135f39-84b3-4877-a62d-2453a53d5bea-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Délai de remise : RBS Bus Depot Worblaufen\, Umbau und Erweiteru
+ ng (BKP 271 Travaux de plâtrerie et de peinture TP1/TP3)
+DESCRIPTION:Acheteur public : Regionalverkehr Bern-Solothurn AG RBS\nDél
+ ai de remise : 12.02.2027\, 16 h 00\nDans le registre : https://au
+ ftragsregister.ch/fr/auftrag/75135f39-84b3-4877-a62d-2453a53d5bea/\nPublic
+ ation officielle : https://www.simap.ch/fr/project-detail/75135f39-84b3-
+ 4877-a62d-2453a53d5bea
+URL:https://auftragsregister.ch/fr/auftrag/75135f39-84b3-4877-a62d-2453a53d
+ 5bea/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : RBS Bus Depot Worblaufen\, Umbau und Erwei
+ terung (BKP 271 Travaux de plâtrerie et de peinture TP1/TP3)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

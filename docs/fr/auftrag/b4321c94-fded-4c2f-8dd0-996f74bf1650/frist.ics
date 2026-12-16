@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4321c94-fded-4c2f-8dd0-996f74bf1650-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Délai de remise : MP-260026\, N01/52 UPlaNS Wil – Gossau Assis
+ tance au maître d’ouvrage (AMO)
+DESCRIPTION:Acheteur public : Bundesamt für Strassen ASTRA - Filiale Win
+ terthur\nDélai de remise : 15.02.2027\, 23 h 59\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/b4321c94-fded-4c2f-8dd0-996f74
+ bf1650/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /b4321c94-fded-4c2f-8dd0-996f74bf1650
+URL:https://auftragsregister.ch/fr/auftrag/b4321c94-fded-4c2f-8dd0-996f74bf
+ 1650/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : MP-260026\, N01/52 UPlaNS Wil – Gossau A
+ ssistance au maître d’ouvrage (AMO)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

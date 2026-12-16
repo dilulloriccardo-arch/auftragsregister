@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4321c94-fded-4c2f-8dd0-996f74bf1650-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Submission deadline: MP-260026\, N01/52 UPlaNS Wil – Gossau Bauhe
+ rrenunterstützung (BHU)
+DESCRIPTION:Public buyer: Bundesamt für Strassen ASTRA - Filiale Winterthu
+ r\nSubmission deadline: 15 Feb 2027\, 23:59\nIn the register: https://au
+ ftragsregister.ch/en/auftrag/b4321c94-fded-4c2f-8dd0-996f74bf1650/\nOffici
+ al publication: https://www.simap.ch/en/project-detail/b4321c94-fded-4c2f-
+ 8dd0-996f74bf1650
+URL:https://auftragsregister.ch/en/auftrag/b4321c94-fded-4c2f-8dd0-996f74bf
+ 1650/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: MP-260026\, N01/52 UPlaNS Wil – Gossau B
+ auherrenunterstützung (BHU)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38e5f610-986f-475b-b8db-eb9f37e1c66f-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Submission deadline: Transformation de la gare de Vernayaz
+DESCRIPTION:Public buyer: Achats - TMR SA\nSubmission deadline: 15 Feb 20
+ 27\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/38e5f6
+ 10-986f-475b-b8db-eb9f37e1c66f/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/38e5f610-986f-475b-b8db-eb9f37e1c66f
+URL:https://auftragsregister.ch/en/auftrag/38e5f610-986f-475b-b8db-eb9f37e1
+ c66f/
+LOCATION:Vernayaz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Transformation de la gare de Vernayaz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

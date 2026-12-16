@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09feee91-e2b8-4b3e-9e49-8763962c0f6f-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Délai de remise : Instandsetzung SBB-Überführung Rheinaustrass
+ e\, Buchs
+DESCRIPTION:Acheteur public : Stadt Buchs\nDélai de remise : 05.02.202
+ 7\nDans le registre : https://auftragsregister.ch/fr/auftrag/09feee91-e2
+ b8-4b3e-9e49-8763962c0f6f/\nPublication officielle : https://www.simap.c
+ h/fr/project-detail/09feee91-e2b8-4b3e-9e49-8763962c0f6f
+URL:https://auftragsregister.ch/fr/auftrag/09feee91-e2b8-4b3e-9e49-8763962c
+ 0f6f/
+LOCATION:Buchs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Instandsetzung SBB-Überführung Rheinaust
+ rasse\, Buchs
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

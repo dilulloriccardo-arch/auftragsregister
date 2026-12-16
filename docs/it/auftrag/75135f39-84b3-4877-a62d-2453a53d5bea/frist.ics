@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75135f39-84b3-4877-a62d-2453a53d5bea-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Scadenza: RBS Bus Depot Worblaufen\, Umbau und Erweiterung (BKP 271
+  Gipser- und Malerarbeiten TP1+TP3)
+DESCRIPTION:Ente pubblico: Regionalverkehr Bern-Solothurn AG RBS\nScadenza:
+  12.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/
+ 75135f39-84b3-4877-a62d-2453a53d5bea/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/75135f39-84b3-4877-a62d-2453a53d5bea
+URL:https://auftragsregister.ch/it/auftrag/75135f39-84b3-4877-a62d-2453a53d
+ 5bea/
+LOCATION:Worblaufen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: RBS Bus Depot Worblaufen\, Umbau und Erweiterung (BKP
+  271 Gipser- und Malerarbeiten TP1+TP3)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

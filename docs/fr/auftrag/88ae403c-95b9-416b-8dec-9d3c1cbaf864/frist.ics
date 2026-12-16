@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88ae403c-95b9-416b-8dec-9d3c1cbaf864-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270209T150000Z
+SUMMARY:Délai de remise : Erweiterung Alterszentrum Bärenmatt: BKP 346 
+ Gewerbliche Kälteanlage
+DESCRIPTION:Acheteur public : HSSP AG\nDélai de remise : 09.02.2027\, 
+ 16 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/8
+ 8ae403c-95b9-416b-8dec-9d3c1cbaf864/\nPublication officielle : https://w
+ ww.simap.ch/fr/project-detail/88ae403c-95b9-416b-8dec-9d3c1cbaf864
+URL:https://auftragsregister.ch/fr/auftrag/88ae403c-95b9-416b-8dec-9d3c1cba
+ f864/
+LOCATION:Bremgarten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erweiterung Alterszentrum Bärenmatt: BKP 
+ 346 Gewerbliche Kälteanlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

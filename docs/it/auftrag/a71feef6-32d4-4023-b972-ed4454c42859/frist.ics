@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a71feef6-32d4-4023-b972-ed4454c42859-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Berufsfa
+ chschule: 261 Aufzüge
+DESCRIPTION:Ente pubblico: Amt für Grundstücke und Gebäude des Kantons B
+ ern (AGG)\nScadenza: 10.02.2027\, 23:59\nNel registro: https://auftragsreg
+ ister.ch/it/auftrag/a71feef6-32d4-4023-b972-ed4454c42859/\nPubblicazione u
+ fficiale: https://www.simap.ch/it/project-detail/a71feef6-32d4-4023-b972-e
+ d4454c42859
+URL:https://auftragsregister.ch/it/auftrag/a71feef6-32d4-4023-b972-ed4454c4
+ 2859/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 16.0249 - Langenthal\, Sanierung und Erweiterung Beru
+ fsfachschule: 261 Aufzüge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

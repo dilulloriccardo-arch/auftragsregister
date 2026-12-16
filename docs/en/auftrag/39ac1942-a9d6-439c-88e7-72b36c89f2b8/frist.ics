@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39ac1942-a9d6-439c-88e7-72b36c89f2b8-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:1
+DTSTART:20270224T150000Z
+SUMMARY:Submission deadline: Campus Horw\, Realisierung Erneuerung und Erwe
+ iterung BKP 201 Tiefbau inkl. Aushub\, Baustelleninstallation
+DESCRIPTION:Public buyer: Kanton Luzern\, Dienststelle Immobilien\nSubmissi
+ on deadline: 24 Feb 2027\, 16:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/39ac1942-a9d6-439c-88e7-72b36c89f2b8/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/39ac1942-a9d6-439c-88e7-72b36c
+ 89f2b8
+URL:https://auftragsregister.ch/en/auftrag/39ac1942-a9d6-439c-88e7-72b36c89
+ f2b8/
+LOCATION:Horw
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Campus Horw\, Realisierung Erneuerung und 
+ Erweiterung BKP 201 Tiefbau inkl. Aushub\, Baustelleninstallation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

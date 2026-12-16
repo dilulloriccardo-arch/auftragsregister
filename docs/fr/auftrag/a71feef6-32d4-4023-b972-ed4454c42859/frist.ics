@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a71feef6-32d4-4023-b972-ed4454c42859-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Délai de remise : 16.0249 - Langenthal\, rénovation et extensio
+ n de l’école professionnelle : 261 ascenseurs
+DESCRIPTION:Acheteur public : Amt für Grundstücke und Gebäude des Kant
+ ons Bern (AGG)\nDélai de remise : 10.02.2027\, 23 h 59\nDans le reg
+ istre : https://auftragsregister.ch/fr/auftrag/a71feef6-32d4-4023-b972-e
+ d4454c42859/\nPublication officielle : https://www.simap.ch/fr/project-d
+ etail/a71feef6-32d4-4023-b972-ed4454c42859
+URL:https://auftragsregister.ch/fr/auftrag/a71feef6-32d4-4023-b972-ed4454c4
+ 2859/
+LOCATION:Langenthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 16.0249 - Langenthal\, rénovation et exte
+ nsion de l’école professionnelle : 261 ascenseurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

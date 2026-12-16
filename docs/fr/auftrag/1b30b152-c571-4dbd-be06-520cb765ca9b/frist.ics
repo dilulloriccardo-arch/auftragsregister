@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b30b152-c571-4dbd-be06-520cb765ca9b-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270212T110000Z
+SUMMARY:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP 23 
+ Elektroanlagen
+DESCRIPTION:Acheteur public : Gemeinde Tafers\nDélai de remise : 12.02
+ .2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/1b30b152-c571-4dbd-be06-520cb765ca9b/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/1b30b152-c571-4dbd-be06-520cb765ca9b
+URL:https://auftragsregister.ch/fr/auftrag/1b30b152-c571-4dbd-be06-520cb765
+ ca9b/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP
+  23 Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

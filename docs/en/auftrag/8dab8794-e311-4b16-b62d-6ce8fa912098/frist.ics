@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dab8794-e311-4b16-b62d-6ce8fa912098-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270118T150000Z
+SUMMARY:Submission deadline: Natursteinarbeiten
+DESCRIPTION:Public buyer: Gemeinde Flawil\nSubmission deadline: 18 Jan 20
+ 27\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/8dab87
+ 94-e311-4b16-b62d-6ce8fa912098/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/8dab8794-e311-4b16-b62d-6ce8fa912098
+URL:https://auftragsregister.ch/en/auftrag/8dab8794-e311-4b16-b62d-6ce8fa91
+ 2098/
+LOCATION:Flawil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Natursteinarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

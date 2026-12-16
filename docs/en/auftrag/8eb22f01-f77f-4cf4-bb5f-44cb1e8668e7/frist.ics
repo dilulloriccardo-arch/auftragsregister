@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8eb22f01-f77f-4cf4-bb5f-44cb1e8668e7-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Submission deadline: Via Principala\, Strassensanierung 2027\, Verk
+ ehrskonzept
+DESCRIPTION:Public buyer: Gemeinde Laax\nSubmission deadline: 3 Feb 2027\
+ nIn the register: https://auftragsregister.ch/en/auftrag/8eb22f01-f77f-4cf
+ 4-bb5f-44cb1e8668e7/\nOfficial publication: https://www.simap.ch/en/projec
+ t-detail/8eb22f01-f77f-4cf4-bb5f-44cb1e8668e7
+URL:https://auftragsregister.ch/en/auftrag/8eb22f01-f77f-4cf4-bb5f-44cb1e86
+ 68e7/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Via Principala\, Strassensanierung 2027\, 
+ Verkehrskonzept
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

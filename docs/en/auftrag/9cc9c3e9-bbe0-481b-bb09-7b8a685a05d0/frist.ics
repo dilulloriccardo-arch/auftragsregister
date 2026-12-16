@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cc9c3e9-bbe0-481b-bb09-7b8a685a05d0-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Submission deadline: Gesamtsanierung Oberstufe Stammheim\, Untersta
+ mmheim
+DESCRIPTION:Public buyer: Gemeinde Stammheim (Meyerstegemann Architekten AG
+ )\nSubmission deadline: 22 Jan 2027\nIn the register: https://auftragsre
+ gister.ch/en/auftrag/9cc9c3e9-bbe0-481b-bb09-7b8a685a05d0/\nOfficial publi
+ cation: https://www.simap.ch/en/project-detail/9cc9c3e9-bbe0-481b-bb09-7b8
+ a685a05d0
+URL:https://auftragsregister.ch/en/auftrag/9cc9c3e9-bbe0-481b-bb09-7b8a685a
+ 05d0/
+LOCATION:Unterstammheim
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gesamtsanierung Oberstufe Stammheim\, Unte
+ rstammheim
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

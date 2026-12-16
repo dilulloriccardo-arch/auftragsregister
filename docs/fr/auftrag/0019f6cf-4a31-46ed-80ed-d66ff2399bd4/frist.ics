@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0019f6cf-4a31-46ed-80ed-d66ff2399bd4-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Délai de remise : VS Stöckacker\, Gesamtsanierung\, 224 Spengle
+ r-/Bedachungsarbeiten
+DESCRIPTION:Acheteur public : Fachstelle Beschaffungswesen Stadt Bern\nD
+ élai de remise : 11.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/0019f6cf-4a31-46ed-80ed-d66ff2399bd4/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/0019f6cf-4a
+ 31-46ed-80ed-d66ff2399bd4
+URL:https://auftragsregister.ch/fr/auftrag/0019f6cf-4a31-46ed-80ed-d66ff239
+ 9bd4/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : VS Stöckacker\, Gesamtsanierung\, 224 Spe
+ ngler-/Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

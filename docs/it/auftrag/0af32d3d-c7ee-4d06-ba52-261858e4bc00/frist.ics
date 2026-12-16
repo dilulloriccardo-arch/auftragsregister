@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0af32d3d-c7ee-4d06-ba52-261858e4bc00-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Scadenza: Miete von Apple iPads und MacBooks für die Schule Hinwil
+DESCRIPTION:Ente pubblico: Schule Hinwil\nScadenza: 05.02.2027\, 12:00\nNel
+  registro: https://auftragsregister.ch/it/auftrag/0af32d3d-c7ee-4d06-ba52-
+ 261858e4bc00/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/0af32d3d-c7ee-4d06-ba52-261858e4bc00
+URL:https://auftragsregister.ch/it/auftrag/0af32d3d-c7ee-4d06-ba52-261858e4
+ bc00/
+LOCATION:Hinwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Miete von Apple iPads und MacBooks für die Schule Hi
+ nwil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

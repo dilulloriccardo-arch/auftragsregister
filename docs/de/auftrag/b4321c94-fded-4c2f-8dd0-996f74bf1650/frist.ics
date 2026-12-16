@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4321c94-fded-4c2f-8dd0-996f74bf1650-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Eingabefrist: MP-260026\, N01/52 UPlaNS Wil – Gossau Bauherrenunt
+ erstützung (BHU)
+DESCRIPTION:Auftraggeber: Bundesamt für Strassen ASTRA - Filiale Winterthu
+ r\nEingabefrist: 15.02.2027\, 23.59 Uhr\nIm Register: https://auftragsreg
+ ister.ch/de/auftrag/b4321c94-fded-4c2f-8dd0-996f74bf1650/\nAmtliche Publik
+ ation: https://www.simap.ch/de/project-detail/b4321c94-fded-4c2f-8dd0-996f
+ 74bf1650
+URL:https://auftragsregister.ch/de/auftrag/b4321c94-fded-4c2f-8dd0-996f74bf
+ 1650/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MP-260026\, N01/52 UPlaNS Wil – Gossau Bauherre
+ nunterstützung (BHU)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

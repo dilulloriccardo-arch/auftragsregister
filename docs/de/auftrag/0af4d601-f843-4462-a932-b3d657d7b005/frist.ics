@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0af4d601-f843-4462-a932-b3d657d7b005-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270121T130000Z
+SUMMARY:Eingabefrist: Sanierung Föhrenstrasse
+DESCRIPTION:Auftraggeber: Gemeinde Hettlingen\nEingabefrist: 21.01.2027\, 1
+ 4.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/0af4d601-f8
+ 43-4462-a932-b3d657d7b005/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/0af4d601-f843-4462-a932-b3d657d7b005
+URL:https://auftragsregister.ch/de/auftrag/0af4d601-f843-4462-a932-b3d657d7
+ b005/
+LOCATION:Hettlingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Föhrenstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

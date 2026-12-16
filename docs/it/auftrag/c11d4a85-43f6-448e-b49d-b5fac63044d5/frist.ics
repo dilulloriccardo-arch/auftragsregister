@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c11d4a85-43f6-448e-b49d-b5fac63044d5-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270118T100000Z
+SUMMARY:Scadenza: Fornitura e distribuzione sacchi ufficiali per la raccolt
+ a dei rifiuti solidi urbani (RSU) per il periodo 2027 - 2030
+DESCRIPTION:Ente pubblico: Comune di Massagno\nScadenza: 18.01.2027\, 11:00
+ \nNel registro: https://auftragsregister.ch/it/auftrag/c11d4a85-43f6-448e-
+ b49d-b5fac63044d5/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/c11d4a85-43f6-448e-b49d-b5fac63044d5
+URL:https://auftragsregister.ch/it/auftrag/c11d4a85-43f6-448e-b49d-b5fac630
+ 44d5/
+LOCATION:Massagno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fornitura e distribuzione sacchi ufficiali per la rac
+ colta dei rifiuti solidi urbani (RSU) per il periodo 2027 - 2030
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

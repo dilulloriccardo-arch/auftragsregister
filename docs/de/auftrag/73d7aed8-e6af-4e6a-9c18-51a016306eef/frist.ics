@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73d7aed8-e6af-4e6a-9c18-51a016306eef-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270212T150000Z
+SUMMARY:Eingabefrist: RFQ- Angiographieanlage für Hybrid OP
+DESCRIPTION:Auftraggeber: Insel Gruppe AG\nEingabefrist: 12.02.2027\, 16.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/73d7aed8-e6af-4
+ e6a-9c18-51a016306eef/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/73d7aed8-e6af-4e6a-9c18-51a016306eef
+URL:https://auftragsregister.ch/de/auftrag/73d7aed8-e6af-4e6a-9c18-51a01630
+ 6eef/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: RFQ- Angiographieanlage für Hybrid OP
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

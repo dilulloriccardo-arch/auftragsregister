@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5e5e7ee-c360-4ba1-97bf-ee350815bb01-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Scadenza: VS Stöckacker\, Gesamtsanierung\, 231.51 Sonnenenergiean
+ lagen\, Photovoltaik
+DESCRIPTION:Ente pubblico: Fachstelle Beschaffungswesen Stadt Bern\nScadenz
+ a: 11.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/e5e5e7ee-c360-4ba1-97bf-ee350815bb01/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/e5e5e7ee-c360-4ba1-97bf-ee350815bb01
+URL:https://auftragsregister.ch/it/auftrag/e5e5e7ee-c360-4ba1-97bf-ee350815
+ bb01/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: VS Stöckacker\, Gesamtsanierung\, 231.51 Sonnenenerg
+ ieanlagen\, Photovoltaik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

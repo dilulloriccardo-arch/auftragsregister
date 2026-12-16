@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7bc8eb2-0d4d-437a-95c5-f00fc44f2653-frist@auftragsregister.ch
+DTSTAMP:20261216T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Eingabefrist: VS Stöckacker\, Gesamtsanierung\, 221.0 Fenster in H
+ olz
+DESCRIPTION:Auftraggeber: Fachstelle Beschaffungswesen Stadt Bern\nEingabef
+ rist: 11.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de
+ /auftrag/a7bc8eb2-0d4d-437a-95c5-f00fc44f2653/\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/a7bc8eb2-0d4d-437a-95c5-f00fc44f2653
+URL:https://auftragsregister.ch/de/auftrag/a7bc8eb2-0d4d-437a-95c5-f00fc44f
+ 2653/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: VS Stöckacker\, Gesamtsanierung\, 221.0 Fenster 
+ in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
