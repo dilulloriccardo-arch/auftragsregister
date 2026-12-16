@@ -7245,7 +7245,9 @@ def js_module(name: str) -> str:
     return src.replace("__L__", json.dumps(words, ensure_ascii=False, separators=(",", ":")), 1)
 
 
-JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle", "piani")
+# js/piani.js is written only while PIANI is on: off, it would count in controlla.py's 30 KB script budget
+# (15.12.2026: 31,761 bytes gzip with it, 29,556 without) without ever being loaded
+JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle") + (("piani",) if PIANI else ())
 JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
                        + (JS_DIR / "stand.js").read_bytes()).hexdigest()[:8]
           if (JS_DIR / "stand.js").exists() else "0"]
