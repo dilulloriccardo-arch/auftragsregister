@@ -1364,7 +1364,7 @@ def load() -> tuple[list, list, list]:
     return awards, opens, expired
 
 
-# A name that is an e-mail address (fix round 1: 'valentin.berclaz@eraneos.com' as the contracting authority of
+# A name that is an e-mail address (fix round 1: a person's work address as the contracting authority of
 # 37165-02, on cablex-ag's page and in the search index): a data error, never an entity of the register
 _EMAIL_NAME = re.compile(r"^\s*[\w.+-]+@[\w-]+(?:\.[\w-]+)+\s*$")
 

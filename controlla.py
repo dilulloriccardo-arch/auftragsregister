@@ -1171,7 +1171,7 @@ def person_name(name: str) -> bool:
         and any(t.casefold() in _P_FIRST for t in toks)
 
 
-# an e-mail address as the name of an entity (fix round 1: 'valentin.berclaz@eraneos.com' as a contracting
+# an e-mail address as the name of an entity (fix round 1: a person's work address as a contracting
 # authority): in a link to a company or an authority, a page's H1 or <title> or description, a table cell, a winner's
 # card, the search index, the open tenders' file, the CSV files' name columns
 _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")

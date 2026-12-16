@@ -293,7 +293,7 @@ def main() -> int:
         send_alerts()
         return 0
     changed = len(st.splitlines())
-    commit = git("-c", "user.email=dilulloriccardo@gmail.com", "-c", "user.name=Riccardo Di Lullo",
+    commit = git("-c", "user.email=272457924+dilulloriccardo-arch@users.noreply.github.com", "-c", "user.name=Riccardo Di Lullo",
                  "commit", "-q", "-m", f"Aggiornamento {datetime.date.today():%Y-%m-%d}: "
                                        f"{changed} pagine cambiate")
     if commit.returncode != 0:

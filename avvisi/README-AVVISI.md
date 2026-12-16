@@ -85,8 +85,7 @@ KANTON/BRANCHE/SPRACHE corretti → `invia_avvisi.py` ha mandato 2 e-mail (DE 6 
 con link di disiscrizione funzionante. Contatto di prova rimasto: abo@auftragsregister.ch (ZH,BE / 72 / de).
 
 ## Limiti
-- Piano Free: 300 e-mail/giorno → fino a ~250 iscritti attivi al giorno; oltre, passare al piano a pagamento
-  (solo dopo il 1.11.2026 o l'ok scritto di EFG).
+- Piano Free: 300 e-mail/giorno → fino a ~250 iscritti attivi al giorno; oltre, passare al piano a pagamento.
 - Il modulo Brevo mostra un avviso "consigliato reCAPTCHA": non attivo (il modulo del sito ha un campo honeypot).
 - Il Mac deve essere acceso: se il nightly salta, il recupero automatico (ogni 2 ore, 08-18, max 2 rilanci) lo rilancia
   finche' `dati/ultimo_ok.txt` non ha la data di oggi.
