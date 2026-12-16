@@ -1264,8 +1264,10 @@ PRIV: dict[str, dict] = {
              "API-Nutzungsbedingungen von simap.ch inhaltlich unverändert wieder. Die Bearbeitung stützt sich "
              "auf das überwiegende Interesse an der Transparenz öffentlicher Beschaffungen."),
             ("Daten über Besucherinnen und Besucher",
-             "Diese Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und bindet keine "
-             "Skripte oder Schriften von Dritten ein. Es gibt keine Benutzerkonten. Das einzige Formular ist "
+             "Diese Website setzt keine Cookies und bindet keine Schriften von Dritten ein. Um Besuche anonym zu "
+             "zählen, nutzen wir PostHog mit Servern in der EU: ohne Cookies, ohne Speicherung der IP-Adresse, "
+             "ohne Aufzeichnung von Sitzungen. Auch Klicks auf «Interessiert» zählen wir, ohne Personendaten. "
+             "Es gibt keine Benutzerkonten. Das einzige Formular ist "
              "die freiwillige Anmeldung für «Ausschreibungen per E-Mail» (siehe unten). Die Website wird über "
              "GitHub Pages ausgeliefert. Der Hosting-Anbieter kann im Betrieb technische Verbindungsdaten wie "
              "IP-Adressen in eigenen Server-Logs erfassen."),
@@ -1322,8 +1324,10 @@ PRIV: dict[str, dict] = {
              "modification de contenu, conformément aux conditions d'utilisation de l'API de simap.ch. Le "
              "traitement repose sur l'intérêt prépondérant à la transparence des marchés publics."),
             ("Données sur les visiteurs",
-             "Ce site ne dépose aucun cookie, n’utilise aucun service d’analyse ou de suivi et n’intègre aucun "
-             "script ni aucune police de caractères de tiers. Il n’y a pas de compte utilisateur. Le seul "
+             "Ce site ne dépose aucun cookie et n’intègre aucune police de caractères de tiers. Pour compter "
+             "les visites de façon anonyme, nous utilisons PostHog, avec des serveurs dans l’UE : sans cookie, "
+             "sans enregistrer l’adresse IP ni les sessions. Nous comptons aussi les clics sur « Ça "
+             "m’intéresse », sans données personnelles. Il n’y a pas de compte utilisateur. Le seul "
              "formulaire est l’inscription facultative à « Appels d’offres par e-mail » (voir ci-dessous). Le "
              "site est diffusé via GitHub Pages ; l’hébergeur peut enregistrer dans ses propres journaux des "
              "données techniques de connexion, comme les adresses IP."),
@@ -1380,8 +1384,10 @@ PRIV: dict[str, dict] = {
              "contenuto, nel rispetto delle condizioni d’uso dell’API di simap.ch. Il trattamento si fonda "
              "sull'interesse preponderante alla trasparenza degli appalti pubblici."),
             ("Dati di chi visita il sito",
-             "Questo sito non usa cookie, né servizi di analisi o di tracciamento, e non incorpora script o "
-             "font di terzi. Non ci sono account utente. L'unico modulo è l'iscrizione facoltativa a «Bandi via "
+             "Questo sito non usa cookie e non incorpora font di terzi. Per contare le visite in forma anonima "
+             "usiamo PostHog, con server nell’Unione europea: niente cookie, nessun indirizzo IP salvato, nessuna "
+             "registrazione delle sessioni. Contiamo anche i clic su «Mi interessa», senza dati personali. "
+             "Non ci sono account utente. L'unico modulo è l'iscrizione facoltativa a «Bandi via "
              "e-mail» (vedi sotto). Il sito è distribuito tramite GitHub Pages: il fornitore di hosting può "
              "registrare nei suoi log dati tecnici di connessione, come gli indirizzi IP."),
             ("Bandi via e-mail e feed RSS",
@@ -1432,8 +1438,10 @@ PRIV: dict[str, dict] = {
              "content, under the simap.ch API terms of use. The processing rests on the overriding interest in "
              "the transparency of public procurement."),
             ("Data about visitors",
-             "This site sets no cookies, uses no analytics or tracking services, and embeds no third-party "
-             "scripts or fonts. There are no user accounts. The only form is the optional subscription to "
+             "This site sets no cookies and embeds no third-party fonts. To count visits anonymously we use "
+             "PostHog, with servers in the EU: no cookies, no IP addresses stored, no session recordings. We "
+             "also count clicks on “I’m interested”, without personal data. There are no user accounts. The "
+             "only form is the optional subscription to "
              "Tenders by email (see below). The site is served through GitHub Pages; the hosting provider may "
              "record technical connection data such as IP addresses in its own server logs."),
             ("Tenders by email and RSS feeds",
