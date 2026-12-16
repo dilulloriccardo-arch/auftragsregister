@@ -74,7 +74,7 @@ POSTHOG_JS = ('!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.in
            'posthog.init("phc_Cosc98wE9WvZ5znw4Q95y3LARrgAh2vCaZJVvEx23PEX",{api_host:"https://eu.i.posthog.com",'
            'persistence:"memory",person_profiles:"identified_only",disable_session_recording:true,autocapture:false});'
            '\n')
-PIANI = False  # the waitlist boxes of the paid plans (js/piani.js): off for now
+PIANI = True  # 16.12.2026: waitlist ON in the no-price variant (owner's call); the prices come back later
 BASE = (_lines[1].strip().rstrip("/") if len(_lines) > 1 else "")
 # Every absolute URL the site declares about itself — canonical, hreflang, breadcrumb
 # item, sitemap <loc> — has to carry the base path too. Using SITE alone published

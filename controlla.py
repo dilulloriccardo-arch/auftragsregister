@@ -266,7 +266,7 @@ def _text(row: str) -> str:
 # that must work without JavaScript. Limits restated here, not imported (see above).
 SHARD_MAX = 320_000           # bytes of one search shard
 DATA_MAX = 6_000_000          # /daten/offen.json, /daten/suche/, /daten/kb/, /daten/abo-rate.json together
-JS_MAX_GZ = 30_000            # /stand.js and /js/*.js together but the home's, gzip -9 (fix round 1: 25 -> 30 KB)
+JS_MAX_GZ = 33_000            # /stand.js and /js/*.js together but the home's, gzip -9 (fix round 1: 25 -> 30 KB; 16.12.2026: 30 -> 33 KB for js/piani.js, the waitlist now on)
 HOME_JS_MAX_GZ = 12_000       # /js/home.js alone, gzip -9 (step 4: the home's motion and its map)
 FONTS_MAX = 120_000           # every woff2 in /fonts/ together (step 4)
 FONTS_NEED = ("is.woff2", "is7.woff2", "lg.woff2", "is-ext.woff2", "is7-ext.woff2", "lg-ext.woff2",

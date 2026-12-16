@@ -3920,8 +3920,9 @@ JS["pz_b_t"] = {"de": "Feinere Auswahl nach CPV-Code und Stichwörtern, Hinweise
                       "bandi senza limite in ogni e-mail, export CSV.",
                 "en": "Finer choice by CPV code and keywords, alerts on corrections and near deadlines, "
                       "any number of tenders per e-mail, CSV export."}
-JS["pz_b_p"] = {"de": "CHF 290 pro Jahr oder CHF 29 pro Monat", "fr": "CHF 290 par an ou CHF 29 par mois",
-                "it": "CHF 290 all’anno o CHF 29 al mese", "en": "CHF 290 a year or CHF 29 a month"}
+# 16.12.2026: no figures for now (the CHF prices sit in git history, to restore then)
+JS["pz_b_p"] = {"de": "Kostenpflichtiger Dienst – Preis zum Start", "fr": "Service payant – prix au lancement",
+                "it": "Servizio a pagamento – prezzo al lancio", "en": "Paid service – price at launch"}
 JS["pz_b_s"] = {"de": "Warteliste Ausschreibungen Pro", "fr": "Liste d’attente Appels d’offres Pro",
                 "it": "Lista d’attesa Bandi Pro", "en": "Waitlist Tenders Pro"}
 JS["pz_v_h"] = {"de": "Neue Zuschläge jede Woche", "fr": "Nouvelles adjudications chaque semaine",
@@ -3934,8 +3935,8 @@ JS["pz_v_t"] = {"de": "Jeden Montag die Firmen, die neu einen öffentlichen Auft
                       "e importo, via e-mail e in CSV. Per chi vende a queste aziende.",
                 "en": "Every Monday the companies that have just won a public contract, by canton, sector "
                       "and amount, by e-mail and as CSV. For anyone who sells to them."}
-JS["pz_v_p"] = {"de": "CHF 490 pro Jahr oder CHF 49 pro Monat", "fr": "CHF 490 par an ou CHF 49 par mois",
-                "it": "CHF 490 all’anno o CHF 49 al mese", "en": "CHF 490 a year or CHF 49 a month"}
+JS["pz_v_p"] = {"de": "Kostenpflichtiger Dienst – Preis zum Start", "fr": "Service payant – prix au lancement",
+                "it": "Servizio a pagamento – prezzo al lancio", "en": "Paid service – price at launch"}
 JS["pz_v_s"] = {"de": "Warteliste Neue Zuschläge", "fr": "Liste d’attente Nouvelles adjudications",
                 "it": "Lista d’attesa Nuovi vincitori", "en": "Waitlist New winners"}
 JS["pz_btn"] = {"de": "Interessiert", "fr": "Ça m’intéresse", "it": "Mi interessa", "en": "I’m interested"}
