@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edddba47-6dd9-4755-b65b-ec4f7ba03d15-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Submission deadline: Mobile LSA Mittelbünden
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 5 F
+ eb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/
+ edddba47-6dd9-4755-b65b-ec4f7ba03d15/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/edddba47-6dd9-4755-b65b-ec4f7ba03d15
+URL:https://auftragsregister.ch/en/auftrag/edddba47-6dd9-4755-b65b-ec4f7ba0
+ 3d15/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Mobile LSA Mittelbünden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

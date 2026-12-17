@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41db3ff1-57ae-4dec-8294-bd9cbb52d325-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Délai de remise : Rohrlegearbeiten Ersatz Trinkwasserleitung Emm
+ entalstrasse (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+DESCRIPTION:Acheteur public : Gemeinde Konolfingen (Geobau Ingenieure AG)
+ \nDélai de remise : 08.02.2027\nDans le registre : https://auftragsre
+ gister.ch/fr/auftrag/41db3ff1-57ae-4dec-8294-bd9cbb52d325/\nPublication of
+ ficielle : https://www.simap.ch/fr/project-detail/41db3ff1-57ae-4dec-829
+ 4-bd9cbb52d325
+URL:https://auftragsregister.ch/fr/auftrag/41db3ff1-57ae-4dec-8294-bd9cbb52
+ d325/
+LOCATION:Konolfingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rohrlegearbeiten Ersatz Trinkwasserleitung
+  Emmentalstrasse (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b21fee2d-08c5-4375-85d5-c0848c996a1b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T163000Z
+SUMMARY:Submission deadline: Sanierung Sandstrasse Nord
+DESCRIPTION:Public buyer: Gemeinde Steg-Hohtenn\nSubmission deadline: 29 J
+ an 2027\, 17:30\nIn the register: https://auftragsregister.ch/en/auftrag/
+ b21fee2d-08c5-4375-85d5-c0848c996a1b/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/b21fee2d-08c5-4375-85d5-c0848c996a1b
+URL:https://auftragsregister.ch/en/auftrag/b21fee2d-08c5-4375-85d5-c0848c99
+ 6a1b/
+LOCATION:Steg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Sandstrasse Nord
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e182d23-0ca6-47f5-9d17-29421dd5b398-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Eingabefrist: Schacht- und Leitungsreinigung KS 2027-2031\, Surenta
+ l\, Wiggertal\, Luzerner Hinterland
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 02.02.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/7e182d23-0ca6-47f5-9d17-29421dd5b398/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/7e182d23-0ca6-47f5
+ -9d17-29421dd5b398
+URL:https://auftragsregister.ch/de/auftrag/7e182d23-0ca6-47f5-9d17-29421dd5
+ b398/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schacht- und Leitungsreinigung KS 2027-2031\, Sur
+ ental\, Wiggertal\, Luzerner Hinterland
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

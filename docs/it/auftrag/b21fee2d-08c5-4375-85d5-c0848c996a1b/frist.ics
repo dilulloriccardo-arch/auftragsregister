@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b21fee2d-08c5-4375-85d5-c0848c996a1b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T163000Z
+SUMMARY:Scadenza: Sanierung Sandstrasse Nord
+DESCRIPTION:Ente pubblico: Gemeinde Steg-Hohtenn\nScadenza: 29.01.2027\, 17
+ :30\nNel registro: https://auftragsregister.ch/it/auftrag/b21fee2d-08c5-43
+ 75-85d5-c0848c996a1b/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/b21fee2d-08c5-4375-85d5-c0848c996a1b
+URL:https://auftragsregister.ch/it/auftrag/b21fee2d-08c5-4375-85d5-c0848c99
+ 6a1b/
+LOCATION:Steg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Sandstrasse Nord
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

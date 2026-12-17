@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2ede2dc-a704-4bf4-bc3f-a7536d367522-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Délai de remise : BS allgemein\, Leuchten Erneuerung\, BKP 233-0
+ 4 Leuchten und Lampen SFGZ104
+DESCRIPTION:Acheteur public : Hochbauamt Kanton Zürich\, Baubereich C\nD
+ élai de remise : 29.01.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/c2ede2dc-a704-4bf4-bc3f-a7536d367522/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/c2ede2dc-a7
+ 04-4bf4-bc3f-a7536d367522
+URL:https://auftragsregister.ch/fr/auftrag/c2ede2dc-a704-4bf4-bc3f-a7536d36
+ 7522/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BS allgemein\, Leuchten Erneuerung\, BKP 2
+ 33-04 Leuchten und Lampen SFGZ104
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

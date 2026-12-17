@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e845bd4-87f8-4bfa-a5d1-716919210d2c-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T130000Z
+SUMMARY:Eingabefrist: 04.216 Ampliamento cucina e aggiornamento logistico -
+ 1 - Impianti produzione freddo commerciale
+DESCRIPTION:Auftraggeber: Ente Ospedaliero Cantonale - Area Infrastrutture 
+ e Operations\nEingabefrist: 28.01.2027\, 14.00 Uhr\nIm Register: https://
+ auftragsregister.ch/de/auftrag/8e845bd4-87f8-4bfa-a5d1-716919210d2c/\nAmtl
+ iche Publikation: https://www.simap.ch/de/project-detail/8e845bd4-87f8-4bf
+ a-a5d1-716919210d2c
+URL:https://auftragsregister.ch/de/auftrag/8e845bd4-87f8-4bfa-a5d1-71691921
+ 0d2c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 04.216 Ampliamento cucina e aggiornamento logisti
+ co -1 - Impianti produzione freddo commerciale
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

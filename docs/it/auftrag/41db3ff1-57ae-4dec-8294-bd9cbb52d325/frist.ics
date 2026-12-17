@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41db3ff1-57ae-4dec-8294-bd9cbb52d325-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Scadenza: Rohrlegearbeiten Ersatz Trinkwasserleitung Emmentalstrass
+ e (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+DESCRIPTION:Ente pubblico: Gemeinde Konolfingen (Geobau Ingenieure AG)\nSca
+ denza: 08.02.2027\nNel registro: https://auftragsregister.ch/it/auftrag/41
+ db3ff1-57ae-4dec-8294-bd9cbb52d325/\nPubblicazione ufficiale: https://www.
+ simap.ch/it/project-detail/41db3ff1-57ae-4dec-8294-bd9cbb52d325
+URL:https://auftragsregister.ch/it/auftrag/41db3ff1-57ae-4dec-8294-bd9cbb52
+ d325/
+LOCATION:Konolfingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rohrlegearbeiten Ersatz Trinkwasserleitung Emmentalst
+ rasse (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

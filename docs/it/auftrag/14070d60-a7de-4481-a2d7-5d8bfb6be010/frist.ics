@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14070d60-a7de-4481-a2d7-5d8bfb6be010-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+SUMMARY:Scadenza: 726.07 Überlandquartstrasse\, Baumeister- und Belagsarbe
+ iten
+DESCRIPTION:Ente pubblico: Gemeinde Grüsch (Donatsch + Partner AG)\nScaden
+ za: 22.01.2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/14070d60-a7de-4481-a2d7-5d8bfb6be010/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/14070d60-a7de-4481-a2d7-5d8bfb6be010
+URL:https://auftragsregister.ch/it/auftrag/14070d60-a7de-4481-a2d7-5d8bfb6b
+ e010/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 726.07 Überlandquartstrasse\, Baumeister- und Belags
+ arbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

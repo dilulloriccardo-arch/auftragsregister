@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d498eafe-6170-4789-8697-28dfba400b85-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : (b26077) Zurich\, Agroscope\, déménagement d
+ u centre de tri / CFC 290
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 05.02.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/d498eafe-6170-4789-8697-28dfba400b85/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/d498eafe-6170
+ -4789-8697-28dfba400b85
+URL:https://auftragsregister.ch/fr/auftrag/d498eafe-6170-4789-8697-28dfba40
+ 0b85/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26077) Zurich\, Agroscope\, déménageme
+ nt du centre de tri / CFC 290
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

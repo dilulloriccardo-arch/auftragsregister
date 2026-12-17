@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40b201d9-bd9d-49d3-abf0-ed689c9757cb-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : CERM - Centre d'entretien routier des montagne
+ s - La Chaux-de-Fonds - LOT A01_Echafaudages - CFC 211.1
+DESCRIPTION:Acheteur public : Service des bâtiments de l'Etat de Neuchâ
+ tel - DOSP\nDélai de remise : 05.02.2027\, 16 h 00\nDans le registr
+ e : https://auftragsregister.ch/fr/auftrag/40b201d9-bd9d-49d3-abf0-ed689
+ c9757cb/\nPublication officielle : https://www.simap.ch/fr/project-detai
+ l/40b201d9-bd9d-49d3-abf0-ed689c9757cb
+URL:https://auftragsregister.ch/fr/auftrag/40b201d9-bd9d-49d3-abf0-ed689c97
+ 57cb/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CERM - Centre d'entretien routier des mont
+ agnes - La Chaux-de-Fonds - LOT A01_Echafaudages - CFC 211.1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

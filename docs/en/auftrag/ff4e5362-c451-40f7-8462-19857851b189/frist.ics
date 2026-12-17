@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff4e5362-c451-40f7-8462-19857851b189-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Submission deadline: Mobile LSA Surselva
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 5 F
+ eb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/
+ ff4e5362-c451-40f7-8462-19857851b189/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/ff4e5362-c451-40f7-8462-19857851b189
+URL:https://auftragsregister.ch/en/auftrag/ff4e5362-c451-40f7-8462-19857851
+ b189/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Mobile LSA Surselva
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

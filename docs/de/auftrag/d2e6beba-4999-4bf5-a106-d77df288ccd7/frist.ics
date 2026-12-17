@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2e6beba-4999-4bf5-a106-d77df288ccd7-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Eingabefrist: Belagsrisssanierung ab 2027
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 10.02.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/d2e6beba-4999-4bf5-a106-d77df288ccd7/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/d2e6beba-4999-4bf5
+ -a106-d77df288ccd7
+URL:https://auftragsregister.ch/de/auftrag/d2e6beba-4999-4bf5-a106-d77df288
+ ccd7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Belagsrisssanierung ab 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

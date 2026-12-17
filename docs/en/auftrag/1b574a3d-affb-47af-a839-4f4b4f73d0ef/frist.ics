@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b574a3d-affb-47af-a839-4f4b4f73d0ef-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Submission deadline: K / Satteleggstrasse\, Instandsetzung Brücke 
+ über Schlipf\, Vorderthal SZ
+DESCRIPTION:Public buyer: Tiefbauamt Kanton Schwyz\nSubmission deadline: 12
+  Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/1b574a3d-affb-47af-a839-4f4b4f73d0ef/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/1b574a3d-affb-47af-a839-4f4b4f73d0ef
+URL:https://auftragsregister.ch/en/auftrag/1b574a3d-affb-47af-a839-4f4b4f73
+ d0ef/
+LOCATION:Vorderthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: K / Satteleggstrasse\, Instandsetzung Brü
+ cke über Schlipf\, Vorderthal SZ
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

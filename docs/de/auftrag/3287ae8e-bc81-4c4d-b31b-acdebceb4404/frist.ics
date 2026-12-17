@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3287ae8e-bc81-4c4d-b31b-acdebceb4404-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Eingabefrist: Campagne Masset (M376TI) Mandat d’assistance de ma
+ îtrise d'ouvrage
+DESCRIPTION:Auftraggeber: Unité soumissions - Département de l'aménageme
+ nt\, des constructions et de la mobilité (DACM) de la Ville de Genève\nE
+ ingabefrist: 10.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/3287ae8e-bc81-4c4d-b31b-acdebceb4404/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/3287ae8e-bc81-4c4d-b31b-acdebceb
+ 4404
+URL:https://auftragsregister.ch/de/auftrag/3287ae8e-bc81-4c4d-b31b-acdebceb
+ 4404/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Campagne Masset (M376TI) Mandat d’assistance de
+  maîtrise d'ouvrage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff4e5362-c451-40f7-8462-19857851b189-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: Mobile LSA Surselva
+DESCRIPTION:Ente pubblico: Tiefbauamt Graubünden\nScadenza: 05.02.2027\, 2
+ 3:59\nNel registro: https://auftragsregister.ch/it/auftrag/ff4e5362-c451-4
+ 0f7-8462-19857851b189/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/ff4e5362-c451-40f7-8462-19857851b189
+URL:https://auftragsregister.ch/it/auftrag/ff4e5362-c451-40f7-8462-19857851
+ b189/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mobile LSA Surselva
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

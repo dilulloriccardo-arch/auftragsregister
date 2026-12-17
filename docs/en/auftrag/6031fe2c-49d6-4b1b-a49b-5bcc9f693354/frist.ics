@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6031fe2c-49d6-4b1b-a49b-5bcc9f693354-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270122T220000Z
+SUMMARY:Submission deadline: Elsau\, Riedstrasse Ost - Strasse\, Ver- / Ent
+ sorgung
+DESCRIPTION:Public buyer: ING PLUS AG\nSubmission deadline: 22 Jan 2027\,
+  23:00\nIn the register: https://auftragsregister.ch/en/auftrag/6031fe2c-4
+ 9d6-4b1b-a49b-5bcc9f693354/\nOfficial publication: https://www.simap.ch/en
+ /project-detail/6031fe2c-49d6-4b1b-a49b-5bcc9f693354
+URL:https://auftragsregister.ch/en/auftrag/6031fe2c-49d6-4b1b-a49b-5bcc9f69
+ 3354/
+LOCATION:Elsau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Elsau\, Riedstrasse Ost - Strasse\, Ver- /
+  Entsorgung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

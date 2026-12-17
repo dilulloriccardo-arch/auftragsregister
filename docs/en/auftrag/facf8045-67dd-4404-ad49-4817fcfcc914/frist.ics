@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facf8045-67dd-4404-ad49-4817fcfcc914-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T120000Z
+SUMMARY:Submission deadline: Erschliessungsstrasse Waldau\, Baumeister- und
+  Belagsarbeiten
+DESCRIPTION:Public buyer: Gemeinde Landquart\nSubmission deadline: 29 Jan
+  2027\, 13:00\nIn the register: https://auftragsregister.ch/en/auftrag/fa
+ cf8045-67dd-4404-ad49-4817fcfcc914/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/facf8045-67dd-4404-ad49-4817fcfcc914
+URL:https://auftragsregister.ch/en/auftrag/facf8045-67dd-4404-ad49-4817fcfc
+ c914/
+LOCATION:Landquart
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Erschliessungsstrasse Waldau\, Baumeister-
+  und Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

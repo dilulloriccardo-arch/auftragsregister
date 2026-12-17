@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e4959bc-66e6-47c4-98b2-8b3226b9c5d3-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T120000Z
+SUMMARY:Scadenza: HUG_Prestations d’investigation en matière d’atteint
+ es à la personnalité
+DESCRIPTION:Ente pubblico: CAIB (Centrale d’achats et d’ingénierie bio
+ médicale Vaud-Genève)\nScadenza: 05.02.2027\, 13:00\nNel registro: https
+ ://auftragsregister.ch/it/auftrag/9e4959bc-66e6-47c4-98b2-8b3226b9c5d3/\nP
+ ubblicazione ufficiale: https://www.simap.ch/it/project-detail/9e4959bc-66
+ e6-47c4-98b2-8b3226b9c5d3
+URL:https://auftragsregister.ch/it/auftrag/9e4959bc-66e6-47c4-98b2-8b3226b9
+ c5d3/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: HUG_Prestations d’investigation en matière d’att
+ eintes à la personnalité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

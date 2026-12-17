@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02a25fa5-f189-4063-909b-ec56fc2d910f-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: Mobile LSA Engadin
+DESCRIPTION:Ente pubblico: Tiefbauamt Graubünden\nScadenza: 05.02.2027\, 2
+ 3:59\nNel registro: https://auftragsregister.ch/it/auftrag/02a25fa5-f189-4
+ 063-909b-ec56fc2d910f/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/02a25fa5-f189-4063-909b-ec56fc2d910f
+URL:https://auftragsregister.ch/it/auftrag/02a25fa5-f189-4063-909b-ec56fc2d
+ 910f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mobile LSA Engadin
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

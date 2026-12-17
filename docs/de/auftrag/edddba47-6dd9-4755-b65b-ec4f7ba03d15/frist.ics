@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edddba47-6dd9-4755-b65b-ec4f7ba03d15-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Eingabefrist: Mobile LSA Mittelbünden
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 05.02.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/edddba47
+ -6dd9-4755-b65b-ec4f7ba03d15/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/edddba47-6dd9-4755-b65b-ec4f7ba03d15
+URL:https://auftragsregister.ch/de/auftrag/edddba47-6dd9-4755-b65b-ec4f7ba0
+ 3d15/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mobile LSA Mittelbünden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5511b6e3-aa78-42cd-a191-95cada8a4306-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Délai de remise : K 48 Schenkon KR Zellfeld - KR Zollhus
+DESCRIPTION:Acheteur public : Verkehr und Infrastruktur (vif)\, zentras\,
+  Betrieb Strassen\nDélai de remise : 28.01.2027\, 23 h 59\nDans le 
+ registre : https://auftragsregister.ch/fr/auftrag/5511b6e3-aa78-42cd-a19
+ 1-95cada8a4306/\nPublication officielle : https://www.simap.ch/fr/projec
+ t-detail/5511b6e3-aa78-42cd-a191-95cada8a4306
+URL:https://auftragsregister.ch/fr/auftrag/5511b6e3-aa78-42cd-a191-95cada8a
+ 4306/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : K 48 Schenkon KR Zellfeld - KR Zollhus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

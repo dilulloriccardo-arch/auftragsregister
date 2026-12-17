@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f050db84-9cda-4230-b95d-be7b69030f4a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Eingabefrist: KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+DESCRIPTION:Auftraggeber: Hochbauamt\, Baubereich B\nEingabefrist: 08.02.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/f050d
+ b84-9cda-4230-b95d-be7b69030f4a/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/f050db84-9cda-4230-b95d-be7b69030f4a
+URL:https://auftragsregister.ch/de/auftrag/f050db84-9cda-4230-b95d-be7b6903
+ 0f4a/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0033632e-b5c5-4c63-9dcf-8aef2faa7886-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270219T225500Z
+SUMMARY:Eingabefrist: Lieferung von 9 Meterspur-Weichen für die Aargau Ver
+ kehr AG (AVA)
+DESCRIPTION:Auftraggeber: Aargau Verkehr AG (AVA)\nEingabefrist: 19.02.2027
+ \, 23.55 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/0033632
+ e-b5c5-4c63-9dcf-8aef2faa7886/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/0033632e-b5c5-4c63-9dcf-8aef2faa7886
+URL:https://auftragsregister.ch/de/auftrag/0033632e-b5c5-4c63-9dcf-8aef2faa
+ 7886/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Lieferung von 9 Meterspur-Weichen für die Aargau
+  Verkehr AG (AVA)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

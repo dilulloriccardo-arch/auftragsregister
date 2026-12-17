@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5511b6e3-aa78-42cd-a191-95cada8a4306-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Eingabefrist: K 48 Schenkon KR Zellfeld - KR Zollhus
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 28.01.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/5511b6e3-aa78-42cd-a191-95cada8a4306/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/5511b6e3-aa78-42cd
+ -a191-95cada8a4306
+URL:https://auftragsregister.ch/de/auftrag/5511b6e3-aa78-42cd-a191-95cada8a
+ 4306/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: K 48 Schenkon KR Zellfeld - KR Zollhus
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

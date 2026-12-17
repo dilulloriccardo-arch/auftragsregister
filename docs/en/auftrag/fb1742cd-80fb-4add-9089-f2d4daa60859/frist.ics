@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb1742cd-80fb-4add-9089-f2d4daa60859-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Submission deadline: Kantonsstrasse\; Klöntalerstrasse\, Armeeapot
+ heke–Auli\, Engineering Services for SIA Subphases 41–53
+DESCRIPTION:Public buyer: Abteilung Tiefbau\nSubmission deadline: 28 Jan 
+ 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/fb17
+ 42cd-80fb-4add-9089-f2d4daa60859/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/fb1742cd-80fb-4add-9089-f2d4daa60859
+URL:https://auftragsregister.ch/en/auftrag/fb1742cd-80fb-4add-9089-f2d4daa6
+ 0859/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kantonsstrasse\; Klöntalerstrasse\, Armee
+ apotheke–Auli\, Engineering Services for SIA Subphases 41–53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

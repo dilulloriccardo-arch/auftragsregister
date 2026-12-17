@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c15d4c6c-2418-4fc5-a715-3dbaa31d67dd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Submission deadline: Güterstrassen Schuders\, Maiensässweg
+DESCRIPTION:Public buyer: Donatsch + Partner AG\nSubmission deadline: 21 J
+ an 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag/
+ c15d4c6c-2418-4fc5-a715-3dbaa31d67dd/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/c15d4c6c-2418-4fc5-a715-3dbaa31d67dd
+URL:https://auftragsregister.ch/en/auftrag/c15d4c6c-2418-4fc5-a715-3dbaa31d
+ 67dd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Güterstrassen Schuders\, Maiensässweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

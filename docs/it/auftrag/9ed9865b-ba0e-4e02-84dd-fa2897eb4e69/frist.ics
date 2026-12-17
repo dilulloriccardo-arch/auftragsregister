@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ed9865b-ba0e-4e02-84dd-fa2897eb4e69-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Scadenza: BMZ L55\, Sofortmassnahmen BKP 233-01 Leuchten und Lampen
+DESCRIPTION:Ente pubblico: Hochbauamt Kanton Zürich\, Baubereich C\nScaden
+ za: 01.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/9ed9865b-ba0e-4e02-84dd-fa2897eb4e69/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/9ed9865b-ba0e-4e02-84dd-fa2897eb4e69
+URL:https://auftragsregister.ch/it/auftrag/9ed9865b-ba0e-4e02-84dd-fa2897eb
+ 4e69/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BMZ L55\, Sofortmassnahmen BKP 233-01 Leuchten und La
+ mpen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

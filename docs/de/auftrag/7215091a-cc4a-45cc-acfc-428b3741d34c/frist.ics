@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7215091a-cc4a-45cc-acfc-428b3741d34c-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270224T080000Z
+SUMMARY:Eingabefrist: BKP 224.1 Unterterraindämmungen + Abdichtungen / P19
+ AA522 Erweiterung Passkontrollhalle (PKH)
+DESCRIPTION:Auftraggeber: Flughafen Zürich AG - Einfache Gesellschaft "Rau
+ mfachwerk"\nEingabefrist: 24.02.2027\, 9.00 Uhr\nIm Register: https://auf
+ tragsregister.ch/de/auftrag/7215091a-cc4a-45cc-acfc-428b3741d34c/\nAmtlich
+ e Publikation: https://www.simap.ch/de/project-detail/7215091a-cc4a-45cc-a
+ cfc-428b3741d34c
+URL:https://auftragsregister.ch/de/auftrag/7215091a-cc4a-45cc-acfc-428b3741
+ d34c/
+LOCATION:Flughafen-Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BKP 224.1 Unterterraindämmungen + Abdichtungen /
+  P19AA522 Erweiterung Passkontrollhalle (PKH)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

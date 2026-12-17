@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e182d23-0ca6-47f5-9d17-29421dd5b398-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Scadenza: Schacht- und Leitungsreinigung KS 2027-2031\, Surental\, 
+ Wiggertal\, Luzerner Hinterland
+DESCRIPTION:Ente pubblico: Verkehr und Infrastruktur (vif)\, zentras\, Betr
+ ieb Strassen\nScadenza: 02.02.2027\, 23:59\nNel registro: https://auftrags
+ register.ch/it/auftrag/7e182d23-0ca6-47f5-9d17-29421dd5b398/\nPubblicazion
+ e ufficiale: https://www.simap.ch/it/project-detail/7e182d23-0ca6-47f5-9d1
+ 7-29421dd5b398
+URL:https://auftragsregister.ch/it/auftrag/7e182d23-0ca6-47f5-9d17-29421dd5
+ b398/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schacht- und Leitungsreinigung KS 2027-2031\, Surenta
+ l\, Wiggertal\, Luzerner Hinterland
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

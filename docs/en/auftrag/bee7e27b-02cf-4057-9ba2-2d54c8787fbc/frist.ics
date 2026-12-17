@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bee7e27b-02cf-4057-9ba2-2d54c8787fbc-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270211T110000Z
+SUMMARY:Submission deadline: Bewerbermanagementsystem (SaaS)
+DESCRIPTION:Public buyer: Informatik Schaffhausen\nSubmission deadline: 11
+  Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/bee7e27b-02cf-4057-9ba2-2d54c8787fbc/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/bee7e27b-02cf-4057-9ba2-2d54c8787fbc
+URL:https://auftragsregister.ch/en/auftrag/bee7e27b-02cf-4057-9ba2-2d54c878
+ 7fbc/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bewerbermanagementsystem (SaaS)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

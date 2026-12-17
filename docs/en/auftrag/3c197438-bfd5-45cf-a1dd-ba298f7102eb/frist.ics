@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c197438-bfd5-45cf-a1dd-ba298f7102eb-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Submission deadline: Bau Nr. 20001 - Kasernenstrasse\, Lagerstrasse
+  bis Europaplatz
+DESCRIPTION:Public buyer: Tiefbauamt\, Abt. Realisierung\nSubmission deadli
+ ne: 28 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/3c197438-bfd5-45cf-a1dd-ba298f7102eb/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/3c197438-bfd5-45cf-a1dd-ba298f7102eb
+URL:https://auftragsregister.ch/en/auftrag/3c197438-bfd5-45cf-a1dd-ba298f71
+ 02eb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bau Nr. 20001 - Kasernenstrasse\, Lagerstr
+ asse bis Europaplatz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

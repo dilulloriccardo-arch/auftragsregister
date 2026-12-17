@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c7bea396-2233-4b84-bb60-07c3bf9f35ca-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Submission deadline: Outsourcing Betrieb und Unterhalt DF Infrastru
+ ktur 21 - 2027
+DESCRIPTION:Public buyer: SID - Stadtpolizei (Stapo)\nSubmission deadline: 
+ 9 Feb 2027\, 17:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/c7bea396-2233-4b84-bb60-07c3bf9f35ca/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/c7bea396-2233-4b84-bb60-07c3bf9f35ca
+URL:https://auftragsregister.ch/en/auftrag/c7bea396-2233-4b84-bb60-07c3bf9f
+ 35ca/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Outsourcing Betrieb und Unterhalt DF Infra
+ struktur 21 - 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

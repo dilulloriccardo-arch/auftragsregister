@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c29a1a71-d9ff-4ab1-8806-9d6d99f64abd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Eingabefrist: Grünpflege Kantonsstrassen 2027 - 2031
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 02.02.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/c29a1a71-d9ff-4ab1-8806-9d6d99f64abd/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/c29a1a71-d9ff-4ab1
+ -8806-9d6d99f64abd
+URL:https://auftragsregister.ch/de/auftrag/c29a1a71-d9ff-4ab1-8806-9d6d99f6
+ 4abd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Grünpflege Kantonsstrassen 2027 - 2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

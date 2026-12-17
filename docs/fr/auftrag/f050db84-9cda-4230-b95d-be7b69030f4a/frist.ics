@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f050db84-9cda-4230-b95d-be7b69030f4a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Délai de remise : KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+DESCRIPTION:Acheteur public : Hochbauamt\, Baubereich B\nDélai de remise
+  : 08.02.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/f050db84-9cda-4230-b95d-be7b69030f4a/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/f050db84-9cda-4230-b95d-be
+ 7b69030f4a
+URL:https://auftragsregister.ch/fr/auftrag/f050db84-9cda-4230-b95d-be7b6903
+ 0f4a/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

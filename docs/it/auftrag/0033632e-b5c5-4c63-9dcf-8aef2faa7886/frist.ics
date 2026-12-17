@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0033632e-b5c5-4c63-9dcf-8aef2faa7886-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270219T225500Z
+SUMMARY:Scadenza: Lieferung von 9 Meterspur-Weichen für die Aargau Verkehr
+  AG (AVA)
+DESCRIPTION:Ente pubblico: Aargau Verkehr AG (AVA)\nScadenza: 19.02.2027\, 
+ 23:55\nNel registro: https://auftragsregister.ch/it/auftrag/0033632e-b5c5-
+ 4c63-9dcf-8aef2faa7886/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/0033632e-b5c5-4c63-9dcf-8aef2faa7886
+URL:https://auftragsregister.ch/it/auftrag/0033632e-b5c5-4c63-9dcf-8aef2faa
+ 7886/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Lieferung von 9 Meterspur-Weichen für die Aargau Ver
+ kehr AG (AVA)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

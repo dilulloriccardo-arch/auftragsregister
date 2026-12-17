@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5e7fbd1-090d-4fe0-9ea0-bac9b2deefce-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Submission deadline: Baumeisterarbeiten Ersatz Trinkwasserleitung E
+ mmentalstrasse (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+DESCRIPTION:Public buyer: Gemeinde Konolfingen (Geobau Ingenieure AG)\nSubm
+ ission deadline: 8 Feb 2027\nIn the register: https://auftragsregister.c
+ h/en/auftrag/a5e7fbd1-090d-4fe0-9ea0-bac9b2deefce/\nOfficial publication: 
+ https://www.simap.ch/en/project-detail/a5e7fbd1-090d-4fe0-9ea0-bac9b2deefc
+ e
+URL:https://auftragsregister.ch/en/auftrag/a5e7fbd1-090d-4fe0-9ea0-bac9b2de
+ efce/
+LOCATION:Konolfingen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Baumeisterarbeiten Ersatz Trinkwasserleitu
+ ng Emmentalstrasse (Coop Kreisel - Liegenschaft Nr. 93) Konolfingen
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

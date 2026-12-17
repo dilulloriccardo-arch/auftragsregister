@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ec474d8-469e-4d5c-993c-550cedb1392c-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Scadenza: Netztrennung Moosstrasse Buchrain
+DESCRIPTION:Ente pubblico: Fernwärme Luzern AG\nScadenza: 25.01.2027\, 16:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/5ec474d8-469e-4d5
+ c-993c-550cedb1392c/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/5ec474d8-469e-4d5c-993c-550cedb1392c
+URL:https://auftragsregister.ch/it/auftrag/5ec474d8-469e-4d5c-993c-550cedb1
+ 392c/
+LOCATION:Ebikon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Netztrennung Moosstrasse Buchrain
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

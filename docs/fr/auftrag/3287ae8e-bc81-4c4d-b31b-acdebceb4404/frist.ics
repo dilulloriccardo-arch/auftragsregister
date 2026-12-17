@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3287ae8e-bc81-4c4d-b31b-acdebceb4404-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Délai de remise : Campagne Masset (M376TI) Mandat d’assistance
+  de maîtrise d'ouvrage
+DESCRIPTION:Acheteur public : Unité soumissions - Département de l'amé
+ nagement\, des constructions et de la mobilité (DACM) de la Ville de Gen
+ ève\nDélai de remise : 10.02.2027\, 11 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/3287ae8e-bc81-4c4d-b31b-acdebceb440
+ 4/\nPublication officielle : https://www.simap.ch/fr/project-detail/3287
+ ae8e-bc81-4c4d-b31b-acdebceb4404
+URL:https://auftragsregister.ch/fr/auftrag/3287ae8e-bc81-4c4d-b31b-acdebceb
+ 4404/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Campagne Masset (M376TI) Mandat d’assist
+ ance de maîtrise d'ouvrage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

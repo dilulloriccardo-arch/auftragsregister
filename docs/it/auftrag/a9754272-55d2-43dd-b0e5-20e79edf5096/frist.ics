@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9754272-55d2-43dd-b0e5-20e79edf5096-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Scadenza: Bau von Fernwärmeverteilleitungen\, externen Hausanschl
+ üssen und Wasserversorgungsleitung mit Hausanschlüssen / Los 424 Steiger
+ strasse
+DESCRIPTION:Ente pubblico: St.Galler Stadtwerke\nScadenza: 22.01.2027\nNel 
+ registro: https://auftragsregister.ch/it/auftrag/a9754272-55d2-43dd-b0e5-2
+ 0e79edf5096/\nPubblicazione ufficiale: https://www.simap.ch/it/project-det
+ ail/a9754272-55d2-43dd-b0e5-20e79edf5096
+URL:https://auftragsregister.ch/it/auftrag/a9754272-55d2-43dd-b0e5-20e79edf
+ 5096/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Bau von Fernwärmeverteilleitungen\, externen Hausans
+ chlüssen und Wasserversorgungsleitung mit Hausanschlüssen / Los 424 Stei
+ gerstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

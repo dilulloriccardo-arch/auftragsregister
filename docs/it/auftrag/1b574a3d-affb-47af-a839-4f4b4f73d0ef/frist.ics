@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b574a3d-affb-47af-a839-4f4b4f73d0ef-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: K / Satteleggstrasse\, Instandsetzung Brücke über Schli
+ pf\, Vorderthal SZ
+DESCRIPTION:Ente pubblico: Tiefbauamt Kanton Schwyz\nScadenza: 12.02.2027\,
+  23:59\nNel registro: https://auftragsregister.ch/it/auftrag/1b574a3d-affb
+ -47af-a839-4f4b4f73d0ef/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/1b574a3d-affb-47af-a839-4f4b4f73d0ef
+URL:https://auftragsregister.ch/it/auftrag/1b574a3d-affb-47af-a839-4f4b4f73
+ d0ef/
+LOCATION:Vorderthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: K / Satteleggstrasse\, Instandsetzung Brücke über S
+ chlipf\, Vorderthal SZ
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

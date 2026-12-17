@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ff2e79d-5802-4b8e-82f2-67afaec012c2-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270226T220000Z
+SUMMARY:Submission deadline: General Planner for Industrial Wood-Fired Heat
+ ing System in Laufenburg – Wärme Laufenburg
+DESCRIPTION:Public buyer: Stadt Laufenburg\nSubmission deadline: 26 Feb 2
+ 027\, 23:00\nIn the register: https://auftragsregister.ch/en/auftrag/1ff2e
+ 79d-5802-4b8e-82f2-67afaec012c2/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/1ff2e79d-5802-4b8e-82f2-67afaec012c2
+URL:https://auftragsregister.ch/en/auftrag/1ff2e79d-5802-4b8e-82f2-67afaec0
+ 12c2/
+LOCATION:Laufenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: General Planner for Industrial Wood-Fired 
+ Heating System in Laufenburg – Wärme Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

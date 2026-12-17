@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e4959bc-66e6-47c4-98b2-8b3226b9c5d3-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T120000Z
+SUMMARY:Délai de remise : HUG_Prestations d’investigation en matière 
+ d’atteintes à la personnalité
+DESCRIPTION:Acheteur public : CAIB (Centrale d’achats et d’ingénieri
+ e biomédicale Vaud-Genève)\nDélai de remise : 05.02.2027\, 13 h 0
+ 0\nDans le registre : https://auftragsregister.ch/fr/auftrag/9e4959bc-66
+ e6-47c4-98b2-8b3226b9c5d3/\nPublication officielle : https://www.simap.c
+ h/fr/project-detail/9e4959bc-66e6-47c4-98b2-8b3226b9c5d3
+URL:https://auftragsregister.ch/fr/auftrag/9e4959bc-66e6-47c4-98b2-8b3226b9
+ c5d3/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : HUG_Prestations d’investigation en mati
+ ère d’atteintes à la personnalité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

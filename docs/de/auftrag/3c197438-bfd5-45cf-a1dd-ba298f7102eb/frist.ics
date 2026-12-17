@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c197438-bfd5-45cf-a1dd-ba298f7102eb-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Eingabefrist: Bau Nr. 20001 - Kasernenstrasse\, Lagerstrasse bis Eu
+ ropaplatz
+DESCRIPTION:Auftraggeber: Tiefbauamt\, Abt. Realisierung\nEingabefrist: 28.
+ 01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 3c197438-bfd5-45cf-a1dd-ba298f7102eb/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/3c197438-bfd5-45cf-a1dd-ba298f7102eb
+URL:https://auftragsregister.ch/de/auftrag/3c197438-bfd5-45cf-a1dd-ba298f71
+ 02eb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bau Nr. 20001 - Kasernenstrasse\, Lagerstrasse bi
+ s Europaplatz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

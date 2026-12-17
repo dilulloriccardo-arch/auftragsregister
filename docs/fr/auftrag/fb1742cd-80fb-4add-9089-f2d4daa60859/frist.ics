@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb1742cd-80fb-4add-9089-f2d4daa60859-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T225900Z
+SUMMARY:Délai de remise : Kantonsstrasse\; Klöntalerstrasse\, Armeeapot
+ heke–Auli\, Planerleistungen SIA Phasen 41-53
+DESCRIPTION:Acheteur public : Abteilung Tiefbau\nDélai de remise : 28.
+ 01.2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/fb1742cd-80fb-4add-9089-f2d4daa60859/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/fb1742cd-80fb-4add-9089-f2d4daa608
+ 59
+URL:https://auftragsregister.ch/fr/auftrag/fb1742cd-80fb-4add-9089-f2d4daa6
+ 0859/
+LOCATION:Glarus
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kantonsstrasse\; Klöntalerstrasse\, Armee
+ apotheke–Auli\, Planerleistungen SIA Phasen 41-53
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

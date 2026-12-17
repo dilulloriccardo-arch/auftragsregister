@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85674c23-97b9-4c7d-a1d3-a25511f8aff2-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270115T225500Z
+SUMMARY:Submission deadline: Verbindungsstrasse Waltensburg bis Brigels\, S
+ anitärinstallationen
+DESCRIPTION:Public buyer: Gemeinde Breil/Brigels\nSubmission deadline: 15 
+ Jan 2027\, 23:55\nIn the register: https://auftragsregister.ch/en/auftrag
+ /85674c23-97b9-4c7d-a1d3-a25511f8aff2/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/85674c23-97b9-4c7d-a1d3-a25511f8aff2
+URL:https://auftragsregister.ch/en/auftrag/85674c23-97b9-4c7d-a1d3-a25511f8
+ aff2/
+LOCATION:Breil/Brigels
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Verbindungsstrasse Waltensburg bis Brigels
+ \, Sanitärinstallationen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

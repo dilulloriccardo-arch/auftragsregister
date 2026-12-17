@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c7bea396-2233-4b84-bb60-07c3bf9f35ca-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Délai de remise : Outsourcing de l'exploitation et de la mainten
+ ance de l'infrastructure de forensique numérique 21 – 2027
+DESCRIPTION:Acheteur public : SID - Stadtpolizei (Stapo)\nDélai de remis
+ e : 09.02.2027\, 17 h 00\nDans le registre : https://auftragsregis
+ ter.ch/fr/auftrag/c7bea396-2233-4b84-bb60-07c3bf9f35ca/\nPublication offic
+ ielle : https://www.simap.ch/fr/project-detail/c7bea396-2233-4b84-bb60-0
+ 7c3bf9f35ca
+URL:https://auftragsregister.ch/fr/auftrag/c7bea396-2233-4b84-bb60-07c3bf9f
+ 35ca/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Outsourcing de l'exploitation et de la mai
+ ntenance de l'infrastructure de forensique numérique 21 – 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

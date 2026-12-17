@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6031fe2c-49d6-4b1b-a49b-5bcc9f693354-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270122T220000Z
+SUMMARY:Délai de remise : Elsau\, Riedstrasse Ost - Strasse\, Ver- / Ent
+ sorgung
+DESCRIPTION:Acheteur public : ING PLUS AG\nDélai de remise : 22.01.202
+ 7\, 23 h 00\nDans le registre : https://auftragsregister.ch/fr/auftr
+ ag/6031fe2c-49d6-4b1b-a49b-5bcc9f693354/\nPublication officielle : https
+ ://www.simap.ch/fr/project-detail/6031fe2c-49d6-4b1b-a49b-5bcc9f693354
+URL:https://auftragsregister.ch/fr/auftrag/6031fe2c-49d6-4b1b-a49b-5bcc9f69
+ 3354/
+LOCATION:Elsau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Elsau\, Riedstrasse Ost - Strasse\, Ver- /
+  Entsorgung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

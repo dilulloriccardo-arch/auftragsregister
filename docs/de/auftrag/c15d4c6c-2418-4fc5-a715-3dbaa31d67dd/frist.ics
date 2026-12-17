@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c15d4c6c-2418-4fc5-a715-3dbaa31d67dd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Eingabefrist: Güterstrassen Schuders\, Maiensässweg
+DESCRIPTION:Auftraggeber: Donatsch + Partner AG\nEingabefrist: 21.01.2027\,
+  23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/c15d4c6c-
+ 2418-4fc5-a715-3dbaa31d67dd/\nAmtliche Publikation: https://www.simap.ch/d
+ e/project-detail/c15d4c6c-2418-4fc5-a715-3dbaa31d67dd
+URL:https://auftragsregister.ch/de/auftrag/c15d4c6c-2418-4fc5-a715-3dbaa31d
+ 67dd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Güterstrassen Schuders\, Maiensässweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

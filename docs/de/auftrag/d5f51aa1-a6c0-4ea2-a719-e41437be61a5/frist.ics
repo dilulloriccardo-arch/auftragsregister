@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5f51aa1-a6c0-4ea2-a719-e41437be61a5-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Eingabefrist: BS allgemein\, Leuchten Erneuerung\, BKP 233-01 Leuch
+ ten und Lampen TBZ070
+DESCRIPTION:Auftraggeber: Hochbauamt Kanton Zürich\, Baubereich C\nEingabe
+ frist: 29.01.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/d
+ e/auftrag/d5f51aa1-a6c0-4ea2-a719-e41437be61a5/\nAmtliche Publikation: htt
+ ps://www.simap.ch/de/project-detail/d5f51aa1-a6c0-4ea2-a719-e41437be61a5
+URL:https://auftragsregister.ch/de/auftrag/d5f51aa1-a6c0-4ea2-a719-e41437be
+ 61a5/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: BS allgemein\, Leuchten Erneuerung\, BKP 233-01 L
+ euchten und Lampen TBZ070
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

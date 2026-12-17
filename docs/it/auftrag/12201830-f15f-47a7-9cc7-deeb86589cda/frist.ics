@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12201830-f15f-47a7-9cc7-deeb86589cda-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Scadenza: Bau Nr. 14128 - Dübendorfstrasse\, Haltestelle «Mattenh
+ of»
+DESCRIPTION:Ente pubblico: Tiefbauamt\, Abt. Realisierung\nScadenza: 28.01.
+ 2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/1220183
+ 0-f15f-47a7-9cc7-deeb86589cda/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/12201830-f15f-47a7-9cc7-deeb86589cda
+URL:https://auftragsregister.ch/it/auftrag/12201830-f15f-47a7-9cc7-deeb8658
+ 9cda/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Bau Nr. 14128 - Dübendorfstrasse\, Haltestelle «Mat
+ tenhof»
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

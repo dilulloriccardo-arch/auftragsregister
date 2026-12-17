@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f050db84-9cda-4230-b95d-be7b69030f4a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Scadenza: KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+DESCRIPTION:Ente pubblico: Hochbauamt\, Baubereich B\nScadenza: 08.02.2027\
+ , 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/f050db84-9cd
+ a-4230-b95d-be7b69030f4a/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/f050db84-9cda-4230-b95d-be7b69030f4a
+URL:https://auftragsregister.ch/it/auftrag/f050db84-9cda-4230-b95d-be7b6903
+ 0f4a/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: KST FDü IPZ l 45630 l BKP 903-01 Mobiliar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

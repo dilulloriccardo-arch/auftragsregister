@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4355301-cc36-4b29-899e-bd7ed1cf0ad0-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270409T080000Z
+SUMMARY:Eingabefrist: Beschaffung Telefonie- und Rufsystem
+DESCRIPTION:Auftraggeber: Blinden- und Behindertenzentrum Bern AG (360 Komp
+ etenzzentrum GmbH)\nEingabefrist: 09.04.2027\, 10.00 Uhr\nIm Register: ht
+ tps://auftragsregister.ch/de/auftrag/c4355301-cc36-4b29-899e-bd7ed1cf0ad0/
+ \nAmtliche Publikation: https://www.simap.ch/de/project-detail/c4355301-cc
+ 36-4b29-899e-bd7ed1cf0ad0
+URL:https://auftragsregister.ch/de/auftrag/c4355301-cc36-4b29-899e-bd7ed1cf
+ 0ad0/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung Telefonie- und Rufsystem
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

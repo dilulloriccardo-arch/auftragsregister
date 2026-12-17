@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d498eafe-6170-4789-8697-28dfba400b85-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Submission deadline: (b26077) Zürich\, Agroscope\, Umzug Sortierha
+ lle / BKP 290
+DESCRIPTION:Public buyer: Bundesamt für Bauten und Logistik BBL\nSubmissio
+ n deadline: 5 Feb 2027\, 23:59\nIn the register: https://auftragsregiste
+ r.ch/en/auftrag/d498eafe-6170-4789-8697-28dfba400b85/\nOfficial publicatio
+ n: https://www.simap.ch/en/project-detail/d498eafe-6170-4789-8697-28dfba40
+ 0b85
+URL:https://auftragsregister.ch/en/auftrag/d498eafe-6170-4789-8697-28dfba40
+ 0b85/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (b26077) Zürich\, Agroscope\, Umzug Sorti
+ erhalle / BKP 290
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

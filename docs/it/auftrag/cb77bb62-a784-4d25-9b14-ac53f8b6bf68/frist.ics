@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb77bb62-a784-4d25-9b14-ac53f8b6bf68-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Scadenza: Kleineinsatzfahrzeug Feuerwehr
+DESCRIPTION:Ente pubblico: Stadt Thun\, Schutz und Rettung\nScadenza: 26.02
+ .2027\nNel registro: https://auftragsregister.ch/it/auftrag/cb77bb62-a784-
+ 4d25-9b14-ac53f8b6bf68/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/cb77bb62-a784-4d25-9b14-ac53f8b6bf68
+URL:https://auftragsregister.ch/it/auftrag/cb77bb62-a784-4d25-9b14-ac53f8b6
+ bf68/
+LOCATION:Thun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kleineinsatzfahrzeug Feuerwehr
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

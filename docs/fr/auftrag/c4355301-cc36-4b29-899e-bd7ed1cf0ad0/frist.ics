@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4355301-cc36-4b29-899e-bd7ed1cf0ad0-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270409T080000Z
+SUMMARY:Délai de remise : Beschaffung Telefonie- und Rufsystem
+DESCRIPTION:Acheteur public : Blinden- und Behindertenzentrum Bern AG (36
+ 0 Kompetenzzentrum GmbH)\nDélai de remise : 09.04.2027\, 10 h 00\nD
+ ans le registre : https://auftragsregister.ch/fr/auftrag/c4355301-cc36-4
+ b29-899e-bd7ed1cf0ad0/\nPublication officielle : https://www.simap.ch/fr
+ /project-detail/c4355301-cc36-4b29-899e-bd7ed1cf0ad0
+URL:https://auftragsregister.ch/fr/auftrag/c4355301-cc36-4b29-899e-bd7ed1cf
+ 0ad0/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Beschaffung Telefonie- und Rufsystem
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

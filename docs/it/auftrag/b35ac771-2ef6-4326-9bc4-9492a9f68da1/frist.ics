@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b35ac771-2ef6-4326-9bc4-9492a9f68da1-frist@auftragsregister.ch
-DTSTAMP:20261124T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261217T000000Z
+SEQUENCE:1
+DTSTART:20270105T100000Z
 SUMMARY:Scadenza: Sanierung und Neubau Lidostrasse - Gärtnerarbeiten
-DESCRIPTION:Ente pubblico: Tiefbauamt Stadt Luzern\nScadenza: 05.01.2027\nN
- el registro: https://auftragsregister.ch/it/auftrag/b35ac771-2ef6-4326-9bc
- 4-9492a9f68da1/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
- detail/b35ac771-2ef6-4326-9bc4-9492a9f68da1
+DESCRIPTION:Ente pubblico: Tiefbauamt Stadt Luzern\nScadenza: 05.01.2027\, 
+ 11:00\nNel registro: https://auftragsregister.ch/it/auftrag/b35ac771-2ef6-
+ 4326-9bc4-9492a9f68da1/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/b35ac771-2ef6-4326-9bc4-9492a9f68da1
 URL:https://auftragsregister.ch/it/auftrag/b35ac771-2ef6-4326-9bc4-9492a9f6
  8da1/
 LOCATION:Luzern
@@ -21,7 +20,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Scadenza: Sanierung und Neubau Lidostrasse - Gärtnerarbeiten
-TRIGGER:-PT15H
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

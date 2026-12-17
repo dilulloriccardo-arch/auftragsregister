@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:facf8045-67dd-4404-ad49-4817fcfcc914-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T120000Z
+SUMMARY:Délai de remise : Erschliessungsstrasse Waldau\, Baumeister- und
+  Belagsarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Landquart\nDélai de remise : 29
+ .01.2027\, 13 h 00\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/facf8045-67dd-4404-ad49-4817fcfcc914/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/facf8045-67dd-4404-ad49-4817fcfcc
+ 914
+URL:https://auftragsregister.ch/fr/auftrag/facf8045-67dd-4404-ad49-4817fcfc
+ c914/
+LOCATION:Landquart
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erschliessungsstrasse Waldau\, Baumeister-
+  und Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

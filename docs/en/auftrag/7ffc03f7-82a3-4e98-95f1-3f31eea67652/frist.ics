@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ffc03f7-82a3-4e98-95f1-3f31eea67652-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Submission deadline: BS allgemein\, Leuchten Erneuerung\, BKP 231-0
+ 4 Elektroanlagen SFGZ104
+DESCRIPTION:Public buyer: Hochbauamt Kanton Zürich\, Baubereich C\nSubmiss
+ ion deadline: 29 Jan 2027\, 16:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/7ffc03f7-82a3-4e98-95f1-3f31eea67652/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/7ffc03f7-82a3-4e98-95f1-3f31e
+ ea67652
+URL:https://auftragsregister.ch/en/auftrag/7ffc03f7-82a3-4e98-95f1-3f31eea6
+ 7652/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BS allgemein\, Leuchten Erneuerung\, BKP 2
+ 31-04 Elektroanlagen SFGZ104
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

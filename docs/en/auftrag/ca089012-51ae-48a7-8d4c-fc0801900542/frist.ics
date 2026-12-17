@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca089012-51ae-48a7-8d4c-fc0801900542-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T225500Z
+SUMMARY:Submission deadline: Berufsbildungszentrum Kanton Schaffhausen - Su
+ bmission AV-Medien
+DESCRIPTION:Public buyer: Berufsbildungszentrum Kanton Schaffhausen (BBZ) (
+ Drees & Sommer)\nSubmission deadline: 8 Feb 2027\, 23:55\nIn the registe
+ r: https://auftragsregister.ch/en/auftrag/ca089012-51ae-48a7-8d4c-fc080190
+ 0542/\nOfficial publication: https://www.simap.ch/en/project-detail/ca0890
+ 12-51ae-48a7-8d4c-fc0801900542
+URL:https://auftragsregister.ch/en/auftrag/ca089012-51ae-48a7-8d4c-fc080190
+ 0542/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Berufsbildungszentrum Kanton Schaffhausen 
+ - Submission AV-Medien
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

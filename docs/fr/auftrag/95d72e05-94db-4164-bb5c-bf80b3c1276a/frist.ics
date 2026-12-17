@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95d72e05-94db-4164-bb5c-bf80b3c1276a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : AO 2021-112 Bvd des Abarois
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 01.02.2027\, 12 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/95d72e05-94db-4164-bb5c-bf
+ 80b3c1276a/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/95d72e05-94db-4164-bb5c-bf80b3c1276a
+URL:https://auftragsregister.ch/fr/auftrag/95d72e05-94db-4164-bb5c-bf80b3c1
+ 276a/
+LOCATION:Bernex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : AO 2021-112 Bvd des Abarois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

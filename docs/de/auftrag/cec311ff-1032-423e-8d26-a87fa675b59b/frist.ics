@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cec311ff-1032-423e-8d26-a87fa675b59b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T130000Z
+SUMMARY:Eingabefrist: 04.216 Ampliamento cucina e aggiornamento logistico -
+ 1 - Celle frigorifere
+DESCRIPTION:Auftraggeber: Ente Ospedaliero Cantonale - Area Infrastrutture 
+ e Operations\nEingabefrist: 28.01.2027\, 14.00 Uhr\nIm Register: https://
+ auftragsregister.ch/de/auftrag/cec311ff-1032-423e-8d26-a87fa675b59b/\nAmtl
+ iche Publikation: https://www.simap.ch/de/project-detail/cec311ff-1032-423
+ e-8d26-a87fa675b59b
+URL:https://auftragsregister.ch/de/auftrag/cec311ff-1032-423e-8d26-a87fa675
+ b59b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 04.216 Ampliamento cucina e aggiornamento logisti
+ co -1 - Celle frigorifere
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

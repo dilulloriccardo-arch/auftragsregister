@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5630249c-c489-4672-a8a4-3362a5e47fb4-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Submission deadline: H27 Brücke Ova da Suvretta\, Baumeister- und 
+ Belagsarbeiten
+DESCRIPTION:Public buyer: Tiefbauamt Graubünden\nSubmission deadline: 29 
+ Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auftrag
+ /5630249c-c489-4672-a8a4-3362a5e47fb4/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/5630249c-c489-4672-a8a4-3362a5e47fb4
+URL:https://auftragsregister.ch/en/auftrag/5630249c-c489-4672-a8a4-3362a5e4
+ 7fb4/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: H27 Brücke Ova da Suvretta\, Baumeister- 
+ und Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

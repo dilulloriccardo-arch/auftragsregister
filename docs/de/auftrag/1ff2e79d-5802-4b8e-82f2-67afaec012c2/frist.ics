@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ff2e79d-5802-4b8e-82f2-67afaec012c2-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270226T220000Z
+SUMMARY:Eingabefrist: Generalplaner Industrieholzheizung Laufenburg - Wärm
+ e Laufenburg
+DESCRIPTION:Auftraggeber: Stadt Laufenburg\nEingabefrist: 26.02.2027\, 23.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/1ff2e79d-5802-
+ 4b8e-82f2-67afaec012c2/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/1ff2e79d-5802-4b8e-82f2-67afaec012c2
+URL:https://auftragsregister.ch/de/auftrag/1ff2e79d-5802-4b8e-82f2-67afaec0
+ 12c2/
+LOCATION:Laufenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Generalplaner Industrieholzheizung Laufenburg - W
+ ärme Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

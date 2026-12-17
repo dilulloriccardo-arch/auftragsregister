@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f54988b2-0c8d-49cc-a112-68b3b60bca05-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T120000Z
+SUMMARY:Eingabefrist: Montagebau in Holz BKP 214 - Neubau Notwohnungen Buch
+ s ZH
+DESCRIPTION:Auftraggeber: Gemeinde Buchs ZH\nEingabefrist: 29.01.2027\, 13.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/f54988b2-0c8d
+ -49cc-a112-68b3b60bca05/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/f54988b2-0c8d-49cc-a112-68b3b60bca05
+URL:https://auftragsregister.ch/de/auftrag/f54988b2-0c8d-49cc-a112-68b3b60b
+ ca05/
+LOCATION:Buchs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Montagebau in Holz BKP 214 - Neubau Notwohnungen 
+ Buchs ZH
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

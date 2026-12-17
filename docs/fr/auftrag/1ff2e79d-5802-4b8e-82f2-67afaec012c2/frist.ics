@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ff2e79d-5802-4b8e-82f2-67afaec012c2-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270226T220000Z
+SUMMARY:Délai de remise : Generalplaner Industrieholzheizung Laufenburg 
+ - Wärme Laufenburg
+DESCRIPTION:Acheteur public : Stadt Laufenburg\nDélai de remise : 26.0
+ 2.2027\, 23 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/1ff2e79d-5802-4b8e-82f2-67afaec012c2/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/1ff2e79d-5802-4b8e-82f2-67afaec012c
+ 2
+URL:https://auftragsregister.ch/fr/auftrag/1ff2e79d-5802-4b8e-82f2-67afaec0
+ 12c2/
+LOCATION:Laufenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Generalplaner Industrieholzheizung Laufenb
+ urg - Wärme Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c29a1a71-d9ff-4ab1-8806-9d6d99f64abd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Délai de remise : Entretien des espaces verts des routes cantona
+ les 2027 – 2031
+DESCRIPTION:Acheteur public : Verkehr und Infrastruktur (vif)\, zentras\,
+  Betrieb Strassen\nDélai de remise : 02.02.2027\, 23 h 59\nDans le 
+ registre : https://auftragsregister.ch/fr/auftrag/c29a1a71-d9ff-4ab1-880
+ 6-9d6d99f64abd/\nPublication officielle : https://www.simap.ch/fr/projec
+ t-detail/c29a1a71-d9ff-4ab1-8806-9d6d99f64abd
+URL:https://auftragsregister.ch/fr/auftrag/c29a1a71-d9ff-4ab1-8806-9d6d99f6
+ 4abd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Entretien des espaces verts des routes can
+ tonales 2027 – 2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eaa67d64-8314-449e-995a-378db26c7a0b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Eingabefrist: Mobile LSA Prättigau
+DESCRIPTION:Auftraggeber: Tiefbauamt Graubünden\nEingabefrist: 05.02.2027\
+ , 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/eaa67d64
+ -8314-449e-995a-378db26c7a0b/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/eaa67d64-8314-449e-995a-378db26c7a0b
+URL:https://auftragsregister.ch/de/auftrag/eaa67d64-8314-449e-995a-378db26c
+ 7a0b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mobile LSA Prättigau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

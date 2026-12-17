@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88bcae94-9ee9-4f47-90bb-96276035cf07-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Eingabefrist: Werk-und Belagsreparaturen 2027 Agglo und Stadt Luzer
+ n
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 10.02.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/88bcae94-9ee9-4f47-90bb-96276035cf07/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/88bcae94-9ee9-4f47
+ -90bb-96276035cf07
+URL:https://auftragsregister.ch/de/auftrag/88bcae94-9ee9-4f47-90bb-96276035
+ cf07/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Werk-und Belagsreparaturen 2027 Agglo und Stadt L
+ uzern
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

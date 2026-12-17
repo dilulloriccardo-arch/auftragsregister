@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5266a181-853e-48df-b72f-55e40c8edf10-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Délai de remise : BS allgemein\, Leuchten Erneuerung\, BKP 231-0
+ 3 Elektroanlagen SFGZ090
+DESCRIPTION:Acheteur public : Hochbauamt Kanton Zürich\, Baubereich C\nD
+ élai de remise : 29.01.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/5266a181-853e-48df-b72f-55e40c8edf10/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/5266a181-85
+ 3e-48df-b72f-55e40c8edf10
+URL:https://auftragsregister.ch/fr/auftrag/5266a181-853e-48df-b72f-55e40c8e
+ df10/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BS allgemein\, Leuchten Erneuerung\, BKP 2
+ 31-03 Elektroanlagen SFGZ090
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

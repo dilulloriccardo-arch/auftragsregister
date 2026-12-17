@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb77bb62-a784-4d25-9b14-ac53f8b6bf68-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Eingabefrist: Kleineinsatzfahrzeug Feuerwehr
+DESCRIPTION:Auftraggeber: Stadt Thun\, Schutz und Rettung\nEingabefrist: 26
+ .02.2027\nIm Register: https://auftragsregister.ch/de/auftrag/cb77bb62-a78
+ 4-4d25-9b14-ac53f8b6bf68/\nAmtliche Publikation: https://www.simap.ch/de/p
+ roject-detail/cb77bb62-a784-4d25-9b14-ac53f8b6bf68
+URL:https://auftragsregister.ch/de/auftrag/cb77bb62-a784-4d25-9b14-ac53f8b6
+ bf68/
+LOCATION:Thun
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kleineinsatzfahrzeug Feuerwehr
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

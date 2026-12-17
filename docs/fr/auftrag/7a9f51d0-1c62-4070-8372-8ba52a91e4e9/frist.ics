@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a9f51d0-1c62-4070-8372-8ba52a91e4e9-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : BMZ L55\, Sofortmassnahmen BKP 242-01 Heizungs
+ anlagen UG
+DESCRIPTION:Acheteur public : Hochbauamt Kanton Zürich\, Baubereich C\nD
+ élai de remise : 01.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/7a9f51d0-1c62-4070-8372-8ba52a91e4e9/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/7a9f51d0-1c
+ 62-4070-8372-8ba52a91e4e9
+URL:https://auftragsregister.ch/fr/auftrag/7a9f51d0-1c62-4070-8372-8ba52a91
+ e4e9/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BMZ L55\, Sofortmassnahmen BKP 242-01 Heiz
+ ungsanlagen UG
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

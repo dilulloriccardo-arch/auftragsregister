@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dffd3e55-e97e-41fe-a3ed-b32f97d38b9d-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Délai de remise : 2040 Neubau Schulanlage Birchlen\, Dübendorf 
+ - 237 Gebäudeautomation
+DESCRIPTION:Acheteur public : Primarschule Dübendorf\nDélai de remise
+  : 05.02.2027\nDans le registre : https://auftragsregister.ch/fr/auftr
+ ag/dffd3e55-e97e-41fe-a3ed-b32f97d38b9d/\nPublication officielle : https
+ ://www.simap.ch/fr/project-detail/dffd3e55-e97e-41fe-a3ed-b32f97d38b9d
+URL:https://auftragsregister.ch/fr/auftrag/dffd3e55-e97e-41fe-a3ed-b32f97d3
+ 8b9d/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 2040 Neubau Schulanlage Birchlen\, Dübend
+ orf - 237 Gebäudeautomation
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

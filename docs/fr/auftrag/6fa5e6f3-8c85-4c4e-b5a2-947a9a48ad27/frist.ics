@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6fa5e6f3-8c85-4c4e-b5a2-947a9a48ad27-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Délai de remise : Armee-Ausbildungszentrum Luzern (AAL)\, Ersatz
+  Wärmeerzeugung\, BKP 242 Wärmeerzeugung
+DESCRIPTION:Acheteur public : Kanton Luzern\, Dienststelle Immobilien\nD
+ élai de remise : 26.01.2027\, 12 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/6fa5e6f3-8c85-4c4e-b5a2-947a9a48ad27/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/6fa5e6f3-8c
+ 85-4c4e-b5a2-947a9a48ad27
+URL:https://auftragsregister.ch/fr/auftrag/6fa5e6f3-8c85-4c4e-b5a2-947a9a48
+ ad27/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Armee-Ausbildungszentrum Luzern (AAL)\, Er
+ satz Wärmeerzeugung\, BKP 242 Wärmeerzeugung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

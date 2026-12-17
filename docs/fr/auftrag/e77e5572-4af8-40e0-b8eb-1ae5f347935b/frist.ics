@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e77e5572-4af8-40e0-b8eb-1ae5f347935b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Erweiterung Hebelschule\, BKP 231.1 PV-Anlage
+DESCRIPTION:Acheteur public : Einwohnergemeinde Riehen\nDélai de remise
+  : 29.01.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/e77e5572-4af8-40e0-b8eb-1ae5f347935b/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/e77e5572-4af8-40e0-b8eb-1a
+ e5f347935b
+URL:https://auftragsregister.ch/fr/auftrag/e77e5572-4af8-40e0-b8eb-1ae5f347
+ 935b/
+LOCATION:Riehen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erweiterung Hebelschule\, BKP 231.1 PV-Anl
+ age
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

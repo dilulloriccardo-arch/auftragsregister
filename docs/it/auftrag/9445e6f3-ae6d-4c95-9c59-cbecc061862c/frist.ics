@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9445e6f3-ae6d-4c95-9c59-cbecc061862c-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Scadenza: Hochwasserschutz Engelbergeraa: Etappen 5&6\, Vorgezogene
+  Massnahmen km 8.0 - 9.4\, Hinterdamm Lochrütti bis Allmeld
+DESCRIPTION:Ente pubblico: Amt für Wald Naturgefahren\nScadenza: 08.02.202
+ 7\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/9445e6f3-a
+ e6d-4c95-9c59-cbecc061862c/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/9445e6f3-ae6d-4c95-9c59-cbecc061862c
+URL:https://auftragsregister.ch/it/auftrag/9445e6f3-ae6d-4c95-9c59-cbecc061
+ 862c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Hochwasserschutz Engelbergeraa: Etappen 5&6\, Vorgezo
+ gene Massnahmen km 8.0 - 9.4\, Hinterdamm Lochrütti bis Allmeld
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

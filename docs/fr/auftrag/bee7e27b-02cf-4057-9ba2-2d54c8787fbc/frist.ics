@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bee7e27b-02cf-4057-9ba2-2d54c8787fbc-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270211T110000Z
+SUMMARY:Délai de remise : Bewerbermanagementsystem (SaaS)
+DESCRIPTION:Acheteur public : Informatik Schaffhausen\nDélai de remise
+  : 11.02.2027\, 12 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/bee7e27b-02cf-4057-9ba2-2d54c8787fbc/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/bee7e27b-02cf-4057-9ba2-2d
+ 54c8787fbc
+URL:https://auftragsregister.ch/fr/auftrag/bee7e27b-02cf-4057-9ba2-2d54c878
+ 7fbc/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bewerbermanagementsystem (SaaS)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

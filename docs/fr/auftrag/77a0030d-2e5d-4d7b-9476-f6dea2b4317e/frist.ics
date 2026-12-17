@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77a0030d-2e5d-4d7b-9476-f6dea2b4317e-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T225500Z
+SUMMARY:Délai de remise : Centre de formation professionnelle du canton 
+ de Schaffhouse – Appel d’offres pour le mobilier
+DESCRIPTION:Acheteur public : Berufsbildungszentrum Kanton Schaffhausen (
+ BBZ) (Drees & Sommer)\nDélai de remise : 08.02.2027\, 23 h 55\nDans
+  le registre : https://auftragsregister.ch/fr/auftrag/77a0030d-2e5d-4d7b
+ -9476-f6dea2b4317e/\nPublication officielle : https://www.simap.ch/fr/pr
+ oject-detail/77a0030d-2e5d-4d7b-9476-f6dea2b4317e
+URL:https://auftragsregister.ch/fr/auftrag/77a0030d-2e5d-4d7b-9476-f6dea2b4
+ 317e/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Centre de formation professionnelle du can
+ ton de Schaffhouse – Appel d’offres pour le mobilier
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

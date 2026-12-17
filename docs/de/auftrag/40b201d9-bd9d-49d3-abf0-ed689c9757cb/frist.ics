@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40b201d9-bd9d-49d3-abf0-ed689c9757cb-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Eingabefrist: CERM - Centre d'entretien routier des montagnes - La 
+ Chaux-de-Fonds - LOT A01_Echafaudages - CFC 211.1
+DESCRIPTION:Auftraggeber: Service des bâtiments de l'Etat de Neuchâtel - 
+ DOSP\nEingabefrist: 05.02.2027\, 16.00 Uhr\nIm Register: https://auftrags
+ register.ch/de/auftrag/40b201d9-bd9d-49d3-abf0-ed689c9757cb/\nAmtliche Pub
+ likation: https://www.simap.ch/de/project-detail/40b201d9-bd9d-49d3-abf0-e
+ d689c9757cb
+URL:https://auftragsregister.ch/de/auftrag/40b201d9-bd9d-49d3-abf0-ed689c97
+ 57cb/
+LOCATION:La Chaux-de-Fonds
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: CERM - Centre d'entretien routier des montagnes -
+  La Chaux-de-Fonds - LOT A01_Echafaudages - CFC 211.1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

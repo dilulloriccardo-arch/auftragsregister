@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e4959bc-66e6-47c4-98b2-8b3226b9c5d3-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T120000Z
+SUMMARY:Eingabefrist: HUG_Prestations d’investigation en matière d’att
+ eintes à la personnalité
+DESCRIPTION:Auftraggeber: CAIB (Centrale d’achats et d’ingénierie biom
+ édicale Vaud-Genève)\nEingabefrist: 05.02.2027\, 13.00 Uhr\nIm Register
+ : https://auftragsregister.ch/de/auftrag/9e4959bc-66e6-47c4-98b2-8b3226b9c
+ 5d3/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/9e4959b
+ c-66e6-47c4-98b2-8b3226b9c5d3
+URL:https://auftragsregister.ch/de/auftrag/9e4959bc-66e6-47c4-98b2-8b3226b9
+ c5d3/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: HUG_Prestations d’investigation en matière d
+ ’atteintes à la personnalité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

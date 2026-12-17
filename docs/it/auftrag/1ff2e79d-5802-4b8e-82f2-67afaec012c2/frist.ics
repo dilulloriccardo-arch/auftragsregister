@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ff2e79d-5802-4b8e-82f2-67afaec012c2-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270226T220000Z
+SUMMARY:Scadenza: Generalplaner Industrieholzheizung Laufenburg - Wärme La
+ ufenburg
+DESCRIPTION:Ente pubblico: Stadt Laufenburg\nScadenza: 26.02.2027\, 23:00\n
+ Nel registro: https://auftragsregister.ch/it/auftrag/1ff2e79d-5802-4b8e-82
+ f2-67afaec012c2/\nPubblicazione ufficiale: https://www.simap.ch/it/project
+ -detail/1ff2e79d-5802-4b8e-82f2-67afaec012c2
+URL:https://auftragsregister.ch/it/auftrag/1ff2e79d-5802-4b8e-82f2-67afaec0
+ 12c2/
+LOCATION:Laufenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Generalplaner Industrieholzheizung Laufenburg - Wärm
+ e Laufenburg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

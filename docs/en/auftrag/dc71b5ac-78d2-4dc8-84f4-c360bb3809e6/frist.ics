@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc71b5ac-78d2-4dc8-84f4-c360bb3809e6-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Submission deadline: BFSW T26\, Sofortmassnahmen divers\, Berufsfac
+ hschule\, BKP 244-01 Lufttechnische Anlagen
+DESCRIPTION:Public buyer: Hochbauamt Kanton Zürich\, Baubereich C\nSubmiss
+ ion deadline: 22 Jan 2027\, 16:00\nIn the register: https://auftragsregi
+ ster.ch/en/auftrag/dc71b5ac-78d2-4dc8-84f4-c360bb3809e6/\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/dc71b5ac-78d2-4dc8-84f4-c360b
+ b3809e6
+URL:https://auftragsregister.ch/en/auftrag/dc71b5ac-78d2-4dc8-84f4-c360bb38
+ 09e6/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BFSW T26\, Sofortmassnahmen divers\, Beruf
+ sfachschule\, BKP 244-01 Lufttechnische Anlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

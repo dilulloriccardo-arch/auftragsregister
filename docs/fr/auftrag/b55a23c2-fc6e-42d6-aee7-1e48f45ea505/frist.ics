@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b55a23c2-fc6e-42d6-aee7-1e48f45ea505-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : BMZ L55\, Sofortmassnahmen BKP 244-01 Lüftung
+ sanlagen Schulräume
+DESCRIPTION:Acheteur public : Hochbauamt Kanton Zürich\, Baubereich C\nD
+ élai de remise : 01.02.2027\, 16 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/b55a23c2-fc6e-42d6-aee7-1e48f45ea505/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/b55a23c2-fc
+ 6e-42d6-aee7-1e48f45ea505
+URL:https://auftragsregister.ch/fr/auftrag/b55a23c2-fc6e-42d6-aee7-1e48f45e
+ a505/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BMZ L55\, Sofortmassnahmen BKP 244-01 Lüf
+ tungsanlagen Schulräume
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c197438-bfd5-45cf-a1dd-ba298f7102eb-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Délai de remise : Bau Nr. 20001 - Kasernenstrasse\, Lagerstrasse
+  bis Europaplatz
+DESCRIPTION:Acheteur public : Tiefbauamt\, Abt. Realisierung\nDélai de r
+ emise : 28.01.2027\, 16 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/3c197438-bfd5-45cf-a1dd-ba298f7102eb/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/3c197438-bfd5-45cf-a1
+ dd-ba298f7102eb
+URL:https://auftragsregister.ch/fr/auftrag/3c197438-bfd5-45cf-a1dd-ba298f71
+ 02eb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bau Nr. 20001 - Kasernenstrasse\, Lagerstr
+ asse bis Europaplatz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

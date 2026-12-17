@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fca460b-31fd-4cbf-84a8-d533f55d0640-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Submission deadline: BMZ L55\, Sofortmassnahmen BKP 231-01 Elektroa
+ nlagen
+DESCRIPTION:Public buyer: Hochbauamt Kanton Zürich\, Baubereich C\nSubmiss
+ ion deadline: 1 Feb 2027\, 16:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/0fca460b-31fd-4cbf-84a8-d533f55d0640/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/0fca460b-31fd-4cbf-84a8-d533f5
+ 5d0640
+URL:https://auftragsregister.ch/en/auftrag/0fca460b-31fd-4cbf-84a8-d533f55d
+ 0640/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BMZ L55\, Sofortmassnahmen BKP 231-01 Elek
+ troanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

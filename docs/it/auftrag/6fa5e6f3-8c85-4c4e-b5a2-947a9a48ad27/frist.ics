@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6fa5e6f3-8c85-4c4e-b5a2-947a9a48ad27-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270126T110000Z
+SUMMARY:Scadenza: Armee-Ausbildungszentrum Luzern (AAL)\, Ersatz Wärmeerze
+ ugung\, BKP 242 Wärmeerzeugung
+DESCRIPTION:Ente pubblico: Kanton Luzern\, Dienststelle Immobilien\nScadenz
+ a: 26.01.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftra
+ g/6fa5e6f3-8c85-4c4e-b5a2-947a9a48ad27/\nPubblicazione ufficiale: https://
+ www.simap.ch/it/project-detail/6fa5e6f3-8c85-4c4e-b5a2-947a9a48ad27
+URL:https://auftragsregister.ch/it/auftrag/6fa5e6f3-8c85-4c4e-b5a2-947a9a48
+ ad27/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Armee-Ausbildungszentrum Luzern (AAL)\, Ersatz Wärme
+ erzeugung\, BKP 242 Wärmeerzeugung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

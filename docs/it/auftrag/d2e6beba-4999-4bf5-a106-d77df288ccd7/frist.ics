@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2e6beba-4999-4bf5-a106-d77df288ccd7-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270210T225900Z
+SUMMARY:Scadenza: Belagsrisssanierung ab 2027
+DESCRIPTION:Ente pubblico: Verkehr und Infrastruktur (vif)\, zentras\, Betr
+ ieb Strassen\nScadenza: 10.02.2027\, 23:59\nNel registro: https://auftrags
+ register.ch/it/auftrag/d2e6beba-4999-4bf5-a106-d77df288ccd7/\nPubblicazion
+ e ufficiale: https://www.simap.ch/it/project-detail/d2e6beba-4999-4bf5-a10
+ 6-d77df288ccd7
+URL:https://auftragsregister.ch/it/auftrag/d2e6beba-4999-4bf5-a106-d77df288
+ ccd7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Belagsrisssanierung ab 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e182d23-0ca6-47f5-9d17-29421dd5b398-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Délai de remise : Nettoyage de regards et de conduites KS 2027-2
+ 031\, Surental\, Wiggertal\, Luzerner Hinterland
+DESCRIPTION:Acheteur public : Verkehr und Infrastruktur (vif)\, zentras\,
+  Betrieb Strassen\nDélai de remise : 02.02.2027\, 23 h 59\nDans le 
+ registre : https://auftragsregister.ch/fr/auftrag/7e182d23-0ca6-47f5-9d1
+ 7-29421dd5b398/\nPublication officielle : https://www.simap.ch/fr/projec
+ t-detail/7e182d23-0ca6-47f5-9d17-29421dd5b398
+URL:https://auftragsregister.ch/fr/auftrag/7e182d23-0ca6-47f5-9d17-29421dd5
+ b398/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Nettoyage de regards et de conduites KS 20
+ 27-2031\, Surental\, Wiggertal\, Luzerner Hinterland
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

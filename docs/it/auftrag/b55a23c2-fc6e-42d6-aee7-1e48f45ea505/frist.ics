@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b55a23c2-fc6e-42d6-aee7-1e48f45ea505-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Scadenza: BMZ L55\, Sofortmassnahmen BKP 244-01 Lüftungsanlagen Sc
+ hulräume
+DESCRIPTION:Ente pubblico: Hochbauamt Kanton Zürich\, Baubereich C\nScaden
+ za: 01.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftr
+ ag/b55a23c2-fc6e-42d6-aee7-1e48f45ea505/\nPubblicazione ufficiale: https:/
+ /www.simap.ch/it/project-detail/b55a23c2-fc6e-42d6-aee7-1e48f45ea505
+URL:https://auftragsregister.ch/it/auftrag/b55a23c2-fc6e-42d6-aee7-1e48f45e
+ a505/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BMZ L55\, Sofortmassnahmen BKP 244-01 Lüftungsanlage
+ n Schulräume
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

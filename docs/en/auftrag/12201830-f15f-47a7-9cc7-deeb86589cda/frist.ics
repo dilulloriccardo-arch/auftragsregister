@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12201830-f15f-47a7-9cc7-deeb86589cda-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Submission deadline: Bau Nr. 14128 - Dübendorfstrasse\, Haltestell
+ e «Mattenhof»
+DESCRIPTION:Public buyer: Tiefbauamt\, Abt. Realisierung\nSubmission deadli
+ ne: 28 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/12201830-f15f-47a7-9cc7-deeb86589cda/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/12201830-f15f-47a7-9cc7-deeb86589cda
+URL:https://auftragsregister.ch/en/auftrag/12201830-f15f-47a7-9cc7-deeb8658
+ 9cda/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bau Nr. 14128 - Dübendorfstrasse\, Haltes
+ telle «Mattenhof»
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

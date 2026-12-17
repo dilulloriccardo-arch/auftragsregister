@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77a0030d-2e5d-4d7b-9476-f6dea2b4317e-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T225500Z
+SUMMARY:Scadenza: Berufsbildungszentrum Kanton Schaffhausen - Submission Mo
+ biliar
+DESCRIPTION:Ente pubblico: Berufsbildungszentrum Kanton Schaffhausen (BBZ) 
+ (Drees & Sommer)\nScadenza: 08.02.2027\, 23:55\nNel registro: https://auft
+ ragsregister.ch/it/auftrag/77a0030d-2e5d-4d7b-9476-f6dea2b4317e/\nPubblica
+ zione ufficiale: https://www.simap.ch/it/project-detail/77a0030d-2e5d-4d7b
+ -9476-f6dea2b4317e
+URL:https://auftragsregister.ch/it/auftrag/77a0030d-2e5d-4d7b-9476-f6dea2b4
+ 317e/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Berufsbildungszentrum Kanton Schaffhausen - Submissio
+ n Mobiliar
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

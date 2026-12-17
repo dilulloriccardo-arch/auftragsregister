@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47fbf691-0da0-4cf6-8429-d3af27b6d41a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270208T080000Z
+SUMMARY:Submission deadline: IWB\, Coffee Full Operating Service
+DESCRIPTION:Public buyer: IWB Industrielle Werke Basel\nSubmission deadline
+ : 8 Feb 2027\, 09:00\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/47fbf691-0da0-4cf6-8429-d3af27b6d41a/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/47fbf691-0da0-4cf6-8429-d3af27b6d41a
+URL:https://auftragsregister.ch/en/auftrag/47fbf691-0da0-4cf6-8429-d3af27b6
+ d41a/
+LOCATION:Basel-Stadt
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: IWB\, Coffee Full Operating Service
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

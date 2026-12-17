@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1e1936a-df19-4a67-859d-ca767a7da89a-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Eingabefrist: Schacht- und Leitungsreinigung KS 2027-2031 Agglo Luz
+ ern West\, Entlebuch
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, zentras\, Betri
+ eb Strassen\nEingabefrist: 02.02.2027\, 23.59 Uhr\nIm Register: https://a
+ uftragsregister.ch/de/auftrag/d1e1936a-df19-4a67-859d-ca767a7da89a/\nAmtli
+ che Publikation: https://www.simap.ch/de/project-detail/d1e1936a-df19-4a67
+ -859d-ca767a7da89a
+URL:https://auftragsregister.ch/de/auftrag/d1e1936a-df19-4a67-859d-ca767a7d
+ a89a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Schacht- und Leitungsreinigung KS 2027-2031 Agglo
+  Luzern West\, Entlebuch
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

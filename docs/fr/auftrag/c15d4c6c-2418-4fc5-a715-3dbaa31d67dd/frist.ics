@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c15d4c6c-2418-4fc5-a715-3dbaa31d67dd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270121T225900Z
+SUMMARY:Délai de remise : Güterstrassen Schuders\, Maiensässweg
+DESCRIPTION:Acheteur public : Donatsch + Partner AG\nDélai de remise :
+  21.01.2027\, 23 h 59\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/c15d4c6c-2418-4fc5-a715-3dbaa31d67dd/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/c15d4c6c-2418-4fc5-a715-3dbaa3
+ 1d67dd
+URL:https://auftragsregister.ch/fr/auftrag/c15d4c6c-2418-4fc5-a715-3dbaa31d
+ 67dd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Güterstrassen Schuders\, Maiensässweg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

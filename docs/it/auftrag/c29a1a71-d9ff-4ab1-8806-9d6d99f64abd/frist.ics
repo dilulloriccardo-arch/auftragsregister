@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c29a1a71-d9ff-4ab1-8806-9d6d99f64abd-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Scadenza: Grünpflege Kantonsstrassen 2027 - 2031
+DESCRIPTION:Ente pubblico: Verkehr und Infrastruktur (vif)\, zentras\, Betr
+ ieb Strassen\nScadenza: 02.02.2027\, 23:59\nNel registro: https://auftrags
+ register.ch/it/auftrag/c29a1a71-d9ff-4ab1-8806-9d6d99f64abd/\nPubblicazion
+ e ufficiale: https://www.simap.ch/it/project-detail/c29a1a71-d9ff-4ab1-880
+ 6-9d6d99f64abd
+URL:https://auftragsregister.ch/it/auftrag/c29a1a71-d9ff-4ab1-8806-9d6d99f6
+ 4abd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Grünpflege Kantonsstrassen 2027 - 2031
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b420b965-acae-4b9b-b40b-a96d576922a4-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270129T150000Z
+SUMMARY:Scadenza: Wohnsiedlung Heidi Abel_BKP 228.3 Verbundraffstoren\, Gel
+ enkarmmarkisen
+DESCRIPTION:Ente pubblico: Stiftung Alterswohnen der Stadt Zürich (SAW) (G
+ üntensperger Baumanagement AG)\nScadenza: 29.01.2027\, 16:00\nNel registr
+ o: https://auftragsregister.ch/it/auftrag/b420b965-acae-4b9b-b40b-a96d5769
+ 22a4/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/b42
+ 0b965-acae-4b9b-b40b-a96d576922a4
+URL:https://auftragsregister.ch/it/auftrag/b420b965-acae-4b9b-b40b-a96d5769
+ 22a4/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Wohnsiedlung Heidi Abel_BKP 228.3 Verbundraffstoren\,
+  Gelenkarmmarkisen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

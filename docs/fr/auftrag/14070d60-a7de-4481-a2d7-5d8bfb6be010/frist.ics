@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14070d60-a7de-4481-a2d7-5d8bfb6be010-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+SUMMARY:Délai de remise : 726.07 Überlandquartstrasse\, Baumeister- und
+  Belagsarbeiten
+DESCRIPTION:Acheteur public : Gemeinde Grüsch (Donatsch + Partner AG)\nD
+ élai de remise : 22.01.2027\, 17 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/14070d60-a7de-4481-a2d7-5d8bfb6be010/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/14070d60-a7
+ de-4481-a2d7-5d8bfb6be010
+URL:https://auftragsregister.ch/fr/auftrag/14070d60-a7de-4481-a2d7-5d8bfb6b
+ e010/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 726.07 Überlandquartstrasse\, Baumeister-
+  und Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

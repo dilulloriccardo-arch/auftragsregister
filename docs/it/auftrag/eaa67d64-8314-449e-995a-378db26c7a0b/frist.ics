@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eaa67d64-8314-449e-995a-378db26c7a0b-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: Mobile LSA Prättigau
+DESCRIPTION:Ente pubblico: Tiefbauamt Graubünden\nScadenza: 05.02.2027\, 2
+ 3:59\nNel registro: https://auftragsregister.ch/it/auftrag/eaa67d64-8314-4
+ 49e-995a-378db26c7a0b/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/eaa67d64-8314-449e-995a-378db26c7a0b
+URL:https://auftragsregister.ch/it/auftrag/eaa67d64-8314-449e-995a-378db26c
+ 7a0b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mobile LSA Prättigau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

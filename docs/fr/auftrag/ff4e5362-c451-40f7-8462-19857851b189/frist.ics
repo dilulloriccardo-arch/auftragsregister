@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff4e5362-c451-40f7-8462-19857851b189-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : Système mobile de signalisation lumineuse Sur
+ selva
+DESCRIPTION:Acheteur public : Tiefbauamt Graubünden\nDélai de remise 
+ : 05.02.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/ff4e5362-c451-40f7-8462-19857851b189/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/ff4e5362-c451-40f7-8462-19857
+ 851b189
+URL:https://auftragsregister.ch/fr/auftrag/ff4e5362-c451-40f7-8462-19857851
+ b189/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Système mobile de signalisation lumineuse
+  Surselva
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

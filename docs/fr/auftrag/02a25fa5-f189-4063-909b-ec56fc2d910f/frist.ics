@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02a25fa5-f189-4063-909b-ec56fc2d910f-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : Système de signalisation lumineuse mobile Eng
+ adin
+DESCRIPTION:Acheteur public : Tiefbauamt Graubünden\nDélai de remise 
+ : 05.02.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/02a25fa5-f189-4063-909b-ec56fc2d910f/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/02a25fa5-f189-4063-909b-ec56f
+ c2d910f
+URL:https://auftragsregister.ch/fr/auftrag/02a25fa5-f189-4063-909b-ec56fc2d
+ 910f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Système de signalisation lumineuse mobile
+  Engadin
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

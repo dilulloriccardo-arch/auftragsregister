@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7215091a-cc4a-45cc-acfc-428b3741d34c-frist@auftragsregister.ch
+DTSTAMP:20261217T000000Z
+SEQUENCE:0
+DTSTART:20270224T080000Z
+SUMMARY:Délai de remise : BKP 224.1 Isolation des sous-sols + étanchéi
+ té / P19AA522 Extension du hall de contrôle des passeports (PKH)
+DESCRIPTION:Acheteur public : Flughafen Zürich AG - Einfache Gesellschaf
+ t "Raumfachwerk"\nDélai de remise : 24.02.2027\, 9 h 00\nDans le re
+ gistre : https://auftragsregister.ch/fr/auftrag/7215091a-cc4a-45cc-acfc-
+ 428b3741d34c/\nPublication officielle : https://www.simap.ch/fr/project-
+ detail/7215091a-cc4a-45cc-acfc-428b3741d34c
+URL:https://auftragsregister.ch/fr/auftrag/7215091a-cc4a-45cc-acfc-428b3741
+ d34c/
+LOCATION:Flughafen-Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BKP 224.1 Isolation des sous-sols + étanc
+ héité / P19AA522 Extension du hall de contrôle des passeports (PKH)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
