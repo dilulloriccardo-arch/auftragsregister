@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77d97d07-c8a2-4742-81c9-620d3955bc96-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T224500Z
+SUMMARY:Délai de remise : Büsserach\, Wahlenstrasse (ausserorts)\, Indu
+ striestr. bis Gemeindegrenze Wahlen\, Strassensanierung mit teilweiser Ver
+ breiterung
+DESCRIPTION:Acheteur public : Bau- und Justizdepartement des Kantons Solo
+ thurn\nDélai de remise : 05.02.2027\, 23 h 45\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/77d97d07-c8a2-4742-81c9-620d3955bc
+ 96/\nPublication officielle : https://www.simap.ch/fr/project-detail/77d
+ 97d07-c8a2-4742-81c9-620d3955bc96
+URL:https://auftragsregister.ch/fr/auftrag/77d97d07-c8a2-4742-81c9-620d3955
+ bc96/
+LOCATION:Büsserach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Büsserach\, Wahlenstrasse (ausserorts)\, 
+ Industriestr. bis Gemeindegrenze Wahlen\, Strassensanierung mit teilweiser
+  Verbreiterung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

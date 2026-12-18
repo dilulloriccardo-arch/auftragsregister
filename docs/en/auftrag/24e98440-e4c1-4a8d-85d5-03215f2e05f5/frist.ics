@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24e98440-e4c1-4a8d-85d5-03215f2e05f5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: AO Formation en Leadership et Management RECT 
+ 2026-27
+DESCRIPTION:Public buyer: Service de conseil et de soutien pour les marché
+ s publics de l'Université de Genève\nSubmission deadline: 1 Feb 2027\,
+  12:00\nIn the register: https://auftragsregister.ch/en/auftrag/24e98440-e
+ 4c1-4a8d-85d5-03215f2e05f5/\nOfficial publication: https://www.simap.ch/en
+ /project-detail/24e98440-e4c1-4a8d-85d5-03215f2e05f5
+URL:https://auftragsregister.ch/en/auftrag/24e98440-e4c1-4a8d-85d5-03215f2e
+ 05f5/
+LOCATION:Genève 4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: AO Formation en Leadership et Management R
+ ECT 2026-27
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

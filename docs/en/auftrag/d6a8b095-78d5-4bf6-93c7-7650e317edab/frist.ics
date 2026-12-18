@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6a8b095-78d5-4bf6-93c7-7650e317edab-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Submission deadline: Überbauung «Denter Vischins»\, Laax
+DESCRIPTION:Public buyer: Politische Gemeinde Laax\nSubmission deadline: 25
+  Jan 2027\, 23:55\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/d6a8b095-78d5-4bf6-93c7-7650e317edab/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/d6a8b095-78d5-4bf6-93c7-7650e317edab
+URL:https://auftragsregister.ch/en/auftrag/d6a8b095-78d5-4bf6-93c7-7650e317
+ edab/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Überbauung «Denter Vischins»\, Laax
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

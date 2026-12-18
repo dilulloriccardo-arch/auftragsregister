@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fe231b5-5e09-4e92-addb-d09cbf04d0cc-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : CAD Môtiers - Génie civil pour réseau de ch
+ auffage à distance
+DESCRIPTION:Acheteur public : Commune de Val-de-Travers\, Service de l'é
+ nergie et de la mobilité\nDélai de remise : 29.01.2027\, 12 h 00\n
+ Dans le registre : https://auftragsregister.ch/fr/auftrag/7fe231b5-5e09-
+ 4e92-addb-d09cbf04d0cc/\nPublication officielle : https://www.simap.ch/f
+ r/project-detail/7fe231b5-5e09-4e92-addb-d09cbf04d0cc
+URL:https://auftragsregister.ch/fr/auftrag/7fe231b5-5e09-4e92-addb-d09cbf04
+ d0cc/
+LOCATION:Môtiers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CAD Môtiers - Génie civil pour réseau d
+ e chauffage à distance
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

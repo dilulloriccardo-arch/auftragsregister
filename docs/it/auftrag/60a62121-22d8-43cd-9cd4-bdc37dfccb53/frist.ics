@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60a62121-22d8-43cd-9cd4-bdc37dfccb53-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Scadenza: Wohnüberbauung Alvra - BKP 221 Fenster aus Holz
+DESCRIPTION:Ente pubblico: Gemeinde La Punt Chamues-ch\nScadenza: 27.01.202
+ 7\nNel registro: https://auftragsregister.ch/it/auftrag/60a62121-22d8-43cd
+ -9cd4-bdc37dfccb53/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/60a62121-22d8-43cd-9cd4-bdc37dfccb53
+URL:https://auftragsregister.ch/it/auftrag/60a62121-22d8-43cd-9cd4-bdc37dfc
+ cb53/
+LOCATION:La Punt Chamues-ch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Wohnüberbauung Alvra - BKP 221 Fenster aus Holz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

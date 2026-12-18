@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:578ff322-69b0-4aec-b723-ced7efa4888b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Eingabefrist: Agrandissement et rénovation de l'école du Belvéd
+ ère_CFC 273.5_Agencements
+DESCRIPTION:Auftraggeber: Commune de Chêne-Bougeries - Giorgis Rodriguez A
+ rchitectes SA\nEingabefrist: 02.02.2027\, 16.00 Uhr\nIm Register: https:/
+ /auftragsregister.ch/de/auftrag/578ff322-69b0-4aec-b723-ced7efa4888b/\nAmt
+ liche Publikation: https://www.simap.ch/de/project-detail/578ff322-69b0-4a
+ ec-b723-ced7efa4888b
+URL:https://auftragsregister.ch/de/auftrag/578ff322-69b0-4aec-b723-ced7efa4
+ 888b/
+LOCATION:Chêne-Bougeries
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Agrandissement et rénovation de l'école du Belv
+ édère_CFC 273.5_Agencements
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

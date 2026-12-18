@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a7aab2b-9840-4959-8f96-d12292902b3d-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Délai de remise : 22018 - Hohlstrasse\, Haltestelle «Güterbahn
+ hof»
+DESCRIPTION:Acheteur public : Stadt Zürich Tiefbauamt Werterhaltung\nDé
+ lai de remise : 04.02.2027\, 11 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/5a7aab2b-9840-4959-8f96-d12292902b3d/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/5a7aab2b-9840
+ -4959-8f96-d12292902b3d
+URL:https://auftragsregister.ch/fr/auftrag/5a7aab2b-9840-4959-8f96-d1229290
+ 2b3d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 22018 - Hohlstrasse\, Haltestelle «Güter
+ bahnhof»
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

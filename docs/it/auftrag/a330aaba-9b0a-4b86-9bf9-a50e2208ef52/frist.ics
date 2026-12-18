@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a330aaba-9b0a-4b86-9bf9-a50e2208ef52-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270203T225500Z
+SUMMARY:Scadenza: Pratteln - Sanierung Areal Rheinlehne / Benzidin-Analytik
+DESCRIPTION:Ente pubblico: Zentrale Beschaffungsstelle Kanton Basel-Landsch
+ aft\nScadenza: 03.02.2027\, 23:55\nNel registro: https://auftragsregister.
+ ch/it/auftrag/a330aaba-9b0a-4b86-9bf9-a50e2208ef52/\nPubblicazione ufficia
+ le: https://www.simap.ch/it/project-detail/a330aaba-9b0a-4b86-9bf9-a50e220
+ 8ef52
+URL:https://auftragsregister.ch/it/auftrag/a330aaba-9b0a-4b86-9bf9-a50e2208
+ ef52/
+LOCATION:Pratteln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Pratteln - Sanierung Areal Rheinlehne / Benzidin-Anal
+ ytik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

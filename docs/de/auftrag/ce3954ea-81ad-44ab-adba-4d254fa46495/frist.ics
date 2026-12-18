@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce3954ea-81ad-44ab-adba-4d254fa46495-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Eingabefrist: Ein FLIM-STED-Rasterkonfokalmikroskop für das Labor 
+ für experimentelle Biophysik
+DESCRIPTION:Auftraggeber: EPFL-Scientific Equipment\nEingabefrist: 27.01.20
+ 27\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/ce395
+ 4ea-81ad-44ab-adba-4d254fa46495/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/ce3954ea-81ad-44ab-adba-4d254fa46495
+URL:https://auftragsregister.ch/de/auftrag/ce3954ea-81ad-44ab-adba-4d254fa4
+ 6495/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ein FLIM-STED-Rasterkonfokalmikroskop für das La
+ bor für experimentelle Biophysik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

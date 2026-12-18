@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5d7a5af-bf39-483a-b269-5d49bc9c5f3b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270224T100000Z
+SUMMARY:Délai de remise : STEP EHVV - CVS03 - Installations sanitaires
+DESCRIPTION:Acheteur public : Groupement CSD-WSP (CWED)\nDélai de remise
+  : 24.02.2027\, 11 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/a5d7a5af-bf39-483a-b269-5d49bc9c5f3b/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/a5d7a5af-bf39-483a-b269-5d
+ 49bc9c5f3b
+URL:https://auftragsregister.ch/fr/auftrag/a5d7a5af-bf39-483a-b269-5d49bc9c
+ 5f3b/
+LOCATION:La Sarraz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : STEP EHVV - CVS03 - Installations sanitair
+ es
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

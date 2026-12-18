@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afbfaec3-e641-4c46-99ed-72a327b2e3cd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Submission deadline: BAV 60500 SRZ Wache Süd\, Neubau - BKP 277.2 
+ Feststehende Elementwände
+DESCRIPTION:Public buyer: HBD - Amt für Hochbauten (AHB)\nSubmission deadl
+ ine: 10 Feb 2027\, 16:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/afbfaec3-e641-4c46-99ed-72a327b2e3cd/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/afbfaec3-e641-4c46-99ed-72a327b2e3cd
+URL:https://auftragsregister.ch/en/auftrag/afbfaec3-e641-4c46-99ed-72a327b2
+ e3cd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BAV 60500 SRZ Wache Süd\, Neubau - BKP 27
+ 7.2 Feststehende Elementwände
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

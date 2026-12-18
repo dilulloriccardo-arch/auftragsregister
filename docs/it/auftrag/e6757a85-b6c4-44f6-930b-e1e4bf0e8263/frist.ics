@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6757a85-b6c4-44f6-930b-e1e4bf0e8263-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Scadenza: BAV 60653 Gemeinschaftszentrum Riesbach\, Instandsetzung 
+ - BKP 273.0 Innentüren aus Holz (Holztüren)
+DESCRIPTION:Ente pubblico: HBD - Amt für Hochbauten (AHB)\nScadenza: 01.02
+ .2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/e6757a
+ 85-b6c4-44f6-930b-e1e4bf0e8263/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/e6757a85-b6c4-44f6-930b-e1e4bf0e8263
+URL:https://auftragsregister.ch/it/auftrag/e6757a85-b6c4-44f6-930b-e1e4bf0e
+ 8263/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BAV 60653 Gemeinschaftszentrum Riesbach\, Instandsetz
+ ung - BKP 273.0 Innentüren aus Holz (Holztüren)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

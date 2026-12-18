@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d26308aa-6cf6-4fe9-8a9c-85ef7990963b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Eingabefrist: Mise à disposition d’un/une spécialiste en stocka
+ ge et sauvegarde
+DESCRIPTION:Auftraggeber: Service cantonal de l'informatique / Kantonale Di
+ enststelle für Informatik\nEingabefrist: 18.01.2027\, 23.59 Uhr\nIm Regi
+ ster: https://auftragsregister.ch/de/auftrag/d26308aa-6cf6-4fe9-8a9c-85ef7
+ 990963b/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/d26
+ 308aa-6cf6-4fe9-8a9c-85ef7990963b
+URL:https://auftragsregister.ch/de/auftrag/d26308aa-6cf6-4fe9-8a9c-85ef7990
+ 963b/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mise à disposition d’un/une spécialiste en st
+ ockage et sauvegarde
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

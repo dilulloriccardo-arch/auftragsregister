@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17de5d63-edb7-444a-8f92-ee55ff246372-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225500Z
+SUMMARY:Scadenza: Pratteln - Sanierung Areal Rheinlehne / Bohrarbeiten Sani
+ erungsuntersuchungen
+DESCRIPTION:Ente pubblico: Zentrale Beschaffungsstelle Kanton Basel-Landsch
+ aft\nScadenza: 12.02.2027\, 23:55\nNel registro: https://auftragsregister.
+ ch/it/auftrag/17de5d63-edb7-444a-8f92-ee55ff246372/\nPubblicazione ufficia
+ le: https://www.simap.ch/it/project-detail/17de5d63-edb7-444a-8f92-ee55ff2
+ 46372
+URL:https://auftragsregister.ch/it/auftrag/17de5d63-edb7-444a-8f92-ee55ff24
+ 6372/
+LOCATION:Pratteln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Pratteln - Sanierung Areal Rheinlehne / Bohrarbeiten 
+ Sanierungsuntersuchungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

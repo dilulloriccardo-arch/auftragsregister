@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1add1cfe-774b-4b31-9689-ebb7f734de07-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270126T130000Z
+SUMMARY:Délai de remise : Spülbohrungen Schacht Rosenbergsau - Hüttau
+DESCRIPTION:Acheteur public : Wasserwerk Mittelrheintal\nDélai de remise
+  : 26.01.2027\, 14 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/1add1cfe-774b-4b31-9689-ebb7f734de07/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/1add1cfe-774b-4b31-9689-eb
+ b7f734de07
+URL:https://auftragsregister.ch/fr/auftrag/1add1cfe-774b-4b31-9689-ebb7f734
+ de07/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Spülbohrungen Schacht Rosenbergsau - Hüt
+ tau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

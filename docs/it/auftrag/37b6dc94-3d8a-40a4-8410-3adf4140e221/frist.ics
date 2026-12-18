@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37b6dc94-3d8a-40a4-8410-3adf4140e221-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Scadenza: WV Altstadt Nord\, Rohrleitungsbau Fernwärme / Fernkält
+ e\, Schützengraben/ Bogenstrasse/ Vorstadt
+DESCRIPTION:Ente pubblico: SH POWER\nScadenza: 29.01.2027\, 10:00\nNel regi
+ stro: https://auftragsregister.ch/it/auftrag/37b6dc94-3d8a-40a4-8410-3adf4
+ 140e221/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/
+ 37b6dc94-3d8a-40a4-8410-3adf4140e221
+URL:https://auftragsregister.ch/it/auftrag/37b6dc94-3d8a-40a4-8410-3adf4140
+ e221/
+LOCATION:Schaffhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: WV Altstadt Nord\, Rohrleitungsbau Fernwärme / Fernk
+ älte\, Schützengraben/ Bogenstrasse/ Vorstadt
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

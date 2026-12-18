@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98d0abc0-f9c7-4acf-a81e-13a89a3e0945-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270318T103000Z
+SUMMARY:Délai de remise : Bildungslösung SSGI
+DESCRIPTION:Acheteur public : Verein Schweizerische Städte- und Gemeinde
+ -Informatik\nDélai de remise : 18.03.2027\, 11 h 30\nDans le regist
+ re : https://auftragsregister.ch/fr/auftrag/98d0abc0-f9c7-4acf-a81e-13a8
+ 9a3e0945/\nPublication officielle : https://www.simap.ch/fr/project-deta
+ il/98d0abc0-f9c7-4acf-a81e-13a89a3e0945
+URL:https://auftragsregister.ch/fr/auftrag/98d0abc0-f9c7-4acf-a81e-13a89a3e
+ 0945/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bildungslösung SSGI
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

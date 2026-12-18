@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93a6d2b2-f9d4-455d-b9e6-8fd6460acb8b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : Avenue du Léman - Assainissement et renforcem
+ ent de l’estacade et mur de soutènement
+DESCRIPTION:Acheteur public : Ville de Lausanne – FIM – Service de la
+  mobilité et de l’aménagement des espaces publics (MAP)\nDélai de rem
+ ise : 05.02.2027\, 16 h 00\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/93a6d2b2-f9d4-455d-b9e6-8fd6460acb8b/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/93a6d2b2-f9d4-455d-b9e6
+ -8fd6460acb8b
+URL:https://auftragsregister.ch/fr/auftrag/93a6d2b2-f9d4-455d-b9e6-8fd6460a
+ cb8b/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Avenue du Léman - Assainissement et renfo
+ rcement de l’estacade et mur de soutènement
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

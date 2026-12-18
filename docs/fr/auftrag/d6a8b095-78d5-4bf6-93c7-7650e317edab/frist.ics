@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6a8b095-78d5-4bf6-93c7-7650e317edab-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Délai de remise : Überbauung «Denter Vischins»\, Laax
+DESCRIPTION:Acheteur public : Politische Gemeinde Laax\nDélai de remise
+  : 25.01.2027\, 23 h 55\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/d6a8b095-78d5-4bf6-93c7-7650e317edab/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/d6a8b095-78d5-4bf6-93c7-76
+ 50e317edab
+URL:https://auftragsregister.ch/fr/auftrag/d6a8b095-78d5-4bf6-93c7-7650e317
+ edab/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Überbauung «Denter Vischins»\, Laax
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

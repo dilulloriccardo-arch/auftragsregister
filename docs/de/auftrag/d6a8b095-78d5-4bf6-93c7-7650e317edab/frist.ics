@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6a8b095-78d5-4bf6-93c7-7650e317edab-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Eingabefrist: Überbauung «Denter Vischins»\, Laax
+DESCRIPTION:Auftraggeber: Politische Gemeinde Laax\nEingabefrist: 25.01.202
+ 7\, 23.55 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/d6a8b0
+ 95-78d5-4bf6-93c7-7650e317edab/\nAmtliche Publikation: https://www.simap.c
+ h/de/project-detail/d6a8b095-78d5-4bf6-93c7-7650e317edab
+URL:https://auftragsregister.ch/de/auftrag/d6a8b095-78d5-4bf6-93c7-7650e317
+ edab/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Überbauung «Denter Vischins»\, Laax
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

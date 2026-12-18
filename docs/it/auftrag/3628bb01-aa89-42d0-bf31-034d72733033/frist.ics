@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3628bb01-aa89-42d0-bf31-034d72733033-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Scadenza: Gesamtsanierung Brüggackerstrasse Jegenstorf
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Jegenstorf\nScadenza: 29.01.20
+ 27\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/3628bb01-
+ aa89-42d0-bf31-034d72733033/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/3628bb01-aa89-42d0-bf31-034d72733033
+URL:https://auftragsregister.ch/it/auftrag/3628bb01-aa89-42d0-bf31-034d7273
+ 3033/
+LOCATION:Jegenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Gesamtsanierung Brüggackerstrasse Jegenstorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

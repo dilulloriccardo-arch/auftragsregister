@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24e98440-e4c1-4a8d-85d5-03215f2e05f5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : AO Formation en Leadership et Management RECT 
+ 2026-27
+DESCRIPTION:Acheteur public : Service de conseil et de soutien pour les m
+ archés publics de l'Université de Genève\nDélai de remise : 01.02.20
+ 27\, 12 h 00\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/24e98440-e4c1-4a8d-85d5-03215f2e05f5/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/24e98440-e4c1-4a8d-85d5-03215f2e05f5
+URL:https://auftragsregister.ch/fr/auftrag/24e98440-e4c1-4a8d-85d5-03215f2e
+ 05f5/
+LOCATION:Genève 4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : AO Formation en Leadership et Management R
+ ECT 2026-27
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

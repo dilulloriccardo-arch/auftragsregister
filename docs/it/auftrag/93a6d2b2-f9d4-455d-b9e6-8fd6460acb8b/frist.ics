@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93a6d2b2-f9d4-455d-b9e6-8fd6460acb8b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Scadenza: Avenue du Léman - Assainissement et renforcement de l’
+ estacade et mur de soutènement
+DESCRIPTION:Ente pubblico: Ville de Lausanne – FIM – Service de la mobi
+ lité et de l’aménagement des espaces publics (MAP)\nScadenza: 05.02.20
+ 27\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/93a6d2b2-
+ f9d4-455d-b9e6-8fd6460acb8b/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/93a6d2b2-f9d4-455d-b9e6-8fd6460acb8b
+URL:https://auftragsregister.ch/it/auftrag/93a6d2b2-f9d4-455d-b9e6-8fd6460a
+ cb8b/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Avenue du Léman - Assainissement et renforcement de 
+ l’estacade et mur de soutènement
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

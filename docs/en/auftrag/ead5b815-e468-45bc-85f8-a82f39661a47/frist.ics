@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ead5b815-e468-45bc-85f8-a82f39661a47-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Submission deadline: Gränichen\, FutureLIEBEGG - Ausbildungs- und 
+ Versuchsbetrieb\, BKP 290 Totalunternehmer
+DESCRIPTION:Public buyer: Kanton Aargau\, Departement Finanzen und Ressourc
+ en\, Immobilien Aargau\nSubmission deadline: 8 Feb 2027\, 16:00\nIn the 
+ register: https://auftragsregister.ch/en/auftrag/ead5b815-e468-45bc-85f8-a
+ 82f39661a47/\nOfficial publication: https://www.simap.ch/en/project-detail
+ /ead5b815-e468-45bc-85f8-a82f39661a47
+URL:https://auftragsregister.ch/en/auftrag/ead5b815-e468-45bc-85f8-a82f3966
+ 1a47/
+LOCATION:Gränichen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gränichen\, FutureLIEBEGG - Ausbildungs- 
+ und Versuchsbetrieb\, BKP 290 Totalunternehmer
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

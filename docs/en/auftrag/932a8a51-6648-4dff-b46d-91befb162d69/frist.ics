@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:932a8a51-6648-4dff-b46d-91befb162d69-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270217T100000Z
+SUMMARY:Submission deadline: Acquisition d'un Security Operations Center (S
+ OC)
+DESCRIPTION:Public buyer: Genève Aéroport\nSubmission deadline: 17 Feb 
+ 2027\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/932a
+ 8a51-6648-4dff-b46d-91befb162d69/\nOfficial publication: https://www.simap
+ .ch/en/project-detail/932a8a51-6648-4dff-b46d-91befb162d69
+URL:https://auftragsregister.ch/en/auftrag/932a8a51-6648-4dff-b46d-91befb16
+ 2d69/
+LOCATION:GENEVE 15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Acquisition d'un Security Operations Cente
+ r (SOC)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

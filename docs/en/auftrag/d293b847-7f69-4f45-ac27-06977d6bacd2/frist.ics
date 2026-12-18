@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d293b847-7f69-4f45-ac27-06977d6bacd2-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270216T070000Z
+SUMMARY:Submission deadline: Fernwärme Reussbühl Ost & West / Beschaffung
+  Rohrbau
+DESCRIPTION:Public buyer: Fernwärme Luzern AG\nSubmission deadline: 16 Fe
+ b 2027\, 08:00\nIn the register: https://auftragsregister.ch/en/auftrag/d
+ 293b847-7f69-4f45-ac27-06977d6bacd2/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/d293b847-7f69-4f45-ac27-06977d6bacd2
+URL:https://auftragsregister.ch/en/auftrag/d293b847-7f69-4f45-ac27-06977d6b
+ acd2/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Fernwärme Reussbühl Ost & West / Beschaf
+ fung Rohrbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

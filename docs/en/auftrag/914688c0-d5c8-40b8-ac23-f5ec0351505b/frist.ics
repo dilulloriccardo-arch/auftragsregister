@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:914688c0-d5c8-40b8-ac23-f5ec0351505b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270120T150000Z
+SUMMARY:Submission deadline: BAV 40350 GFA Entlisberg\, HBSM - BKP 421 Gär
+ tnerarbeiten
+DESCRIPTION:Public buyer: HBD - Amt für Hochbauten (AHB)\nSubmission deadl
+ ine: 20 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/914688c0-d5c8-40b8-ac23-f5ec0351505b/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/914688c0-d5c8-40b8-ac23-f5ec0351505b
+URL:https://auftragsregister.ch/en/auftrag/914688c0-d5c8-40b8-ac23-f5ec0351
+ 505b/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BAV 40350 GFA Entlisberg\, HBSM - BKP 421 
+ Gärtnerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

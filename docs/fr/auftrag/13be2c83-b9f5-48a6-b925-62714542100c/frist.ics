@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13be2c83-b9f5-48a6-b925-62714542100c-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Délai de remise : Agrandissement et rénovation de l'école du B
+ elvédère_CFC 272.2_Serrurerie
+DESCRIPTION:Acheteur public : Commune de Chêne-Bougeries - Giorgis Rodri
+ guez Architectes SA\nDélai de remise : 02.02.2027\, 16 h 00\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/13be2c83-b9f5-48a6-b
+ 925-62714542100c/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/13be2c83-b9f5-48a6-b925-62714542100c
+URL:https://auftragsregister.ch/fr/auftrag/13be2c83-b9f5-48a6-b925-62714542
+ 100c/
+LOCATION:Chêne-Bougeries
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Agrandissement et rénovation de l'école 
+ du Belvédère_CFC 272.2_Serrurerie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

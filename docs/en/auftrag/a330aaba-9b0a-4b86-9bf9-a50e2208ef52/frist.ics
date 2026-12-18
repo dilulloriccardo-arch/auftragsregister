@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a330aaba-9b0a-4b86-9bf9-a50e2208ef52-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270203T225500Z
+SUMMARY:Submission deadline: Pratteln - Sanierung Areal Rheinlehne / Benzid
+ in-Analytik
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 3 Feb 2027\, 23:55\nIn the register: https://au
+ ftragsregister.ch/en/auftrag/a330aaba-9b0a-4b86-9bf9-a50e2208ef52/\nOffici
+ al publication: https://www.simap.ch/en/project-detail/a330aaba-9b0a-4b86-
+ 9bf9-a50e2208ef52
+URL:https://auftragsregister.ch/en/auftrag/a330aaba-9b0a-4b86-9bf9-a50e2208
+ ef52/
+LOCATION:Pratteln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Pratteln - Sanierung Areal Rheinlehne / Be
+ nzidin-Analytik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

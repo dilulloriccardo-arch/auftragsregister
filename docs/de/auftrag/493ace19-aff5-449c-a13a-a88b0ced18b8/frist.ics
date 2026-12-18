@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:493ace19-aff5-449c-a13a-a88b0ced18b8-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270319T225900Z
+SUMMARY:Eingabefrist: Fahrbahnerneuerung zwischen Hasle Rüegsau und Konolf
+ ingen
+DESCRIPTION:Auftraggeber: BLS AG - Finance & SCM - Strategische Beschaffung
+ \nEingabefrist: 19.03.2027\, 23.59 Uhr\nIm Register: https://auftragsregi
+ ster.ch/de/auftrag/493ace19-aff5-449c-a13a-a88b0ced18b8/\nAmtliche Publika
+ tion: https://www.simap.ch/de/project-detail/493ace19-aff5-449c-a13a-a88b0
+ ced18b8
+URL:https://auftragsregister.ch/de/auftrag/493ace19-aff5-449c-a13a-a88b0ced
+ 18b8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fahrbahnerneuerung zwischen Hasle Rüegsau und Ko
+ nolfingen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

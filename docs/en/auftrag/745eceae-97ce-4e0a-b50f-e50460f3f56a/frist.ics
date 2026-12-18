@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:745eceae-97ce-4e0a-b50f-e50460f3f56a-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T210000Z
+SUMMARY:Submission deadline: Sanierung Dornistrasse inkl. Werkleitungen\, W
+ alkringen
+DESCRIPTION:Public buyer: Einwohnergemeinde Walkringen\nSubmission deadline
+ : 25 Jan 2027\, 22:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/745eceae-97ce-4e0a-b50f-e50460f3f56a/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/745eceae-97ce-4e0a-b50f-e50460f3f56a
+URL:https://auftragsregister.ch/en/auftrag/745eceae-97ce-4e0a-b50f-e50460f3
+ f56a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Dornistrasse inkl. Werkleitungen
+ \, Walkringen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

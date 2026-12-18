@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:706761a0-74f5-4422-a326-aa0c1449c9fa-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Délai de remise : BKP 214 Holzfassade
+DESCRIPTION:Acheteur public : Stadt Wädenswil\, Immobilien\, Projekt Neu
+ bau Gartenhäuser GB\, Büelenstrasse 5+7\nDélai de remise : 28.01.2027
+ \, 17 h 00\nDans le registre : https://auftragsregister.ch/fr/auftra
+ g/706761a0-74f5-4422-a326-aa0c1449c9fa/\nPublication officielle : https:
+ //www.simap.ch/fr/project-detail/706761a0-74f5-4422-a326-aa0c1449c9fa
+URL:https://auftragsregister.ch/fr/auftrag/706761a0-74f5-4422-a326-aa0c1449
+ c9fa/
+LOCATION:Wädenswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BKP 214 Holzfassade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

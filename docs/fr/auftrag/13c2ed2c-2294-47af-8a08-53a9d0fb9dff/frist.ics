@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13c2ed2c-2294-47af-8a08-53a9d0fb9dff-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270126T160000Z
+SUMMARY:Délai de remise : Holzwerk Malerarbeiten Wohnsiedlung Riedtli
+DESCRIPTION:Acheteur public : Liegenschaften Stadt Zürich (LSZ)\nDélai 
+ de remise : 26.01.2027\, 17 h 00\nDans le registre : https://auftr
+ agsregister.ch/fr/auftrag/13c2ed2c-2294-47af-8a08-53a9d0fb9dff/\nPublicati
+ on officielle : https://www.simap.ch/fr/project-detail/13c2ed2c-2294-47a
+ f-8a08-53a9d0fb9dff
+URL:https://auftragsregister.ch/fr/auftrag/13c2ed2c-2294-47af-8a08-53a9d0fb
+ 9dff/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Holzwerk Malerarbeiten Wohnsiedlung Riedtl
+ i
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

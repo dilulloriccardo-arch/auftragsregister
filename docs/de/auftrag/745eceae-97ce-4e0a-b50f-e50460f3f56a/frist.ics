@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:745eceae-97ce-4e0a-b50f-e50460f3f56a-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T210000Z
+SUMMARY:Eingabefrist: Sanierung Dornistrasse inkl. Werkleitungen\, Walkring
+ en
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Walkringen\nEingabefrist: 25.01
+ .2027\, 22.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/74
+ 5eceae-97ce-4e0a-b50f-e50460f3f56a/\nAmtliche Publikation: https://www.sim
+ ap.ch/de/project-detail/745eceae-97ce-4e0a-b50f-e50460f3f56a
+URL:https://auftragsregister.ch/de/auftrag/745eceae-97ce-4e0a-b50f-e50460f3
+ f56a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Dornistrasse inkl. Werkleitungen\, Walk
+ ringen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

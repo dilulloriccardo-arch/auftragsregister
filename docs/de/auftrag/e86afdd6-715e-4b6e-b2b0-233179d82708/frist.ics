@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e86afdd6-715e-4b6e-b2b0-233179d82708-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Eingabefrist: Wohnüberbauung Alvra - BKP 222/224 Spengler - Bedach
+ ung
+DESCRIPTION:Auftraggeber: Gemeinde La Punt Chamues-ch\nEingabefrist: 27.01.
+ 2027\nIm Register: https://auftragsregister.ch/de/auftrag/e86afdd6-715e-4b
+ 6e-b2b0-233179d82708/\nAmtliche Publikation: https://www.simap.ch/de/proje
+ ct-detail/e86afdd6-715e-4b6e-b2b0-233179d82708
+URL:https://auftragsregister.ch/de/auftrag/e86afdd6-715e-4b6e-b2b0-233179d8
+ 2708/
+LOCATION:La Punt Chamues-ch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Wohnüberbauung Alvra - BKP 222/224 Spengler - Be
+ dachung
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

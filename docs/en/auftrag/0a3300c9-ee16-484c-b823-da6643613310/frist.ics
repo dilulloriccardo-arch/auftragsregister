@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a3300c9-ee16-484c-b823-da6643613310-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270122T225500Z
+SUMMARY:Submission deadline: Anergiezentrale Zeughausstrasse\, Brig-Glis - 
+ Baumeisterarbeiten
+DESCRIPTION:Public buyer: Stadtgemeinde Brig-Glis (SRP Ingenieur AG)\nSubmi
+ ssion deadline: 22 Jan 2027\, 23:55\nIn the register: https://auftragsre
+ gister.ch/en/auftrag/0a3300c9-ee16-484c-b823-da6643613310/\nOfficial publi
+ cation: https://www.simap.ch/en/project-detail/0a3300c9-ee16-484c-b823-da6
+ 643613310
+URL:https://auftragsregister.ch/en/auftrag/0a3300c9-ee16-484c-b823-da664361
+ 3310/
+LOCATION:Brig-Glis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Anergiezentrale Zeughausstrasse\, Brig-Gli
+ s - Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

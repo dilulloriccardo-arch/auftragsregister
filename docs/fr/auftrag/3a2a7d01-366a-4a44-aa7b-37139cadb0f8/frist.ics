@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a2a7d01-366a-4a44-aa7b-37139cadb0f8-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : Zofingen/Oftringen IO\; K104\, Kreisel Funkens
+ trasse und Umgestaltung Aarburgerstrasse\, mit Verlegung Grenzbach
+DESCRIPTION:Acheteur public : Abteilung Tiefbau (ATB)\nDélai de remise
+  : 12.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/3a2a7d01-366a-4a44-aa7b-37139cadb0f8/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/3a2a7d01-366a-4a44-aa7b-37
+ 139cadb0f8
+URL:https://auftragsregister.ch/fr/auftrag/3a2a7d01-366a-4a44-aa7b-37139cad
+ b0f8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Zofingen/Oftringen IO\; K104\, Kreisel Fun
+ kenstrasse und Umgestaltung Aarburgerstrasse\, mit Verlegung Grenzbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

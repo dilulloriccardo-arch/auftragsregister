@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b86a3330-dc28-4458-916e-2d9ed39da994-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Délai de remise : A / 3 Traversée de la localité de Galgenen
+DESCRIPTION:Acheteur public : Tiefbauamt Kanton Schwyz\nDélai de remise
+  : 15.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/b86a3330-dc28-4458-916e-2d9ed39da994/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/b86a3330-dc28-4458-916e-2d
+ 9ed39da994
+URL:https://auftragsregister.ch/fr/auftrag/b86a3330-dc28-4458-916e-2d9ed39d
+ a994/
+LOCATION:Galgenen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : A / 3 Traversée de la localité de Galgen
+ en
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

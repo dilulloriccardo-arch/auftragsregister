@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60a62121-22d8-43cd-9cd4-bdc37dfccb53-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Délai de remise : ensemble résidentiel Alvra - CFC 221.0 Fenêt
+ res en bois
+DESCRIPTION:Acheteur public : Gemeinde La Punt Chamues-ch\nDélai de remi
+ se : 27.01.2027\nDans le registre : https://auftragsregister.ch/fr/auf
+ trag/60a62121-22d8-43cd-9cd4-bdc37dfccb53/\nPublication officielle : htt
+ ps://www.simap.ch/fr/project-detail/60a62121-22d8-43cd-9cd4-bdc37dfccb53
+URL:https://auftragsregister.ch/fr/auftrag/60a62121-22d8-43cd-9cd4-bdc37dfc
+ cb53/
+LOCATION:La Punt Chamues-ch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ensemble résidentiel Alvra - CFC 221.0 Fe
+ nêtres en bois
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33c8ac9a-d55e-4769-9a4a-e31b0750fecf-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T220000Z
+SUMMARY:Délai de remise : Rénovation du Lycée Collège de la Planta à
+  Sion / CFC 219 Echafaudages
+DESCRIPTION:Acheteur public : Etat du Valais / DFE / Service immobilier e
+ t patrimoine (SIP)\nDélai de remise : 29.01.2027\, 23 h 00\nDans le
+  registre : https://auftragsregister.ch/fr/auftrag/33c8ac9a-d55e-4769-9a
+ 4a-e31b0750fecf/\nPublication officielle : https://www.simap.ch/fr/proje
+ ct-detail/33c8ac9a-d55e-4769-9a4a-e31b0750fecf
+URL:https://auftragsregister.ch/fr/auftrag/33c8ac9a-d55e-4769-9a4a-e31b0750
+ fecf/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du Lycée Collège de la Plant
+ a à Sion / CFC 219 Echafaudages
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

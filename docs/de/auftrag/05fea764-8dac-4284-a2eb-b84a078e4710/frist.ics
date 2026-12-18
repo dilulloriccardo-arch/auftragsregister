@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05fea764-8dac-4284-a2eb-b84a078e4710-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T090000Z
+SUMMARY:Eingabefrist: Sanierung Ruberbaumstrasse Werke / Entwässerung / St
+ rassenbau
+DESCRIPTION:Auftraggeber: Politische Gemeinde Märstetten\nEingabefrist: 18
+ .01.2027\, 10.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag
+ /05fea764-8dac-4284-a2eb-b84a078e4710/\nAmtliche Publikation: https://www.
+ simap.ch/de/project-detail/05fea764-8dac-4284-a2eb-b84a078e4710
+URL:https://auftragsregister.ch/de/auftrag/05fea764-8dac-4284-a2eb-b84a078e
+ 4710/
+LOCATION:Märstetten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Ruberbaumstrasse Werke / Entwässerung 
+ / Strassenbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

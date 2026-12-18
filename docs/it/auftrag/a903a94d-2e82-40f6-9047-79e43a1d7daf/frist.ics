@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a903a94d-2e82-40f6-9047-79e43a1d7daf-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Scadenza: Lastwagen 6x2 mit 26t Gesamtgewicht\, mit 3-Seiten Kippbr
+ ücke und Heckkonsole für Ladekran
+DESCRIPTION:Ente pubblico: Tiefbauamt des Kantons Bern\nScadenza: 27.01.202
+ 7\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/a903a94d-2
+ e82-40f6-9047-79e43a1d7daf/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/a903a94d-2e82-40f6-9047-79e43a1d7daf
+URL:https://auftragsregister.ch/it/auftrag/a903a94d-2e82-40f6-9047-79e43a1d
+ 7daf/
+LOCATION:Spiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Lastwagen 6x2 mit 26t Gesamtgewicht\, mit 3-Seiten Ki
+ ppbrücke und Heckkonsole für Ladekran
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

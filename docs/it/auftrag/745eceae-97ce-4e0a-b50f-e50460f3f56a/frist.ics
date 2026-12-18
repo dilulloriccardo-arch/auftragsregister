@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:745eceae-97ce-4e0a-b50f-e50460f3f56a-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T210000Z
+SUMMARY:Scadenza: Sanierung Dornistrasse inkl. Werkleitungen\, Walkringen
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Walkringen\nScadenza: 25.01.20
+ 27\, 22:00\nNel registro: https://auftragsregister.ch/it/auftrag/745eceae-
+ 97ce-4e0a-b50f-e50460f3f56a/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/745eceae-97ce-4e0a-b50f-e50460f3f56a
+URL:https://auftragsregister.ch/it/auftrag/745eceae-97ce-4e0a-b50f-e50460f3
+ f56a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Dornistrasse inkl. Werkleitungen\, Walkring
+ en
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

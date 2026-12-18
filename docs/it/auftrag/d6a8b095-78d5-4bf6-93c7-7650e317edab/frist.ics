@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6a8b095-78d5-4bf6-93c7-7650e317edab-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270125T225500Z
+SUMMARY:Scadenza: Überbauung «Denter Vischins»\, Laax
+DESCRIPTION:Ente pubblico: Politische Gemeinde Laax\nScadenza: 25.01.2027\,
+  23:55\nNel registro: https://auftragsregister.ch/it/auftrag/d6a8b095-78d5
+ -4bf6-93c7-7650e317edab/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/d6a8b095-78d5-4bf6-93c7-7650e317edab
+URL:https://auftragsregister.ch/it/auftrag/d6a8b095-78d5-4bf6-93c7-7650e317
+ edab/
+LOCATION:Laax
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Überbauung «Denter Vischins»\, Laax
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

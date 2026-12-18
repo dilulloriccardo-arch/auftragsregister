@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af0b7cc9-4e65-4039-8187-3e8ff1addcd4-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T103000Z
+SUMMARY:Eingabefrist: Rougemont\, Chemin des Palettes - La Manche
+DESCRIPTION:Auftraggeber: Commune de Rougemont\nEingabefrist: 05.02.2027\, 
+ 11.30 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/af0b7cc9-4
+ e65-4039-8187-3e8ff1addcd4/\nAmtliche Publikation: https://www.simap.ch/de
+ /project-detail/af0b7cc9-4e65-4039-8187-3e8ff1addcd4
+URL:https://auftragsregister.ch/de/auftrag/af0b7cc9-4e65-4039-8187-3e8ff1ad
+ dcd4/
+LOCATION:Rougemont
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rougemont\, Chemin des Palettes - La Manche
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

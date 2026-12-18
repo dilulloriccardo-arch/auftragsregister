@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b399a134-aa3d-436a-9936-3a63c4635527-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Délai de remise : Bau Nr. 15001 - Gsteigstrasse
+DESCRIPTION:Acheteur public : Tiefbauamt\, Abt. Realisierung\nDélai de r
+ emise : 28.01.2027\, 16 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/b399a134-aa3d-436a-9936-3a63c4635527/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/b399a134-aa3d-436a-99
+ 36-3a63c4635527
+URL:https://auftragsregister.ch/fr/auftrag/b399a134-aa3d-436a-9936-3a63c463
+ 5527/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Bau Nr. 15001 - Gsteigstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

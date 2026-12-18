@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3628bb01-aa89-42d0-bf31-034d72733033-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Délai de remise : Gesamtsanierung Brüggackerstrasse Jegenstorf
+DESCRIPTION:Acheteur public : Einwohnergemeinde Jegenstorf\nDélai de rem
+ ise : 29.01.2027\, 17 h 00\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/3628bb01-aa89-42d0-bf31-034d72733033/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/3628bb01-aa89-42d0-bf31
+ -034d72733033
+URL:https://auftragsregister.ch/fr/auftrag/3628bb01-aa89-42d0-bf31-034d7273
+ 3033/
+LOCATION:Jegenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gesamtsanierung Brüggackerstrasse Jegenst
+ orf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

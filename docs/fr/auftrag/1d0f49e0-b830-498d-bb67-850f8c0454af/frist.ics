@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d0f49e0-b830-498d-bb67-850f8c0454af-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T100000Z
+SUMMARY:Délai de remise : Rénovation du centre scolaire municipal de Ma
+ nno - Installation de sondes géothermiques
+DESCRIPTION:Acheteur public : Comune di Manno\nDélai de remise : 05.02
+ .2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/1d0f49e0-b830-498d-bb67-850f8c0454af/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/1d0f49e0-b830-498d-bb67-850f8c0454af
+URL:https://auftragsregister.ch/fr/auftrag/1d0f49e0-b830-498d-bb67-850f8c04
+ 54af/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du centre scolaire municipal d
+ e Manno - Installation de sondes géothermiques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

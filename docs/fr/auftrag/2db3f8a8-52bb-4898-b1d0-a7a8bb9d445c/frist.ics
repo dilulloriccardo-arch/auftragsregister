@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2db3f8a8-52bb-4898-b1d0-a7a8bb9d445c-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T220000Z
+SUMMARY:Délai de remise : Rénovation du Lycée Collège de la Planta à
+  Sion / CFC 285 Peinture
+DESCRIPTION:Acheteur public : Etat du Valais / DFE / Service immobilier e
+ t patrimoine (SIP)\nDélai de remise : 29.01.2027\, 23 h 00\nDans le
+  registre : https://auftragsregister.ch/fr/auftrag/2db3f8a8-52bb-4898-b1
+ d0-a7a8bb9d445c/\nPublication officielle : https://www.simap.ch/fr/proje
+ ct-detail/2db3f8a8-52bb-4898-b1d0-a7a8bb9d445c
+URL:https://auftragsregister.ch/fr/auftrag/2db3f8a8-52bb-4898-b1d0-a7a8bb9d
+ 445c/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du Lycée Collège de la Plant
+ a à Sion / CFC 285 Peinture
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

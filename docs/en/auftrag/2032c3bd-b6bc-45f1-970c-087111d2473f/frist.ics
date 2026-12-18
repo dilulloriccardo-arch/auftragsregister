@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2032c3bd-b6bc-45f1-970c-087111d2473f-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Submission deadline: iMG Rollout-Dienstleistungen für TBGN
+DESCRIPTION:Public buyer: Technische Betriebe Glarus Nord (Kempter Meile AG
+ \, Engineering Leitsysteme)\nSubmission deadline: 29 Jan 2027\, 15:00\nI
+ n the register: https://auftragsregister.ch/en/auftrag/2032c3bd-b6bc-45f1-
+ 970c-087111d2473f/\nOfficial publication: https://www.simap.ch/en/project-
+ detail/2032c3bd-b6bc-45f1-970c-087111d2473f
+URL:https://auftragsregister.ch/en/auftrag/2032c3bd-b6bc-45f1-970c-087111d2
+ 473f/
+LOCATION:Näfels
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: iMG Rollout-Dienstleistungen für TBGN
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

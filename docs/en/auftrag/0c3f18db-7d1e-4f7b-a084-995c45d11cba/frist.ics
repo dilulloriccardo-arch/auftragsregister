@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c3f18db-7d1e-4f7b-a084-995c45d11cba-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T110000Z
+SUMMARY:Submission deadline: 26ME570 - Transports scolaires de la Commune d
+ e Courtepin
+DESCRIPTION:Public buyer: Commune de Courtepin (Hymexia Sàrl)\nSubmission 
+ deadline: 12 Feb 2027\, 12:00\nIn the register: https://auftragsregister
+ .ch/en/auftrag/0c3f18db-7d1e-4f7b-a084-995c45d11cba/\nOfficial publication
+ : https://www.simap.ch/en/project-detail/0c3f18db-7d1e-4f7b-a084-995c45d11
+ cba
+URL:https://auftragsregister.ch/en/auftrag/0c3f18db-7d1e-4f7b-a084-995c45d1
+ 1cba/
+LOCATION:Courtepin
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 26ME570 - Transports scolaires de la Commu
+ ne de Courtepin
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

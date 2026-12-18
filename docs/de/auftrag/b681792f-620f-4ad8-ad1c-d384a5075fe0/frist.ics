@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b681792f-620f-4ad8-ad1c-d384a5075fe0-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T100000Z
+SUMMARY:Eingabefrist: Rénovation du centre scolaire municipal de Manno - S
+ ystèmes de ventilation
+DESCRIPTION:Auftraggeber: Comune di Manno\nEingabefrist: 05.02.2027\, 11.00
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/b681792f-620f-4
+ ad8-ad1c-d384a5075fe0/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/b681792f-620f-4ad8-ad1c-d384a5075fe0
+URL:https://auftragsregister.ch/de/auftrag/b681792f-620f-4ad8-ad1c-d384a507
+ 5fe0/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rénovation du centre scolaire municipal de Manno
+  - Systèmes de ventilation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

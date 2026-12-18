@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24e98440-e4c1-4a8d-85d5-03215f2e05f5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Scadenza: AO Formation en Leadership et Management RECT 2026-27
+DESCRIPTION:Ente pubblico: Service de conseil et de soutien pour les march
+ és publics de l'Université de Genève\nScadenza: 01.02.2027\, 12:00\nNel
+  registro: https://auftragsregister.ch/it/auftrag/24e98440-e4c1-4a8d-85d5-
+ 03215f2e05f5/\nPubblicazione ufficiale: https://www.simap.ch/it/project-de
+ tail/24e98440-e4c1-4a8d-85d5-03215f2e05f5
+URL:https://auftragsregister.ch/it/auftrag/24e98440-e4c1-4a8d-85d5-03215f2e
+ 05f5/
+LOCATION:Genève 4
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: AO Formation en Leadership et Management RECT 2026-27
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4184689a-6718-4c38-8973-e1ed6e2c2d89-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270203T100000Z
+SUMMARY:Délai de remise : Création d'un giratoire au carrefour de la Ro
+ ute de Nyon avec la Route de Genève\, réfection de la route de Nyon et d
+ u giratoire des Pralies
+DESCRIPTION:Acheteur public : Commune de Crassier (Bernard Schenk SA)\nD
+ élai de remise : 03.02.2027\, 11 h 00\nDans le registre : https:/
+ /auftragsregister.ch/fr/auftrag/4184689a-6718-4c38-8973-e1ed6e2c2d89/\nPub
+ lication officielle : https://www.simap.ch/fr/project-detail/4184689a-67
+ 18-4c38-8973-e1ed6e2c2d89
+URL:https://auftragsregister.ch/fr/auftrag/4184689a-6718-4c38-8973-e1ed6e2c
+ 2d89/
+LOCATION:Crassier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Création d'un giratoire au carrefour de l
+ a Route de Nyon avec la Route de Genève\, réfection de la route de Nyon 
+ et du giratoire des Pralies
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

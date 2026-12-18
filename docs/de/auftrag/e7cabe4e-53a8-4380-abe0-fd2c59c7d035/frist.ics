@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7cabe4e-53a8-4380-abe0-fd2c59c7d035-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Eingabefrist: (26159) 808 Evaluation der Qualitätssicherung konzes
+ sionierter Rundfunkveranstalter
+DESCRIPTION:Auftraggeber: Bundesamt für Kommunikation BAKOM\nEingabefrist:
+  12.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auft
+ rag/e7cabe4e-53a8-4380-abe0-fd2c59c7d035/\nAmtliche Publikation: https://w
+ ww.simap.ch/de/project-detail/e7cabe4e-53a8-4380-abe0-fd2c59c7d035
+URL:https://auftragsregister.ch/de/auftrag/e7cabe4e-53a8-4380-abe0-fd2c59c7
+ d035/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (26159) 808 Evaluation der Qualitätssicherung ko
+ nzessionierter Rundfunkveranstalter
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

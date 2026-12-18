@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9583e604-22e1-43c3-89cd-38f09276162e-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T220000Z
+SUMMARY:Délai de remise : Rénovation du Lycée Collège de la Planta à
+  Sion / CFC 273.0 Portes intérieures bois
+DESCRIPTION:Acheteur public : Etat du Valais / DFE / Service immobilier e
+ t patrimoine (SIP)\nDélai de remise : 29.01.2027\, 23 h 00\nDans le
+  registre : https://auftragsregister.ch/fr/auftrag/9583e604-22e1-43c3-89
+ cd-38f09276162e/\nPublication officielle : https://www.simap.ch/fr/proje
+ ct-detail/9583e604-22e1-43c3-89cd-38f09276162e
+URL:https://auftragsregister.ch/fr/auftrag/9583e604-22e1-43c3-89cd-38f09276
+ 162e/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du Lycée Collège de la Plant
+ a à Sion / CFC 273.0 Portes intérieures bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

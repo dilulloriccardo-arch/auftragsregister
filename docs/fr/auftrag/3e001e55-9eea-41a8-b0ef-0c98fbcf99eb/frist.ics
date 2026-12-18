@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e001e55-9eea-41a8-b0ef-0c98fbcf99eb-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270331T080000Z
+SUMMARY:Délai de remise : CHAR2026 – Chargeurs CCS2 pour bus électriq
+ ues
+DESCRIPTION:Acheteur public : Transports Publics Neuchâtelois SA\nDélai
+  de remise : 31.03.2027\, 10 h 00\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/3e001e55-9eea-41a8-b0ef-0c98fbcf99eb/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/3e001e55-9eea-41
+ a8-b0ef-0c98fbcf99eb
+URL:https://auftragsregister.ch/fr/auftrag/3e001e55-9eea-41a8-b0ef-0c98fbcf
+ 99eb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CHAR2026 – Chargeurs CCS2 pour bus élec
+ triques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

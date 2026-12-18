@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bff07a4-6de0-429e-8728-f40e0b4f7b35-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO -
+  Impianto di riscaldamento e raffreddamento
+DESCRIPTION:Acheteur public : Comune di Stabio\nDélai de remise : 01.0
+ 2.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/7bff07a4-6de0-429e-8728-f40e0b4f7b35/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/7bff07a4-6de0-429e-8728-f40e0b4f7b3
+ 5
+URL:https://auftragsregister.ch/fr/auftrag/7bff07a4-6de0-429e-8728-f40e0b4f
+ 7b35/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATO
+ IO - Impianto di riscaldamento e raffreddamento
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

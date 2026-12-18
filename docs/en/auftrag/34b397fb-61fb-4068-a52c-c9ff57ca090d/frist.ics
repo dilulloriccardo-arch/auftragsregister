@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34b397fb-61fb-4068-a52c-c9ff57ca090d-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270224T100000Z
+SUMMARY:Submission deadline: STEP EHVV - CVS02 - Installations de ventilati
+ on
+DESCRIPTION:Public buyer: Groupement CSD-WSP (CWED)\nSubmission deadline: 2
+ 4 Feb 2027\, 11:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/34b397fb-61fb-4068-a52c-c9ff57ca090d/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/34b397fb-61fb-4068-a52c-c9ff57ca090d
+URL:https://auftragsregister.ch/en/auftrag/34b397fb-61fb-4068-a52c-c9ff57ca
+ 090d/
+LOCATION:La Sarraz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: STEP EHVV - CVS02 - Installations de venti
+ lation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

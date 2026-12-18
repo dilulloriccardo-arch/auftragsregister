@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f6861184-2172-4e59-af0a-61b303a69fb2-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Délai de remise : Rénovation du centre scolaire communal de Man
+ no - Travaux relatifs aux installations électriques (cf+cd)
+DESCRIPTION:Acheteur public : Comune di Manno\nDélai de remise : 04.02
+ .2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/f6861184-2172-4e59-af0a-61b303a69fb2/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/f6861184-2172-4e59-af0a-61b303a69fb2
+URL:https://auftragsregister.ch/fr/auftrag/f6861184-2172-4e59-af0a-61b303a6
+ 9fb2/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation du centre scolaire communal de
+  Manno - Travaux relatifs aux installations électriques (cf+cd)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

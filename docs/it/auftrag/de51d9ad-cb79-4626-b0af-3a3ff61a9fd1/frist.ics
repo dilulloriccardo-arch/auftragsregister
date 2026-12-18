@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de51d9ad-cb79-4626-b0af-3a3ff61a9fd1-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: Baumeisterarbeiten Umgestaltung Hauptstrasse Lyss (Los A)
+DESCRIPTION:Ente pubblico: Tiefbauamt des Kantons Bern\nScadenza: 12.02.202
+ 7\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/de51d9ad-c
+ b79-4626-b0af-3a3ff61a9fd1/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/de51d9ad-cb79-4626-b0af-3a3ff61a9fd1
+URL:https://auftragsregister.ch/it/auftrag/de51d9ad-cb79-4626-b0af-3a3ff61a
+ 9fd1/
+LOCATION:Lyss
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Baumeisterarbeiten Umgestaltung Hauptstrasse Lyss (Lo
+ s A)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

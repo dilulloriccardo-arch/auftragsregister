@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4dd8ad2d-56f6-4c7f-afba-04795b584e0e-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Eingabefrist: MP-110069 N2 EP Passo del San Gottardo\, services de 
+ surveillance et de gestion du trafic
+DESCRIPTION:Auftraggeber: Ufficio federale delle strade USTRA\, divisione i
+ nfrastruttura stradale Est\nEingabefrist: 11.02.2027\, 16.00 Uhr\nIm Regi
+ ster: https://auftragsregister.ch/de/auftrag/4dd8ad2d-56f6-4c7f-afba-04795
+ b584e0e/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/4dd
+ 8ad2d-56f6-4c7f-afba-04795b584e0e
+URL:https://auftragsregister.ch/de/auftrag/4dd8ad2d-56f6-4c7f-afba-04795b58
+ 4e0e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: MP-110069 N2 EP Passo del San Gottardo\, services
+  de surveillance et de gestion du trafic
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

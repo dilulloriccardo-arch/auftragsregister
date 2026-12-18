@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa539cc1-f7a7-4f35-b837-a59722f7abbd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Eingabefrist: Gastronomie-Anbieter BFH Campus Marzili\, Bern
+DESCRIPTION:Auftraggeber: Berner Fachhochschule BFH\nEingabefrist: 22.02.20
+ 27\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/fa539
+ cc1-f7a7-4f35-b837-a59722f7abbd/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/fa539cc1-f7a7-4f35-b837-a59722f7abbd
+URL:https://auftragsregister.ch/de/auftrag/fa539cc1-f7a7-4f35-b837-a59722f7
+ abbd/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Gastronomie-Anbieter BFH Campus Marzili\, Bern
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

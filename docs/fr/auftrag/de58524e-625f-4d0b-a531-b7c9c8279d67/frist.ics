@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de58524e-625f-4d0b-a531-b7c9c8279d67-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Délai de remise : Projet Migration SAP S/4
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 05.02.2027\, 12 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/de58524e-625f-4d0b-a531-b7
+ c9c8279d67/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/de58524e-625f-4d0b-a531-b7c9c8279d67
+URL:https://auftragsregister.ch/fr/auftrag/de58524e-625f-4d0b-a531-b7c9c827
+ 9d67/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Projet Migration SAP S/4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a2a7d01-366a-4a44-aa7b-37139cadb0f8-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Eingabefrist: Zofingen/Oftringen IO\; K104\, Kreisel Funkenstrasse 
+ und Umgestaltung Aarburgerstrasse\, mit Verlegung Grenzbach
+DESCRIPTION:Auftraggeber: Abteilung Tiefbau (ATB)\nEingabefrist: 12.02.2027
+ \, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/3a2a7d0
+ 1-366a-4a44-aa7b-37139cadb0f8/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/3a2a7d01-366a-4a44-aa7b-37139cadb0f8
+URL:https://auftragsregister.ch/de/auftrag/3a2a7d01-366a-4a44-aa7b-37139cad
+ b0f8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Zofingen/Oftringen IO\; K104\, Kreisel Funkenstra
+ sse und Umgestaltung Aarburgerstrasse\, mit Verlegung Grenzbach
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

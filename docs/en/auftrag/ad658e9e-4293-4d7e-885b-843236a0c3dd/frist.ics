@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad658e9e-4293-4d7e-885b-843236a0c3dd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T220000Z
+SUMMARY:Submission deadline: Rénovation du Lycée Collège de la Planta à
+  Sion / CFC 271 Plâtrerie
+DESCRIPTION:Public buyer: Etat du Valais / DFE / Service immobilier et patr
+ imoine (SIP)\nSubmission deadline: 29 Jan 2027\, 23:00\nIn the register:
+  https://auftragsregister.ch/en/auftrag/ad658e9e-4293-4d7e-885b-843236a0c3
+ dd/\nOfficial publication: https://www.simap.ch/en/project-detail/ad658e9e
+ -4293-4d7e-885b-843236a0c3dd
+URL:https://auftragsregister.ch/en/auftrag/ad658e9e-4293-4d7e-885b-843236a0
+ c3dd/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rénovation du Lycée Collège de la Plant
+ a à Sion / CFC 271 Plâtrerie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

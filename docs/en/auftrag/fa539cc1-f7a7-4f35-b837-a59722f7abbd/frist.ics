@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa539cc1-f7a7-4f35-b837-a59722f7abbd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Submission deadline: Gastronomie-Anbieter BFH Campus Marzili\, Bern
+DESCRIPTION:Public buyer: Berner Fachhochschule BFH\nSubmission deadline: 2
+ 2 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auft
+ rag/fa539cc1-f7a7-4f35-b837-a59722f7abbd/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/fa539cc1-f7a7-4f35-b837-a59722f7abbd
+URL:https://auftragsregister.ch/en/auftrag/fa539cc1-f7a7-4f35-b837-a59722f7
+ abbd/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gastronomie-Anbieter BFH Campus Marzili\, 
+ Bern
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

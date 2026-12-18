@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67ac3e45-b97b-46f0-965d-40996615c3d5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Submission deadline: ESH - Pfähle\, Projekt Entwicklung Areal Isla
+ s Mitte\, St. Moritz / BKP 171
+DESCRIPTION:Public buyer: Gemeinde St. Moritz\nSubmission deadline: 25 Feb
+  2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/67
+ ac3e45-b97b-46f0-965d-40996615c3d5/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/67ac3e45-b97b-46f0-965d-40996615c3d5
+URL:https://auftragsregister.ch/en/auftrag/67ac3e45-b97b-46f0-965d-40996615
+ c3d5/
+LOCATION:St. Moritz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: ESH - Pfähle\, Projekt Entwicklung Areal 
+ Islas Mitte\, St. Moritz / BKP 171
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

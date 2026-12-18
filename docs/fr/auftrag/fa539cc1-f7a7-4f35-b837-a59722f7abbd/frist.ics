@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa539cc1-f7a7-4f35-b837-a59722f7abbd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Délai de remise : Prestataire de services de restauration pour l
+ e campus Marzili de la BFH\, Berne
+DESCRIPTION:Acheteur public : Berner Fachhochschule BFH\nDélai de remise
+  : 22.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/fa539cc1-f7a7-4f35-b837-a59722f7abbd/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/fa539cc1-f7a7-4f35-b837-a5
+ 9722f7abbd
+URL:https://auftragsregister.ch/fr/auftrag/fa539cc1-f7a7-4f35-b837-a59722f7
+ abbd/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Prestataire de services de restauration po
+ ur le campus Marzili de la BFH\, Berne
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

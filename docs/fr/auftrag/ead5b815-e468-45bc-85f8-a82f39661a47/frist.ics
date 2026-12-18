@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ead5b815-e468-45bc-85f8-a82f39661a47-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Délai de remise : Gränichen\, FutureLIEBEGG - Transformation et
+  agrandissement LZL\, BKP 290 Entreprise Totale
+DESCRIPTION:Acheteur public : Kanton Aargau\, Departement Finanzen und Re
+ ssourcen\, Immobilien Aargau\nDélai de remise : 08.02.2027\, 16 h 0
+ 0\nDans le registre : https://auftragsregister.ch/fr/auftrag/ead5b815-e4
+ 68-45bc-85f8-a82f39661a47/\nPublication officielle : https://www.simap.c
+ h/fr/project-detail/ead5b815-e468-45bc-85f8-a82f39661a47
+URL:https://auftragsregister.ch/fr/auftrag/ead5b815-e468-45bc-85f8-a82f3966
+ 1a47/
+LOCATION:Gränichen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gränichen\, FutureLIEBEGG - Transformatio
+ n et agrandissement LZL\, BKP 290 Entreprise Totale
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

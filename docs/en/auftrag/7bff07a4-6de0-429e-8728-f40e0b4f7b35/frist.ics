@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bff07a4-6de0-429e-8728-f40e0b4f7b35-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Submission deadline: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO -
+  Impianto di riscaldamento e raffreddamento
+DESCRIPTION:Public buyer: Comune di Stabio\nSubmission deadline: 1 Feb 20
+ 27\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/7bff07
+ a4-6de0-429e-8728-f40e0b4f7b35/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/7bff07a4-6de0-429e-8728-f40e0b4f7b35
+URL:https://auftragsregister.ch/en/auftrag/7bff07a4-6de0-429e-8728-f40e0b4f
+ 7b35/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATO
+ IO - Impianto di riscaldamento e raffreddamento
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3628bb01-aa89-42d0-bf31-034d72733033-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Eingabefrist: Gesamtsanierung Brüggackerstrasse Jegenstorf
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Jegenstorf\nEingabefrist: 29.01
+ .2027\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/36
+ 28bb01-aa89-42d0-bf31-034d72733033/\nAmtliche Publikation: https://www.sim
+ ap.ch/de/project-detail/3628bb01-aa89-42d0-bf31-034d72733033
+URL:https://auftragsregister.ch/de/auftrag/3628bb01-aa89-42d0-bf31-034d7273
+ 3033/
+LOCATION:Jegenstorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Gesamtsanierung Brüggackerstrasse Jegenstorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4bae3666-0af2-49fb-b0c1-86fe0accf87e-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Submission deadline: Anergienetz Zeughausstrasse
+DESCRIPTION:Public buyer: Stadtgemeinde Brig Glis (Elimes AG)\nSubmission d
+ eadline: 22 Jan 2027\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/4bae3666-0af2-49fb-b0c1-86fe0accf87e/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/4bae3666-0af2-49fb-b0c1-86fe0accf87e
+URL:https://auftragsregister.ch/en/auftrag/4bae3666-0af2-49fb-b0c1-86fe0acc
+ f87e/
+LOCATION:Brig
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Anergienetz Zeughausstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

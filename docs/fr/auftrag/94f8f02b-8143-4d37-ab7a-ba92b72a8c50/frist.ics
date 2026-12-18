@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94f8f02b-8143-4d37-ab7a-ba92b72a8c50-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T130000Z
+SUMMARY:Délai de remise : Aufwertung Schulhausstrasse und Einführung Tr
+ ennsystem Höf
+DESCRIPTION:Acheteur public : Gemeinde Steinhausen\nDélai de remise : 
+ 29.01.2027\, 14 h 00\nDans le registre : https://auftragsregister.ch
+ /fr/auftrag/94f8f02b-8143-4d37-ab7a-ba92b72a8c50/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/94f8f02b-8143-4d37-ab7a-ba92b7
+ 2a8c50
+URL:https://auftragsregister.ch/fr/auftrag/94f8f02b-8143-4d37-ab7a-ba92b72a
+ 8c50/
+LOCATION:Steinhausen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Aufwertung Schulhausstrasse und Einführun
+ g Trennsystem Höf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

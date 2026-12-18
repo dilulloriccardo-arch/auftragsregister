@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b86a3330-dc28-4458-916e-2d9ed39da994-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Scadenza: A / 3 Ortsdurchfahrt Galgenen
+DESCRIPTION:Ente pubblico: Tiefbauamt Kanton Schwyz\nScadenza: 15.02.2027\,
+  23:59\nNel registro: https://auftragsregister.ch/it/auftrag/b86a3330-dc28
+ -4458-916e-2d9ed39da994/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/b86a3330-dc28-4458-916e-2d9ed39da994
+URL:https://auftragsregister.ch/it/auftrag/b86a3330-dc28-4458-916e-2d9ed39d
+ a994/
+LOCATION:Galgenen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: A / 3 Ortsdurchfahrt Galgenen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

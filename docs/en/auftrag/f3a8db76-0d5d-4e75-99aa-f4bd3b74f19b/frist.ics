@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3a8db76-0d5d-4e75-99aa-f4bd3b74f19b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Submission deadline: 512 Pont des Combes / Assainissement
+DESCRIPTION:Public buyer: Service de la mobilité / Dienststelle für Mobil
+ ität - Arrondissement 3 Bas-Valais / Kreis 3 Unterwallis\nSubmission dead
+ line: 5 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/f3a8db76-0d5d-4e75-99aa-f4bd3b74f19b/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/f3a8db76-0d5d-4e75-99aa-f4bd3b74f19b
+URL:https://auftragsregister.ch/en/auftrag/f3a8db76-0d5d-4e75-99aa-f4bd3b74
+ f19b/
+LOCATION:Isérables
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 512 Pont des Combes / Assainissement
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

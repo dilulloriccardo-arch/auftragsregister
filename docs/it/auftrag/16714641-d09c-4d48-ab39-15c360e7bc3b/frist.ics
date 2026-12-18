@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16714641-d09c-4d48-ab39-15c360e7bc3b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Mise à disposition d’un/une spécialiste de la platefo
+ rme Elastic
+DESCRIPTION:Ente pubblico: Service cantonal de l'informatique / Kantonale D
+ ienststelle für Informatik\nScadenza: 18.01.2027\, 23:59\nNel registro: h
+ ttps://auftragsregister.ch/it/auftrag/16714641-d09c-4d48-ab39-15c360e7bc3b
+ /\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/1671464
+ 1-d09c-4d48-ab39-15c360e7bc3b
+URL:https://auftragsregister.ch/it/auftrag/16714641-d09c-4d48-ab39-15c360e7
+ bc3b/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mise à disposition d’un/une spécialiste de la pla
+ teforme Elastic
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

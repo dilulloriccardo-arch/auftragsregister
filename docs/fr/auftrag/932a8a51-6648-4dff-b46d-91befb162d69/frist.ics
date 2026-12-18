@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:932a8a51-6648-4dff-b46d-91befb162d69-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270217T100000Z
+SUMMARY:Délai de remise : Acquisition d'un Security Operations Center (S
+ OC)
+DESCRIPTION:Acheteur public : Genève Aéroport\nDélai de remise : 17.
+ 02.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/932a8a51-6648-4dff-b46d-91befb162d69/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/932a8a51-6648-4dff-b46d-91befb162d
+ 69
+URL:https://auftragsregister.ch/fr/auftrag/932a8a51-6648-4dff-b46d-91befb16
+ 2d69/
+LOCATION:GENEVE 15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Acquisition d'un Security Operations Cente
+ r (SOC)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

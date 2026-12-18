@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67ac3e45-b97b-46f0-965d-40996615c3d5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Scadenza: ESH - Pfähle\, Projekt Entwicklung Areal Islas Mitte\, S
+ t. Moritz / BKP 171
+DESCRIPTION:Ente pubblico: Gemeinde St. Moritz\nScadenza: 25.02.2027\, 12:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/67ac3e45-b97b-46f0
+ -965d-40996615c3d5/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/67ac3e45-b97b-46f0-965d-40996615c3d5
+URL:https://auftragsregister.ch/it/auftrag/67ac3e45-b97b-46f0-965d-40996615
+ c3d5/
+LOCATION:St. Moritz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ESH - Pfähle\, Projekt Entwicklung Areal Islas Mitte
+ \, St. Moritz / BKP 171
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67ac3e45-b97b-46f0-965d-40996615c3d5-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Délai de remise : ESH - Pieux\, développement du projet « Isla
+ s Mitte »\, Saint-Moritz / CFC 171
+DESCRIPTION:Acheteur public : Gemeinde St. Moritz\nDélai de remise : 2
+ 5.02.2027\, 12 h 00\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/67ac3e45-b97b-46f0-965d-40996615c3d5/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/67ac3e45-b97b-46f0-965d-409966
+ 15c3d5
+URL:https://auftragsregister.ch/fr/auftrag/67ac3e45-b97b-46f0-965d-40996615
+ c3d5/
+LOCATION:St. Moritz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : ESH - Pieux\, développement du projet « 
+ Islas Mitte »\, Saint-Moritz / CFC 171
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

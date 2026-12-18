@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e001e55-9eea-41a8-b0ef-0c98fbcf99eb-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270331T080000Z
+SUMMARY:Eingabefrist: CHAR2026 – Chargeurs CCS2 pour bus électriques
+DESCRIPTION:Auftraggeber: Transports Publics Neuchâtelois SA\nEingabefrist
+ : 31.03.2027\, 10.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/3e001e55-9eea-41a8-b0ef-0c98fbcf99eb/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/3e001e55-9eea-41a8-b0ef-0c98fbcf99eb
+URL:https://auftragsregister.ch/de/auftrag/3e001e55-9eea-41a8-b0ef-0c98fbcf
+ 99eb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: CHAR2026 – Chargeurs CCS2 pour bus électriques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a7aab2b-9840-4959-8f96-d12292902b3d-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Scadenza: 22018 - Hohlstrasse\, Haltestelle «Güterbahnhof»
+DESCRIPTION:Ente pubblico: Stadt Zürich Tiefbauamt Werterhaltung\nScadenza
+ : 04.02.2027\, 11:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /5a7aab2b-9840-4959-8f96-d12292902b3d/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/5a7aab2b-9840-4959-8f96-d12292902b3d
+URL:https://auftragsregister.ch/it/auftrag/5a7aab2b-9840-4959-8f96-d1229290
+ 2b3d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 22018 - Hohlstrasse\, Haltestelle «Güterbahnhof»
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

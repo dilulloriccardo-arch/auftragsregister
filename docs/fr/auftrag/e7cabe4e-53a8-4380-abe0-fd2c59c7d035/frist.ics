@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7cabe4e-53a8-4380-abe0-fd2c59c7d035-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : (26159) 808 Evaluation de l’assurance-qualit
+ é des radio-diffuseurs titulaires d’une concession
+DESCRIPTION:Acheteur public : Bundesamt für Kommunikation BAKOM\nDélai 
+ de remise : 12.02.2027\, 23 h 59\nDans le registre : https://auftr
+ agsregister.ch/fr/auftrag/e7cabe4e-53a8-4380-abe0-fd2c59c7d035/\nPublicati
+ on officielle : https://www.simap.ch/fr/project-detail/e7cabe4e-53a8-438
+ 0-abe0-fd2c59c7d035
+URL:https://auftragsregister.ch/fr/auftrag/e7cabe4e-53a8-4380-abe0-fd2c59c7
+ d035/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (26159) 808 Evaluation de l’assurance-qu
+ alité des radio-diffuseurs titulaires d’une concession
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

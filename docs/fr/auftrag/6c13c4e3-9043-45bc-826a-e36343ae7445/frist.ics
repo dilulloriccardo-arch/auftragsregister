@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c13c4e3-9043-45bc-826a-e36343ae7445-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270127T110000Z
+SUMMARY:Délai de remise : Sekundarschule Leonhard\, Sanierung Turnhallen
+ dach und Pausenplatz\, BKP 224 Bedachungsarbeiten
+DESCRIPTION:Acheteur public : Bau- und Verkehrsdepartement des Kantons Ba
+ sel-Stadt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n
+ Délai de remise : 27.01.2027\, 12 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/6c13c4e3-9043-45bc-826a-e36343ae7445/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/6c13c4e3-9
+ 043-45bc-826a-e36343ae7445
+URL:https://auftragsregister.ch/fr/auftrag/6c13c4e3-9043-45bc-826a-e36343ae
+ 7445/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sekundarschule Leonhard\, Sanierung Turnha
+ llendach und Pausenplatz\, BKP 224 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b69985c-8051-4677-82cb-367e3ccdc2d0-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Submission deadline: Mise en décharge de type D des mâchefers pro
+ venant de l’UVTD des Cheneviers (GE)
+DESCRIPTION:Public buyer: Services industriels de Genève (SIG) - Direction
+  Achats\nSubmission deadline: 29 Jan 2027\, 17:00\nIn the register: http
+ s://auftragsregister.ch/en/auftrag/2b69985c-8051-4677-82cb-367e3ccdc2d0/\n
+ Official publication: https://www.simap.ch/en/project-detail/2b69985c-8051
+ -4677-82cb-367e3ccdc2d0
+URL:https://auftragsregister.ch/en/auftrag/2b69985c-8051-4677-82cb-367e3ccd
+ c2d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Mise en décharge de type D des mâchefers
+  provenant de l’UVTD des Cheneviers (GE)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5131c77e-cec1-42ff-a544-652964f73159-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Délai de remise : Remplacement de la pelouse synthétique exista
+ nte | Stade des Buchilles\, Boudry
+DESCRIPTION:Acheteur public : Ville et Commune de Boudry\nDélai de remis
+ e : 04.02.2027\, 11 h 00\nDans le registre : https://auftragsregis
+ ter.ch/fr/auftrag/5131c77e-cec1-42ff-a544-652964f73159/\nPublication offic
+ ielle : https://www.simap.ch/fr/project-detail/5131c77e-cec1-42ff-a544-6
+ 52964f73159
+URL:https://auftragsregister.ch/fr/auftrag/5131c77e-cec1-42ff-a544-652964f7
+ 3159/
+LOCATION:Boudry
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Remplacement de la pelouse synthétique ex
+ istante | Stade des Buchilles\, Boudry
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

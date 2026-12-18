@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7cabe4e-53a8-4380-abe0-fd2c59c7d035-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: (26159) 808 Evaluation der Qualitätssicherung konzession
+ ierter Rundfunkveranstalter
+DESCRIPTION:Ente pubblico: Bundesamt für Kommunikation BAKOM\nScadenza: 12
+ .02.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/e7c
+ abe4e-53a8-4380-abe0-fd2c59c7d035/\nPubblicazione ufficiale: https://www.s
+ imap.ch/it/project-detail/e7cabe4e-53a8-4380-abe0-fd2c59c7d035
+URL:https://auftragsregister.ch/it/auftrag/e7cabe4e-53a8-4380-abe0-fd2c59c7
+ d035/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: (26159) 808 Evaluation der Qualitätssicherung konzes
+ sionierter Rundfunkveranstalter
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

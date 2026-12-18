@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d293b847-7f69-4f45-ac27-06977d6bacd2-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270216T070000Z
+SUMMARY:Eingabefrist: Fernwärme Reussbühl Ost & West / Beschaffung Rohrba
+ u
+DESCRIPTION:Auftraggeber: Fernwärme Luzern AG\nEingabefrist: 16.02.2027\, 
+ 8.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/d293b847-7f
+ 69-4f45-ac27-06977d6bacd2/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/d293b847-7f69-4f45-ac27-06977d6bacd2
+URL:https://auftragsregister.ch/de/auftrag/d293b847-7f69-4f45-ac27-06977d6b
+ acd2/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Fernwärme Reussbühl Ost & West / Beschaffung Ro
+ hrbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:706761a0-74f5-4422-a326-aa0c1449c9fa-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Submission deadline: BKP 214 Timber Facade
+DESCRIPTION:Public buyer: Stadt Wädenswil\, Immobilien\, Projekt Neubau Ga
+ rtenhäuser GB\, Büelenstrasse 5+7\nSubmission deadline: 28 Jan 2027\, 
+ 17:00\nIn the register: https://auftragsregister.ch/en/auftrag/706761a0-74
+ f5-4422-a326-aa0c1449c9fa/\nOfficial publication: https://www.simap.ch/en/
+ project-detail/706761a0-74f5-4422-a326-aa0c1449c9fa
+URL:https://auftragsregister.ch/en/auftrag/706761a0-74f5-4422-a326-aa0c1449
+ c9fa/
+LOCATION:Wädenswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BKP 214 Timber Facade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

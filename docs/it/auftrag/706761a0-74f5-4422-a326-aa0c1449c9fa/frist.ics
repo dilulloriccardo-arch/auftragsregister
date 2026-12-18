@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:706761a0-74f5-4422-a326-aa0c1449c9fa-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+SUMMARY:Scadenza: BKP 214 Holzfassade
+DESCRIPTION:Ente pubblico: Stadt Wädenswil\, Immobilien\, Projekt Neubau G
+ artenhäuser GB\, Büelenstrasse 5+7\nScadenza: 28.01.2027\, 17:00\nNel re
+ gistro: https://auftragsregister.ch/it/auftrag/706761a0-74f5-4422-a326-aa0
+ c1449c9fa/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detai
+ l/706761a0-74f5-4422-a326-aa0c1449c9fa
+URL:https://auftragsregister.ch/it/auftrag/706761a0-74f5-4422-a326-aa0c1449
+ c9fa/
+LOCATION:Wädenswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: BKP 214 Holzfassade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

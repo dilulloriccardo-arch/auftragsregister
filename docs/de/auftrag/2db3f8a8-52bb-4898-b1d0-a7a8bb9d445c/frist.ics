@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2db3f8a8-52bb-4898-b1d0-a7a8bb9d445c-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T220000Z
+SUMMARY:Eingabefrist: Rénovation du Lycée Collège de la Planta à Sion /
+  CFC 285 Peinture
+DESCRIPTION:Auftraggeber: Etat du Valais / DFE / Service immobilier et patr
+ imoine (SIP)\nEingabefrist: 29.01.2027\, 23.00 Uhr\nIm Register: https://
+ auftragsregister.ch/de/auftrag/2db3f8a8-52bb-4898-b1d0-a7a8bb9d445c/\nAmtl
+ iche Publikation: https://www.simap.ch/de/project-detail/2db3f8a8-52bb-489
+ 8-b1d0-a7a8bb9d445c
+URL:https://auftragsregister.ch/de/auftrag/2db3f8a8-52bb-4898-b1d0-a7a8bb9d
+ 445c/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Rénovation du Lycée Collège de la Planta à Si
+ on / CFC 285 Peinture
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

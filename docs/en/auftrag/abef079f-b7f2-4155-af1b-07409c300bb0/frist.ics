@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abef079f-b7f2-4155-af1b-07409c300bb0-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Submission deadline: Betrieb W.O.W.-Plaza\, Eisfeld in Lenzerheide
+DESCRIPTION:Public buyer: Politische Gemeinde Vaz/Obervaz\nSubmission deadl
+ ine: 1 Feb 2027\nIn the register: https://auftragsregister.ch/en/auftrag
+ /abef079f-b7f2-4155-af1b-07409c300bb0/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/abef079f-b7f2-4155-af1b-07409c300bb0
+URL:https://auftragsregister.ch/en/auftrag/abef079f-b7f2-4155-af1b-07409c30
+ 0bb0/
+LOCATION:Lenzerheide
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Betrieb W.O.W.-Plaza\, Eisfeld in Lenzerhe
+ ide
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

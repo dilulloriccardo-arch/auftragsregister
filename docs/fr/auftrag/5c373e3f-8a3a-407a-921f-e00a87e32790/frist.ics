@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c373e3f-8a3a-407a-921f-e00a87e32790-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : Réalisation et exploitation de l’infrastruc
+ ture de recharge publique à Männedorf
+DESCRIPTION:Acheteur public : Gemeinde Männedorf\, Abteilung Liegenschaf
+ ten und Sport\nDélai de remise : 01.02.2027\, 16 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/5c373e3f-8a3a-407a-921f-e0
+ 0a87e32790/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/5c373e3f-8a3a-407a-921f-e00a87e32790
+URL:https://auftragsregister.ch/fr/auftrag/5c373e3f-8a3a-407a-921f-e00a87e3
+ 2790/
+LOCATION:Männedorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Réalisation et exploitation de l’infras
+ tructure de recharge publique à Männedorf
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

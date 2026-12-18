@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef347b9a-efd0-4652-bc64-42a2e21f9361-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: Sekundarschule Leonhard\, Sanierung Turnhallendach un
+ d Pausenplatz\, BKP 230 Elektroanlagen
+DESCRIPTION:Auftraggeber: Bau- und Verkehrsdepartement des Kantons Basel-St
+ adt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\nEingab
+ efrist: 20.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/ef347b9a-efd0-4652-bc64-42a2e21f9361/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/ef347b9a-efd0-4652-bc64-42a2e21f9361
+URL:https://auftragsregister.ch/de/auftrag/ef347b9a-efd0-4652-bc64-42a2e21f
+ 9361/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sekundarschule Leonhard\, Sanierung Turnhallendac
+ h und Pausenplatz\, BKP 230 Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

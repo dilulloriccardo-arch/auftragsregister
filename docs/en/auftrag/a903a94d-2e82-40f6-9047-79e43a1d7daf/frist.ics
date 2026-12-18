@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a903a94d-2e82-40f6-9047-79e43a1d7daf-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270127T225900Z
+SUMMARY:Submission deadline: Lastwagen 6x2 mit 26t Gesamtgewicht\, mit 3-Se
+ iten Kippbrücke und Heckkonsole für Ladekran
+DESCRIPTION:Public buyer: Tiefbauamt des Kantons Bern\nSubmission deadline:
+  27 Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/au
+ ftrag/a903a94d-2e82-40f6-9047-79e43a1d7daf/\nOfficial publication: https:/
+ /www.simap.ch/en/project-detail/a903a94d-2e82-40f6-9047-79e43a1d7daf
+URL:https://auftragsregister.ch/en/auftrag/a903a94d-2e82-40f6-9047-79e43a1d
+ 7daf/
+LOCATION:Spiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lastwagen 6x2 mit 26t Gesamtgewicht\, mit 
+ 3-Seiten Kippbrücke und Heckkonsole für Ladekran
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

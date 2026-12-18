@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05fea764-8dac-4284-a2eb-b84a078e4710-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T090000Z
+SUMMARY:Délai de remise : Sanierung Ruberbaumstrasse Werke / Entwässeru
+ ng / Strassenbau
+DESCRIPTION:Acheteur public : Politische Gemeinde Märstetten\nDélai de 
+ remise : 18.01.2027\, 10 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/05fea764-8dac-4284-a2eb-b84a078e4710/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/05fea764-8dac-4284-a
+ 2eb-b84a078e4710
+URL:https://auftragsregister.ch/fr/auftrag/05fea764-8dac-4284-a2eb-b84a078e
+ 4710/
+LOCATION:Märstetten
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Ruberbaumstrasse Werke / Entwäs
+ serung / Strassenbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90c1a288-e6ca-4fbe-a641-d531f917cc63-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Mise à disposition d’un/une administrateur/trice de ba
+ ses de données
+DESCRIPTION:Ente pubblico: Service cantonal de l'informatique / Kantonale D
+ ienststelle für Informatik\nScadenza: 18.01.2027\, 23:59\nNel registro: h
+ ttps://auftragsregister.ch/it/auftrag/90c1a288-e6ca-4fbe-a641-d531f917cc63
+ /\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/90c1a28
+ 8-e6ca-4fbe-a641-d531f917cc63
+URL:https://auftragsregister.ch/it/auftrag/90c1a288-e6ca-4fbe-a641-d531f917
+ cc63/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mise à disposition d’un/une administrateur/trice d
+ e bases de données
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

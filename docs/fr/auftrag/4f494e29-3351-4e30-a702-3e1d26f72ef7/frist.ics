@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f494e29-3351-4e30-a702-3e1d26f72ef7-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270126T225900Z
+SUMMARY:Délai de remise : BAV 57105 Centre d'entretien de Hönggerberg\,
+  rénovation complète et agrandissement\, prestations de planification g
+ énérale (sous réserve de l'octroi du crédit)
+DESCRIPTION:Acheteur public : HBD - Amt für Hochbauten (AHB)\nDélai de 
+ remise : 26.01.2027\, 23 h 59\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/4f494e29-3351-4e30-a702-3e1d26f72ef7/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/4f494e29-3351-4e30-a
+ 702-3e1d26f72ef7
+URL:https://auftragsregister.ch/fr/auftrag/4f494e29-3351-4e30-a702-3e1d26f7
+ 2ef7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BAV 57105 Centre d'entretien de Hönggerbe
+ rg\, rénovation complète et agrandissement\, prestations de planificatio
+ n générale (sous réserve de l'octroi du crédit)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

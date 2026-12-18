@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:493ace19-aff5-449c-a13a-a88b0ced18b8-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270319T225900Z
+SUMMARY:Délai de remise : Rénovation de la voie ferrée entre Hasle Rü
+ egsau et Konolfingen
+DESCRIPTION:Acheteur public : BLS AG - Finance & SCM - Strategische Besch
+ affung\nDélai de remise : 19.03.2027\, 23 h 59\nDans le registre 
+ : https://auftragsregister.ch/fr/auftrag/493ace19-aff5-449c-a13a-a88b0ced1
+ 8b8/\nPublication officielle : https://www.simap.ch/fr/project-detail/49
+ 3ace19-aff5-449c-a13a-a88b0ced18b8
+URL:https://auftragsregister.ch/fr/auftrag/493ace19-aff5-449c-a13a-a88b0ced
+ 18b8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rénovation de la voie ferrée entre Hasle
+  Rüegsau et Konolfingen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

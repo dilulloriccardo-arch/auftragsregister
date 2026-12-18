@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e94714c0-3f1e-45c9-ab4d-e4bd91de7f9f-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270122T225500Z
+SUMMARY:Eingabefrist: Anergie Zeughausstrasse – Werkleitung - Baumeistera
+ rbeiten
+DESCRIPTION:Auftraggeber: Stadtgemeinde Brig-Glis (SRP Ingenieur AG)\nEinga
+ befrist: 22.01.2027\, 23.55 Uhr\nIm Register: https://auftragsregister.ch
+ /de/auftrag/e94714c0-3f1e-45c9-ab4d-e4bd91de7f9f/\nAmtliche Publikation: h
+ ttps://www.simap.ch/de/project-detail/e94714c0-3f1e-45c9-ab4d-e4bd91de7f9f
+URL:https://auftragsregister.ch/de/auftrag/e94714c0-3f1e-45c9-ab4d-e4bd91de
+ 7f9f/
+LOCATION:Brig-Glis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Anergie Zeughausstrasse – Werkleitung - Baumeis
+ terarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

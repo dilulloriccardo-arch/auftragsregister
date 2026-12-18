@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f494e29-3351-4e30-a702-3e1d26f72ef7-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270126T225900Z
+SUMMARY:Submission deadline: BAV 57105 Werkhof Hönggerberg\, Gesamtinstand
+ setzung und Erweiterung\, Generalplanungsleistungen (unter Vorbehalt der K
+ reditgenehmigung)
+DESCRIPTION:Public buyer: HBD - Amt für Hochbauten (AHB)\nSubmission deadl
+ ine: 26 Jan 2027\, 23:59\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/4f494e29-3351-4e30-a702-3e1d26f72ef7/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/4f494e29-3351-4e30-a702-3e1d26f72ef7
+URL:https://auftragsregister.ch/en/auftrag/4f494e29-3351-4e30-a702-3e1d26f7
+ 2ef7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BAV 57105 Werkhof Hönggerberg\, Gesamtins
+ tandsetzung und Erweiterung\, Generalplanungsleistungen (unter Vorbehalt d
+ er Kreditgenehmigung)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

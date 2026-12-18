@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7a2b8fe-89d9-49bc-ac2a-56dc209a577f-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Eingabefrist: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO - Impian
+ to di ventilazione
+DESCRIPTION:Auftraggeber: Comune di Stabio\nEingabefrist: 01.02.2027\, 11.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/a7a2b8fe-89d9-
+ 49bc-ac2a-56dc209a577f/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/a7a2b8fe-89d9-49bc-ac2a-56dc209a577f
+URL:https://auftragsregister.ch/de/auftrag/a7a2b8fe-89d9-49bc-ac2a-56dc209a
+ 577f/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO - Im
+ pianto di ventilazione
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

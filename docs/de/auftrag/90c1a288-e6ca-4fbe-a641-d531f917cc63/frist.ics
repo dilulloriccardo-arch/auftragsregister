@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90c1a288-e6ca-4fbe-a641-d531f917cc63-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Eingabefrist: Mise à disposition d’un/une administrateur/trice d
+ e bases de données
+DESCRIPTION:Auftraggeber: Service cantonal de l'informatique / Kantonale Di
+ enststelle für Informatik\nEingabefrist: 18.01.2027\, 23.59 Uhr\nIm Regi
+ ster: https://auftragsregister.ch/de/auftrag/90c1a288-e6ca-4fbe-a641-d531f
+ 917cc63/\nAmtliche Publikation: https://www.simap.ch/de/project-detail/90c
+ 1a288-e6ca-4fbe-a641-d531f917cc63
+URL:https://auftragsregister.ch/de/auftrag/90c1a288-e6ca-4fbe-a641-d531f917
+ cc63/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mise à disposition d’un/une administrateur/tri
+ ce de bases de données
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

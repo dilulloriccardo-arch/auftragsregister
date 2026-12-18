@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d26308aa-6cf6-4fe9-8a9c-85ef7990963b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Scadenza: Mise à disposition d’un/une spécialiste en stockage e
+ t sauvegarde
+DESCRIPTION:Ente pubblico: Service cantonal de l'informatique / Kantonale D
+ ienststelle für Informatik\nScadenza: 18.01.2027\, 23:59\nNel registro: h
+ ttps://auftragsregister.ch/it/auftrag/d26308aa-6cf6-4fe9-8a9c-85ef7990963b
+ /\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/d26308a
+ a-6cf6-4fe9-8a9c-85ef7990963b
+URL:https://auftragsregister.ch/it/auftrag/d26308aa-6cf6-4fe9-8a9c-85ef7990
+ 963b/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mise à disposition d’un/une spécialiste en stocka
+ ge et sauvegarde
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

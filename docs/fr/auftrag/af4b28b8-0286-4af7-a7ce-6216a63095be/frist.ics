@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af4b28b8-0286-4af7-a7ce-6216a63095be-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : RO 1033\, Areal Rosental\, Umbau Laborgebäude
+ \, BKP 224 Bedachungsarbeiten
+DESCRIPTION:Acheteur public : Bau- und Verkehrsdepartement des Kantons Ba
+ sel-Stadt\, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n
+ Délai de remise : 01.02.2027\, 12 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/af4b28b8-0286-4af7-a7ce-6216a63095be/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/af4b28b8-0
+ 286-4af7-a7ce-6216a63095be
+URL:https://auftragsregister.ch/fr/auftrag/af4b28b8-0286-4af7-a7ce-6216a630
+ 95be/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : RO 1033\, Areal Rosental\, Umbau Laborgeb
+ äude\, BKP 224 Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

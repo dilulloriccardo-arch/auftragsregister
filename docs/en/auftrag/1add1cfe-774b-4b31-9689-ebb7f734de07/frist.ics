@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1add1cfe-774b-4b31-9689-ebb7f734de07-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270126T130000Z
+SUMMARY:Submission deadline: Spülbohrungen Schacht Rosenbergsau - Hüttau
+DESCRIPTION:Public buyer: Wasserwerk Mittelrheintal\nSubmission deadline: 2
+ 6 Jan 2027\, 14:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/1add1cfe-774b-4b31-9689-ebb7f734de07/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/1add1cfe-774b-4b31-9689-ebb7f734de07
+URL:https://auftragsregister.ch/en/auftrag/1add1cfe-774b-4b31-9689-ebb7f734
+ de07/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Spülbohrungen Schacht Rosenbergsau - Hüt
+ tau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

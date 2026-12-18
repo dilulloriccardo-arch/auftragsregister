@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee9bae5d-128d-4ef8-88b9-466241f58518-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Submission deadline: BAV 80930 SA Käferholz\, Instandsetzung - BKP
+  271 Gipserarbeiten denkmalgeschützt
+DESCRIPTION:Public buyer: HBD - Amt für Hochbauten (AHB)\nSubmission deadl
+ ine: 27 Jan 2027\, 16:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/ee9bae5d-128d-4ef8-88b9-466241f58518/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/ee9bae5d-128d-4ef8-88b9-466241f58518
+URL:https://auftragsregister.ch/en/auftrag/ee9bae5d-128d-4ef8-88b9-466241f5
+ 8518/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: BAV 80930 SA Käferholz\, Instandsetzung -
+  BKP 271 Gipserarbeiten denkmalgeschützt
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

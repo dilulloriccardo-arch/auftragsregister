@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5131c77e-cec1-42ff-a544-652964f73159-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270204T100000Z
+SUMMARY:Submission deadline: Remplacement de la pelouse synthétique exista
+ nte | Stade des Buchilles\, Boudry
+DESCRIPTION:Public buyer: Ville et Commune de Boudry\nSubmission deadline: 
+ 4 Feb 2027\, 11:00\nIn the register: https://auftragsregister.ch/en/auft
+ rag/5131c77e-cec1-42ff-a544-652964f73159/\nOfficial publication: https://w
+ ww.simap.ch/en/project-detail/5131c77e-cec1-42ff-a544-652964f73159
+URL:https://auftragsregister.ch/en/auftrag/5131c77e-cec1-42ff-a544-652964f7
+ 3159/
+LOCATION:Boudry
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Remplacement de la pelouse synthétique ex
+ istante | Stade des Buchilles\, Boudry
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

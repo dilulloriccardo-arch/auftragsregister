@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f05e46b3-9b77-4401-9529-f293728b9e8a-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Ecublens-Stade du Croset - Renovation du terra
+ in de football synthétique
+DESCRIPTION:Acheteur public : Ville d'Ecublens - service des travaux publ
+ ics et de l'environnement\nDélai de remise : 29.01.2027\, 12 h 00\n
+ Dans le registre : https://auftragsregister.ch/fr/auftrag/f05e46b3-9b77-
+ 4401-9529-f293728b9e8a/\nPublication officielle : https://www.simap.ch/f
+ r/project-detail/f05e46b3-9b77-4401-9529-f293728b9e8a
+URL:https://auftragsregister.ch/fr/auftrag/f05e46b3-9b77-4401-9529-f293728b
+ 9e8a/
+LOCATION:Ecublens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ecublens-Stade du Croset - Renovation du t
+ errain de football synthétique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

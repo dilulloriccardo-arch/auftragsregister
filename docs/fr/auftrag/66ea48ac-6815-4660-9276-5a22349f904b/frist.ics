@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66ea48ac-6815-4660-9276-5a22349f904b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO -
+  Impianto sanitario
+DESCRIPTION:Acheteur public : Comune di Stabio\nDélai de remise : 01.0
+ 2.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/66ea48ac-6815-4660-9276-5a22349f904b/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/66ea48ac-6815-4660-9276-5a22349f904
+ b
+URL:https://auftragsregister.ch/fr/auftrag/66ea48ac-6815-4660-9276-5a22349f
+ 904b/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATO
+ IO - Impianto sanitario
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

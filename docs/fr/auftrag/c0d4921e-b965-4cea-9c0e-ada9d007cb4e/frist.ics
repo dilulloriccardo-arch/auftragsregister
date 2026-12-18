@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0d4921e-b965-4cea-9c0e-ada9d007cb4e-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:1
+DTSTART:20270203T225500Z
+SUMMARY:Délai de remise : Livraison tonne-pompe N° 31 (Nr. 5/2026/KAF_F
+ z. Nr. 31)
+DESCRIPTION:Acheteur public : Dienststelle für zivile Sicherheit und Mil
+ itär\nDélai de remise : 03.02.2027\, 23 h 55\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/c0d4921e-b965-4cea-9c0e-ada9d007cb
+ 4e/\nPublication officielle : https://www.simap.ch/fr/project-detail/c0d
+ 4921e-b965-4cea-9c0e-ada9d007cb4e
+URL:https://auftragsregister.ch/fr/auftrag/c0d4921e-b965-4cea-9c0e-ada9d007
+ cb4e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Livraison tonne-pompe N° 31 (Nr. 5/2026/K
+ AF_Fz. Nr. 31)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

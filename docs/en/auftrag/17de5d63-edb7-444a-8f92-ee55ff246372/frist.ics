@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17de5d63-edb7-444a-8f92-ee55ff246372-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225500Z
+SUMMARY:Submission deadline: Pratteln - Sanierung Areal Rheinlehne / Bohrar
+ beiten Sanierungsuntersuchungen
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 12 Feb 2027\, 23:55\nIn the register: https://a
+ uftragsregister.ch/en/auftrag/17de5d63-edb7-444a-8f92-ee55ff246372/\nOffic
+ ial publication: https://www.simap.ch/en/project-detail/17de5d63-edb7-444a
+ -8f92-ee55ff246372
+URL:https://auftragsregister.ch/en/auftrag/17de5d63-edb7-444a-8f92-ee55ff24
+ 6372/
+LOCATION:Pratteln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Pratteln - Sanierung Areal Rheinlehne / Bo
+ hrarbeiten Sanierungsuntersuchungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

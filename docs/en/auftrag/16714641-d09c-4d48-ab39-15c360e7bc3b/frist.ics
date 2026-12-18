@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16714641-d09c-4d48-ab39-15c360e7bc3b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270118T225900Z
+SUMMARY:Submission deadline: Mise à disposition d’un/une spécialiste de
+  la plateforme Elastic
+DESCRIPTION:Public buyer: Service cantonal de l'informatique / Kantonale Di
+ enststelle für Informatik\nSubmission deadline: 18 Jan 2027\, 23:59\nIn
+  the register: https://auftragsregister.ch/en/auftrag/16714641-d09c-4d48-a
+ b39-15c360e7bc3b/\nOfficial publication: https://www.simap.ch/en/project-d
+ etail/16714641-d09c-4d48-ab39-15c360e7bc3b
+URL:https://auftragsregister.ch/en/auftrag/16714641-d09c-4d48-ab39-15c360e7
+ bc3b/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Mise à disposition d’un/une spécialist
+ e de la plateforme Elastic
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

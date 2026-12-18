@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34b397fb-61fb-4068-a52c-c9ff57ca090d-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270224T100000Z
+SUMMARY:Eingabefrist: STEP EHVV - CVS02 - Installations de ventilation
+DESCRIPTION:Auftraggeber: Groupement CSD-WSP (CWED)\nEingabefrist: 24.02.20
+ 27\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/34b39
+ 7fb-61fb-4068-a52c-c9ff57ca090d/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/34b397fb-61fb-4068-a52c-c9ff57ca090d
+URL:https://auftragsregister.ch/de/auftrag/34b397fb-61fb-4068-a52c-c9ff57ca
+ 090d/
+LOCATION:La Sarraz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: STEP EHVV - CVS02 - Installations de ventilation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

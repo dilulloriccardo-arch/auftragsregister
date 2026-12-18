@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de58524e-625f-4d0b-a531-b7c9c8279d67-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: Projet Migration SAP S/4
+DESCRIPTION:Auftraggeber: Services industriels de Genève (SIG) - Direction
+  Achats\nEingabefrist: 05.02.2027\, 12.00 Uhr\nIm Register: https://auftr
+ agsregister.ch/de/auftrag/de58524e-625f-4d0b-a531-b7c9c8279d67/\nAmtliche 
+ Publikation: https://www.simap.ch/de/project-detail/de58524e-625f-4d0b-a53
+ 1-b7c9c8279d67
+URL:https://auftragsregister.ch/de/auftrag/de58524e-625f-4d0b-a531-b7c9c827
+ 9d67/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Projet Migration SAP S/4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

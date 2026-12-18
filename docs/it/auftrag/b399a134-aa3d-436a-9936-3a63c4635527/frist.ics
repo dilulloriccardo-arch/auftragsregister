@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b399a134-aa3d-436a-9936-3a63c4635527-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+SUMMARY:Scadenza: Bau Nr. 15001 - Gsteigstrasse
+DESCRIPTION:Ente pubblico: Tiefbauamt\, Abt. Realisierung\nScadenza: 28.01.
+ 2027\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/b399a13
+ 4-aa3d-436a-9936-3a63c4635527/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/b399a134-aa3d-436a-9936-3a63c4635527
+URL:https://auftragsregister.ch/it/auftrag/b399a134-aa3d-436a-9936-3a63c463
+ 5527/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Bau Nr. 15001 - Gsteigstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

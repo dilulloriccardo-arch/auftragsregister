@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b69985c-8051-4677-82cb-367e3ccdc2d0-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Délai de remise : Mise en décharge de type D des mâchefers pro
+ venant de l’UVTD des Cheneviers (GE)
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 29.01.2027\, 17 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/2b69985c-8051-4677-82cb-36
+ 7e3ccdc2d0/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/2b69985c-8051-4677-82cb-367e3ccdc2d0
+URL:https://auftragsregister.ch/fr/auftrag/2b69985c-8051-4677-82cb-367e3ccd
+ c2d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Mise en décharge de type D des mâchefers
+  provenant de l’UVTD des Cheneviers (GE)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

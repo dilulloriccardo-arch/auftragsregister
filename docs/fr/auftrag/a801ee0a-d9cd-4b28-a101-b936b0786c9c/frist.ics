@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a801ee0a-d9cd-4b28-a101-b936b0786c9c-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : KSA-Datenplattform
+DESCRIPTION:Acheteur public : Kantonsspital Aarau AG\nDélai de remise 
+ : 05.02.2027\, 23 h 59\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/a801ee0a-d9cd-4b28-a101-b936b0786c9c/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/a801ee0a-d9cd-4b28-a101-b936b
+ 0786c9c
+URL:https://auftragsregister.ch/fr/auftrag/a801ee0a-d9cd-4b28-a101-b936b078
+ 6c9c/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KSA-Datenplattform
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de51d9ad-cb79-4626-b0af-3a3ff61a9fd1-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Eingabefrist: Baumeisterarbeiten Umgestaltung Hauptstrasse Lyss (Lo
+ s A)
+DESCRIPTION:Auftraggeber: Tiefbauamt des Kantons Bern\nEingabefrist: 12.02.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/de5
+ 1d9ad-cb79-4626-b0af-3a3ff61a9fd1/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/de51d9ad-cb79-4626-b0af-3a3ff61a9fd1
+URL:https://auftragsregister.ch/de/auftrag/de51d9ad-cb79-4626-b0af-3a3ff61a
+ 9fd1/
+LOCATION:Lyss
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Baumeisterarbeiten Umgestaltung Hauptstrasse Lyss
+  (Los A)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

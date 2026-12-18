@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a330aaba-9b0a-4b86-9bf9-a50e2208ef52-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270203T225500Z
+SUMMARY:Délai de remise : Pratteln - Sanierung Areal Rheinlehne / Benzid
+ in-Analytik
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle Kanton Basel-La
+ ndschaft\nDélai de remise : 03.02.2027\, 23 h 55\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/a330aaba-9b0a-4b86-9bf9-a50e22
+ 08ef52/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /a330aaba-9b0a-4b86-9bf9-a50e2208ef52
+URL:https://auftragsregister.ch/fr/auftrag/a330aaba-9b0a-4b86-9bf9-a50e2208
+ ef52/
+LOCATION:Pratteln
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Pratteln - Sanierung Areal Rheinlehne / Be
+ nzidin-Analytik
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

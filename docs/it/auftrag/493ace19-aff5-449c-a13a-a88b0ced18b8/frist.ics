@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:493ace19-aff5-449c-a13a-a88b0ced18b8-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270319T225900Z
+SUMMARY:Scadenza: Fahrbahnerneuerung zwischen Hasle Rüegsau und Konolfinge
+ n
+DESCRIPTION:Ente pubblico: BLS AG - Finance & SCM - Strategische Beschaffun
+ g\nScadenza: 19.03.2027\, 23:59\nNel registro: https://auftragsregister.ch
+ /it/auftrag/493ace19-aff5-449c-a13a-a88b0ced18b8/\nPubblicazione ufficiale
+ : https://www.simap.ch/it/project-detail/493ace19-aff5-449c-a13a-a88b0ced1
+ 8b8
+URL:https://auftragsregister.ch/it/auftrag/493ace19-aff5-449c-a13a-a88b0ced
+ 18b8/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Fahrbahnerneuerung zwischen Hasle Rüegsau und Konolf
+ ingen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

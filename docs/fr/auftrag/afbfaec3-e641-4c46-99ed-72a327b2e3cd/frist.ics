@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afbfaec3-e641-4c46-99ed-72a327b2e3cd-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Délai de remise : BAV 60500 SRZ Wache Süd\, Neubau - CFC 277 Cl
+ oisons en éléments fixes
+DESCRIPTION:Acheteur public : HBD - Amt für Hochbauten (AHB)\nDélai de 
+ remise : 10.02.2027\, 16 h 00\nDans le registre : https://auftrags
+ register.ch/fr/auftrag/afbfaec3-e641-4c46-99ed-72a327b2e3cd/\nPublication 
+ officielle : https://www.simap.ch/fr/project-detail/afbfaec3-e641-4c46-9
+ 9ed-72a327b2e3cd
+URL:https://auftragsregister.ch/fr/auftrag/afbfaec3-e641-4c46-99ed-72a327b2
+ e3cd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : BAV 60500 SRZ Wache Süd\, Neubau - CFC 27
+ 7 Cloisons en éléments fixes
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

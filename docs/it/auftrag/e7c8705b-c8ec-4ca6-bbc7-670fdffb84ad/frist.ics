@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7c8705b-c8ec-4ca6-bbc7-670fdffb84ad-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Scadenza: STEP de l'APEC - Aménagements extérieurs
+DESCRIPTION:Ente pubblico: APEC / Association Intercommunale pour l'épurat
+ ion des eaux usées de la Côte\nScadenza: 10.02.2027\, 16:00\nNel registr
+ o: https://auftragsregister.ch/it/auftrag/e7c8705b-c8ec-4ca6-bbc7-670fdffb
+ 84ad/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/e7c
+ 8705b-c8ec-4ca6-bbc7-670fdffb84ad
+URL:https://auftragsregister.ch/it/auftrag/e7c8705b-c8ec-4ca6-bbc7-670fdffb
+ 84ad/
+LOCATION:Chemin des Poteaux 1\, 1196 Gland
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: STEP de l'APEC - Aménagements extérieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

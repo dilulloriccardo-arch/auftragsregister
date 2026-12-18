@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:932a8a51-6648-4dff-b46d-91befb162d69-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270217T100000Z
+SUMMARY:Scadenza: Acquisition d'un Security Operations Center (SOC)
+DESCRIPTION:Ente pubblico: Genève Aéroport\nScadenza: 17.02.2027\, 11:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/932a8a51-6648-4dff-b
+ 46d-91befb162d69/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/932a8a51-6648-4dff-b46d-91befb162d69
+URL:https://auftragsregister.ch/it/auftrag/932a8a51-6648-4dff-b46d-91befb16
+ 2d69/
+LOCATION:GENEVE 15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Acquisition d'un Security Operations Center (SOC)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

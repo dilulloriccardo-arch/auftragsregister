@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fe231b5-5e09-4e92-addb-d09cbf04d0cc-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: CAD Môtiers - Génie civil pour réseau de chauffage
+  à distance
+DESCRIPTION:Auftraggeber: Commune de Val-de-Travers\, Service de l'énergie
+  et de la mobilité\nEingabefrist: 29.01.2027\, 12.00 Uhr\nIm Register: h
+ ttps://auftragsregister.ch/de/auftrag/7fe231b5-5e09-4e92-addb-d09cbf04d0cc
+ /\nAmtliche Publikation: https://www.simap.ch/de/project-detail/7fe231b5-5
+ e09-4e92-addb-d09cbf04d0cc
+URL:https://auftragsregister.ch/de/auftrag/7fe231b5-5e09-4e92-addb-d09cbf04
+ d0cc/
+LOCATION:Môtiers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: CAD Môtiers - Génie civil pour réseau de chauf
+ fage à distance
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

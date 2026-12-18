@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7a2b8fe-89d9-49bc-ac2a-56dc209a577f-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Scadenza: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO - Impianto d
+ i ventilazione
+DESCRIPTION:Ente pubblico: Comune di Stabio\nScadenza: 01.02.2027\, 11:00\n
+ Nel registro: https://auftragsregister.ch/it/auftrag/a7a2b8fe-89d9-49bc-ac
+ 2a-56dc209a577f/\nPubblicazione ufficiale: https://www.simap.ch/it/project
+ -detail/a7a2b8fe-89d9-49bc-ac2a-56dc209a577f
+URL:https://auftragsregister.ch/it/auftrag/a7a2b8fe-89d9-49bc-ac2a-56dc209a
+ 577f/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO - Impian
+ to di ventilazione
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

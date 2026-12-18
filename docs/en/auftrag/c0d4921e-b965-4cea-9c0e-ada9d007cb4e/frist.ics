@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0d4921e-b965-4cea-9c0e-ada9d007cb4e-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:1
+DTSTART:20270203T225500Z
+SUMMARY:Submission deadline: Lieferung Tanklöschfahrzeug Nr.31 (Nr. 5/2026
+ /KAF_Fz. Nr.31)
+DESCRIPTION:Public buyer: Dienststelle für zivile Sicherheit und Militär\
+ nSubmission deadline: 3 Feb 2027\, 23:55\nIn the register: https://auftr
+ agsregister.ch/en/auftrag/c0d4921e-b965-4cea-9c0e-ada9d007cb4e/\nOfficial 
+ publication: https://www.simap.ch/en/project-detail/c0d4921e-b965-4cea-9c0
+ e-ada9d007cb4e
+URL:https://auftragsregister.ch/en/auftrag/c0d4921e-b965-4cea-9c0e-ada9d007
+ cb4e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lieferung Tanklöschfahrzeug Nr.31 (Nr. 5/
+ 2026/KAF_Fz. Nr.31)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

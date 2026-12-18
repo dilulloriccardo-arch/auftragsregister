@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3921728c-0591-403c-8dcb-d050f31d61d2-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Délai de remise : Extension et rénovation du complexe scolaire 
+ d'Ebnet\, Abtwil SG
+DESCRIPTION:Acheteur public : Politische Gemeinde Gaiserwald\nDélai de r
+ emise : 29.01.2027\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/3921728c-0591-403c-8dcb-d050f31d61d2/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/3921728c-0591-403c-8dcb-d050f31d61d
+ 2
+URL:https://auftragsregister.ch/fr/auftrag/3921728c-0591-403c-8dcb-d050f31d
+ 61d2/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Extension et rénovation du complexe scola
+ ire d'Ebnet\, Abtwil SG
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

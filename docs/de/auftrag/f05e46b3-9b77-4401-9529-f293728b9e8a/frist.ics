@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f05e46b3-9b77-4401-9529-f293728b9e8a-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Eingabefrist: Ecublens-Stade du Croset - Renovation du terrain de f
+ ootball synthétique
+DESCRIPTION:Auftraggeber: Ville d'Ecublens - service des travaux publics et
+  de l'environnement\nEingabefrist: 29.01.2027\, 12.00 Uhr\nIm Register: h
+ ttps://auftragsregister.ch/de/auftrag/f05e46b3-9b77-4401-9529-f293728b9e8a
+ /\nAmtliche Publikation: https://www.simap.ch/de/project-detail/f05e46b3-9
+ b77-4401-9529-f293728b9e8a
+URL:https://auftragsregister.ch/de/auftrag/f05e46b3-9b77-4401-9529-f293728b
+ 9e8a/
+LOCATION:Ecublens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ecublens-Stade du Croset - Renovation du terrain 
+ de football synthétique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

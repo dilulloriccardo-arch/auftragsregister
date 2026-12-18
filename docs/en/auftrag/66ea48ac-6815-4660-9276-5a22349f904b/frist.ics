@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66ea48ac-6815-4660-9276-5a22349f904b-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Submission deadline: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATOIO -
+  Impianto sanitario
+DESCRIPTION:Public buyer: Comune di Stabio\nSubmission deadline: 1 Feb 20
+ 27\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/66ea48
+ ac-6815-4660-9276-5a22349f904b/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/66ea48ac-6815-4660-9276-5a22349f904b
+URL:https://auftragsregister.ch/en/auftrag/66ea48ac-6815-4660-9276-5a22349f
+ 904b/
+LOCATION:Stabio
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: NUOVO CENTRO SPORTIVO\, STABIO - SPOGLIATO
+ IO - Impianto sanitario
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

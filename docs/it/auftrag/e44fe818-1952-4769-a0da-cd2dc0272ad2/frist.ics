@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e44fe818-1952-4769-a0da-cd2dc0272ad2-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Scadenza: Rupperswil\, Sanierung Pilatusstrasse
+DESCRIPTION:Ente pubblico: Gemeinde Rupperswil (Bodmer Bauingenieure AG)\nS
+ cadenza: 01.02.2027\nNel registro: https://auftragsregister.ch/it/auftrag/
+ e44fe818-1952-4769-a0da-cd2dc0272ad2/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/e44fe818-1952-4769-a0da-cd2dc0272ad2
+URL:https://auftragsregister.ch/it/auftrag/e44fe818-1952-4769-a0da-cd2dc027
+ 2ad2/
+LOCATION:Rupperswil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rupperswil\, Sanierung Pilatusstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

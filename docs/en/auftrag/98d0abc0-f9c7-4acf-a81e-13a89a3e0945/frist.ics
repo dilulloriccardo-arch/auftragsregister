@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98d0abc0-f9c7-4acf-a81e-13a89a3e0945-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270318T103000Z
+SUMMARY:Submission deadline: Bildungslösung SSGI
+DESCRIPTION:Public buyer: Verein Schweizerische Städte- und Gemeinde-Infor
+ matik\nSubmission deadline: 18 Mar 2027\, 11:30\nIn the register: https:
+ //auftragsregister.ch/en/auftrag/98d0abc0-f9c7-4acf-a81e-13a89a3e0945/\nOf
+ ficial publication: https://www.simap.ch/en/project-detail/98d0abc0-f9c7-4
+ acf-a81e-13a89a3e0945
+URL:https://auftragsregister.ch/en/auftrag/98d0abc0-f9c7-4acf-a81e-13a89a3e
+ 0945/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Bildungslösung SSGI
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

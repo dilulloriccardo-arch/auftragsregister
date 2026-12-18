@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:718b5602-02ab-49f9-b75d-757116fc8dab-frist@auftragsregister.ch
+DTSTAMP:20261218T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Délai de remise : N01.14 MP-160028 - Réf. joints et culées pon
+ t sur la Broye - Remplacement de l'étanchéité et du revêtement des deu
+ x ponts sur la Broye (ID 12273)
+DESCRIPTION:Acheteur public : Office fédéral des routes OFROU\, Divisio
+ n Infrastructure routière Ouest\, filiale Estavayer-le-Lac\nDélai de rem
+ ise : 26.02.2027\, 23 h 59\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/718b5602-02ab-49f9-b75d-757116fc8dab/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/718b5602-02ab-49f9-b75d
+ -757116fc8dab
+URL:https://auftragsregister.ch/fr/auftrag/718b5602-02ab-49f9-b75d-757116fc
+ 8dab/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : N01.14 MP-160028 - Réf. joints et culées
+  pont sur la Broye - Remplacement de l'étanchéité et du revêtement des
+  deux ponts sur la Broye (ID 12273)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
