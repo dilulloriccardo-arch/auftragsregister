@@ -37,6 +37,11 @@
     if (busy) return;
     fill();
     if (!check()) { em.focus(); return; }
+    // a group opened, no sector ticked: say once that it means every sector (19.12.2026)
+    var og = f.querySelector('details.grp[open] input[name=b]');
+    if (og && !vals('b').length && !f.dataset.nb) {
+      f.dataset.nb = '1'; m.className = 'msg err'; m.textContent = L.no_b; og.focus(); return;
+    }
     busy = true; b.setAttribute('aria-disabled', 'true'); m.className = 'msg'; m.textContent = f.dataset.sending;
     fetch(f.action + '?isAjax=1', { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (r) {
       // a success keeps the button inert: one confirmation e-mail is enough
@@ -80,7 +85,7 @@
     var k = names('k'), b = names('b');
     sm.textContent = fmt(L.sum_sel, { s: (k.length ? k.join(', ') : L.all_ch) + ' · ' + (b.length ? b.join(', ') : L.all_b) });
   }
-  function changed() { fill(); counts(); preview(); summary(); }
+  function changed() { fill(); counts(); preview(); summary(); if (f.dataset.nb && vals('b').length && m.className === 'msg err') { m.className = 'msg'; m.textContent = ''; } }
   // the Branchen as one types (fix round 1): the pills that match, their groups opened, the others hidden
   var bq = d.getElementById('abo-bq'), bqn = f.querySelector('.bqn');
   if (bq && A) bq.addEventListener('input', function () {

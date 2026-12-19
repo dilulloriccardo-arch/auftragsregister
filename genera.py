@@ -7194,7 +7194,7 @@ JS_WORDS = {
               "n_res_1", "n_sug", "more", "open_1", "open_n", "to_award", "k_canton", "k_div", "k_sec", "until",
               "loading"),
     "liste": ("f_count", "f_first", "f_none", "f_active", "f_active_1", "multi", "z_near", "f_abo_kwb"),
-    "abo": ("email_missing", "email_bad", "sel", "pv", "pv_lt", "sum_sel", "all_ch", "all_b", "bf_none"),
+    "abo": ("email_missing", "email_bad", "sel", "pv", "pv_lt", "sum_sel", "all_ch", "all_b", "bf_none", "no_b"),
     "kb": ("kb_close", "kb_h", "kb_lead", "kb_f1", "kb_fn", "kb_top", "company", "awards", "sum_l",
            "unit_k", "unit_m", "amount", "kb_recent", "date", "contract", "winner", "kb_all", "kb_csv",
            "kb_fb", "kb_fbx", "kb_once"),
