@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab204244-524a-4179-bd62-e9e90806df60-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Scadenza: Rahmenvertrag UBB/BBB/Geologie
+DESCRIPTION:Ente pubblico: Axpo Grid AG\nScadenza: 05.02.2027\, 23:59\nNel 
+ registro: https://auftragsregister.ch/it/auftrag/ab204244-524a-4179-bd62-e
+ 9e90806df60/\nPubblicazione ufficiale: https://www.simap.ch/it/project-det
+ ail/ab204244-524a-4179-bd62-e9e90806df60
+URL:https://auftragsregister.ch/it/auftrag/ab204244-524a-4179-bd62-e9e90806
+ df60/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Rahmenvertrag UBB/BBB/Geologie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

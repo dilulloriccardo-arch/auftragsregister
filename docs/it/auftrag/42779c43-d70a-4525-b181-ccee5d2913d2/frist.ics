@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42779c43-d70a-4525-b181-ccee5d2913d2-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Scadenza: Sportanlage Spiserwis\; BKP 25 Sanitärarbeiten
+DESCRIPTION:Ente pubblico: Politische Gemeinde Gaiserwald\nScadenza: 22.01.
+ 2027\nNel registro: https://auftragsregister.ch/it/auftrag/42779c43-d70a-4
+ 525-b181-ccee5d2913d2/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/42779c43-d70a-4525-b181-ccee5d2913d2
+URL:https://auftragsregister.ch/it/auftrag/42779c43-d70a-4525-b181-ccee5d29
+ 13d2/
+LOCATION:Abtwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sportanlage Spiserwis\; BKP 25 Sanitärarbeiten
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

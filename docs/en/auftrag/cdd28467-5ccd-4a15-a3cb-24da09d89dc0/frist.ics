@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdd28467-5ccd-4a15-a3cb-24da09d89dc0-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Submission deadline: Sanierung und Ausbau Eggstrasse
+DESCRIPTION:Public buyer: Bezirksverwaltung Schlatt-Haslen\nSubmission dead
+ line: 29 Jan 2027\, 17:00\nIn the register: https://auftragsregister.ch/
+ en/auftrag/cdd28467-5ccd-4a15-a3cb-24da09d89dc0/\nOfficial publication: ht
+ tps://www.simap.ch/en/project-detail/cdd28467-5ccd-4a15-a3cb-24da09d89dc0
+URL:https://auftragsregister.ch/en/auftrag/cdd28467-5ccd-4a15-a3cb-24da09d8
+ 9dc0/
+LOCATION:Haslen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung und Ausbau Eggstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

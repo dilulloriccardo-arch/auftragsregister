@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:119d783d-a882-443c-8631-db4507711fe3-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Scadenza: Sanierung Bergstrasse
+DESCRIPTION:Ente pubblico: Gemeinde Weiach (Müller Ingenieure AG)\nScadenz
+ a: 29.01.2027\nNel registro: https://auftragsregister.ch/it/auftrag/119d78
+ 3d-a882-443c-8631-db4507711fe3/\nPubblicazione ufficiale: https://www.sima
+ p.ch/it/project-detail/119d783d-a882-443c-8631-db4507711fe3
+URL:https://auftragsregister.ch/it/auftrag/119d783d-a882-443c-8631-db450771
+ 1fe3/
+LOCATION:Weiach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Bergstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

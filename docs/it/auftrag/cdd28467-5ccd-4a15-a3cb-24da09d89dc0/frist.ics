@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdd28467-5ccd-4a15-a3cb-24da09d89dc0-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Scadenza: Sanierung und Ausbau Eggstrasse
+DESCRIPTION:Ente pubblico: Bezirksverwaltung Schlatt-Haslen\nScadenza: 29.0
+ 1.2027\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/cdd28
+ 467-5ccd-4a15-a3cb-24da09d89dc0/\nPubblicazione ufficiale: https://www.sim
+ ap.ch/it/project-detail/cdd28467-5ccd-4a15-a3cb-24da09d89dc0
+URL:https://auftragsregister.ch/it/auftrag/cdd28467-5ccd-4a15-a3cb-24da09d8
+ 9dc0/
+LOCATION:Haslen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung und Ausbau Eggstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

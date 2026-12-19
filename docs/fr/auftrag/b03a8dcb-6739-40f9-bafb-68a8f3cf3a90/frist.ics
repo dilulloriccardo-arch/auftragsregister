@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b03a8dcb-6739-40f9-bafb-68a8f3cf3a90-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+SUMMARY:Délai de remise : Sanierung Primarschulhaus Wiedlisbach - BKP 23
+ 0 Elektroanlagen
+DESCRIPTION:Acheteur public : Gemeinde Wiedlisbach (Müller + Partner dip
+ l. Architekten HTL/STV AG)\nDélai de remise : 22.01.2027\, 17 h 00\
+ nDans le registre : https://auftragsregister.ch/fr/auftrag/b03a8dcb-6739
+ -40f9-bafb-68a8f3cf3a90/\nPublication officielle : https://www.simap.ch/
+ fr/project-detail/b03a8dcb-6739-40f9-bafb-68a8f3cf3a90
+URL:https://auftragsregister.ch/fr/auftrag/b03a8dcb-6739-40f9-bafb-68a8f3cf
+ 3a90/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sanierung Primarschulhaus Wiedlisbach - BK
+ P 230 Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

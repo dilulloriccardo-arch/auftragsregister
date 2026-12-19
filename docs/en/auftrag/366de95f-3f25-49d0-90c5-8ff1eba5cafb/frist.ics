@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:366de95f-3f25-49d0-90c5-8ff1eba5cafb-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270204T225900Z
+SUMMARY:Submission deadline: HWS/LV Zulg\; TP2 Dammerhöhung
+DESCRIPTION:Public buyer: Einwohnergemeinde Steffisburg\nSubmission deadlin
+ e: 4 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/366de95f-3f25-49d0-90c5-8ff1eba5cafb/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/366de95f-3f25-49d0-90c5-8ff1eba5cafb
+URL:https://auftragsregister.ch/en/auftrag/366de95f-3f25-49d0-90c5-8ff1eba5
+ cafb/
+LOCATION:Steffisburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: HWS/LV Zulg\; TP2 Dammerhöhung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

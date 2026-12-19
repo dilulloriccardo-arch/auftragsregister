@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:366de95f-3f25-49d0-90c5-8ff1eba5cafb-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270204T225900Z
+SUMMARY:Scadenza: HWS/LV Zulg\; TP2 Dammerhöhung
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Steffisburg\nScadenza: 04.02.2
+ 027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/366de95f
+ -3f25-49d0-90c5-8ff1eba5cafb/\nPubblicazione ufficiale: https://www.simap.
+ ch/it/project-detail/366de95f-3f25-49d0-90c5-8ff1eba5cafb
+URL:https://auftragsregister.ch/it/auftrag/366de95f-3f25-49d0-90c5-8ff1eba5
+ cafb/
+LOCATION:Steffisburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: HWS/LV Zulg\; TP2 Dammerhöhung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

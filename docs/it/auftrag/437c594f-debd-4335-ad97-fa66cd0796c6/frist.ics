@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:437c594f-debd-4335-ad97-fa66cd0796c6-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Scadenza: Spital Bülach\, Erweiterung und Erneuerung Behandlungstr
+ akt D\, SKP 225.21 Spezielle Dämmungen (Brandabschottungen)
+DESCRIPTION:Ente pubblico: Spital Bülach AG (Immopro)\nScadenza: 15.02.202
+ 7\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/437c594f-d
+ ebd-4335-ad97-fa66cd0796c6/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/437c594f-debd-4335-ad97-fa66cd0796c6
+URL:https://auftragsregister.ch/it/auftrag/437c594f-debd-4335-ad97-fa66cd07
+ 96c6/
+LOCATION:Bülach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Spital Bülach\, Erweiterung und Erneuerung Behandlun
+ gstrakt D\, SKP 225.21 Spezielle Dämmungen (Brandabschottungen)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50e3a48e-2a87-48ba-a20c-1bd19b9cc891-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Délai de remise : Remplacement des véhicules de soudure
+DESCRIPTION:Acheteur public : Basler Verkehrs-Betriebe (BVB)\nDélai de r
+ emise : 25.02.2027\, 12 h 00\nDans le registre : https://auftragsr
+ egister.ch/fr/auftrag/50e3a48e-2a87-48ba-a20c-1bd19b9cc891/\nPublication o
+ fficielle : https://www.simap.ch/fr/project-detail/50e3a48e-2a87-48ba-a2
+ 0c-1bd19b9cc891
+URL:https://auftragsregister.ch/fr/auftrag/50e3a48e-2a87-48ba-a20c-1bd19b9c
+ c891/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Remplacement des véhicules de soudure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

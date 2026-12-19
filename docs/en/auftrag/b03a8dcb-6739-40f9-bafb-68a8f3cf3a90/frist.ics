@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b03a8dcb-6739-40f9-bafb-68a8f3cf3a90-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+SUMMARY:Submission deadline: Sanierung Primarschulhaus Wiedlisbach - BKP 23
+ 0 Elektroanlagen
+DESCRIPTION:Public buyer: Gemeinde Wiedlisbach (Müller + Partner dipl. Arc
+ hitekten HTL/STV AG)\nSubmission deadline: 22 Jan 2027\, 17:00\nIn the r
+ egister: https://auftragsregister.ch/en/auftrag/b03a8dcb-6739-40f9-bafb-68
+ a8f3cf3a90/\nOfficial publication: https://www.simap.ch/en/project-detail/
+ b03a8dcb-6739-40f9-bafb-68a8f3cf3a90
+URL:https://auftragsregister.ch/en/auftrag/b03a8dcb-6739-40f9-bafb-68a8f3cf
+ 3a90/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Primarschulhaus Wiedlisbach - BK
+ P 230 Elektroanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

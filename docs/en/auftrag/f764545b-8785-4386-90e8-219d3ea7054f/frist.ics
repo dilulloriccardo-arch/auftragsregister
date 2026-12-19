@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f764545b-8785-4386-90e8-219d3ea7054f-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Submission deadline: Renovation and Extension of Berg School Buildi
+ ng: General Planner Services
+DESCRIPTION:Public buyer: Einwohnergemeinde Uetendorf (exact Kostenplanung 
+ AG)\nSubmission deadline: 19 Feb 2027\, 16:00\nIn the register: https://
+ auftragsregister.ch/en/auftrag/f764545b-8785-4386-90e8-219d3ea7054f/\nOffi
+ cial publication: https://www.simap.ch/en/project-detail/f764545b-8785-438
+ 6-90e8-219d3ea7054f
+URL:https://auftragsregister.ch/en/auftrag/f764545b-8785-4386-90e8-219d3ea7
+ 054f/
+LOCATION:Schulrainstrasse 45\, Uetendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Renovation and Extension of Berg School Bu
+ ilding: General Planner Services
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50e3a48e-2a87-48ba-a20c-1bd19b9cc891-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Eingabefrist: Ersatz Schweissfahrzeuge
+DESCRIPTION:Auftraggeber: Basler Verkehrs-Betriebe (BVB)\nEingabefrist: 25.
+ 02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/
+ 50e3a48e-2a87-48ba-a20c-1bd19b9cc891/\nAmtliche Publikation: https://www.s
+ imap.ch/de/project-detail/50e3a48e-2a87-48ba-a20c-1bd19b9cc891
+URL:https://auftragsregister.ch/de/auftrag/50e3a48e-2a87-48ba-a20c-1bd19b9c
+ c891/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ersatz Schweissfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

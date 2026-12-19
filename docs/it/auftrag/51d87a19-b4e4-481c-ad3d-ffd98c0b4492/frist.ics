@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51d87a19-b4e4-481c-ad3d-ffd98c0b4492-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Scadenza: Neubau Seniorenzentrum im Morgen\, Ausschreibung BKP 273 
+ Schreinerarbeiten
+DESCRIPTION:Ente pubblico: Zweckverband Seniorenzentrum im Morgen\, Weining
+ en\nScadenza: 15.02.2027\, 16:00\nNel registro: https://auftragsregister.c
+ h/it/auftrag/51d87a19-b4e4-481c-ad3d-ffd98c0b4492/\nPubblicazione ufficial
+ e: https://www.simap.ch/it/project-detail/51d87a19-b4e4-481c-ad3d-ffd98c0b
+ 4492
+URL:https://auftragsregister.ch/it/auftrag/51d87a19-b4e4-481c-ad3d-ffd98c0b
+ 4492/
+LOCATION:Weiningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Seniorenzentrum im Morgen\, Ausschreibung BKP 
+ 273 Schreinerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

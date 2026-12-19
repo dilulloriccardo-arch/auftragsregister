@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b02c0e-63cf-4b4c-aa7b-6f39280595ca-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Submission deadline: Aufwertung Gründelisbach und Naturpark
+DESCRIPTION:Public buyer: Stiftung ReNatura Innerschwyz\nSubmission deadlin
+ e: 1 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/28b02c0e-63cf-4b4c-aa7b-6f39280595ca/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/28b02c0e-63cf-4b4c-aa7b-6f39280595ca
+URL:https://auftragsregister.ch/en/auftrag/28b02c0e-63cf-4b4c-aa7b-6f392805
+ 95ca/
+LOCATION:Schwyz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Aufwertung Gründelisbach und Naturpark
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

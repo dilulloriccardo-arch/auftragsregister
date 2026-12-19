@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d7fcea9-e80d-43ec-b39b-14d7761c7d9c-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Délai de remise : Ausschreibung Drupal Service Provider
+DESCRIPTION:Acheteur public : LUKS Spitalbetriebe AG Kommunikation & Mark
+ eting\nDélai de remise : 08.02.2027\, 10 h 00\nDans le registre :
+  https://auftragsregister.ch/fr/auftrag/0d7fcea9-e80d-43ec-b39b-14d7761c7d
+ 9c/\nPublication officielle : https://www.simap.ch/fr/project-detail/0d7
+ fcea9-e80d-43ec-b39b-14d7761c7d9c
+URL:https://auftragsregister.ch/fr/auftrag/0d7fcea9-e80d-43ec-b39b-14d7761c
+ 7d9c/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausschreibung Drupal Service Provider
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

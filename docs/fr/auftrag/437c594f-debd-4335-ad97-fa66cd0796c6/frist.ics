@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:437c594f-debd-4335-ad97-fa66cd0796c6-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270215T110000Z
+SUMMARY:Délai de remise : Hôpital de Bülach\, Agrandissement et rénov
+ ation de l’aile de traitement D\, CFC 225.21 Isolations spéciales (calf
+ eutrements coupe-feu)
+DESCRIPTION:Acheteur public : Spital Bülach AG (Immopro)\nDélai de remi
+ se : 15.02.2027\, 12 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/437c594f-debd-4335-ad97-fa66cd0796c6/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/437c594f-debd-4335-ad97-
+ fa66cd0796c6
+URL:https://auftragsregister.ch/fr/auftrag/437c594f-debd-4335-ad97-fa66cd07
+ 96c6/
+LOCATION:Bülach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Hôpital de Bülach\, Agrandissement et r
+ énovation de l’aile de traitement D\, CFC 225.21 Isolations spéciales 
+ (calfeutrements coupe-feu)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

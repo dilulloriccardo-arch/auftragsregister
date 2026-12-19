@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a22a5470-c815-401f-bf5a-7c5b67988c87-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : 390072 TU Station Niederwald- Baumeisterarbeit
+ en
+DESCRIPTION:Acheteur public : Beschaffungsstelle Matterhorn Gotthard Bahn
+ \nDélai de remise : 05.02.2027\, 23 h 59\nDans le registre : http
+ s://auftragsregister.ch/fr/auftrag/a22a5470-c815-401f-bf5a-7c5b67988c87/\n
+ Publication officielle : https://www.simap.ch/fr/project-detail/a22a5470
+ -c815-401f-bf5a-7c5b67988c87
+URL:https://auftragsregister.ch/fr/auftrag/a22a5470-c815-401f-bf5a-7c5b6798
+ 8c87/
+LOCATION:Niederwald
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 390072 TU Station Niederwald- Baumeisterar
+ beiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

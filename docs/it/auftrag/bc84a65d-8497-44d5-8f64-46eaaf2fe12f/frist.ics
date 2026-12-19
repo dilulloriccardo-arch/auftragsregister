@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc84a65d-8497-44d5-8f64-46eaaf2fe12f-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270212T190000Z
+SUMMARY:Scadenza: NUO Umgebungsarbeiten (Gärtnerarbeiten\, Oberbau)
+DESCRIPTION:Ente pubblico: Hochbauamt Kanton Schwyz\nScadenza: 12.02.2027\,
+  20:00\nNel registro: https://auftragsregister.ch/it/auftrag/bc84a65d-8497
+ -44d5-8f64-46eaaf2fe12f/\nPubblicazione ufficiale: https://www.simap.ch/it
+ /project-detail/bc84a65d-8497-44d5-8f64-46eaaf2fe12f
+URL:https://auftragsregister.ch/it/auftrag/bc84a65d-8497-44d5-8f64-46eaaf2f
+ e12f/
+LOCATION:Wangen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: NUO Umgebungsarbeiten (Gärtnerarbeiten\, Oberbau)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

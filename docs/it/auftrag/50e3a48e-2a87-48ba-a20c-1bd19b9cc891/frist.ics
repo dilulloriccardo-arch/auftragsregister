@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50e3a48e-2a87-48ba-a20c-1bd19b9cc891-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270225T110000Z
+SUMMARY:Scadenza: Ersatz Schweissfahrzeuge
+DESCRIPTION:Ente pubblico: Basler Verkehrs-Betriebe (BVB)\nScadenza: 25.02.
+ 2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/50e3a48
+ e-2a87-48ba-a20c-1bd19b9cc891/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/50e3a48e-2a87-48ba-a20c-1bd19b9cc891
+URL:https://auftragsregister.ch/it/auftrag/50e3a48e-2a87-48ba-a20c-1bd19b9c
+ c891/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatz Schweissfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

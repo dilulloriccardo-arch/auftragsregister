@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47de6dda-8c87-4602-8649-8c8d42828e54-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:1
+DTSTART:20270420T130000Z
+SUMMARY:Scadenza: Ausschreibung System Bahnübergangssteuerung
+DESCRIPTION:Ente pubblico: SBB AG - Infrastruktur - Einkauf\, Supply\, Chai
+ n\, Produktion - Einkauf Technologie - Bahnsteuerung\nScadenza: 20.04.2027
+ \, 15:00\nNel registro: https://auftragsregister.ch/it/auftrag/47de6dda-8c
+ 87-4602-8649-8c8d42828e54/\nPubblicazione ufficiale: https://www.simap.ch/
+ it/project-detail/47de6dda-8c87-4602-8649-8c8d42828e54
+URL:https://auftragsregister.ch/it/auftrag/47de6dda-8c87-4602-8649-8c8d4282
+ 8e54/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausschreibung System Bahnübergangssteuerung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

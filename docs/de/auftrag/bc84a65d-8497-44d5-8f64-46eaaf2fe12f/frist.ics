@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc84a65d-8497-44d5-8f64-46eaaf2fe12f-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270212T190000Z
+SUMMARY:Eingabefrist: NUO Umgebungsarbeiten (Gärtnerarbeiten\, Oberbau)
+DESCRIPTION:Auftraggeber: Hochbauamt Kanton Schwyz\nEingabefrist: 12.02.202
+ 7\, 20.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/bc84a6
+ 5d-8497-44d5-8f64-46eaaf2fe12f/\nAmtliche Publikation: https://www.simap.c
+ h/de/project-detail/bc84a65d-8497-44d5-8f64-46eaaf2fe12f
+URL:https://auftragsregister.ch/de/auftrag/bc84a65d-8497-44d5-8f64-46eaaf2f
+ e12f/
+LOCATION:Wangen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: NUO Umgebungsarbeiten (Gärtnerarbeiten\, Oberbau
+ )
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

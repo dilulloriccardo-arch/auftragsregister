@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d807ed7-bb4a-4ff7-a691-a11cb1d9333e-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Submission deadline: Ersatz Kunstrasen Rossmoos
+DESCRIPTION:Public buyer: Gemeinde Emmen - Departement Immobilien & Sport\n
+ Submission deadline: 29 Jan 2027\, 12:00\nIn the register: https://auftr
+ agsregister.ch/en/auftrag/7d807ed7-bb4a-4ff7-a691-a11cb1d9333e/\nOfficial 
+ publication: https://www.simap.ch/en/project-detail/7d807ed7-bb4a-4ff7-a69
+ 1-a11cb1d9333e
+URL:https://auftragsregister.ch/en/auftrag/7d807ed7-bb4a-4ff7-a691-a11cb1d9
+ 333e/
+LOCATION:Emmen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ersatz Kunstrasen Rossmoos
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

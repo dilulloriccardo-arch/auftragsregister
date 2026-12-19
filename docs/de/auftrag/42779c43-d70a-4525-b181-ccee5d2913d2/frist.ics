@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42779c43-d70a-4525-b181-ccee5d2913d2-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Eingabefrist: Sportanlage Spiserwis\; BKP 25 Sanitärarbeiten
+DESCRIPTION:Auftraggeber: Politische Gemeinde Gaiserwald\nEingabefrist: 22.
+ 01.2027\nIm Register: https://auftragsregister.ch/de/auftrag/42779c43-d70a
+ -4525-b181-ccee5d2913d2/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/42779c43-d70a-4525-b181-ccee5d2913d2
+URL:https://auftragsregister.ch/de/auftrag/42779c43-d70a-4525-b181-ccee5d29
+ 13d2/
+LOCATION:Abtwil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sportanlage Spiserwis\; BKP 25 Sanitärarbeiten
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

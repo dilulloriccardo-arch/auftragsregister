@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9fb7668-9442-41ef-a817-3d6dd16e2f8e-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270201T103000Z
+SUMMARY:Délai de remise : 23-083 / BH04 Rénovation parking du personnel
+DESCRIPTION:Acheteur public : CHUV - Constructions ingénierie technique 
+ et sécurité (CIT-S)\nDélai de remise : 01.02.2027\, 11 h 30\nDans
+  le registre : https://auftragsregister.ch/fr/auftrag/a9fb7668-9442-41ef
+ -a817-3d6dd16e2f8e/\nPublication officielle : https://www.simap.ch/fr/pr
+ oject-detail/a9fb7668-9442-41ef-a817-3d6dd16e2f8e
+URL:https://auftragsregister.ch/fr/auftrag/a9fb7668-9442-41ef-a817-3d6dd16e
+ 2f8e/
+LOCATION:Lausanne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 23-083 / BH04 Rénovation parking du perso
+ nnel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

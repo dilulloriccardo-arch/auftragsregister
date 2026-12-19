@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51d87a19-b4e4-481c-ad3d-ffd98c0b4492-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Eingabefrist: Neubau Seniorenzentrum im Morgen\, Ausschreibung BKP 
+ 273 Schreinerarbeiten
+DESCRIPTION:Auftraggeber: Zweckverband Seniorenzentrum im Morgen\, Weininge
+ n\nEingabefrist: 15.02.2027\, 16.00 Uhr\nIm Register: https://auftragsreg
+ ister.ch/de/auftrag/51d87a19-b4e4-481c-ad3d-ffd98c0b4492/\nAmtliche Publik
+ ation: https://www.simap.ch/de/project-detail/51d87a19-b4e4-481c-ad3d-ffd9
+ 8c0b4492
+URL:https://auftragsregister.ch/de/auftrag/51d87a19-b4e4-481c-ad3d-ffd98c0b
+ 4492/
+LOCATION:Weiningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Seniorenzentrum im Morgen\, Ausschreibung 
+ BKP 273 Schreinerarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

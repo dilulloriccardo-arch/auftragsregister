@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f764545b-8785-4386-90e8-219d3ea7054f-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Scadenza: Erneuerung und Erweiterung Schulhaus Berg: Generalplanerl
+ eistungen
+DESCRIPTION:Ente pubblico: Einwohnergemeinde Uetendorf (exact Kostenplanung
+  AG)\nScadenza: 19.02.2027\, 16:00\nNel registro: https://auftragsregister
+ .ch/it/auftrag/f764545b-8785-4386-90e8-219d3ea7054f/\nPubblicazione uffici
+ ale: https://www.simap.ch/it/project-detail/f764545b-8785-4386-90e8-219d3e
+ a7054f
+URL:https://auftragsregister.ch/it/auftrag/f764545b-8785-4386-90e8-219d3ea7
+ 054f/
+LOCATION:Schulrainstrasse 45\, Uetendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erneuerung und Erweiterung Schulhaus Berg: Generalpla
+ nerleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

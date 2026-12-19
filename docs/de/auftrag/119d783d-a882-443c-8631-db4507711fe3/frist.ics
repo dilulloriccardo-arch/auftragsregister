@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:119d783d-a882-443c-8631-db4507711fe3-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Eingabefrist: Sanierung Bergstrasse
+DESCRIPTION:Auftraggeber: Gemeinde Weiach (Müller Ingenieure AG)\nEingabef
+ rist: 29.01.2027\nIm Register: https://auftragsregister.ch/de/auftrag/119d
+ 783d-a882-443c-8631-db4507711fe3/\nAmtliche Publikation: https://www.simap
+ .ch/de/project-detail/119d783d-a882-443c-8631-db4507711fe3
+URL:https://auftragsregister.ch/de/auftrag/119d783d-a882-443c-8631-db450771
+ 1fe3/
+LOCATION:Weiach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Bergstrasse
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

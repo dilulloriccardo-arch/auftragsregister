@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d7fcea9-e80d-43ec-b39b-14d7761c7d9c-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270208T090000Z
+SUMMARY:Eingabefrist: Ausschreibung Drupal Service Provider
+DESCRIPTION:Auftraggeber: LUKS Spitalbetriebe AG Kommunikation & Marketing\
+ nEingabefrist: 08.02.2027\, 10.00 Uhr\nIm Register: https://auftragsregis
+ ter.ch/de/auftrag/0d7fcea9-e80d-43ec-b39b-14d7761c7d9c/\nAmtliche Publikat
+ ion: https://www.simap.ch/de/project-detail/0d7fcea9-e80d-43ec-b39b-14d776
+ 1c7d9c
+URL:https://auftragsregister.ch/de/auftrag/0d7fcea9-e80d-43ec-b39b-14d7761c
+ 7d9c/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ausschreibung Drupal Service Provider
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

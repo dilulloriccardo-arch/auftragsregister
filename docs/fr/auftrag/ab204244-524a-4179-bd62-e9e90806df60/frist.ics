@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab204244-524a-4179-bd62-e9e90806df60-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Délai de remise : Rahmenvertrag UBB/BBB/Geologie
+DESCRIPTION:Acheteur public : Axpo Grid AG\nDélai de remise : 05.02.20
+ 27\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/auft
+ rag/ab204244-524a-4179-bd62-e9e90806df60/\nPublication officielle : http
+ s://www.simap.ch/fr/project-detail/ab204244-524a-4179-bd62-e9e90806df60
+URL:https://auftragsregister.ch/fr/auftrag/ab204244-524a-4179-bd62-e9e90806
+ df60/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Rahmenvertrag UBB/BBB/Geologie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

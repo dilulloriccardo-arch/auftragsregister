@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47de6dda-8c87-4602-8649-8c8d42828e54-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:1
+DTSTART:20270420T130000Z
+SUMMARY:Délai de remise : Appel d’offres relatif à une commande de pa
+ ssage à niveau
+DESCRIPTION:Acheteur public : SBB AG - Infrastruktur - Einkauf\, Supply\,
+  Chain\, Produktion - Einkauf Technologie - Bahnsteuerung\nDélai de remis
+ e : 20.04.2027\, 15 h 00\nDans le registre : https://auftragsregis
+ ter.ch/fr/auftrag/47de6dda-8c87-4602-8649-8c8d42828e54/\nPublication offic
+ ielle : https://www.simap.ch/fr/project-detail/47de6dda-8c87-4602-8649-8
+ c8d42828e54
+URL:https://auftragsregister.ch/fr/auftrag/47de6dda-8c87-4602-8649-8c8d4282
+ 8e54/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Appel d’offres relatif à une commande d
+ e passage à niveau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

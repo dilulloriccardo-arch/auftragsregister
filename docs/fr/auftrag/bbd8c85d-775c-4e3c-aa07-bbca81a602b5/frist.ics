@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbd8c85d-775c-4e3c-aa07-bbca81a602b5-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Délai de remise : Neubau Seniorenzentrum im Morgen\, Ausschreibu
+ ng BKP 258 Küchen
+DESCRIPTION:Acheteur public : Zweckverband Seniorenzentrum im Morgen\, We
+ iningen\nDélai de remise : 15.02.2027\, 16 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/bbd8c85d-775c-4e3c-aa07-bbca81
+ a602b5/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /bbd8c85d-775c-4e3c-aa07-bbca81a602b5
+URL:https://auftragsregister.ch/fr/auftrag/bbd8c85d-775c-4e3c-aa07-bbca81a6
+ 02b5/
+LOCATION:Weiningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Seniorenzentrum im Morgen\, Ausschr
+ eibung BKP 258 Küchen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

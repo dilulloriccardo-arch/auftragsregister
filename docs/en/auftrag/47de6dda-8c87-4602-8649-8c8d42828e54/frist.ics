@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47de6dda-8c87-4602-8649-8c8d42828e54-frist@auftragsregister.ch
+DTSTAMP:20261219T000000Z
+SEQUENCE:1
+DTSTART:20270420T130000Z
+SUMMARY:Submission deadline: Ausschreibung System Bahnübergangssteuerung
+DESCRIPTION:Public buyer: SBB AG - Infrastruktur - Einkauf\, Supply\, Chain
+ \, Produktion - Einkauf Technologie - Bahnsteuerung\nSubmission deadline: 
+ 20 Apr 2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auf
+ trag/47de6dda-8c87-4602-8649-8c8d42828e54/\nOfficial publication: https://
+ www.simap.ch/en/project-detail/47de6dda-8c87-4602-8649-8c8d42828e54
+URL:https://auftragsregister.ch/en/auftrag/47de6dda-8c87-4602-8649-8c8d4282
+ 8e54/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ausschreibung System Bahnübergangssteueru
+ ng
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
