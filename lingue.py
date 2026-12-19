@@ -3565,6 +3565,12 @@ JS["all_ch"] = {"de": "ganze Schweiz", "fr": "toute la Suisse", "it": "tutta la 
 JS["all_b"] = {"de": "alle Branchen", "fr": "tous les secteurs", "it": "tutti i settori", "en": "all sectors"}
 JS["bf_none"] = {"de": "Keine Branche passt zu «{q}».", "fr": "Aucun secteur ne correspond à « {q} ».",
                  "it": "Nessun settore trovato per «{q}».", "en": "No sector matches “{q}”."}
+# A group opened but no sector ticked (19.12.2026: a Geneva agency opened «Services, santé, formation», ticked
+# nothing and got every sector): the first send stops once and says so; a second send goes ahead with all sectors
+JS["no_b"] = {"de": "Keine Branche angekreuzt: Sie erhalten alle Branchen. Kreuzen Sie eine Branche an oder senden Sie erneut.",
+              "fr": "Aucun secteur coché : vous recevrez tous les secteurs. Cochez un secteur ou envoyez à nouveau.",
+              "it": "Nessun settore spuntato: riceverai tutti i settori. Spunta un settore o invia di nuovo.",
+              "en": "No sector ticked: you will get every sector. Tick a sector or send again."}
 
 
 # ---------------------------------------------------------------- fix round 2 (20.10.2026)
