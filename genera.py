@@ -6684,13 +6684,16 @@ def build_abo_status() -> None:
     arrives and the steps ahead, the done page how to change the selection (fix round 1: the done page asked
     'Keine E-Mail erhalten?'). Without JavaScript all four."""
     mail = ABO_MAIL
-    for slug_, key in (("check", "abo_check"), ("ok", "abo_ok")):
+    for slug_, key in (("check", "abo_check"), ("ok", "abo_ok"), ("pro", "pro_ok")):
         titles = {l: lingue.m(key + "_title", l) for l in LANGS}
         spans = "".join(f'<span data-nf lang="{l}">{e(titles[l])}</span>' for l in LANGS)
         brows = "".join(f'<span data-nf lang="{l}">{e(lingue.t("nav_alert", l))}</span>' for l in LANGS)
 
         def body(l: str) -> str:
             frm = e(lingue.m("abo_from", l, mail=NUL)).replace(NUL, f'<a href="mailto:{mail}">{mail}</a>')
+            if slug_ == "pro":
+                # the page behind «Mi interessa» in the alert e-mails (20.12.2026): only the thank-you, Brevo has the click
+                return f"<p>{e(lingue.m(key, l))}</p>"
             if slug_ == "check":
                 # (no 'So geht es weiter' list since 23.10.2026: its first step was the line above, the other two the
                 # done page's)

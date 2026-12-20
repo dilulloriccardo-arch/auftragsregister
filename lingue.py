@@ -3962,3 +3962,16 @@ JS["pz_note"] = {"de": "Noch nichts zu bezahlen: Wir melden uns, wenn es startet
                  "fr": "Rien à payer pour l’instant : nous vous écrirons au lancement.",
                  "it": "Per ora non si paga nulla: ti scriviamo quando parte.",
                  "en": "Nothing to pay yet: we will write when it starts."}
+
+# The page behind «Mi interessa» in the alert e-mails (/abo/pro/, 20.12.2026): Brevo logs the click, this page
+# only says thank you. Defined after the typography pass, so written already typeset (’, U+202F in French).
+META["pro_ok_title"] = {"de": "Danke für Ihr Interesse", "fr": "Merci de votre intérêt",
+                        "it": "Grazie per l’interesse", "en": "Thank you for your interest"}
+META["pro_ok"] = {"de": "Wir haben Ihr Interesse an «Ausschreibungen Pro» notiert und melden uns zum Start. Sie "
+                        "müssen nichts weiter tun und vorerst nichts bezahlen.",
+                  "fr": "Nous avons noté votre intérêt pour « Appels d’offres Pro » et vous écrirons au "
+                        "lancement. Vous n’avez rien d’autre à faire, et rien à payer pour l’instant.",
+                  "it": "Abbiamo segnato il tuo interesse per «Bandi Pro» e ti scriviamo quando parte. Non devi fare "
+                        "nient’altro e per ora non paghi niente.",
+                  "en": "We have noted your interest in “Tenders Pro” and will write to you when it starts. There is "
+                        "nothing else to do, and nothing to pay for now."}

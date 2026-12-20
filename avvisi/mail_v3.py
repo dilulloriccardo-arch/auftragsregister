@@ -113,10 +113,11 @@ S = {
         "unsub": "Abmelden", "privacy": "Datenschutz", "imprint": "Impressum",
         "source": "Quelle: simap.ch (amtliche Publikationen von Bund, Kantonen und Gemeinden)",
         "titles": "Titel erscheinen in der Sprache, in der sie publiziert wurden.", "asof": "Aktualisiert am {d}",
-        "pro_tag": "CHF 29 pro Monat", "pro_h": "Mehr Kantone, mehr Branchen – und wer gewinnt",
-        "pro_1": "Mehr Kantone und Branchen im selben Abo",
-        "pro_2": "Jede Woche ein Bericht: wer in Ihren Kantonen und Branchen die Aufträge erhalten hat",
-        "pro_cta": "Pro ansehen",
+        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
+        "pro_tag": "Demnächst · Warteliste kostenlos", "pro_h": "Ausschreibungen Pro: nur, was Sie brauchen",
+        "pro_1": "Filter nach Stichwort und CPV-Code, nicht nur nach Branche",
+        "pro_2": "Hinweis, wenn eine Ausschreibung berichtigt wird oder bald abläuft",
+        "pro_cta": "Interessiert mich",
     },
     "fr": {
         "alert": "Appels d’offres par e-mail", "since": "Depuis le {d}",
@@ -140,10 +141,11 @@ S = {
         "unsub": "Se désabonner", "privacy": "Protection des données", "imprint": "Mentions légales",
         "source": "Source\u202f: simap.ch (publications officielles de la Confédération, des cantons et des communes)",
         "titles": "Les titres apparaissent dans la langue de publication.", "asof": "Mis à jour le {d}",
-        "pro_tag": "CHF 29 par mois", "pro_h": "Plus de cantons, plus de secteurs – et qui remporte les marchés",
-        "pro_1": "Plus de cantons et de secteurs dans le même abonnement",
-        "pro_2": "Chaque semaine, un rapport\u202f: qui a remporté les marchés dans vos cantons et vos secteurs",
-        "pro_cta": "Découvrir Pro",
+        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
+        "pro_tag": "Bientôt · liste d’attente gratuite", "pro_h": "Appels d’offres Pro\u202f: seulement ceux qui vous concernent",
+        "pro_1": "Filtres par mot-clé et code CPV, pas seulement par secteur",
+        "pro_2": "Alerte quand un appel d’offres est rectifié ou arrive à échéance",
+        "pro_cta": "Ça m’intéresse",
     },
     "it": {
         "alert": "Bandi via e-mail", "since": "Dal {d}", "since_v": "Dall’{d}",
@@ -163,10 +165,11 @@ S = {
         "unsub": "Annulla l’iscrizione", "privacy": "Protezione dei dati", "imprint": "Note legali",
         "source": "Fonte: simap.ch (pubblicazioni ufficiali della Confederazione, dei Cantoni e dei Comuni)",
         "titles": "I titoli compaiono nella lingua in cui sono stati pubblicati.", "asof": "Aggiornato al {d}",
-        "pro_tag": "CHF 29 al mese", "pro_h": "Più cantoni, più settori – e chi vince gli appalti",
-        "pro_1": "Più cantoni e settori nella stessa iscrizione",
-        "pro_2": "Ogni settimana un rapporto: chi ha vinto gli appalti nei cantoni e nei settori scelti",
-        "pro_cta": "Scopri Pro",
+        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
+        "pro_tag": "In arrivo · lista d’attesa gratuita", "pro_h": "Bandi Pro: solo quelli che ti servono",
+        "pro_1": "Filtri per parola chiave e codice CPV, non solo per settore",
+        "pro_2": "Avviso quando un bando viene rettificato o sta per scadere",
+        "pro_cta": "Mi interessa",
     },
     "en": {
         "alert": "Tenders by email", "since": "Since {d}",
@@ -186,10 +189,11 @@ S = {
         "unsub": "Unsubscribe", "privacy": "Privacy", "imprint": "Legal notice",
         "source": "Source: simap.ch (official publications of the Confederation, cantons and communes)",
         "titles": "Titles are shown in the language in which they were published.", "asof": "Updated {d}",
-        "pro_tag": "CHF 29 a month", "pro_h": "More cantons, more sectors – and who wins",
-        "pro_1": "More cantons and sectors in the same subscription",
-        "pro_2": "A weekly report: who won the contracts in your cantons and sectors",
-        "pro_cta": "See Pro",
+        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
+        "pro_tag": "Coming soon · free waitlist", "pro_h": "Tenders Pro: only the ones you need",
+        "pro_1": "Filters by keyword and CPV code, not just by sector",
+        "pro_2": "An alert when a tender is corrected or about to close",
+        "pro_cta": "I’m interested",
     },
 }
 # simap's API terms (§5) require this sentence, verbatim and in German, wherever its data is passed on: the
@@ -724,7 +728,7 @@ def render_text(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=Fal
     out += [f'{s["web"]}: {list_url(lang, ks, bs)}', ""]
     if pro:
         url = (pro.get("url") if isinstance(pro, dict) else None) or f"{SITE}/{lang}/pro/"
-        out += [f'PRO · {s["pro_tag"]}: {s["pro_h"]}', f'- {s["pro_1"]}', f'- {s["pro_2"]}', url, ""]
+        out += [f'PRO · {s["pro_tag"]}', s["pro_h"], f'- {s["pro_1"]}', f'- {s["pro_2"]}', f'{s["pro_cta"]} → {url}', ""]
     sel = ((", ".join(kname(k, lang) for k in ks) or s["all_k"]) + " · " + (
         ", ".join(dname(b, lang) for b in bs) or s["all_b"])) if ks is not None else None
     out += ["—", s["why"].format(sel=sel) if sel else s["why0"],
