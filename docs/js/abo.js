@@ -1,6 +1,6 @@
 (function () {
 var d = document, f = d.getElementById('abo'); if (!f) return;
-var LL = {"de":{"email_missing":"Bitte geben Sie Ihre E-Mail-Adresse ein.","email_bad":"Diese E-Mail-Adresse ist nicht gültig. Beispiel: name@firma.ch","sel":"({n} ausgewählt)","pv":"≈ {w} neue Ausschreibungen pro Woche","pv_lt":"weniger als eine neue Ausschreibung pro Woche","sum_sel":"Sie abonnieren: {s}","all_ch":"ganze Schweiz","all_b":"alle Branchen","bf_none":"Keine Branche passt zu «{q}»."},"fr":{"email_missing":"Indiquez votre adresse e-mail.","email_bad":"Cette adresse e-mail n’est pas valable. Exemple : nom@entreprise.ch","sel":"(sélection : {n})","pv":"≈ {w} nouveaux appels d’offres par semaine","pv_lt":"moins d’un nouvel appel d’offres par semaine","sum_sel":"Vous vous abonnez à : {s}","all_ch":"toute la Suisse","all_b":"tous les secteurs","bf_none":"Aucun secteur ne correspond à « {q} »."},"it":{"email_missing":"Inserisci il tuo indirizzo e-mail.","email_bad":"Questo indirizzo e-mail non è valido. Esempio: nome@azienda.ch","sel":"(selezionati: {n})","pv":"≈ {w} nuovi bandi alla settimana","pv_lt":"meno di un nuovo bando alla settimana","sum_sel":"Ti iscrivi a: {s}","all_ch":"tutta la Svizzera","all_b":"tutti i settori","bf_none":"Nessun settore trovato per «{q}»."},"en":{"email_missing":"Please enter your email address.","email_bad":"This email address is not valid. Example: name@company.ch","sel":"({n} selected)","pv":"≈ {w} new tenders a week","pv_lt":"fewer than one new tender a week","sum_sel":"You’re subscribing to: {s}","all_ch":"all of Switzerland","all_b":"all sectors","bf_none":"No sector matches “{q}”."}}, A = window.AR, l = d.documentElement.lang, L = LL[l] || LL.de;
+var LL = {"de":{"email_missing":"Bitte geben Sie Ihre E-Mail-Adresse ein.","email_bad":"Diese E-Mail-Adresse ist nicht gültig. Beispiel: name@firma.ch","sel":"({n} ausgewählt)","pv":"≈ {w} neue Ausschreibungen pro Woche","pv_lt":"weniger als eine neue Ausschreibung pro Woche","sum_sel":"Sie abonnieren: {s}","all_ch":"ganze Schweiz","all_b":"alle Branchen","bf_none":"Keine Branche passt zu «{q}».","no_b":"Keine Branche angekreuzt: Sie erhalten alle Branchen. Kreuzen Sie eine Branche an oder senden Sie erneut."},"fr":{"email_missing":"Indiquez votre adresse e-mail.","email_bad":"Cette adresse e-mail n’est pas valable. Exemple : nom@entreprise.ch","sel":"(sélection : {n})","pv":"≈ {w} nouveaux appels d’offres par semaine","pv_lt":"moins d’un nouvel appel d’offres par semaine","sum_sel":"Vous vous abonnez à : {s}","all_ch":"toute la Suisse","all_b":"tous les secteurs","bf_none":"Aucun secteur ne correspond à « {q} ».","no_b":"Aucun secteur coché : vous recevrez tous les secteurs. Cochez un secteur ou envoyez à nouveau."},"it":{"email_missing":"Inserisci il tuo indirizzo e-mail.","email_bad":"Questo indirizzo e-mail non è valido. Esempio: nome@azienda.ch","sel":"(selezionati: {n})","pv":"≈ {w} nuovi bandi alla settimana","pv_lt":"meno di un nuovo bando alla settimana","sum_sel":"Ti iscrivi a: {s}","all_ch":"tutta la Svizzera","all_b":"tutti i settori","bf_none":"Nessun settore trovato per «{q}».","no_b":"Nessun settore spuntato: riceverai tutti i settori. Spunta un settore o invia di nuovo."},"en":{"email_missing":"Please enter your email address.","email_bad":"This email address is not valid. Example: name@company.ch","sel":"({n} selected)","pv":"≈ {w} new tenders a week","pv_lt":"fewer than one new tender a week","sum_sel":"You’re subscribing to: {s}","all_ch":"all of Switzerland","all_b":"all sectors","bf_none":"No sector matches “{q}”.","no_b":"No sector ticked: you will get every sector. Tick a sector or send again."}}, A = window.AR, l = d.documentElement.lang, L = LL[l] || LL.de;
 var m = f.querySelector('.msg'), b = f.querySelector('button[type=submit]'), em = f.elements.EMAIL, er = d.getElementById('abo-email-err'), busy = false;
 function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (x, k) { return k in o ? o[k] : x; }); }
 function vals(n) { return [].map.call(f.querySelectorAll('input[name=' + n + ']:checked'), function (x) { return x.value; }); }
@@ -21,6 +21,10 @@ ev.preventDefault();
 if (busy) return;
 fill();
 if (!check()) { em.focus(); return; }
+var og = f.querySelector('details.grp[open] input[name=b]');
+if (og && !vals('b').length && !f.dataset.nb) {
+f.dataset.nb = '1'; m.className = 'msg err'; m.textContent = L.no_b; og.focus(); return;
+}
 busy = true; b.setAttribute('aria-disabled', 'true'); m.className = 'msg'; m.textContent = f.dataset.sending;
 fetch(f.action + '?isAjax=1', { method: 'POST', body: new FormData(f) }).then(function (r) { return r.json(); }).then(function (r) {
 if (r.success) m.textContent = f.dataset.ok;
@@ -59,7 +63,7 @@ if (!sm) return;
 var k = names('k'), b = names('b');
 sm.textContent = fmt(L.sum_sel, { s: (k.length ? k.join(', ') : L.all_ch) + ' · ' + (b.length ? b.join(', ') : L.all_b) });
 }
-function changed() { fill(); counts(); preview(); summary(); }
+function changed() { fill(); counts(); preview(); summary(); if (f.dataset.nb && vals('b').length && m.className === 'msg err') { m.className = 'msg'; m.textContent = ''; } }
 var bq = d.getElementById('abo-bq'), bqn = f.querySelector('.bqn');
 if (bq && A) bq.addEventListener('input', function () {
 var q = A.fold(bq.value.trim()), hit = 0;
