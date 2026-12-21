@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b81363bb-38b2-4962-aa0e-ff9c3bb68946-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T225557Z
+SUMMARY:Délai de remise : Feldaufnahmen Waldinventur Graubünden\, Regio
+ n Prättigau
+DESCRIPTION:Acheteur public : Amt für Wald und Naturfgefahren\nDélai de
+  remise : 30.01.2027\, 23 h 55\nDans le registre : https://auftrag
+ sregister.ch/fr/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb68946/\nPublication
+  officielle : https://www.simap.ch/fr/project-detail/b81363bb-38b2-4962-
+ aa0e-ff9c3bb68946
+URL:https://auftragsregister.ch/fr/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb6
+ 8946/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Feldaufnahmen Waldinventur Graubünden\, R
+ egion Prättigau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

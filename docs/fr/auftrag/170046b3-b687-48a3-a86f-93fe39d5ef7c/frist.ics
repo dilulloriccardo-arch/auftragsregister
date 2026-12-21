@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:170046b3-b687-48a3-a86f-93fe39d5ef7c-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270312T150000Z
+SUMMARY:Délai de remise : 110 kV HS- und 20 kV MS-Kabelsysteme
+DESCRIPTION:Acheteur public : Stadt St.Gallen\, Stadtwerke\nDélai de rem
+ ise : 12.03.2027\, 16 h 00\nDans le registre : https://auftragsreg
+ ister.ch/fr/auftrag/170046b3-b687-48a3-a86f-93fe39d5ef7c/\nPublication off
+ icielle : https://www.simap.ch/fr/project-detail/170046b3-b687-48a3-a86f
+ -93fe39d5ef7c
+URL:https://auftragsregister.ch/fr/auftrag/170046b3-b687-48a3-a86f-93fe39d5
+ ef7c/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 110 kV HS- und 20 kV MS-Kabelsysteme
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

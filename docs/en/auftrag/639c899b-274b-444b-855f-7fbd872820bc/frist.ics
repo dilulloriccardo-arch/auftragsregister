@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:639c899b-274b-444b-855f-7fbd872820bc-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Submission deadline: Lawinenablenkdamm Chrütelitobel\, Baumeistera
+ rbeiten
+DESCRIPTION:Public buyer: Amt für Wald und Naturgefahren\, Region Mittelb
+ ünden/Moesano\nSubmission deadline: 29 Jan 2027\, 23:59\nIn the registe
+ r: https://auftragsregister.ch/en/auftrag/639c899b-274b-444b-855f-7fbd8728
+ 20bc/\nOfficial publication: https://www.simap.ch/en/project-detail/639c89
+ 9b-274b-444b-855f-7fbd872820bc
+URL:https://auftragsregister.ch/en/auftrag/639c899b-274b-444b-855f-7fbd8728
+ 20bc/
+LOCATION:Splügen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Lawinenablenkdamm Chrütelitobel\, Baumeis
+ terarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

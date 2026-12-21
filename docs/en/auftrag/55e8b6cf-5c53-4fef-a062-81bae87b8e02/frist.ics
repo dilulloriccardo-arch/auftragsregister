@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55e8b6cf-5c53-4fef-a062-81bae87b8e02-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270222T100000Z
+SUMMARY:Submission deadline: STEP ECHALLENS - CFC 354 - Conduites en acier 
+ inoxydable
+DESCRIPTION:Public buyer: ASET / Association intercommunale STEP Echallens 
+ Talent (TRITON)\nSubmission deadline: 22 Feb 2027\, 11:00\nIn the regist
+ er: https://auftragsregister.ch/en/auftrag/55e8b6cf-5c53-4fef-a062-81bae87
+ b8e02/\nOfficial publication: https://www.simap.ch/en/project-detail/55e8b
+ 6cf-5c53-4fef-a062-81bae87b8e02
+URL:https://auftragsregister.ch/en/auftrag/55e8b6cf-5c53-4fef-a062-81bae87b
+ 8e02/
+LOCATION:Echallens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: STEP ECHALLENS - CFC 354 - Conduites en ac
+ ier inoxydable
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

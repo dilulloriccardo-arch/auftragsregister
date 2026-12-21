@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0903aa0f-7ddd-4528-b4db-2f2ee45d600b-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T110000Z
+SUMMARY:Submission deadline: Replacement of Fluoroscopy System
+DESCRIPTION:Public buyer: Stiftung Spital Muri\nSubmission deadline: 30 Ja
+ n 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/0
+ 903aa0f-7ddd-4528-b4db-2f2ee45d600b/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/0903aa0f-7ddd-4528-b4db-2f2ee45d600b
+URL:https://auftragsregister.ch/en/auftrag/0903aa0f-7ddd-4528-b4db-2f2ee45d
+ 600b/
+LOCATION:Muri
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Replacement of Fluoroscopy System
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

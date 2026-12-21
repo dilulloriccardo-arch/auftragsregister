@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acc01a79-7799-4134-8192-de673aafee28-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270211T130000Z
+SUMMARY:Scadenza: Sitzstufenanlage und Treppe an der Sihl
+DESCRIPTION:Ente pubblico: Gemeindeverwaltung Langnau am Albis\nScadenza: 1
+ 1.02.2027\, 14:00\nNel registro: https://auftragsregister.ch/it/auftrag/ac
+ c01a79-7799-4134-8192-de673aafee28/\nPubblicazione ufficiale: https://www.
+ simap.ch/it/project-detail/acc01a79-7799-4134-8192-de673aafee28
+URL:https://auftragsregister.ch/it/auftrag/acc01a79-7799-4134-8192-de673aaf
+ ee28/
+LOCATION:Langnau am Albis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sitzstufenanlage und Treppe an der Sihl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

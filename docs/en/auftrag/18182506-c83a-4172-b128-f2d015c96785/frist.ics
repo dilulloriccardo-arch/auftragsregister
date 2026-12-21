@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18182506-c83a-4172-b128-f2d015c96785-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Submission deadline: erzo ARA\, Klärschlammtrocknung Oftringen - H
+ eizungsanlagen
+DESCRIPTION:Public buyer: erzo ARA (Hunziker Betatech)\nSubmission deadline
+ : 10 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/18182506-c83a-4172-b128-f2d015c96785/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/18182506-c83a-4172-b128-f2d015c96785
+URL:https://auftragsregister.ch/en/auftrag/18182506-c83a-4172-b128-f2d015c9
+ 6785/
+LOCATION:Oftringen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: erzo ARA\, Klärschlammtrocknung Oftringen
+  - Heizungsanlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

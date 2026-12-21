@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b81363bb-38b2-4962-aa0e-ff9c3bb68946-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T225557Z
+SUMMARY:Submission deadline: Forest inventory Grisons\, region Prättigau
+DESCRIPTION:Public buyer: Amt für Wald und Naturfgefahren\nSubmission dead
+ line: 30 Jan 2027\, 23:55\nIn the register: https://auftragsregister.ch/
+ en/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb68946/\nOfficial publication: ht
+ tps://www.simap.ch/en/project-detail/b81363bb-38b2-4962-aa0e-ff9c3bb68946
+URL:https://auftragsregister.ch/en/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb6
+ 8946/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Forest inventory Grisons\, region Prättig
+ au
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

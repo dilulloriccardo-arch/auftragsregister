@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:170046b3-b687-48a3-a86f-93fe39d5ef7c-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270312T150000Z
+SUMMARY:Submission deadline: 110 kV and 20 kV cable system
+DESCRIPTION:Public buyer: Stadt St.Gallen\, Stadtwerke\nSubmission deadline
+ : 12 Mar 2027\, 16:00\nIn the register: https://auftragsregister.ch/en/a
+ uftrag/170046b3-b687-48a3-a86f-93fe39d5ef7c/\nOfficial publication: https:
+ //www.simap.ch/en/project-detail/170046b3-b687-48a3-a86f-93fe39d5ef7c
+URL:https://auftragsregister.ch/en/auftrag/170046b3-b687-48a3-a86f-93fe39d5
+ ef7c/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: 110 kV and 20 kV cable system
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

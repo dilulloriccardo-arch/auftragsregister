@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46d6c1f5-7205-4a81-a77c-55cff4770f0c-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Scadenza: Ausschreibung Basel Card 2.0
+DESCRIPTION:Ente pubblico: Basel Tourismus\nScadenza: 08.02.2027\, 11:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/46d6c1f5-7205-4a81-a77
+ c-55cff4770f0c/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/46d6c1f5-7205-4a81-a77c-55cff4770f0c
+URL:https://auftragsregister.ch/it/auftrag/46d6c1f5-7205-4a81-a77c-55cff477
+ 0f0c/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ausschreibung Basel Card 2.0
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

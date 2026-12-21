@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c0d72bb-bcc7-4c39-b4f4-68701589dfee-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270223T090000Z
+SUMMARY:Eingabefrist: Transformateurs 130 / 18 kV de 63 MVA
+DESCRIPTION:Auftraggeber: Services industriels de Genève (SIG) - Direction
+  Achats\nEingabefrist: 23.02.2027\, 10.00 Uhr\nIm Register: https://auftr
+ agsregister.ch/de/auftrag/7c0d72bb-bcc7-4c39-b4f4-68701589dfee/\nAmtliche 
+ Publikation: https://www.simap.ch/de/project-detail/7c0d72bb-bcc7-4c39-b4f
+ 4-68701589dfee
+URL:https://auftragsregister.ch/de/auftrag/7c0d72bb-bcc7-4c39-b4f4-68701589
+ dfee/
+LOCATION:Le Lignon (GE)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Transformateurs 130 / 18 kV de 63 MVA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

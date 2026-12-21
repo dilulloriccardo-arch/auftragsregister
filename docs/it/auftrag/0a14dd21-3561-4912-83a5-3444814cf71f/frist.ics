@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a14dd21-3561-4912-83a5-3444814cf71f-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270226T160000Z
+SUMMARY:Scadenza: Kostenloses Printprodukt Stadt Luzern. Ausschreibung für
+  Konzeption\, Herausgabe\, Produktion und Distribution
+DESCRIPTION:Ente pubblico: Stadt Luzern\, Stadtkanzlei\nScadenza: 26.02.202
+ 7\, 17:00\nNel registro: https://auftragsregister.ch/it/auftrag/0a14dd21-3
+ 561-4912-83a5-3444814cf71f/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/0a14dd21-3561-4912-83a5-3444814cf71f
+URL:https://auftragsregister.ch/it/auftrag/0a14dd21-3561-4912-83a5-3444814c
+ f71f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kostenloses Printprodukt Stadt Luzern. Ausschreibung 
+ für Konzeption\, Herausgabe\, Produktion und Distribution
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

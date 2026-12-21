@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9831a4b0-7834-4913-aa17-03a1cfdf8712-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Délai de remise : Campus scolaire Dorf\, transformation et assai
+ nissement des bâtiments existants – BKP 221.1 Fenêtres en bois-métal
+DESCRIPTION:Acheteur public : ARGE GP SCD - c/o Rapp AG\nDélai de remise
+  : 11.02.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/9831a4b0-7834-4913-aa17-03a1cfdf8712/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/9831a4b0-7834-4913-aa17-03
+ a1cfdf8712
+URL:https://auftragsregister.ch/fr/auftrag/9831a4b0-7834-4913-aa17-03a1cfdf
+ 8712/
+LOCATION:Binningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Campus scolaire Dorf\, transformation et a
+ ssainissement des bâtiments existants – BKP 221.1 Fenêtres en bois-mé
+ tal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

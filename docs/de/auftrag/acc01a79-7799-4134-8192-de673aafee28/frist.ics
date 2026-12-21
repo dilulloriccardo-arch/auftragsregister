@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acc01a79-7799-4134-8192-de673aafee28-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270211T130000Z
+SUMMARY:Eingabefrist: Sitzstufenanlage und Treppe an der Sihl
+DESCRIPTION:Auftraggeber: Gemeindeverwaltung Langnau am Albis\nEingabefrist
+ : 11.02.2027\, 14.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/acc01a79-7799-4134-8192-de673aafee28/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/acc01a79-7799-4134-8192-de673aafee28
+URL:https://auftragsregister.ch/de/auftrag/acc01a79-7799-4134-8192-de673aaf
+ ee28/
+LOCATION:Langnau am Albis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sitzstufenanlage und Treppe an der Sihl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:358d6bca-0815-4526-9261-bf0c97cc02a2-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270217T130000Z
+SUMMARY:Eingabefrist: Ersatz Verbrennungslinie 2- Schlosserarbeiten
+DESCRIPTION:Auftraggeber: INGE CSD / I.C.E. / IBG\nEingabefrist: 17.02.2027
+ \, 14.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/358d6bc
+ a-0815-4526-9261-bf0c97cc02a2/\nAmtliche Publikation: https://www.simap.ch
+ /de/project-detail/358d6bca-0815-4526-9261-bf0c97cc02a2
+URL:https://auftragsregister.ch/de/auftrag/358d6bca-0815-4526-9261-bf0c97cc
+ 02a2/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ersatz Verbrennungslinie 2- Schlosserarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

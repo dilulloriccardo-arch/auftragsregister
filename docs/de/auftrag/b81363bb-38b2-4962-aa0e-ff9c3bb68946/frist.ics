@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b81363bb-38b2-4962-aa0e-ff9c3bb68946-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T225557Z
+SUMMARY:Eingabefrist: Feldaufnahmen Waldinventur Graubünden\, Region Prät
+ tigau
+DESCRIPTION:Auftraggeber: Amt für Wald und Naturfgefahren\nEingabefrist: 3
+ 0.01.2027\, 23.55 Uhr\nIm Register: https://auftragsregister.ch/de/auftra
+ g/b81363bb-38b2-4962-aa0e-ff9c3bb68946/\nAmtliche Publikation: https://www
+ .simap.ch/de/project-detail/b81363bb-38b2-4962-aa0e-ff9c3bb68946
+URL:https://auftragsregister.ch/de/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb6
+ 8946/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Feldaufnahmen Waldinventur Graubünden\, Region P
+ rättigau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

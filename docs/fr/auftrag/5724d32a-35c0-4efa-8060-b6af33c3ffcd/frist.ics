@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5724d32a-35c0-4efa-8060-b6af33c3ffcd-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Délai de remise : 11816\, K 36 Escholzmatt-Marbach/Flühli\, Lam
+ mschlucht tronçon 3\, prestations de planification
+DESCRIPTION:Acheteur public : Verkehr und Infrastruktur (vif)\, Realisier
+ ung\nDélai de remise : 12.02.2027\, 23 h 59\nDans le registre : h
+ ttps://auftragsregister.ch/fr/auftrag/5724d32a-35c0-4efa-8060-b6af33c3ffcd
+ /\nPublication officielle : https://www.simap.ch/fr/project-detail/5724d
+ 32a-35c0-4efa-8060-b6af33c3ffcd
+URL:https://auftragsregister.ch/fr/auftrag/5724d32a-35c0-4efa-8060-b6af33c3
+ ffcd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 11816\, K 36 Escholzmatt-Marbach/Flühli\,
+  Lammschlucht tronçon 3\, prestations de planification
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

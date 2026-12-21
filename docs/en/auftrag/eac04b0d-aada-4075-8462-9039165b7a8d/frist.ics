@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eac04b0d-aada-4075-8462-9039165b7a8d-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Submission deadline: SWW Moos Sanierungsmassnahmen\, Klimakälteanl
+ agen PW Horn
+DESCRIPTION:Public buyer: Stadt Zürich Wasserversorgung\nSubmission deadli
+ ne: 2 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en/
+ auftrag/eac04b0d-aada-4075-8462-9039165b7a8d/\nOfficial publication: https
+ ://www.simap.ch/en/project-detail/eac04b0d-aada-4075-8462-9039165b7a8d
+URL:https://auftragsregister.ch/en/auftrag/eac04b0d-aada-4075-8462-9039165b
+ 7a8d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: SWW Moos Sanierungsmassnahmen\, Klimakält
+ eanlagen PW Horn
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

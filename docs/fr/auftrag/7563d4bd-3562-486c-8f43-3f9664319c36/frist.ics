@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7563d4bd-3562-486c-8f43-3f9664319c36-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+SUMMARY:Délai de remise : Compute4SBB III – Compute & Platform Service
+ s et Private Cloud
+DESCRIPTION:Acheteur public : Schweizerische Bundesbahnen SBB\, Informati
+ k Einkauf\nDélai de remise : 29.01.2027\, 12 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/7563d4bd-3562-486c-8f43-3f9664
+ 319c36/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /7563d4bd-3562-486c-8f43-3f9664319c36
+URL:https://auftragsregister.ch/fr/auftrag/7563d4bd-3562-486c-8f43-3f966431
+ 9c36/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Compute4SBB III – Compute & Platform Ser
+ vices et Private Cloud
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

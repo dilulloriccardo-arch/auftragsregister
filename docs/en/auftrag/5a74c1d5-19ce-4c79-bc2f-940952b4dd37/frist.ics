@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a74c1d5-19ce-4c79-bc2f-940952b4dd37-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270126T170000Z
+SUMMARY:Submission deadline: Sanierung Stützmauern Ennetbergstrasse 2027\,
+  2025626
+DESCRIPTION:Public buyer: Gemeinde Glarus\, Departement Bau und Versorgung\
+ nSubmission deadline: 26 Jan 2027\, 18:00\nIn the register: https://auft
+ ragsregister.ch/en/auftrag/5a74c1d5-19ce-4c79-bc2f-940952b4dd37/\nOfficial
+  publication: https://www.simap.ch/en/project-detail/5a74c1d5-19ce-4c79-bc
+ 2f-940952b4dd37
+URL:https://auftragsregister.ch/en/auftrag/5a74c1d5-19ce-4c79-bc2f-940952b4
+ dd37/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Sanierung Stützmauern Ennetbergstrasse 20
+ 27\, 2025626
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

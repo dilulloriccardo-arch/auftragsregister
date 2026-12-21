@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18182506-c83a-4172-b128-f2d015c96785-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Scadenza: erzo ARA\, Klärschlammtrocknung Oftringen - Heizungsanla
+ gen
+DESCRIPTION:Ente pubblico: erzo ARA (Hunziker Betatech)\nScadenza: 10.02.20
+ 27\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/18182506-
+ c83a-4172-b128-f2d015c96785/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/18182506-c83a-4172-b128-f2d015c96785
+URL:https://auftragsregister.ch/it/auftrag/18182506-c83a-4172-b128-f2d015c9
+ 6785/
+LOCATION:Oftringen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: erzo ARA\, Klärschlammtrocknung Oftringen - Heizungs
+ anlagen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

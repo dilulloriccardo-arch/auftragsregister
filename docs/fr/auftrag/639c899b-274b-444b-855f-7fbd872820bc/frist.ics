@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:639c899b-274b-444b-855f-7fbd872820bc-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Délai de remise : Lawinenablenkdamm Chrütelitobel\, Baumeistera
+ rbeiten
+DESCRIPTION:Acheteur public : Amt für Wald und Naturgefahren\, Region Mi
+ ttelbünden/Moesano\nDélai de remise : 29.01.2027\, 23 h 59\nDans l
+ e registre : https://auftragsregister.ch/fr/auftrag/639c899b-274b-444b-8
+ 55f-7fbd872820bc/\nPublication officielle : https://www.simap.ch/fr/proj
+ ect-detail/639c899b-274b-444b-855f-7fbd872820bc
+URL:https://auftragsregister.ch/fr/auftrag/639c899b-274b-444b-855f-7fbd8728
+ 20bc/
+LOCATION:Splügen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Lawinenablenkdamm Chrütelitobel\, Baumeis
+ terarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

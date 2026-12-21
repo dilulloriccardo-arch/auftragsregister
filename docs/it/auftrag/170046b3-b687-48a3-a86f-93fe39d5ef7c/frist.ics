@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:170046b3-b687-48a3-a86f-93fe39d5ef7c-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270312T150000Z
+SUMMARY:Scadenza: 110 kV HS- und 20 kV MS-Kabelsysteme
+DESCRIPTION:Ente pubblico: Stadt St.Gallen\, Stadtwerke\nScadenza: 12.03.20
+ 27\, 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/170046b3-
+ b687-48a3-a86f-93fe39d5ef7c/\nPubblicazione ufficiale: https://www.simap.c
+ h/it/project-detail/170046b3-b687-48a3-a86f-93fe39d5ef7c
+URL:https://auftragsregister.ch/it/auftrag/170046b3-b687-48a3-a86f-93fe39d5
+ ef7c/
+LOCATION:St.Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 110 kV HS- und 20 kV MS-Kabelsysteme
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

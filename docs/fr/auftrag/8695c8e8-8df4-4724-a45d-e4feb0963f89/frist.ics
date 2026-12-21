@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8695c8e8-8df4-4724-a45d-e4feb0963f89-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Délai de remise : Acquisition d'une infrastructure de stockage e
+ t de sauvegarde
+DESCRIPTION:Acheteur public : APP Unternehmensberatung AG\nDélai de remi
+ se : 01.02.2027\, 23 h 59\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/8695c8e8-8df4-4724-a45d-e4feb0963f89/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/8695c8e8-8df4-4724-a45d-
+ e4feb0963f89
+URL:https://auftragsregister.ch/fr/auftrag/8695c8e8-8df4-4724-a45d-e4feb096
+ 3f89/
+LOCATION:Rothenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Acquisition d'une infrastructure de stocka
+ ge et de sauvegarde
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

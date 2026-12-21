@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ae903f1-7c27-4a20-970f-26816ed9da3a-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Délai de remise : Assainissement - aménagement HDV7 Le Locle - 
+ LOT 45 _ CFC 281.6 Carrelages
+DESCRIPTION:Acheteur public : Service des bâtiments de l'Etat de Neuchâ
+ tel - DOSP\nDélai de remise : 02.02.2027\, 23 h 59\nDans le registr
+ e : https://auftragsregister.ch/fr/auftrag/3ae903f1-7c27-4a20-970f-26816
+ ed9da3a/\nPublication officielle : https://www.simap.ch/fr/project-detai
+ l/3ae903f1-7c27-4a20-970f-26816ed9da3a
+URL:https://auftragsregister.ch/fr/auftrag/3ae903f1-7c27-4a20-970f-26816ed9
+ da3a/
+LOCATION:Le Locle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Assainissement - aménagement HDV7 Le Locl
+ e - LOT 45 _ CFC 281.6 Carrelages
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

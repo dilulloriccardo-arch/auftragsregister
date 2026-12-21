@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acc01a79-7799-4134-8192-de673aafee28-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270211T130000Z
+SUMMARY:Délai de remise : Sitzstufenanlage und Treppe an der Sihl
+DESCRIPTION:Acheteur public : Gemeindeverwaltung Langnau am Albis\nDélai
+  de remise : 11.02.2027\, 14 h 00\nDans le registre : https://auft
+ ragsregister.ch/fr/auftrag/acc01a79-7799-4134-8192-de673aafee28/\nPublicat
+ ion officielle : https://www.simap.ch/fr/project-detail/acc01a79-7799-41
+ 34-8192-de673aafee28
+URL:https://auftragsregister.ch/fr/auftrag/acc01a79-7799-4134-8192-de673aaf
+ ee28/
+LOCATION:Langnau am Albis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Sitzstufenanlage und Treppe an der Sihl
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

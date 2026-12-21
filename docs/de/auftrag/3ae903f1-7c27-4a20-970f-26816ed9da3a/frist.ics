@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ae903f1-7c27-4a20-970f-26816ed9da3a-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Eingabefrist: Assainissement - aménagement HDV7 Le Locle - LOT 45 
+ _ CFC 281.6 Carrelages
+DESCRIPTION:Auftraggeber: Service des bâtiments de l'Etat de Neuchâtel - 
+ DOSP\nEingabefrist: 02.02.2027\, 23.59 Uhr\nIm Register: https://auftrags
+ register.ch/de/auftrag/3ae903f1-7c27-4a20-970f-26816ed9da3a/\nAmtliche Pub
+ likation: https://www.simap.ch/de/project-detail/3ae903f1-7c27-4a20-970f-2
+ 6816ed9da3a
+URL:https://auftragsregister.ch/de/auftrag/3ae903f1-7c27-4a20-970f-26816ed9
+ da3a/
+LOCATION:Le Locle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Assainissement - aménagement HDV7 Le Locle - LOT
+  45 _ CFC 281.6 Carrelages
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

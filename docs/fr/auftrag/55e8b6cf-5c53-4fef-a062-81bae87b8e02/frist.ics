@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55e8b6cf-5c53-4fef-a062-81bae87b8e02-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270222T100000Z
+SUMMARY:Délai de remise : STEP ECHALLENS - CFC 354 - Conduites en acier 
+ inoxydable
+DESCRIPTION:Acheteur public : ASET / Association intercommunale STEP Echa
+ llens Talent (TRITON)\nDélai de remise : 22.02.2027\, 11 h 00\nDans
+  le registre : https://auftragsregister.ch/fr/auftrag/55e8b6cf-5c53-4fef
+ -a062-81bae87b8e02/\nPublication officielle : https://www.simap.ch/fr/pr
+ oject-detail/55e8b6cf-5c53-4fef-a062-81bae87b8e02
+URL:https://auftragsregister.ch/fr/auftrag/55e8b6cf-5c53-4fef-a062-81bae87b
+ 8e02/
+LOCATION:Echallens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : STEP ECHALLENS - CFC 354 - Conduites en ac
+ ier inoxydable
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

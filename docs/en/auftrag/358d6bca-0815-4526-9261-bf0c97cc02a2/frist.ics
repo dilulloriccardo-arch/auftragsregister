@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:358d6bca-0815-4526-9261-bf0c97cc02a2-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270217T130000Z
+SUMMARY:Submission deadline: Ersatz Verbrennungslinie 2- Metalwork
+DESCRIPTION:Public buyer: INGE CSD / I.C.E. / IBG\nSubmission deadline: 17
+  Feb 2027\, 14:00\nIn the register: https://auftragsregister.ch/en/auftr
+ ag/358d6bca-0815-4526-9261-bf0c97cc02a2/\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/358d6bca-0815-4526-9261-bf0c97cc02a2
+URL:https://auftragsregister.ch/en/auftrag/358d6bca-0815-4526-9261-bf0c97cc
+ 02a2/
+LOCATION:Winterthur
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ersatz Verbrennungslinie 2- Metalwork
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

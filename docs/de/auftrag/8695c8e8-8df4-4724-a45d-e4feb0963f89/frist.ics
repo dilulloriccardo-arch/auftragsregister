@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8695c8e8-8df4-4724-a45d-e4feb0963f89-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Eingabefrist: Beschaffung Storage & Backup Infrastruktur
+DESCRIPTION:Auftraggeber: APP Unternehmensberatung AG\nEingabefrist: 01.02.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/869
+ 5c8e8-8df4-4724-a45d-e4feb0963f89/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/8695c8e8-8df4-4724-a45d-e4feb0963f89
+URL:https://auftragsregister.ch/de/auftrag/8695c8e8-8df4-4724-a45d-e4feb096
+ 3f89/
+LOCATION:Rothenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung Storage & Backup Infrastruktur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

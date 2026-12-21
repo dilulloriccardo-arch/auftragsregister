@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5e0767b-e20a-4391-8678-dfb9c2b4de5d-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270203T150000Z
+SUMMARY:Eingabefrist: 25140 – Albisriederstrasse
+DESCRIPTION:Auftraggeber: Stadt Zürich Tiefbauamt Werterhaltung\nEingabefr
+ ist: 03.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/e5e0767b-e20a-4391-8678-dfb9c2b4de5d/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/e5e0767b-e20a-4391-8678-dfb9c2b4de5d
+URL:https://auftragsregister.ch/de/auftrag/e5e0767b-e20a-4391-8678-dfb9c2b4
+ de5d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 25140 – Albisriederstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5724d32a-35c0-4efa-8060-b6af33c3ffcd-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Scadenza: 11816\, K 36 Escholzmatt-Marbach/Flühli\, Lammschlucht A
+ bschnitt 3\, Planerleistungen
+DESCRIPTION:Ente pubblico: Verkehr und Infrastruktur (vif)\, Realisierung\n
+ Scadenza: 12.02.2027\, 23:59\nNel registro: https://auftragsregister.ch/it
+ /auftrag/5724d32a-35c0-4efa-8060-b6af33c3ffcd/\nPubblicazione ufficiale: h
+ ttps://www.simap.ch/it/project-detail/5724d32a-35c0-4efa-8060-b6af33c3ffcd
+URL:https://auftragsregister.ch/it/auftrag/5724d32a-35c0-4efa-8060-b6af33c3
+ ffcd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 11816\, K 36 Escholzmatt-Marbach/Flühli\, Lammschluc
+ ht Abschnitt 3\, Planerleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

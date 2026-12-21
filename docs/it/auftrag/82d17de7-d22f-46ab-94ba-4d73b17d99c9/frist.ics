@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82d17de7-d22f-46ab-94ba-4d73b17d99c9-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Scadenza: Assainissement - aménagement HDV7 Le Locle - LOT 47 _ CF
+ C 285.1 Peinture intérieure
+DESCRIPTION:Ente pubblico: Service des bâtiments de l'Etat de Neuchâtel -
+  DOSP\nScadenza: 02.02.2027\, 23:59\nNel registro: https://auftragsregiste
+ r.ch/it/auftrag/82d17de7-d22f-46ab-94ba-4d73b17d99c9/\nPubblicazione uffic
+ iale: https://www.simap.ch/it/project-detail/82d17de7-d22f-46ab-94ba-4d73b
+ 17d99c9
+URL:https://auftragsregister.ch/it/auftrag/82d17de7-d22f-46ab-94ba-4d73b17d
+ 99c9/
+LOCATION:Le Locle
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Assainissement - aménagement HDV7 Le Locle - LOT 47 
+ _ CFC 285.1 Peinture intérieure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

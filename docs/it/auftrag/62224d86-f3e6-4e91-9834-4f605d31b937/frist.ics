@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62224d86-f3e6-4e91-9834-4f605d31b937-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270122T225500Z
+SUMMARY:Scadenza: Seraplana innerorts\; Sanierung Strasseninfrastruktur und
+  Erneuerung Werkleitungen
+DESCRIPTION:Ente pubblico: Cumün da Valsot\nScadenza: 22.01.2027\, 23:55\n
+ Nel registro: https://auftragsregister.ch/it/auftrag/62224d86-f3e6-4e91-98
+ 34-4f605d31b937/\nPubblicazione ufficiale: https://www.simap.ch/it/project
+ -detail/62224d86-f3e6-4e91-9834-4f605d31b937
+URL:https://auftragsregister.ch/it/auftrag/62224d86-f3e6-4e91-9834-4f605d31
+ b937/
+LOCATION:Strada
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Seraplana innerorts\; Sanierung Strasseninfrastruktur
+  und Erneuerung Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

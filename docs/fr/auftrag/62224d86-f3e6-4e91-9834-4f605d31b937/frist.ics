@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62224d86-f3e6-4e91-9834-4f605d31b937-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270122T225500Z
+SUMMARY:Délai de remise : Seraplana innerorts\; Sanierung Strasseninfras
+ truktur und Erneuerung Werkleitungen
+DESCRIPTION:Acheteur public : Cumün da Valsot\nDélai de remise : 22.0
+ 1.2027\, 23 h 55\nDans le registre : https://auftragsregister.ch/fr/
+ auftrag/62224d86-f3e6-4e91-9834-4f605d31b937/\nPublication officielle : 
+ https://www.simap.ch/fr/project-detail/62224d86-f3e6-4e91-9834-4f605d31b93
+ 7
+URL:https://auftragsregister.ch/fr/auftrag/62224d86-f3e6-4e91-9834-4f605d31
+ b937/
+LOCATION:Strada
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Seraplana innerorts\; Sanierung Strassenin
+ frastruktur und Erneuerung Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9831a4b0-7834-4913-aa17-03a1cfdf8712-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+SUMMARY:Scadenza: Schulcampus Dorf\, Umbau und Sanierung der Bestandsgebäu
+ de - BKP 221.1 Fenster in Holz / Holz-Metall
+DESCRIPTION:Ente pubblico: ARGE GP SCD - c/o Rapp AG\nScadenza: 11.02.2027\
+ , 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/9831a4b0-783
+ 4-4913-aa17-03a1cfdf8712/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/9831a4b0-7834-4913-aa17-03a1cfdf8712
+URL:https://auftragsregister.ch/it/auftrag/9831a4b0-7834-4913-aa17-03a1cfdf
+ 8712/
+LOCATION:Binningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Schulcampus Dorf\, Umbau und Sanierung der Bestandsge
+ bäude - BKP 221.1 Fenster in Holz / Holz-Metall
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

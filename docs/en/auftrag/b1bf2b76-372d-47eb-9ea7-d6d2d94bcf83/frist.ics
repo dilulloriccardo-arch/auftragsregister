@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1bf2b76-372d-47eb-9ea7-d6d2d94bcf83-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Submission deadline: Schule Moosmatt Luzern\, Gesamtsanierung und E
+ rweiterung\, BKP 271.0 Innenputze
+DESCRIPTION:Public buyer: Stadt Luzern\, Baudirektion\, Immobilien\nSubmiss
+ ion deadline: 5 Feb 2027\, 12:00\nIn the register: https://auftragsregis
+ ter.ch/en/auftrag/b1bf2b76-372d-47eb-9ea7-d6d2d94bcf83/\nOfficial publicat
+ ion: https://www.simap.ch/en/project-detail/b1bf2b76-372d-47eb-9ea7-d6d2d9
+ 4bcf83
+URL:https://auftragsregister.ch/en/auftrag/b1bf2b76-372d-47eb-9ea7-d6d2d94b
+ cf83/
+LOCATION:Luzern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Schule Moosmatt Luzern\, Gesamtsanierung u
+ nd Erweiterung\, BKP 271.0 Innenputze
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

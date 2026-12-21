@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b81363bb-38b2-4962-aa0e-ff9c3bb68946-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T225557Z
+SUMMARY:Scadenza: Feldaufnahmen Waldinventur Graubünden\, Region Prättiga
+ u
+DESCRIPTION:Ente pubblico: Amt für Wald und Naturfgefahren\nScadenza: 30.0
+ 1.2027\, 23:55\nNel registro: https://auftragsregister.ch/it/auftrag/b8136
+ 3bb-38b2-4962-aa0e-ff9c3bb68946/\nPubblicazione ufficiale: https://www.sim
+ ap.ch/it/project-detail/b81363bb-38b2-4962-aa0e-ff9c3bb68946
+URL:https://auftragsregister.ch/it/auftrag/b81363bb-38b2-4962-aa0e-ff9c3bb6
+ 8946/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Feldaufnahmen Waldinventur Graubünden\, Region Prät
+ tigau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

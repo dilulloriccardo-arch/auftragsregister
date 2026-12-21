@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5724d32a-35c0-4efa-8060-b6af33c3ffcd-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270212T225900Z
+SUMMARY:Eingabefrist: 11816\, K 36 Escholzmatt-Marbach/Flühli\, Lammschluc
+ ht Abschnitt 3\, Planerleistungen
+DESCRIPTION:Auftraggeber: Verkehr und Infrastruktur (vif)\, Realisierung\nE
+ ingabefrist: 12.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/5724d32a-35c0-4efa-8060-b6af33c3ffcd/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/5724d32a-35c0-4efa-8060-b6af33c3
+ ffcd
+URL:https://auftragsregister.ch/de/auftrag/5724d32a-35c0-4efa-8060-b6af33c3
+ ffcd/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: 11816\, K 36 Escholzmatt-Marbach/Flühli\, Lammsc
+ hlucht Abschnitt 3\, Planerleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

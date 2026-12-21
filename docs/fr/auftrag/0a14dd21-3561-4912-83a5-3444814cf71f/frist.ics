@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a14dd21-3561-4912-83a5-3444814cf71f-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270226T160000Z
+SUMMARY:Délai de remise : Kostenloses Printprodukt Stadt Luzern. Ausschr
+ eibung für Konzeption\, Herausgabe\, Produktion und Distribution
+DESCRIPTION:Acheteur public : Stadt Luzern\, Stadtkanzlei\nDélai de remi
+ se : 26.02.2027\, 17 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/0a14dd21-3561-4912-83a5-3444814cf71f/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/0a14dd21-3561-4912-83a5-
+ 3444814cf71f
+URL:https://auftragsregister.ch/fr/auftrag/0a14dd21-3561-4912-83a5-3444814c
+ f71f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Kostenloses Printprodukt Stadt Luzern. Aus
+ schreibung für Konzeption\, Herausgabe\, Produktion und Distribution
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

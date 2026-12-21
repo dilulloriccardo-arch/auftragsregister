@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fedb3751-5605-49d9-978c-24c0dd749610-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270209T103000Z
+SUMMARY:Eingabefrist: Acquisition en contrat-cadre de mobilier administrati
+ f
+DESCRIPTION:Auftraggeber: Direction des achats et de la logistique (DAL)\nE
+ ingabefrist: 09.02.2027\, 11.30 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/fedb3751-5605-49d9-978c-24c0dd749610/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/fedb3751-5605-49d9-978c-24c0dd74
+ 9610
+URL:https://auftragsregister.ch/de/auftrag/fedb3751-5605-49d9-978c-24c0dd74
+ 9610/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Acquisition en contrat-cadre de mobilier administ
+ ratif
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

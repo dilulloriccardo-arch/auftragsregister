@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:639c899b-274b-444b-855f-7fbd872820bc-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Scadenza: Lawinenablenkdamm Chrütelitobel\, Baumeisterarbeiten
+DESCRIPTION:Ente pubblico: Amt für Wald und Naturgefahren\, Region Mittelb
+ ünden/Moesano\nScadenza: 29.01.2027\, 23:59\nNel registro: https://auftra
+ gsregister.ch/it/auftrag/639c899b-274b-444b-855f-7fbd872820bc/\nPubblicazi
+ one ufficiale: https://www.simap.ch/it/project-detail/639c899b-274b-444b-8
+ 55f-7fbd872820bc
+URL:https://auftragsregister.ch/it/auftrag/639c899b-274b-444b-855f-7fbd8728
+ 20bc/
+LOCATION:Splügen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Lawinenablenkdamm Chrütelitobel\, Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

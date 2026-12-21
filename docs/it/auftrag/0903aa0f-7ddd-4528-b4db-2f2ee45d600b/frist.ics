@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0903aa0f-7ddd-4528-b4db-2f2ee45d600b-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270130T110000Z
+SUMMARY:Scadenza: Ersatzbeschaffung Durchleuchtungsanlage
+DESCRIPTION:Ente pubblico: Stiftung Spital Muri\nScadenza: 30.01.2027\, 12:
+ 00\nNel registro: https://auftragsregister.ch/it/auftrag/0903aa0f-7ddd-452
+ 8-b4db-2f2ee45d600b/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/0903aa0f-7ddd-4528-b4db-2f2ee45d600b
+URL:https://auftragsregister.ch/it/auftrag/0903aa0f-7ddd-4528-b4db-2f2ee45d
+ 600b/
+LOCATION:Muri
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Ersatzbeschaffung Durchleuchtungsanlage
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

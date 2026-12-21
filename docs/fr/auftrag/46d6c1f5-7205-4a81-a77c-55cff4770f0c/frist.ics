@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46d6c1f5-7205-4a81-a77c-55cff4770f0c-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Délai de remise : Ausschreibung Basel Card 2.0
+DESCRIPTION:Acheteur public : Basel Tourismus\nDélai de remise : 08.02
+ .2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/46d6c1f5-7205-4a81-a77c-55cff4770f0c/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/46d6c1f5-7205-4a81-a77c-55cff4770f0c
+URL:https://auftragsregister.ch/fr/auftrag/46d6c1f5-7205-4a81-a77c-55cff477
+ 0f0c/
+LOCATION:Basel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ausschreibung Basel Card 2.0
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

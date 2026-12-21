@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8695c8e8-8df4-4724-a45d-e4feb0963f89-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Submission deadline: Beschaffung Storage & Backup Infrastruktur
+DESCRIPTION:Public buyer: APP Unternehmensberatung AG\nSubmission deadline:
+  1 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/en/auf
+ trag/8695c8e8-8df4-4724-a45d-e4feb0963f89/\nOfficial publication: https://
+ www.simap.ch/en/project-detail/8695c8e8-8df4-4724-a45d-e4feb0963f89
+URL:https://auftragsregister.ch/en/auftrag/8695c8e8-8df4-4724-a45d-e4feb096
+ 3f89/
+LOCATION:Rothenburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Beschaffung Storage & Backup Infrastruktur
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

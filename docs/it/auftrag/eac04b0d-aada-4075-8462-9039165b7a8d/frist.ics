@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eac04b0d-aada-4075-8462-9039165b7a8d-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Scadenza: SWW Moos Sanierungsmassnahmen\, Klimakälteanlagen PW Hor
+ n
+DESCRIPTION:Ente pubblico: Stadt Zürich Wasserversorgung\nScadenza: 02.02.
+ 2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/eac04b0
+ d-aada-4075-8462-9039165b7a8d/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/eac04b0d-aada-4075-8462-9039165b7a8d
+URL:https://auftragsregister.ch/it/auftrag/eac04b0d-aada-4075-8462-9039165b
+ 7a8d/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: SWW Moos Sanierungsmassnahmen\, Klimakälteanlagen PW
+  Horn
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

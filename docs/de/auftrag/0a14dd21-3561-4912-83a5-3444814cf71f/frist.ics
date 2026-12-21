@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a14dd21-3561-4912-83a5-3444814cf71f-frist@auftragsregister.ch
+DTSTAMP:20261221T000000Z
+SEQUENCE:0
+DTSTART:20270226T160000Z
+SUMMARY:Eingabefrist: Kostenloses Printprodukt Stadt Luzern. Ausschreibung 
+ für Konzeption\, Herausgabe\, Produktion und Distribution
+DESCRIPTION:Auftraggeber: Stadt Luzern\, Stadtkanzlei\nEingabefrist: 26.02.
+ 2027\, 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/0a1
+ 4dd21-3561-4912-83a5-3444814cf71f/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/0a14dd21-3561-4912-83a5-3444814cf71f
+URL:https://auftragsregister.ch/de/auftrag/0a14dd21-3561-4912-83a5-3444814c
+ f71f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kostenloses Printprodukt Stadt Luzern. Ausschreib
+ ung für Konzeption\, Herausgabe\, Produktion und Distribution
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
