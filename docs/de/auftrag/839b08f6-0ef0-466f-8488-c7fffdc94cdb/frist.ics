@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:839b08f6-0ef0-466f-8488-c7fffdc94cdb-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Eingabefrist: Kontrollschilder für Strassenfahrzeuge
+DESCRIPTION:Auftraggeber: Strassenverkehrsamt\nEingabefrist: 01.02.2027\, 1
+ 5.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/839b08f6-0e
+ f0-466f-8488-c7fffdc94cdb/\nAmtliche Publikation: https://www.simap.ch/de/
+ project-detail/839b08f6-0ef0-466f-8488-c7fffdc94cdb
+URL:https://auftragsregister.ch/de/auftrag/839b08f6-0ef0-466f-8488-c7fffdc9
+ 4cdb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Kontrollschilder für Strassenfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

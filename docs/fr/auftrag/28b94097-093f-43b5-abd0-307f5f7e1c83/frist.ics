@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b94097-093f-43b5-abd0-307f5f7e1c83-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Délai de remise : LSE de personnel IT
+DESCRIPTION:Acheteur public : Hospice général\nDélai de remise : 01.
+ 02.2027\, 11 h 00\nDans le registre : https://auftragsregister.ch/fr
+ /auftrag/28b94097-093f-43b5-abd0-307f5f7e1c83/\nPublication officielle :
+  https://www.simap.ch/fr/project-detail/28b94097-093f-43b5-abd0-307f5f7e1c
+ 83
+URL:https://auftragsregister.ch/fr/auftrag/28b94097-093f-43b5-abd0-307f5f7e
+ 1c83/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : LSE de personnel IT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b94097-093f-43b5-abd0-307f5f7e1c83-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Eingabefrist: LSE de personnel IT
+DESCRIPTION:Auftraggeber: Hospice général\nEingabefrist: 01.02.2027\, 11.
+ 00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/28b94097-093f
+ -43b5-abd0-307f5f7e1c83/\nAmtliche Publikation: https://www.simap.ch/de/pr
+ oject-detail/28b94097-093f-43b5-abd0-307f5f7e1c83
+URL:https://auftragsregister.ch/de/auftrag/28b94097-093f-43b5-abd0-307f5f7e
+ 1c83/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: LSE de personnel IT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

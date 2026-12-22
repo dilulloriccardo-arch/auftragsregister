@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:373652b4-7868-467e-b983-e3e10725843f-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Scadenza: Port de Lutry - Dragage et réaménagement des équipemen
+ ts intérieurs
+DESCRIPTION:Ente pubblico: Commune De Lutry\nScadenza: 08.02.2027\, 11:00\n
+ Nel registro: https://auftragsregister.ch/it/auftrag/373652b4-7868-467e-b9
+ 83-e3e10725843f/\nPubblicazione ufficiale: https://www.simap.ch/it/project
+ -detail/373652b4-7868-467e-b983-e3e10725843f
+URL:https://auftragsregister.ch/it/auftrag/373652b4-7868-467e-b983-e3e10725
+ 843f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Port de Lutry - Dragage et réaménagement des équip
+ ements intérieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

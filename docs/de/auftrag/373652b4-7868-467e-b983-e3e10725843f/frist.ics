@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:373652b4-7868-467e-b983-e3e10725843f-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Eingabefrist: Port de Lutry - Dragage et réaménagement des équip
+ ements intérieurs
+DESCRIPTION:Auftraggeber: Commune De Lutry\nEingabefrist: 08.02.2027\, 11.0
+ 0 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/373652b4-7868-
+ 467e-b983-e3e10725843f/\nAmtliche Publikation: https://www.simap.ch/de/pro
+ ject-detail/373652b4-7868-467e-b983-e3e10725843f
+URL:https://auftragsregister.ch/de/auftrag/373652b4-7868-467e-b983-e3e10725
+ 843f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Port de Lutry - Dragage et réaménagement des é
+ quipements intérieurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

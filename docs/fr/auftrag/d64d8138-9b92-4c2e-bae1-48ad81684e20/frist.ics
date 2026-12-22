@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d64d8138-9b92-4c2e-bae1-48ad81684e20-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Délai de remise : KVA Linth - Linth 2025 - 211.08 Baumeisterarbe
+ iten Schlackeaustrag
+DESCRIPTION:Acheteur public : Zweckverband für die Kehrichtbeseitigung i
+ m Linthgebiet (KVA Linth)\nDélai de remise : 05.02.2027\, 16 h 00\n
+ Dans le registre : https://auftragsregister.ch/fr/auftrag/d64d8138-9b92-
+ 4c2e-bae1-48ad81684e20/\nPublication officielle : https://www.simap.ch/f
+ r/project-detail/d64d8138-9b92-4c2e-bae1-48ad81684e20
+URL:https://auftragsregister.ch/fr/auftrag/d64d8138-9b92-4c2e-bae1-48ad8168
+ 4e20/
+LOCATION:Niederurnen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : KVA Linth - Linth 2025 - 211.08 Baumeister
+ arbeiten Schlackeaustrag
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

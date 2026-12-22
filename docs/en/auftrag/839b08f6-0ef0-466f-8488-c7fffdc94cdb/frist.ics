@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:839b08f6-0ef0-466f-8488-c7fffdc94cdb-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Submission deadline: Kontrollschilder für Strassenfahrzeuge
+DESCRIPTION:Public buyer: Strassenverkehrsamt\nSubmission deadline: 1 Feb
+  2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auftrag/83
+ 9b08f6-0ef0-466f-8488-c7fffdc94cdb/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/839b08f6-0ef0-466f-8488-c7fffdc94cdb
+URL:https://auftragsregister.ch/en/auftrag/839b08f6-0ef0-466f-8488-c7fffdc9
+ 4cdb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kontrollschilder für Strassenfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

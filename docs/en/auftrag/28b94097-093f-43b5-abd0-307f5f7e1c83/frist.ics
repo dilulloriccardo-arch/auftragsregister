@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b94097-093f-43b5-abd0-307f5f7e1c83-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Submission deadline: LSE de personnel IT
+DESCRIPTION:Public buyer: Hospice général\nSubmission deadline: 1 Feb 2
+ 027\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/28b94
+ 097-093f-43b5-abd0-307f5f7e1c83/\nOfficial publication: https://www.simap.
+ ch/en/project-detail/28b94097-093f-43b5-abd0-307f5f7e1c83
+URL:https://auftragsregister.ch/en/auftrag/28b94097-093f-43b5-abd0-307f5f7e
+ 1c83/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: LSE de personnel IT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

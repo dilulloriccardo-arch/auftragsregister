@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:458585af-6d87-4712-af4c-181d364ed9c4-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270203T110000Z
+SUMMARY:Submission deadline: Trennsystem Steinerstrasse\, Steinerberg
+DESCRIPTION:Public buyer: Gemeinde Steinerberg\nSubmission deadline: 3 Feb
+  2027\, 12:00\nIn the register: https://auftragsregister.ch/en/auftrag/45
+ 8585af-6d87-4712-af4c-181d364ed9c4/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/458585af-6d87-4712-af4c-181d364ed9c4
+URL:https://auftragsregister.ch/en/auftrag/458585af-6d87-4712-af4c-181d364e
+ d9c4/
+LOCATION:Steinerberg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Trennsystem Steinerstrasse\, Steinerberg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

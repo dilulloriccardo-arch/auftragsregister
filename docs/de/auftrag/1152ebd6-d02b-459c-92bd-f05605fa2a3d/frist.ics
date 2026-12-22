@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1152ebd6-d02b-459c-92bd-f05605fa2a3d-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270211T100000Z
+SUMMARY:Eingabefrist: Transformation et agrandissement du Collège de la Gr
+ acieuse à Morges LOT 20 Travaux de CFC228.3 Stores en toile
+DESCRIPTION:Auftraggeber: Ville de Morges Direction Urbanisme\, constructio
+ ns et sports\nEingabefrist: 11.02.2027\, 11.00 Uhr\nIm Register: https://
+ auftragsregister.ch/de/auftrag/1152ebd6-d02b-459c-92bd-f05605fa2a3d/\nAmtl
+ iche Publikation: https://www.simap.ch/de/project-detail/1152ebd6-d02b-459
+ c-92bd-f05605fa2a3d
+URL:https://auftragsregister.ch/de/auftrag/1152ebd6-d02b-459c-92bd-f05605fa
+ 2a3d/
+LOCATION:Morges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Transformation et agrandissement du Collège de l
+ a Gracieuse à Morges LOT 20 Travaux de CFC228.3 Stores en toile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b94097-093f-43b5-abd0-307f5f7e1c83-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T100000Z
+SUMMARY:Scadenza: LSE de personnel IT
+DESCRIPTION:Ente pubblico: Hospice général\nScadenza: 01.02.2027\, 11:00\
+ nNel registro: https://auftragsregister.ch/it/auftrag/28b94097-093f-43b5-a
+ bd0-307f5f7e1c83/\nPubblicazione ufficiale: https://www.simap.ch/it/projec
+ t-detail/28b94097-093f-43b5-abd0-307f5f7e1c83
+URL:https://auftragsregister.ch/it/auftrag/28b94097-093f-43b5-abd0-307f5f7e
+ 1c83/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: LSE de personnel IT
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

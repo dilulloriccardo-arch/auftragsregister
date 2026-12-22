@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7acc8f90-4327-43ab-a762-3a7f2b309715-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Submission deadline: Hochwasserschutz Dorf Alpthal - Hauptarbeiten
+DESCRIPTION:Public buyer: Bezirk Schwyz - Abteilung Umwelt\nSubmission dead
+ line: 5 Feb 2027\, 16:00\nIn the register: https://auftragsregister.ch/e
+ n/auftrag/7acc8f90-4327-43ab-a762-3a7f2b309715/\nOfficial publication: htt
+ ps://www.simap.ch/en/project-detail/7acc8f90-4327-43ab-a762-3a7f2b309715
+URL:https://auftragsregister.ch/en/auftrag/7acc8f90-4327-43ab-a762-3a7f2b30
+ 9715/
+LOCATION:Alpthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Hochwasserschutz Dorf Alpthal - Hauptarbei
+ ten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

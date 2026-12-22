@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af2b6a1b-4fc7-4e2b-a48a-6d6f598e36c3-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Submission deadline: SKP 112 Rückbau Abbruch
+DESCRIPTION:Public buyer: Solothurner Spitäler AG - Immobilienmanagement\n
+ Submission deadline: 1 Feb 2027\, 16:00\nIn the register: https://auftra
+ gsregister.ch/en/auftrag/af2b6a1b-4fc7-4e2b-a48a-6d6f598e36c3/\nOfficial p
+ ublication: https://www.simap.ch/en/project-detail/af2b6a1b-4fc7-4e2b-a48a
+ -6d6f598e36c3
+URL:https://auftragsregister.ch/en/auftrag/af2b6a1b-4fc7-4e2b-a48a-6d6f598e
+ 36c3/
+LOCATION:Dornach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: SKP 112 Rückbau Abbruch
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

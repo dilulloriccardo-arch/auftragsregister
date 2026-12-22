@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62e53c2d-2d25-4d5e-b17a-834c586b76ec-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Eingabefrist: Museumstrasse\, Sanierung Werkleitungen\, Los 4
+DESCRIPTION:Auftraggeber: Gemeinde Davos\, Tiefbauamt\nEingabefrist: 22.01.
+ 2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/62e
+ 53c2d-2d25-4d5e-b17a-834c586b76ec/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/62e53c2d-2d25-4d5e-b17a-834c586b76ec
+URL:https://auftragsregister.ch/de/auftrag/62e53c2d-2d25-4d5e-b17a-834c586b
+ 76ec/
+LOCATION:Davos Dorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Museumstrasse\, Sanierung Werkleitungen\, Los 4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

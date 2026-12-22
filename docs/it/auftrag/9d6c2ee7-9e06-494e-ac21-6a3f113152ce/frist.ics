@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9d6c2ee7-9e06-494e-ac21-6a3f113152ce-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270202T160000Z
+SUMMARY:Scadenza: Blocs de connexion - Bornier à enficher
+DESCRIPTION:Ente pubblico: Services industriels de Genève (SIG) - Directio
+ n Achats\nScadenza: 02.02.2027\, 17:00\nNel registro: https://auftragsregi
+ ster.ch/it/auftrag/9d6c2ee7-9e06-494e-ac21-6a3f113152ce/\nPubblicazione uf
+ ficiale: https://www.simap.ch/it/project-detail/9d6c2ee7-9e06-494e-ac21-6a
+ 3f113152ce
+URL:https://auftragsregister.ch/it/auftrag/9d6c2ee7-9e06-494e-ac21-6a3f1131
+ 52ce/
+LOCATION:Le Lignon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Blocs de connexion - Bornier à enficher
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

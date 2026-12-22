@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95a70c0f-a4c1-4532-9c5f-d1995552b146-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Eingabefrist: SKP 130 Bauplatzinstallation vorgezogen
+DESCRIPTION:Auftraggeber: Solothurner Spitäler AG - Immobilienmanagement\n
+ Eingabefrist: 01.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregist
+ er.ch/de/auftrag/95a70c0f-a4c1-4532-9c5f-d1995552b146/\nAmtliche Publikati
+ on: https://www.simap.ch/de/project-detail/95a70c0f-a4c1-4532-9c5f-d199555
+ 2b146
+URL:https://auftragsregister.ch/de/auftrag/95a70c0f-a4c1-4532-9c5f-d1995552
+ b146/
+LOCATION:Dornach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: SKP 130 Bauplatzinstallation vorgezogen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

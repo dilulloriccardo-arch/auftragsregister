@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25fb0496-6182-4b9c-ba26-def1f72fec7b-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270210T110000Z
+SUMMARY:Submission deadline: Kanalsanierung Areal ARA Werdhölzli
+DESCRIPTION:Public buyer: TED - Entsorgung + Recycling Zürich (ERZ) Bändl
+ istrasse 108\, 8010 Zürich\nSubmission deadline: 10 Feb 2027\, 12:00\nI
+ n the register: https://auftragsregister.ch/en/auftrag/25fb0496-6182-4b9c-
+ ba26-def1f72fec7b/\nOfficial publication: https://www.simap.ch/en/project-
+ detail/25fb0496-6182-4b9c-ba26-def1f72fec7b
+URL:https://auftragsregister.ch/en/auftrag/25fb0496-6182-4b9c-ba26-def1f72f
+ ec7b/
+LOCATION:Zürich
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Kanalsanierung Areal ARA Werdhölzli
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

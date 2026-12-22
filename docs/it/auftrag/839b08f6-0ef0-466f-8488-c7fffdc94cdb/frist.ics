@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:839b08f6-0ef0-466f-8488-c7fffdc94cdb-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Scadenza: Kontrollschilder für Strassenfahrzeuge
+DESCRIPTION:Ente pubblico: Strassenverkehrsamt\nScadenza: 01.02.2027\, 15:0
+ 0\nNel registro: https://auftragsregister.ch/it/auftrag/839b08f6-0ef0-466f
+ -8488-c7fffdc94cdb/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/839b08f6-0ef0-466f-8488-c7fffdc94cdb
+URL:https://auftragsregister.ch/it/auftrag/839b08f6-0ef0-466f-8488-c7fffdc9
+ 4cdb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Kontrollschilder für Strassenfahrzeuge
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

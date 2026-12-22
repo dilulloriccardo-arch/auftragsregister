@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7acc8f90-4327-43ab-a762-3a7f2b309715-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270205T150000Z
+SUMMARY:Eingabefrist: Hochwasserschutz Dorf Alpthal - Hauptarbeiten
+DESCRIPTION:Auftraggeber: Bezirk Schwyz - Abteilung Umwelt\nEingabefrist: 0
+ 5.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftra
+ g/7acc8f90-4327-43ab-a762-3a7f2b309715/\nAmtliche Publikation: https://www
+ .simap.ch/de/project-detail/7acc8f90-4327-43ab-a762-3a7f2b309715
+URL:https://auftragsregister.ch/de/auftrag/7acc8f90-4327-43ab-a762-3a7f2b30
+ 9715/
+LOCATION:Alpthal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Hochwasserschutz Dorf Alpthal - Hauptarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

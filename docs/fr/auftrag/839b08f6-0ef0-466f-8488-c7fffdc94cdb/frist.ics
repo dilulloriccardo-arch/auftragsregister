@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:839b08f6-0ef0-466f-8488-c7fffdc94cdb-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T140000Z
+SUMMARY:Délai de remise : Plaques de contrôle pour véhicules routiers
+DESCRIPTION:Acheteur public : Strassenverkehrsamt\nDélai de remise : 0
+ 1.02.2027\, 15 h 00\nDans le registre : https://auftragsregister.ch/
+ fr/auftrag/839b08f6-0ef0-466f-8488-c7fffdc94cdb/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/839b08f6-0ef0-466f-8488-c7fffd
+ c94cdb
+URL:https://auftragsregister.ch/fr/auftrag/839b08f6-0ef0-466f-8488-c7fffdc9
+ 4cdb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Plaques de contrôle pour véhicules routi
+ ers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

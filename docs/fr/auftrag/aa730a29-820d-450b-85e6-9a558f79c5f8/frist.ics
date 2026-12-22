@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa730a29-820d-450b-85e6-9a558f79c5f8-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Délai de remise : JVA Realta und JVA Cazis Tignez / BKP 999 Nett
+ oyage à la demande
+DESCRIPTION:Acheteur public : Hochbauamt Graubünden\nDélai de remise 
+ : 29.01.2027\, 15 h 00\nDans le registre : https://auftragsregister.
+ ch/fr/auftrag/aa730a29-820d-450b-85e6-9a558f79c5f8/\nPublication officiell
+ e : https://www.simap.ch/fr/project-detail/aa730a29-820d-450b-85e6-9a558
+ f79c5f8
+URL:https://auftragsregister.ch/fr/auftrag/aa730a29-820d-450b-85e6-9a558f79
+ c5f8/
+LOCATION:Cazis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : JVA Realta und JVA Cazis Tignez / BKP 999 
+ Nettoyage à la demande
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

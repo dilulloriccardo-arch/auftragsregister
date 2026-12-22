@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f0ce3a5-e344-44db-85a0-c27b3635a22c-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Eingabefrist: SKP 111 Rodungen
+DESCRIPTION:Auftraggeber: Solothurner Spitäler AG - Immobilienmanagement\n
+ Eingabefrist: 01.02.2027\, 16.00 Uhr\nIm Register: https://auftragsregist
+ er.ch/de/auftrag/7f0ce3a5-e344-44db-85a0-c27b3635a22c/\nAmtliche Publikati
+ on: https://www.simap.ch/de/project-detail/7f0ce3a5-e344-44db-85a0-c27b363
+ 5a22c
+URL:https://auftragsregister.ch/de/auftrag/7f0ce3a5-e344-44db-85a0-c27b3635
+ a22c/
+LOCATION:Dornach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: SKP 111 Rodungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

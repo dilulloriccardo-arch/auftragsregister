@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e032da74-ee49-4c5c-b4a0-930b55f55769-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Scadenza: Neubau Verwaltungsgebäude Tafers FR - BKP 214 Montagebau
+  in Holz
+DESCRIPTION:Ente pubblico: Gemeinde Tafers\nScadenza: 22.02.2027\, 23:59\nN
+ el registro: https://auftragsregister.ch/it/auftrag/e032da74-ee49-4c5c-b4a
+ 0-930b55f55769/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/e032da74-ee49-4c5c-b4a0-930b55f55769
+URL:https://auftragsregister.ch/it/auftrag/e032da74-ee49-4c5c-b4a0-930b55f5
+ 5769/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Neubau Verwaltungsgebäude Tafers FR - BKP 214 Montag
+ ebau in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

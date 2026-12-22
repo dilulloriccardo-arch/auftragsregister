@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9d6c2ee7-9e06-494e-ac21-6a3f113152ce-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270202T160000Z
+SUMMARY:Délai de remise : Blocs de connexion - Bornier à enficher
+DESCRIPTION:Acheteur public : Services industriels de Genève (SIG) - Dir
+ ection Achats\nDélai de remise : 02.02.2027\, 17 h 00\nDans le regi
+ stre : https://auftragsregister.ch/fr/auftrag/9d6c2ee7-9e06-494e-ac21-6a
+ 3f113152ce/\nPublication officielle : https://www.simap.ch/fr/project-de
+ tail/9d6c2ee7-9e06-494e-ac21-6a3f113152ce
+URL:https://auftragsregister.ch/fr/auftrag/9d6c2ee7-9e06-494e-ac21-6a3f1131
+ 52ce/
+LOCATION:Le Lignon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Blocs de connexion - Bornier à enficher
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

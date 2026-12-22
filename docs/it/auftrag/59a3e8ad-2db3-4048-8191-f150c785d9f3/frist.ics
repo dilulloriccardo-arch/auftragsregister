@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a3e8ad-2db3-4048-8191-f150c785d9f3-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Scadenza: Mairie de Plan-les Ouates - CFC23 - Installations photovo
+ ltaïques
+DESCRIPTION:Ente pubblico: Mairie de Plan-les-Ouates\nScadenza: 15.02.2027\
+ , 16:00\nNel registro: https://auftragsregister.ch/it/auftrag/59a3e8ad-2db
+ 3-4048-8191-f150c785d9f3/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/59a3e8ad-2db3-4048-8191-f150c785d9f3
+URL:https://auftragsregister.ch/it/auftrag/59a3e8ad-2db3-4048-8191-f150c785
+ d9f3/
+LOCATION:Plan-les-Ouates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Mairie de Plan-les Ouates - CFC23 - Installations pho
+ tovoltaïques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Délai de remise : installations de simulation en soins infirmier
+ s
+DESCRIPTION:Acheteur public : Berner Fachhochschule BFH\nDélai de remise
+  : 09.02.2027\, 23 h 59\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/bf2f6b2f-8474-4fe0-bf3d-75
+ 636ea0fe11
+URL:https://auftragsregister.ch/fr/auftrag/bf2f6b2f-8474-4fe0-bf3d-75636ea0
+ fe11/
+LOCATION:Binningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : installations de simulation en soins infir
+ miers
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

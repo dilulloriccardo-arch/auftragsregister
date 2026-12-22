@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eeb25444-4291-478e-8cc8-217514944c75-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270129T160000Z
+SUMMARY:Eingabefrist: Sanierung Hirschbergstrasse
+DESCRIPTION:Auftraggeber: Bezirk Schwende-Rüte\nEingabefrist: 29.01.2027\,
+  17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/eeb25444-
+ 4291-478e-8cc8-217514944c75/\nAmtliche Publikation: https://www.simap.ch/d
+ e/project-detail/eeb25444-4291-478e-8cc8-217514944c75
+URL:https://auftragsregister.ch/de/auftrag/eeb25444-4291-478e-8cc8-21751494
+ 4c75/
+LOCATION:Appenzell
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Sanierung Hirschbergstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

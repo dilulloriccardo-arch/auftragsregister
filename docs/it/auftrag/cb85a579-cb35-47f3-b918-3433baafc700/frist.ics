@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb85a579-cb35-47f3-b918-3433baafc700-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270210T153000Z
+SUMMARY:Scadenza: RENOVATION TECHNIQUE CVSER LULLIER (Centre Horticole) sec
+ teur Nord - Lot 273.3 - Menuiserie intérieure
+DESCRIPTION:Ente pubblico: Office cantonal des bâtiments (OCBA)\nScadenza:
+  10.02.2027\, 16:30\nNel registro: https://auftragsregister.ch/it/auftrag/
+ cb85a579-cb35-47f3-b918-3433baafc700/\nPubblicazione ufficiale: https://ww
+ w.simap.ch/it/project-detail/cb85a579-cb35-47f3-b918-3433baafc700
+URL:https://auftragsregister.ch/it/auftrag/cb85a579-cb35-47f3-b918-3433baaf
+ c700/
+LOCATION:Centre Horticole Lullier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: RENOVATION TECHNIQUE CVSER LULLIER (Centre Horticole)
+  secteur Nord - Lot 273.3 - Menuiserie intérieure
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36699589-1cc8-4f2b-8468-e307ed40803f-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Eingabefrist: Bewachung auf dem Campus Dübendorf - Empa und Eawag
+DESCRIPTION:Auftraggeber: Empa\nEingabefrist: 19.02.2027\nIm Register: http
+ s://auftragsregister.ch/de/auftrag/36699589-1cc8-4f2b-8468-e307ed40803f/\n
+ Amtliche Publikation: https://www.simap.ch/de/project-detail/36699589-1cc8
+ -4f2b-8468-e307ed40803f
+URL:https://auftragsregister.ch/de/auftrag/36699589-1cc8-4f2b-8468-e307ed40
+ 803f/
+LOCATION:Dübendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bewachung auf dem Campus Dübendorf - Empa und Ea
+ wag
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

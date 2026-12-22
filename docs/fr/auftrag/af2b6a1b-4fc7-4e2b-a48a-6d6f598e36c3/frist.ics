@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af2b6a1b-4fc7-4e2b-a48a-6d6f598e36c3-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : CFC 112 Démolitions
+DESCRIPTION:Acheteur public : Solothurner Spitäler AG - Immobilienmanage
+ ment\nDélai de remise : 01.02.2027\, 16 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/af2b6a1b-4fc7-4e2b-a48a-6d6f598e36c
+ 3/\nPublication officielle : https://www.simap.ch/fr/project-detail/af2b
+ 6a1b-4fc7-4e2b-a48a-6d6f598e36c3
+URL:https://auftragsregister.ch/fr/auftrag/af2b6a1b-4fc7-4e2b-a48a-6d6f598e
+ 36c3/
+LOCATION:Dornach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 112 Démolitions
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95a70c0f-a4c1-4532-9c5f-d1995552b146-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270201T150000Z
+SUMMARY:Délai de remise : CFC 130 Installation de chantier anticipée
+DESCRIPTION:Acheteur public : Solothurner Spitäler AG - Immobilienmanage
+ ment\nDélai de remise : 01.02.2027\, 16 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/95a70c0f-a4c1-4532-9c5f-d1995552b14
+ 6/\nPublication officielle : https://www.simap.ch/fr/project-detail/95a7
+ 0c0f-a4c1-4532-9c5f-d1995552b146
+URL:https://auftragsregister.ch/fr/auftrag/95a70c0f-a4c1-4532-9c5f-d1995552
+ b146/
+LOCATION:Dornach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : CFC 130 Installation de chantier anticipé
+ e
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

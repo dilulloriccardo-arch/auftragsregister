@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa730a29-820d-450b-85e6-9a558f79c5f8-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270129T140000Z
+SUMMARY:Submission deadline: JVA Realta und JVA Cazis Tignez / BKP 999 Beda
+ rfsgerechte Reinigung
+DESCRIPTION:Public buyer: Hochbauamt Graubünden\nSubmission deadline: 29 
+ Jan 2027\, 15:00\nIn the register: https://auftragsregister.ch/en/auftrag
+ /aa730a29-820d-450b-85e6-9a558f79c5f8/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/aa730a29-820d-450b-85e6-9a558f79c5f8
+URL:https://auftragsregister.ch/en/auftrag/aa730a29-820d-450b-85e6-9a558f79
+ c5f8/
+LOCATION:Cazis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: JVA Realta und JVA Cazis Tignez / BKP 999 
+ Bedarfsgerechte Reinigung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

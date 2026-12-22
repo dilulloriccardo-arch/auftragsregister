@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e032da74-ee49-4c5c-b4a0-930b55f55769-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Eingabefrist: Neubau Verwaltungsgebäude Tafers FR - BKP 214 Montag
+ ebau in Holz
+DESCRIPTION:Auftraggeber: Gemeinde Tafers\nEingabefrist: 22.02.2027\, 23.59
+  Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/e032da74-ee49-4
+ c5c-b4a0-930b55f55769/\nAmtliche Publikation: https://www.simap.ch/de/proj
+ ect-detail/e032da74-ee49-4c5c-b4a0-930b55f55769
+URL:https://auftragsregister.ch/de/auftrag/e032da74-ee49-4c5c-b4a0-930b55f5
+ 5769/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Neubau Verwaltungsgebäude Tafers FR - BKP 214 Mo
+ ntagebau in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

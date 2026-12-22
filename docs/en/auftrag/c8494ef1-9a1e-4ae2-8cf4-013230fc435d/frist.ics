@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8494ef1-9a1e-4ae2-8cf4-013230fc435d-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Submission deadline: Mise en séparatif du réseau d'assainissement
+  du bassin versant « Centre village » de Saint-Cergue 2ème étape - Tra
+ vaux de génie civil Fouille ESP
+DESCRIPTION:Public buyer: Communde de Saint-Cergue (Bovard & Fritsché SA)\
+ nSubmission deadline: 8 Feb 2027\, 11:00\nIn the register: https://auftr
+ agsregister.ch/en/auftrag/c8494ef1-9a1e-4ae2-8cf4-013230fc435d/\nOfficial 
+ publication: https://www.simap.ch/en/project-detail/c8494ef1-9a1e-4ae2-8cf
+ 4-013230fc435d
+URL:https://auftragsregister.ch/en/auftrag/c8494ef1-9a1e-4ae2-8cf4-013230fc
+ 435d/
+LOCATION:Saint-Cergue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Mise en séparatif du réseau d'assainisse
+ ment du bassin versant « Centre village » de Saint-Cergue 2ème étape -
+  Travaux de génie civil Fouille ESP
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

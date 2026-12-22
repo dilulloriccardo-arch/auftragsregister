@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:645ae7d1-e93b-4a0b-9fd2-374f2581e442-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Délai de remise : Inhouse Mobile Infrastruktur Alterszentrum Ale
+ nia
+DESCRIPTION:Acheteur public : Alterszentrum Alenia\nDélai de remise : 
+ 05.02.2027\nDans le registre : https://auftragsregister.ch/fr/auftrag/64
+ 5ae7d1-e93b-4a0b-9fd2-374f2581e442/\nPublication officielle : https://ww
+ w.simap.ch/fr/project-detail/645ae7d1-e93b-4a0b-9fd2-374f2581e442
+URL:https://auftragsregister.ch/fr/auftrag/645ae7d1-e93b-4a0b-9fd2-374f2581
+ e442/
+LOCATION:Gümligen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Inhouse Mobile Infrastruktur Alterszentrum
+  Alenia
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:630d372f-50af-4a12-9d96-713a648b16ae-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270129T225500Z
+SUMMARY:Scadenza: Parking derrière l'Eglise de Bramois
+DESCRIPTION:Ente pubblico: Ville de Sion - Travaux Publics et Environnement
+ \nScadenza: 29.01.2027\, 23:55\nNel registro: https://auftragsregister.ch/
+ it/auftrag/630d372f-50af-4a12-9d96-713a648b16ae/\nPubblicazione ufficiale:
+  https://www.simap.ch/it/project-detail/630d372f-50af-4a12-9d96-713a648b16
+ ae
+URL:https://auftragsregister.ch/it/auftrag/630d372f-50af-4a12-9d96-713a648b
+ 16ae/
+LOCATION:Sion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Parking derrière l'Eglise de Bramois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

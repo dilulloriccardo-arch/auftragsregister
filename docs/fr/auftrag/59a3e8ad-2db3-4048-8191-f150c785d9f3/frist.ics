@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a3e8ad-2db3-4048-8191-f150c785d9f3-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Délai de remise : Mairie de Plan-les Ouates - CFC23 - Installati
+ ons photovoltaïques
+DESCRIPTION:Acheteur public : Mairie de Plan-les-Ouates\nDélai de remise
+  : 15.02.2027\, 16 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/59a3e8ad-2db3-4048-8191-f150c785d9f3/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/59a3e8ad-2db3-4048-8191-f1
+ 50c785d9f3
+URL:https://auftragsregister.ch/fr/auftrag/59a3e8ad-2db3-4048-8191-f150c785
+ d9f3/
+LOCATION:Plan-les-Ouates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Mairie de Plan-les Ouates - CFC23 - Instal
+ lations photovoltaïques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

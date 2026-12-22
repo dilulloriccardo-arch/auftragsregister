@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8494ef1-9a1e-4ae2-8cf4-013230fc435d-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270208T100000Z
+SUMMARY:Délai de remise : Mise en séparatif du réseau d'assainissement
+  du bassin versant « Centre village » de Saint-Cergue 2ème étape - Tra
+ vaux de génie civil Fouille ESP
+DESCRIPTION:Acheteur public : Communde de Saint-Cergue (Bovard & Fritsch
+ é SA)\nDélai de remise : 08.02.2027\, 11 h 00\nDans le registre 
+ : https://auftragsregister.ch/fr/auftrag/c8494ef1-9a1e-4ae2-8cf4-013230fc4
+ 35d/\nPublication officielle : https://www.simap.ch/fr/project-detail/c8
+ 494ef1-9a1e-4ae2-8cf4-013230fc435d
+URL:https://auftragsregister.ch/fr/auftrag/c8494ef1-9a1e-4ae2-8cf4-013230fc
+ 435d/
+LOCATION:Saint-Cergue
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Mise en séparatif du réseau d'assainisse
+ ment du bassin versant « Centre village » de Saint-Cergue 2ème étape -
+  Travaux de génie civil Fouille ESP
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

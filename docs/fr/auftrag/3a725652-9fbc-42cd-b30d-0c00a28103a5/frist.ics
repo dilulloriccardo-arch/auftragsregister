@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a725652-9fbc-42cd-b30d-0c00a28103a5-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270217T110000Z
+SUMMARY:Délai de remise : Ligne ASD - Renouvellement de la ligne de cont
+ act Les Planches - Le Sépey Travaux de génie civil - Fondations mâts LC
+  et renouvellement de 60m de voie
+DESCRIPTION:Acheteur public : Transports Publics du Chablais SA\nDélai d
+ e remise : 17.02.2027\, 12 h 00\nDans le registre : https://auftra
+ gsregister.ch/fr/auftrag/3a725652-9fbc-42cd-b30d-0c00a28103a5/\nPublicatio
+ n officielle : https://www.simap.ch/fr/project-detail/3a725652-9fbc-42cd
+ -b30d-0c00a28103a5
+URL:https://auftragsregister.ch/fr/auftrag/3a725652-9fbc-42cd-b30d-0c00a281
+ 03a5/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Ligne ASD - Renouvellement de la ligne de 
+ contact Les Planches - Le Sépey Travaux de génie civil - Fondations mât
+ s LC et renouvellement de 60m de voie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

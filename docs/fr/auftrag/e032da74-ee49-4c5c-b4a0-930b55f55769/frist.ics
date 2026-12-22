@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e032da74-ee49-4c5c-b4a0-930b55f55769-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270222T225900Z
+SUMMARY:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP 214
+  Montagebau in Holz
+DESCRIPTION:Acheteur public : Gemeinde Tafers\nDélai de remise : 22.02
+ .2027\, 23 h 59\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/e032da74-ee49-4c5c-b4a0-930b55f55769/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/e032da74-ee49-4c5c-b4a0-930b55f55769
+URL:https://auftragsregister.ch/fr/auftrag/e032da74-ee49-4c5c-b4a0-930b55f5
+ 5769/
+LOCATION:Tafers
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Neubau Verwaltungsgebäude Tafers FR - BKP
+  214 Montagebau in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

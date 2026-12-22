@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a725652-9fbc-42cd-b30d-0c00a28103a5-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270217T110000Z
+SUMMARY:Eingabefrist: Ligne ASD - Renouvellement de la ligne de contact Les
+  Planches - Le Sépey Travaux de génie civil - Fondations mâts LC et ren
+ ouvellement de 60m de voie
+DESCRIPTION:Auftraggeber: Transports Publics du Chablais SA\nEingabefrist: 
+ 17.02.2027\, 12.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftr
+ ag/3a725652-9fbc-42cd-b30d-0c00a28103a5/\nAmtliche Publikation: https://ww
+ w.simap.ch/de/project-detail/3a725652-9fbc-42cd-b30d-0c00a28103a5
+URL:https://auftragsregister.ch/de/auftrag/3a725652-9fbc-42cd-b30d-0c00a281
+ 03a5/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ligne ASD - Renouvellement de la ligne de contact
+  Les Planches - Le Sépey Travaux de génie civil - Fondations mâts LC et
+  renouvellement de 60m de voie
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

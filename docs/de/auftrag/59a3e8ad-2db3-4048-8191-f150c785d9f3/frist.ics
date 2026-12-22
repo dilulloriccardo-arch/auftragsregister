@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a3e8ad-2db3-4048-8191-f150c785d9f3-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270215T150000Z
+SUMMARY:Eingabefrist: Mairie de Plan-les Ouates - CFC23 - Installations pho
+ tovoltaïques
+DESCRIPTION:Auftraggeber: Mairie de Plan-les-Ouates\nEingabefrist: 15.02.20
+ 27\, 16.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/59a3e
+ 8ad-2db3-4048-8191-f150c785d9f3/\nAmtliche Publikation: https://www.simap.
+ ch/de/project-detail/59a3e8ad-2db3-4048-8191-f150c785d9f3
+URL:https://auftragsregister.ch/de/auftrag/59a3e8ad-2db3-4048-8191-f150c785
+ d9f3/
+LOCATION:Plan-les-Ouates
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mairie de Plan-les Ouates - CFC23 - Installations
+  photovoltaïques
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:276f3864-3c64-4e51-abb2-4762ad65aa10-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270226T100000Z
+SUMMARY:Submission deadline: AIERG - STAP Champagne et Bonvillars
+DESCRIPTION:Public buyer: Association Intercommunale pour l'Epuration Régi
+ on Grandson ( AIERG)\nSubmission deadline: 26 Feb 2027\, 11:00\nIn the r
+ egister: https://auftragsregister.ch/en/auftrag/276f3864-3c64-4e51-abb2-47
+ 62ad65aa10/\nOfficial publication: https://www.simap.ch/en/project-detail/
+ 276f3864-3c64-4e51-abb2-4762ad65aa10
+URL:https://auftragsregister.ch/en/auftrag/276f3864-3c64-4e51-abb2-4762ad65
+ aa10/
+LOCATION:Champagne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: AIERG - STAP Champagne et Bonvillars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

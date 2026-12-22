@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:645ae7d1-e93b-4a0b-9fd2-374f2581e442-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Eingabefrist: Inhouse Mobile Infrastruktur Alterszentrum Alenia
+DESCRIPTION:Auftraggeber: Alterszentrum Alenia\nEingabefrist: 05.02.2027\nI
+ m Register: https://auftragsregister.ch/de/auftrag/645ae7d1-e93b-4a0b-9fd2
+ -374f2581e442/\nAmtliche Publikation: https://www.simap.ch/de/project-deta
+ il/645ae7d1-e93b-4a0b-9fd2-374f2581e442
+URL:https://auftragsregister.ch/de/auftrag/645ae7d1-e93b-4a0b-9fd2-374f2581
+ e442/
+LOCATION:Gümligen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Inhouse Mobile Infrastruktur Alterszentrum Alenia
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

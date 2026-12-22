@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270209T225900Z
+SUMMARY:Scadenza: Simulationsanlagen Pflege
+DESCRIPTION:Ente pubblico: Berner Fachhochschule BFH\nScadenza: 09.02.2027\
+ , 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/bf2f6b2f-847
+ 4-4fe0-bf3d-75636ea0fe11/\nPubblicazione ufficiale: https://www.simap.ch/i
+ t/project-detail/bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11
+URL:https://auftragsregister.ch/it/auftrag/bf2f6b2f-8474-4fe0-bf3d-75636ea0
+ fe11/
+LOCATION:Binningen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Simulationsanlagen Pflege
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32fff1d2-a058-46e9-bda4-82e3cbf74db6-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Délai de remise : Stadt Lenzburg Strassensanierung General Herzo
+ g-Strasse Fernwärmeprojekt General Herzog-Strasse\, Ringstrasse West und 
+ Zeughausstrasse
+DESCRIPTION:Acheteur public : Stadt Lenzburg\, Abt. Tiefbau & Verkehr (Fe
+ derführung) SWL Energie AG\, Werkhofstrasse 10\, 5600 Lenzburg\nDélai de
+  remise : 05.02.2027\, 12 h 00\nDans le registre : https://auftrag
+ sregister.ch/fr/auftrag/32fff1d2-a058-46e9-bda4-82e3cbf74db6/\nPublication
+  officielle : https://www.simap.ch/fr/project-detail/32fff1d2-a058-46e9-
+ bda4-82e3cbf74db6
+URL:https://auftragsregister.ch/fr/auftrag/32fff1d2-a058-46e9-bda4-82e3cbf7
+ 4db6/
+LOCATION:Lenzburg
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Stadt Lenzburg Strassensanierung General H
+ erzog-Strasse Fernwärmeprojekt General Herzog-Strasse\, Ringstrasse West 
+ und Zeughausstrasse
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

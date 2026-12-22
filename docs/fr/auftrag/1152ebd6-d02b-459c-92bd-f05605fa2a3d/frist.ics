@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1152ebd6-d02b-459c-92bd-f05605fa2a3d-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270211T100000Z
+SUMMARY:Délai de remise : Transformation et agrandissement du Collège d
+ e la Gracieuse à Morges LOT 20 Travaux de CFC228.3 Stores en toile
+DESCRIPTION:Acheteur public : Ville de Morges Direction Urbanisme\, const
+ ructions et sports\nDélai de remise : 11.02.2027\, 11 h 00\nDans le
+  registre : https://auftragsregister.ch/fr/auftrag/1152ebd6-d02b-459c-92
+ bd-f05605fa2a3d/\nPublication officielle : https://www.simap.ch/fr/proje
+ ct-detail/1152ebd6-d02b-459c-92bd-f05605fa2a3d
+URL:https://auftragsregister.ch/fr/auftrag/1152ebd6-d02b-459c-92bd-f05605fa
+ 2a3d/
+LOCATION:Morges
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Transformation et agrandissement du Collè
+ ge de la Gracieuse à Morges LOT 20 Travaux de CFC228.3 Stores en toile
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

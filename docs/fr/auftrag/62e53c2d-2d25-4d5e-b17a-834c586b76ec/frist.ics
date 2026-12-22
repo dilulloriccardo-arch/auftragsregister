@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62e53c2d-2d25-4d5e-b17a-834c586b76ec-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270122T150000Z
+SUMMARY:Délai de remise : Museumstrasse\, Sanierung Werkleitungen\, Los 
+ 4
+DESCRIPTION:Acheteur public : Gemeinde Davos\, Tiefbauamt\nDélai de remi
+ se : 22.01.2027\, 16 h 00\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/62e53c2d-2d25-4d5e-b17a-834c586b76ec/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/62e53c2d-2d25-4d5e-b17a-
+ 834c586b76ec
+URL:https://auftragsregister.ch/fr/auftrag/62e53c2d-2d25-4d5e-b17a-834c586b
+ 76ec/
+LOCATION:Davos Dorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Museumstrasse\, Sanierung Werkleitungen\, 
+ Los 4
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

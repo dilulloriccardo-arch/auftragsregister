@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eec44514-2dbd-432b-a292-c6e80eafd3e5-frist@auftragsregister.ch
+DTSTAMP:20261222T000000Z
+SEQUENCE:0
+DTSTART:20270212T100000Z
+SUMMARY:Eingabefrist: Mandat d’actualisation de la stratégie de mobilit
+ é multimodale du PAV
+DESCRIPTION:Auftraggeber: Office cantonal des transports (Loyco SA)\nEingab
+ efrist: 12.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregister.ch/
+ de/auftrag/eec44514-2dbd-432b-a292-c6e80eafd3e5/\nAmtliche Publikation: ht
+ tps://www.simap.ch/de/project-detail/eec44514-2dbd-432b-a292-c6e80eafd3e5
+URL:https://auftragsregister.ch/de/auftrag/eec44514-2dbd-432b-a292-c6e80eaf
+ d3e5/
+LOCATION:Genève
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Mandat d’actualisation de la stratégie de mobi
+ lité multimodale du PAV
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
