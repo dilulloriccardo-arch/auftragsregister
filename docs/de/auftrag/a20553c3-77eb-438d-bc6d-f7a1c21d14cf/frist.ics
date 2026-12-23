@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a20553c3-77eb-438d-bc6d-f7a1c21d14cf-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270120T110000Z
+SUMMARY:Eingabefrist: Bauherrenvertretung und Bauherrenunterstützung für 
+ die SIA-Phase 21 mit Optionen
+DESCRIPTION:Auftraggeber: BERNMOBIL Städt. Verkehrsbetriebe Bern (SVB)\nEi
+ ngabefrist: 20.01.2027\, 12.00 Uhr\nIm Register: https://auftragsregister
+ .ch/de/auftrag/a20553c3-77eb-438d-bc6d-f7a1c21d14cf/\nAmtliche Publikation
+ : https://www.simap.ch/de/project-detail/a20553c3-77eb-438d-bc6d-f7a1c21d1
+ 4cf
+URL:https://auftragsregister.ch/de/auftrag/a20553c3-77eb-438d-bc6d-f7a1c21d
+ 14cf/
+LOCATION:Bern
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Bauherrenvertretung und Bauherrenunterstützung f
+ ür die SIA-Phase 21 mit Optionen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

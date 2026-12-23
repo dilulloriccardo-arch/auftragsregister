@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ab304db-6051-4c9f-b993-bb59dd8034d0-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Submission deadline: SAP-Beratung und SAP IT-Dienstleistungen
+DESCRIPTION:Public buyer: Basler Verkehrs-Betriebe (BVB)\nSubmission deadli
+ ne: 16 Feb 2027\, 12:00\nIn the register: https://auftragsregister.ch/en
+ /auftrag/4ab304db-6051-4c9f-b993-bb59dd8034d0/\nOfficial publication: http
+ s://www.simap.ch/en/project-detail/4ab304db-6051-4c9f-b993-bb59dd8034d0
+URL:https://auftragsregister.ch/en/auftrag/4ab304db-6051-4c9f-b993-bb59dd80
+ 34d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: SAP-Beratung und SAP IT-Dienstleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

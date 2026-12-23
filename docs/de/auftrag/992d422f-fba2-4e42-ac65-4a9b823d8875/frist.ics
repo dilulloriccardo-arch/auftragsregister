@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:992d422f-fba2-4e42-ac65-4a9b823d8875-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270203T100000Z
+SUMMARY:Eingabefrist: Boulevard Georges-Favon (2404) entretien des enrobés
+  bitumineux
+DESCRIPTION:Auftraggeber: Unité soumissions - Département de l'aménageme
+ nt\, des constructions et de la mobilité (DACM) de la Ville de Genève\nE
+ ingabefrist: 03.02.2027\, 11.00 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/992d422f-fba2-4e42-ac65-4a9b823d8875/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/992d422f-fba2-4e42-ac65-4a9b823d
+ 8875
+URL:https://auftragsregister.ch/de/auftrag/992d422f-fba2-4e42-ac65-4a9b823d
+ 8875/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Boulevard Georges-Favon (2404) entretien des enro
+ bés bitumineux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

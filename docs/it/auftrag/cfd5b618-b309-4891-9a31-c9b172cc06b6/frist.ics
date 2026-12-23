@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfd5b618-b309-4891-9a31-c9b172cc06b6-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270226T110000Z
+SUMMARY:Scadenza: ARA Laufäcker Neubau Faulung Faulturmrührwerke
+DESCRIPTION:Ente pubblico: Abwasserverband Region Baden Wettingen\nScadenza
+ : 26.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag
+ /cfd5b618-b309-4891-9a31-c9b172cc06b6/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/cfd5b618-b309-4891-9a31-c9b172cc06b6
+URL:https://auftragsregister.ch/it/auftrag/cfd5b618-b309-4891-9a31-c9b172cc
+ 06b6/
+LOCATION:Turgi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: ARA Laufäcker Neubau Faulung Faulturmrührwerke
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e69d25bc-ba8c-4c58-82fb-1d78ef8e2f37-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Submission deadline: Gare des Eaux-Vives (2387TI) sols sportifs
+DESCRIPTION:Public buyer: Unité soumissions - Département de l'aménageme
+ nt\, des constructions et de la mobilité (DACM) de la Ville de Genève\nS
+ ubmission deadline: 10 Feb 2027\, 11:00\nIn the register: https://auftra
+ gsregister.ch/en/auftrag/e69d25bc-ba8c-4c58-82fb-1d78ef8e2f37/\nOfficial p
+ ublication: https://www.simap.ch/en/project-detail/e69d25bc-ba8c-4c58-82fb
+ -1d78ef8e2f37
+URL:https://auftragsregister.ch/en/auftrag/e69d25bc-ba8c-4c58-82fb-1d78ef8e
+ 2f37/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Gare des Eaux-Vives (2387TI) sols sportifs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

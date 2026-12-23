@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68df2758-6cfb-47da-b0b1-e1335beee7e9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Scadenza: Beschaffung von Windows Notebooks und Monitoren sowie Zub
+ ehör
+DESCRIPTION:Ente pubblico: commIT\nScadenza: 08.02.2027\, 23:59\nNel regist
+ ro: https://auftragsregister.ch/it/auftrag/68df2758-6cfb-47da-b0b1-e1335be
+ ee7e9/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/68
+ df2758-6cfb-47da-b0b1-e1335beee7e9
+URL:https://auftragsregister.ch/it/auftrag/68df2758-6cfb-47da-b0b1-e1335bee
+ e7e9/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Beschaffung von Windows Notebooks und Monitoren sowie
+  Zubehör
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33ab2dde-4859-47c0-9821-a9be183f2fe7-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Scadenza: TDI Ersatzautoklaven
+DESCRIPTION:Ente pubblico: Universität Zürich Assetmanagement\nScadenza: 
+ 01.02.2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/3
+ 3ab2dde-4859-47c0-9821-a9be183f2fe7/\nPubblicazione ufficiale: https://www
+ .simap.ch/it/project-detail/33ab2dde-4859-47c0-9821-a9be183f2fe7
+URL:https://auftragsregister.ch/it/auftrag/33ab2dde-4859-47c0-9821-a9be183f
+ 2fe7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: TDI Ersatzautoklaven
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe92e36f-29f2-4ef6-abba-3637a22a607f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T225500Z
+SUMMARY:Délai de remise : Containeranlage – 22 × 20'-Raumcontainer
+DESCRIPTION:Acheteur public : Gemeinde Uetendorf\nDélai de remise : 27
+ .01.2027\, 23 h 55\nDans le registre : https://auftragsregister.ch/f
+ r/auftrag/fe92e36f-29f2-4ef6-abba-3637a22a607f/\nPublication officielle 
+ : https://www.simap.ch/fr/project-detail/fe92e36f-29f2-4ef6-abba-3637a22a6
+ 07f
+URL:https://auftragsregister.ch/fr/auftrag/fe92e36f-29f2-4ef6-abba-3637a22a
+ 607f/
+LOCATION:Uetendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Containeranlage – 22 × 20'-Raumcontaine
+ r
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

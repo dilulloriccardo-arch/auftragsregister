@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dabc09de-8a74-4dbf-a885-2ccca18aeef9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T150000Z
+SUMMARY:Délai de remise : Microsoft Enterprise Agreement Licenses Renewa
+ l
+DESCRIPTION:Acheteur public : Psychiatrie St.Gallen\nDélai de remise :
+  27.01.2027\, 16 h 00\nDans le registre : https://auftragsregister.c
+ h/fr/auftrag/dabc09de-8a74-4dbf-a885-2ccca18aeef9/\nPublication officielle
+  : https://www.simap.ch/fr/project-detail/dabc09de-8a74-4dbf-a885-2ccca1
+ 8aeef9
+URL:https://auftragsregister.ch/fr/auftrag/dabc09de-8a74-4dbf-a885-2ccca18a
+ eef9/
+LOCATION:St. Gallen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Microsoft Enterprise Agreement Licenses Re
+ newal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

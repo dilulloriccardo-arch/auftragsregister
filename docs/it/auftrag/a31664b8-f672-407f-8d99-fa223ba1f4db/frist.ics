@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a31664b8-f672-407f-8d99-fa223ba1f4db-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Scadenza: Erweiterung Schule Champagne - BKP 273.5 Äussere Schrein
+ erarbeiten
+DESCRIPTION:Ente pubblico: Stadt Biel\, Abteilung Hochbau\nScadenza: 12.02.
+ 2027\nNel registro: https://auftragsregister.ch/it/auftrag/a31664b8-f672-4
+ 07f-8d99-fa223ba1f4db/\nPubblicazione ufficiale: https://www.simap.ch/it/p
+ roject-detail/a31664b8-f672-407f-8d99-fa223ba1f4db
+URL:https://auftragsregister.ch/it/auftrag/a31664b8-f672-407f-8d99-fa223ba1
+ f4db/
+LOCATION:Biel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erweiterung Schule Champagne - BKP 273.5 Äussere Sch
+ reinerarbeiten
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

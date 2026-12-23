@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfd5b618-b309-4891-9a31-c9b172cc06b6-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270226T110000Z
+SUMMARY:Délai de remise : STEP de Laufäcker – Nouvelle installation d
+ e digestion des boues : Agitateurs pour digesteurs
+DESCRIPTION:Acheteur public : Abwasserverband Region Baden Wettingen\nDé
+ lai de remise : 26.02.2027\, 12 h 00\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/cfd5b618-b309-4891-9a31-c9b172cc06b6/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/cfd5b618-b309
+ -4891-9a31-c9b172cc06b6
+URL:https://auftragsregister.ch/fr/auftrag/cfd5b618-b309-4891-9a31-c9b172cc
+ 06b6/
+LOCATION:Turgi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : STEP de Laufäcker – Nouvelle installati
+ on de digestion des boues : Agitateurs pour digesteurs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

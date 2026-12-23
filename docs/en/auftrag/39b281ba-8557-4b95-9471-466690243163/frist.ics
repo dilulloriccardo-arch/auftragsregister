@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39b281ba-8557-4b95-9471-466690243163-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270205T160000Z
+SUMMARY:Submission deadline: St-Gingolph - Assainissement RC du Village (RC
+  H21BO)
+DESCRIPTION:Public buyer: Commune de St-Gingolph\nSubmission deadline: 5 F
+ eb 2027\, 17:00\nIn the register: https://auftragsregister.ch/en/auftrag/
+ 39b281ba-8557-4b95-9471-466690243163/\nOfficial publication: https://www.s
+ imap.ch/en/project-detail/39b281ba-8557-4b95-9471-466690243163
+URL:https://auftragsregister.ch/en/auftrag/39b281ba-8557-4b95-9471-46669024
+ 3163/
+LOCATION:St-Gingolph
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: St-Gingolph - Assainissement RC du Village
+  (RC H21BO)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

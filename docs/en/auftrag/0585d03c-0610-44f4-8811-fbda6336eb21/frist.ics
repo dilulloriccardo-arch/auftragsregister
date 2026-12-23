@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0585d03c-0610-44f4-8811-fbda6336eb21-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T150000Z
+SUMMARY:Submission deadline: Red Hat Academic Reseller 2027
+DESCRIPTION:Public buyer: ETH Zürich - IT-Beschaffung / Abt. Procurement S
+ ervices VPIN\nSubmission deadline: 2 Feb 2027\, 16:00\nIn the register: 
+ https://auftragsregister.ch/en/auftrag/0585d03c-0610-44f4-8811-fbda6336eb2
+ 1/\nOfficial publication: https://www.simap.ch/en/project-detail/0585d03c-
+ 0610-44f4-8811-fbda6336eb21
+URL:https://auftragsregister.ch/en/auftrag/0585d03c-0610-44f4-8811-fbda6336
+ eb21/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Red Hat Academic Reseller 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53fcd3e8-4847-4271-ba41-37b030c3a762-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T220000Z
+SUMMARY:Délai de remise : Cazis HWS Kettbach Et. 1 mit Werkleitungen\, B
+ aumeister- /Belagsarbeiten
+DESCRIPTION:Acheteur public : Politische Gemeinde Cazis\nDélai de remise
+  : 01.02.2027\, 23 h 00\nDans le registre : https://auftragsregist
+ er.ch/fr/auftrag/53fcd3e8-4847-4271-ba41-37b030c3a762/\nPublication offici
+ elle : https://www.simap.ch/fr/project-detail/53fcd3e8-4847-4271-ba41-37
+ b030c3a762
+URL:https://auftragsregister.ch/fr/auftrag/53fcd3e8-4847-4271-ba41-37b030c3
+ a762/
+LOCATION:Cazis
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Cazis HWS Kettbach Et. 1 mit Werkleitungen
+ \, Baumeister- /Belagsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

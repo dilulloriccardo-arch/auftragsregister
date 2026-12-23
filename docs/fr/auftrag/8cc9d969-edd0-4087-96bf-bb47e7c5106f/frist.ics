@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cc9d969-edd0-4087-96bf-bb47e7c5106f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Délai de remise : Gare des Eaux-Vives (2386TI) équipements spor
+ tifs
+DESCRIPTION:Acheteur public : Unité soumissions - Département de l'amé
+ nagement\, des constructions et de la mobilité (DACM) de la Ville de Gen
+ ève\nDélai de remise : 10.02.2027\, 11 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/8cc9d969-edd0-4087-96bf-bb47e7c5106
+ f/\nPublication officielle : https://www.simap.ch/fr/project-detail/8cc9
+ d969-edd0-4087-96bf-bb47e7c5106f
+URL:https://auftragsregister.ch/fr/auftrag/8cc9d969-edd0-4087-96bf-bb47e7c5
+ 106f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gare des Eaux-Vives (2386TI) équipements 
+ sportifs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

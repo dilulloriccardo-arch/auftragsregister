@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb217e14-9fd2-47c5-8a18-dbf48fddbb37-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270125T150000Z
+SUMMARY:Submission deadline: EDFR II: Site Bellechasse\, seconde étape de 
+ planification pénitentiaire
+DESCRIPTION:Public buyer: Etat de Fribourg\, Service des bâtiments\nSubmis
+ sion deadline: 25 Jan 2027\, 16:00\nIn the register: https://auftragsreg
+ ister.ch/en/auftrag/cb217e14-9fd2-47c5-8a18-dbf48fddbb37/\nOfficial public
+ ation: https://www.simap.ch/en/project-detail/cb217e14-9fd2-47c5-8a18-dbf4
+ 8fddbb37
+URL:https://auftragsregister.ch/en/auftrag/cb217e14-9fd2-47c5-8a18-dbf48fdd
+ bb37/
+LOCATION:Sugiez
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: EDFR II: Site Bellechasse\, seconde étape
+  de planification pénitentiaire
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

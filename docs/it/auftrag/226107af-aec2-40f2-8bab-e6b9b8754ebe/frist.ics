@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:226107af-aec2-40f2-8bab-e6b9b8754ebe-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T140000Z
+SUMMARY:Scadenza: Pratteln\, Sekundarschule Fröschmatt\, Erneuerung Schula
+ nlage / Unterlagsboden
+DESCRIPTION:Ente pubblico: Zentrale Beschaffungsstelle Kanton Basel-Landsch
+ aft\nScadenza: 10.02.2027\, 15:00\nNel registro: https://auftragsregister.
+ ch/it/auftrag/226107af-aec2-40f2-8bab-e6b9b8754ebe/\nPubblicazione ufficia
+ le: https://www.simap.ch/it/project-detail/226107af-aec2-40f2-8bab-e6b9b87
+ 54ebe
+URL:https://auftragsregister.ch/it/auftrag/226107af-aec2-40f2-8bab-e6b9b875
+ 4ebe/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Pratteln\, Sekundarschule Fröschmatt\, Erneuerung Sc
+ hulanlage / Unterlagsboden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

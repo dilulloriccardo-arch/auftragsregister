@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d0333e1-9cf8-43b0-9ce7-f420af8a861c-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Scadenza: Erneuerung und Erweiterung der Dell Technologies ECS/Obje
+ ctScale-Plattform
+DESCRIPTION:Ente pubblico: Energie Service Biel/Bienne (ESB)\nScadenza: 02.
+ 02.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/4d03
+ 33e1-9cf8-43b0-9ce7-f420af8a861c/\nPubblicazione ufficiale: https://www.si
+ map.ch/it/project-detail/4d0333e1-9cf8-43b0-9ce7-f420af8a861c
+URL:https://auftragsregister.ch/it/auftrag/4d0333e1-9cf8-43b0-9ce7-f420af8a
+ 861c/
+LOCATION:Biel/Bienne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Erneuerung und Erweiterung der Dell Technologies ECS/
+ ObjectScale-Plattform
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33ab2dde-4859-47c0-9821-a9be183f2fe7-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Délai de remise : TDI Ersatzautoklaven
+DESCRIPTION:Acheteur public : Universität Zürich Assetmanagement\nDéla
+ i de remise : 01.02.2027\, 12 h 00\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/33ab2dde-4859-47c0-9821-a9be183f2fe7/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/33ab2dde-4859-4
+ 7c0-9821-a9be183f2fe7
+URL:https://auftragsregister.ch/fr/auftrag/33ab2dde-4859-47c0-9821-a9be183f
+ 2fe7/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : TDI Ersatzautoklaven
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

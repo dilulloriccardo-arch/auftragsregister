@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4027b79-d6ef-4a6a-8a53-d3be417cd733-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270212T140000Z
+SUMMARY:Submission deadline: Pratteln\, Sekundarschule Fröschmatt\, Erneue
+ rung Schulanlage / Wandtafeln
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 12 Feb 2027\, 15:00\nIn the register: https://a
+ uftragsregister.ch/en/auftrag/d4027b79-d6ef-4a6a-8a53-d3be417cd733/\nOffic
+ ial publication: https://www.simap.ch/en/project-detail/d4027b79-d6ef-4a6a
+ -8a53-d3be417cd733
+URL:https://auftragsregister.ch/en/auftrag/d4027b79-d6ef-4a6a-8a53-d3be417c
+ d733/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Pratteln\, Sekundarschule Fröschmatt\, Er
+ neuerung Schulanlage / Wandtafeln
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

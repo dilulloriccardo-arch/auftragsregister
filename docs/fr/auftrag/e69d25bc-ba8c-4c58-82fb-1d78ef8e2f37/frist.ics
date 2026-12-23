@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e69d25bc-ba8c-4c58-82fb-1d78ef8e2f37-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T100000Z
+SUMMARY:Délai de remise : Gare des Eaux-Vives (2387TI) sols sportifs
+DESCRIPTION:Acheteur public : Unité soumissions - Département de l'amé
+ nagement\, des constructions et de la mobilité (DACM) de la Ville de Gen
+ ève\nDélai de remise : 10.02.2027\, 11 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/e69d25bc-ba8c-4c58-82fb-1d78ef8e2f3
+ 7/\nPublication officielle : https://www.simap.ch/fr/project-detail/e69d
+ 25bc-ba8c-4c58-82fb-1d78ef8e2f37
+URL:https://auftragsregister.ch/fr/auftrag/e69d25bc-ba8c-4c58-82fb-1d78ef8e
+ 2f37/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Gare des Eaux-Vives (2387TI) sols sportifs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

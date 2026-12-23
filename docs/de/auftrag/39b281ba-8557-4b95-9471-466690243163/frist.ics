@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39b281ba-8557-4b95-9471-466690243163-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270205T160000Z
+SUMMARY:Eingabefrist: St-Gingolph - Assainissement RC du Village (RC H21BO)
+DESCRIPTION:Auftraggeber: Commune de St-Gingolph\nEingabefrist: 05.02.2027\
+ , 17.00 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/39b281ba
+ -8557-4b95-9471-466690243163/\nAmtliche Publikation: https://www.simap.ch/
+ de/project-detail/39b281ba-8557-4b95-9471-466690243163
+URL:https://auftragsregister.ch/de/auftrag/39b281ba-8557-4b95-9471-46669024
+ 3163/
+LOCATION:St-Gingolph
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: St-Gingolph - Assainissement RC du Village (RC H2
+ 1BO)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

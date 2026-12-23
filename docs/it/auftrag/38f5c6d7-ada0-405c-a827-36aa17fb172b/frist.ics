@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38f5c6d7-ada0-405c-a827-36aa17fb172b-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Scadenza: Vens/Trappistes - Génie civil
+DESCRIPTION:Ente pubblico: ALTIS Groupe SA\nScadenza: 09.02.2027\, 17:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/38f5c6d7-ada0-405c-a82
+ 7-36aa17fb172b/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/38f5c6d7-ada0-405c-a827-36aa17fb172b
+URL:https://auftragsregister.ch/it/auftrag/38f5c6d7-ada0-405c-a827-36aa17fb
+ 172b/
+LOCATION:Vens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Vens/Trappistes - Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

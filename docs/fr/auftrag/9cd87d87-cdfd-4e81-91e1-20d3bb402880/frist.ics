@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cd87d87-cdfd-4e81-91e1-20d3bb402880-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Délai de remise : Revitalisierung Muota\, Abschnitt Kraftwerk Br
+ unnen\, Los 1
+DESCRIPTION:Acheteur public : ebs Energie AG\nDélai de remise : 19.02.
+ 2027\, 16 h 00\nDans le registre : https://auftragsregister.ch/fr/au
+ ftrag/9cd87d87-cdfd-4e81-91e1-20d3bb402880/\nPublication officielle : ht
+ tps://www.simap.ch/fr/project-detail/9cd87d87-cdfd-4e81-91e1-20d3bb402880
+URL:https://auftragsregister.ch/fr/auftrag/9cd87d87-cdfd-4e81-91e1-20d3bb40
+ 2880/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Revitalisierung Muota\, Abschnitt Kraftwer
+ k Brunnen\, Los 1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

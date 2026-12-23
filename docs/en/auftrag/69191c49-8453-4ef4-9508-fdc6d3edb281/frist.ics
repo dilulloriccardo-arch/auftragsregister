@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69191c49-8453-4ef4-9508-fdc6d3edb281-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270205T100000Z
+SUMMARY:Submission deadline: Rénovation du centre scolaire municipal de Ma
+ nno - Installations de chauffage\, de climatisation et sanitaires
+DESCRIPTION:Public buyer: Comune di Manno\nSubmission deadline: 5 Feb 202
+ 7\, 11:00\nIn the register: https://auftragsregister.ch/en/auftrag/69191c4
+ 9-8453-4ef4-9508-fdc6d3edb281/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/69191c49-8453-4ef4-9508-fdc6d3edb281
+URL:https://auftragsregister.ch/en/auftrag/69191c49-8453-4ef4-9508-fdc6d3ed
+ b281/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Rénovation du centre scolaire municipal d
+ e Manno - Installations de chauffage\, de climatisation et sanitaires
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

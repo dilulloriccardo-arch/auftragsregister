@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d0333e1-9cf8-43b0-9ce7-f420af8a861c-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Submission deadline: Erneuerung und Erweiterung der Dell Technologi
+ es ECS/ObjectScale-Plattform
+DESCRIPTION:Public buyer: Energie Service Biel/Bienne (ESB)\nSubmission dea
+ dline: 2 Feb 2027\, 23:59\nIn the register: https://auftragsregister.ch/
+ en/auftrag/4d0333e1-9cf8-43b0-9ce7-f420af8a861c/\nOfficial publication: ht
+ tps://www.simap.ch/en/project-detail/4d0333e1-9cf8-43b0-9ce7-f420af8a861c
+URL:https://auftragsregister.ch/en/auftrag/4d0333e1-9cf8-43b0-9ce7-f420af8a
+ 861c/
+LOCATION:Biel/Bienne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Erneuerung und Erweiterung der Dell Techno
+ logies ECS/ObjectScale-Plattform
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

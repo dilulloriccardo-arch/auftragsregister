@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64cfd946-55fb-4c24-a4b7-5febdf295fb6-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T140000Z
+SUMMARY:Eingabefrist: Pratteln\, Sekundarschule Fröschmatt\, Erneuerung Sc
+ hulanlage / Keramische Plattenarbeiten
+DESCRIPTION:Auftraggeber: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nEingabefrist: 10.02.2027\, 15.00 Uhr\nIm Register: https://auftragsre
+ gister.ch/de/auftrag/64cfd946-55fb-4c24-a4b7-5febdf295fb6/\nAmtliche Publi
+ kation: https://www.simap.ch/de/project-detail/64cfd946-55fb-4c24-a4b7-5fe
+ bdf295fb6
+URL:https://auftragsregister.ch/de/auftrag/64cfd946-55fb-4c24-a4b7-5febdf29
+ 5fb6/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Pratteln\, Sekundarschule Fröschmatt\, Erneuerun
+ g Schulanlage / Keramische Plattenarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

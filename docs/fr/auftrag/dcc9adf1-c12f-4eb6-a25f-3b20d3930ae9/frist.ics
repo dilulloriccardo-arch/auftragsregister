@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dcc9adf1-c12f-4eb6-a25f-3b20d3930ae9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Délai de remise : (b26042-7) Posieux\, AGROSCOPE\, AD\, Rénovat
+ ion du bâtiment administratif et de recherche / CFC 401\, 411.4\, 451.2
+DESCRIPTION:Acheteur public : Bundesamt für Bauten und Logistik BBL\nDé
+ lai de remise : 15.02.2027\, 23 h 59\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/dcc9adf1-c12f-4eb6-a25f-3b20d3930ae9/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/dcc9adf1-c12f
+ -4eb6-a25f-3b20d3930ae9
+URL:https://auftragsregister.ch/fr/auftrag/dcc9adf1-c12f-4eb6-a25f-3b20d393
+ 0ae9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : (b26042-7) Posieux\, AGROSCOPE\, AD\, Rén
+ ovation du bâtiment administratif et de recherche / CFC 401\, 411.4\, 451
+ .2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96030865-e39e-4257-8468-4dd60b123d1f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270201T110000Z
+SUMMARY:Scadenza: Elektroinstallationen\, Umbau Kantonsspital Liestal
+DESCRIPTION:Ente pubblico: Kantonsspital Baselland\nScadenza: 01.02.2027\, 
+ 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/96030865-e39e-
+ 4257-8468-4dd60b123d1f/\nPubblicazione ufficiale: https://www.simap.ch/it/
+ project-detail/96030865-e39e-4257-8468-4dd60b123d1f
+URL:https://auftragsregister.ch/it/auftrag/96030865-e39e-4257-8468-4dd60b12
+ 3d1f/
+LOCATION:Liestal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Elektroinstallationen\, Umbau Kantonsspital Liestal
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68df2758-6cfb-47da-b0b1-e1335beee7e9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Submission deadline: Procurement of Windows laptops and monitors as
+  well as accessories
+DESCRIPTION:Public buyer: commIT\nSubmission deadline: 8 Feb 2027\, 23:59
+ \nIn the register: https://auftragsregister.ch/en/auftrag/68df2758-6cfb-47
+ da-b0b1-e1335beee7e9/\nOfficial publication: https://www.simap.ch/en/proje
+ ct-detail/68df2758-6cfb-47da-b0b1-e1335beee7e9
+URL:https://auftragsregister.ch/en/auftrag/68df2758-6cfb-47da-b0b1-e1335bee
+ e7e9/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Procurement of Windows laptops and monitor
+ s as well as accessories
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

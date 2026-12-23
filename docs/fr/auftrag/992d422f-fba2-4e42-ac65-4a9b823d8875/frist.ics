@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:992d422f-fba2-4e42-ac65-4a9b823d8875-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270203T100000Z
+SUMMARY:Délai de remise : Boulevard Georges-Favon (2404) entretien des e
+ nrobés bitumineux
+DESCRIPTION:Acheteur public : Unité soumissions - Département de l'amé
+ nagement\, des constructions et de la mobilité (DACM) de la Ville de Gen
+ ève\nDélai de remise : 03.02.2027\, 11 h 00\nDans le registre : 
+ https://auftragsregister.ch/fr/auftrag/992d422f-fba2-4e42-ac65-4a9b823d887
+ 5/\nPublication officielle : https://www.simap.ch/fr/project-detail/992d
+ 422f-fba2-4e42-ac65-4a9b823d8875
+URL:https://auftragsregister.ch/fr/auftrag/992d422f-fba2-4e42-ac65-4a9b823d
+ 8875/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Boulevard Georges-Favon (2404) entretien d
+ es enrobés bitumineux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

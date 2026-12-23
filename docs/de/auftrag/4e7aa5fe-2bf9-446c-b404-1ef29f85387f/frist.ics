@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e7aa5fe-2bf9-446c-b404-1ef29f85387f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Eingabefrist: Buswendeplatz Monstein
+DESCRIPTION:Auftraggeber: Gemeinde Davos\, Tiefbauamt\nEingabefrist: 22.01.
+ 2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/auftrag/4e7
+ aa5fe-2bf9-446c-b404-1ef29f85387f/\nAmtliche Publikation: https://www.sima
+ p.ch/de/project-detail/4e7aa5fe-2bf9-446c-b404-1ef29f85387f
+URL:https://auftragsregister.ch/de/auftrag/4e7aa5fe-2bf9-446c-b404-1ef29f85
+ 387f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Buswendeplatz Monstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

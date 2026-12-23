@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dcc9adf1-c12f-4eb6-a25f-3b20d3930ae9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Submission deadline: (b26042-7) Posieux\, AGROSCOPE\, AD\, Sanierun
+ g des Forschungs- und Verwaltungsgebäudes / BKP 401\, 411.4\, 451.2
+DESCRIPTION:Public buyer: Bundesamt für Bauten und Logistik BBL\nSubmissio
+ n deadline: 15 Feb 2027\, 23:59\nIn the register: https://auftragsregist
+ er.ch/en/auftrag/dcc9adf1-c12f-4eb6-a25f-3b20d3930ae9/\nOfficial publicati
+ on: https://www.simap.ch/en/project-detail/dcc9adf1-c12f-4eb6-a25f-3b20d39
+ 30ae9
+URL:https://auftragsregister.ch/en/auftrag/dcc9adf1-c12f-4eb6-a25f-3b20d393
+ 0ae9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: (b26042-7) Posieux\, AGROSCOPE\, AD\, Sani
+ erung des Forschungs- und Verwaltungsgebäudes / BKP 401\, 411.4\, 451.2
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

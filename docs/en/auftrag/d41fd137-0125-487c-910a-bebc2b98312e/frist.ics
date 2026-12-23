@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d41fd137-0125-487c-910a-bebc2b98312e-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Submission deadline: Erweiterung Schule Champagne - BKP 905.2 Musik
+ anlage
+DESCRIPTION:Public buyer: Stadt Biel\, Abteilung Hochbau\nSubmission deadli
+ ne: 12 Feb 2027\nIn the register: https://auftragsregister.ch/en/auftrag
+ /d41fd137-0125-487c-910a-bebc2b98312e/\nOfficial publication: https://www.
+ simap.ch/en/project-detail/d41fd137-0125-487c-910a-bebc2b98312e
+URL:https://auftragsregister.ch/en/auftrag/d41fd137-0125-487c-910a-bebc2b98
+ 312e/
+LOCATION:Biel
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Erweiterung Schule Champagne - BKP 905.2 M
+ usikanlage
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

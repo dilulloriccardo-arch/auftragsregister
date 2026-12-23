@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:83b460db-62f4-447b-be7e-43f8243e2fbb-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Scadenza: (b26042-9) Posieux\, AGROSCOPE\, AD\, Sanierung des Forsc
+ hungs- und Verwaltungsgebäudes / BKP 231
+DESCRIPTION:Ente pubblico: Bundesamt für Bauten und Logistik BBL\nScadenza
+ : 15.02.2027\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag
+ /83b460db-62f4-447b-be7e-43f8243e2fbb/\nPubblicazione ufficiale: https://w
+ ww.simap.ch/it/project-detail/83b460db-62f4-447b-be7e-43f8243e2fbb
+URL:https://auftragsregister.ch/it/auftrag/83b460db-62f4-447b-be7e-43f8243e
+ 2fbb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: (b26042-9) Posieux\, AGROSCOPE\, AD\, Sanierung des F
+ orschungs- und Verwaltungsgebäudes / BKP 231
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

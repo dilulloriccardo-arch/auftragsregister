@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ab304db-6051-4c9f-b993-bb59dd8034d0-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Scadenza: SAP-Beratung und SAP IT-Dienstleistungen
+DESCRIPTION:Ente pubblico: Basler Verkehrs-Betriebe (BVB)\nScadenza: 16.02.
+ 2027\, 12:00\nNel registro: https://auftragsregister.ch/it/auftrag/4ab304d
+ b-6051-4c9f-b993-bb59dd8034d0/\nPubblicazione ufficiale: https://www.simap
+ .ch/it/project-detail/4ab304db-6051-4c9f-b993-bb59dd8034d0
+URL:https://auftragsregister.ch/it/auftrag/4ab304db-6051-4c9f-b993-bb59dd80
+ 34d0/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: SAP-Beratung und SAP IT-Dienstleistungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

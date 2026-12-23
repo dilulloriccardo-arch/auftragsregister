@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f02336d5-f80e-4495-bacd-7186a25432ad-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T100000Z
+SUMMARY:Eingabefrist: Ecole et salle de gym des Allières (2406) menuiserie
+  bois
+DESCRIPTION:Auftraggeber: Unité soumissions - Département de l'aménageme
+ nt\, des constructions et de la mobilité (DACM) de la Ville de Genève\nE
+ ingabefrist: 27.01.2027\, 11.00 Uhr\nIm Register: https://auftragsregiste
+ r.ch/de/auftrag/f02336d5-f80e-4495-bacd-7186a25432ad/\nAmtliche Publikatio
+ n: https://www.simap.ch/de/project-detail/f02336d5-f80e-4495-bacd-7186a254
+ 32ad
+URL:https://auftragsregister.ch/de/auftrag/f02336d5-f80e-4495-bacd-7186a254
+ 32ad/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ecole et salle de gym des Allières (2406) menuis
+ erie bois
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

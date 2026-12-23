@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ee950c7-f4b4-4154-9fb6-9ca78056376e-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T140000Z
+SUMMARY:Délai de remise : Pratteln\, école secondaire Fröschmatt\, ré
+ novation du complexe scolaire / revêtements de plafond
+DESCRIPTION:Acheteur public : Zentrale Beschaffungsstelle Kanton Basel-La
+ ndschaft\nDélai de remise : 10.02.2027\, 15 h 00\nDans le registre
+  : https://auftragsregister.ch/fr/auftrag/3ee950c7-f4b4-4154-9fb6-9ca780
+ 56376e/\nPublication officielle : https://www.simap.ch/fr/project-detail
+ /3ee950c7-f4b4-4154-9fb6-9ca78056376e
+URL:https://auftragsregister.ch/fr/auftrag/3ee950c7-f4b4-4154-9fb6-9ca78056
+ 376e/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Pratteln\, école secondaire Fröschmatt\,
+  rénovation du complexe scolaire / revêtements de plafond
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

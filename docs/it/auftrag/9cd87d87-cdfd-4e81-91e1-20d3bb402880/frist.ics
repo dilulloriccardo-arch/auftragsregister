@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cd87d87-cdfd-4e81-91e1-20d3bb402880-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Scadenza: Revitalisierung Muota\, Abschnitt Kraftwerk Brunnen\, Los
+  1
+DESCRIPTION:Ente pubblico: ebs Energie AG\nScadenza: 19.02.2027\, 16:00\nNe
+ l registro: https://auftragsregister.ch/it/auftrag/9cd87d87-cdfd-4e81-91e1
+ -20d3bb402880/\nPubblicazione ufficiale: https://www.simap.ch/it/project-d
+ etail/9cd87d87-cdfd-4e81-91e1-20d3bb402880
+URL:https://auftragsregister.ch/it/auftrag/9cd87d87-cdfd-4e81-91e1-20d3bb40
+ 2880/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Revitalisierung Muota\, Abschnitt Kraftwerk Brunnen\,
+  Los 1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69191c49-8453-4ef4-9508-fdc6d3edb281-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270205T100000Z
+SUMMARY:Scadenza: Risanamento centro scolastico comunale Manno - Impianti d
+ i riscaldamento\, raffreddamento e sanitario
+DESCRIPTION:Ente pubblico: Comune di Manno\nScadenza: 05.02.2027\, 11:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/69191c49-8453-4ef4-950
+ 8-fdc6d3edb281/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/69191c49-8453-4ef4-9508-fdc6d3edb281
+URL:https://auftragsregister.ch/it/auftrag/69191c49-8453-4ef4-9508-fdc6d3ed
+ b281/
+LOCATION:Manno
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Risanamento centro scolastico comunale Manno - Impian
+ ti di riscaldamento\, raffreddamento e sanitario
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

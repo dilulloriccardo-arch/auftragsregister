@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cd87d87-cdfd-4e81-91e1-20d3bb402880-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270219T150000Z
+SUMMARY:Submission deadline: Muota River Restoration\, Brunnen Hydropower P
+ lant Section\, Lot 1
+DESCRIPTION:Public buyer: ebs Energie AG\nSubmission deadline: 19 Feb 202
+ 7\, 16:00\nIn the register: https://auftragsregister.ch/en/auftrag/9cd87d8
+ 7-cdfd-4e81-91e1-20d3bb402880/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/9cd87d87-cdfd-4e81-91e1-20d3bb402880
+URL:https://auftragsregister.ch/en/auftrag/9cd87d87-cdfd-4e81-91e1-20d3bb40
+ 2880/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Muota River Restoration\, Brunnen Hydropow
+ er Plant Section\, Lot 1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

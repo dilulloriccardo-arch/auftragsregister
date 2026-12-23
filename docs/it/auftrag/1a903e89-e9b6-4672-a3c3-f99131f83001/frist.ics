@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1a903e89-e9b6-4672-a3c3-f99131f83001-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270126T160000Z
+SUMMARY:Scadenza: Sanierung Primarschulhaus Wiedlisbach - BKP 214.0 Montage
+ bau in Holz
+DESCRIPTION:Ente pubblico: Gemeinde Wiedlisbach (Müller + Partner dipl. Ar
+ chitekten HTL/STV AG)\nScadenza: 26.01.2027\, 17:00\nNel registro: https:/
+ /auftragsregister.ch/it/auftrag/1a903e89-e9b6-4672-a3c3-f99131f83001/\nPub
+ blicazione ufficiale: https://www.simap.ch/it/project-detail/1a903e89-e9b6
+ -4672-a3c3-f99131f83001
+URL:https://auftragsregister.ch/it/auftrag/1a903e89-e9b6-4672-a3c3-f99131f8
+ 3001/
+LOCATION:Wiedlisbach
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Sanierung Primarschulhaus Wiedlisbach - BKP 214.0 Mon
+ tagebau in Holz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

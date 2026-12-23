@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38f5c6d7-ada0-405c-a827-36aa17fb172b-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Submission deadline: Vens/Trappistes - Génie civil
+DESCRIPTION:Public buyer: ALTIS Groupe SA\nSubmission deadline: 9 Feb 202
+ 7\, 17:00\nIn the register: https://auftragsregister.ch/en/auftrag/38f5c6d
+ 7-ada0-405c-a827-36aa17fb172b/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/38f5c6d7-ada0-405c-a827-36aa17fb172b
+URL:https://auftragsregister.ch/en/auftrag/38f5c6d7-ada0-405c-a827-36aa17fb
+ 172b/
+LOCATION:Vens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Vens/Trappistes - Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

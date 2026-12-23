@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe92e36f-29f2-4ef6-abba-3637a22a607f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270127T225500Z
+SUMMARY:Submission deadline: Containeranlage – 22 × 20'-Raumcontainer
+DESCRIPTION:Public buyer: Gemeinde Uetendorf\nSubmission deadline: 27 Jan
+  2027\, 23:55\nIn the register: https://auftragsregister.ch/en/auftrag/fe
+ 92e36f-29f2-4ef6-abba-3637a22a607f/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/fe92e36f-29f2-4ef6-abba-3637a22a607f
+URL:https://auftragsregister.ch/en/auftrag/fe92e36f-29f2-4ef6-abba-3637a22a
+ 607f/
+LOCATION:Uetendorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Containeranlage – 22 × 20'-Raumcontaine
+ r
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

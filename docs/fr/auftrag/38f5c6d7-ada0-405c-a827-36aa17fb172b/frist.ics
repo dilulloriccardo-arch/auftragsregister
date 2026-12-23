@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38f5c6d7-ada0-405c-a827-36aa17fb172b-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270209T160000Z
+SUMMARY:Délai de remise : Vens/Trappistes - Génie civil
+DESCRIPTION:Acheteur public : ALTIS Groupe SA\nDélai de remise : 09.02
+ .2027\, 17 h 00\nDans le registre : https://auftragsregister.ch/fr/a
+ uftrag/38f5c6d7-ada0-405c-a827-36aa17fb172b/\nPublication officielle : h
+ ttps://www.simap.ch/fr/project-detail/38f5c6d7-ada0-405c-a827-36aa17fb172b
+URL:https://auftragsregister.ch/fr/auftrag/38f5c6d7-ada0-405c-a827-36aa17fb
+ 172b/
+LOCATION:Vens
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Vens/Trappistes - Génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

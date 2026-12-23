@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:83b460db-62f4-447b-be7e-43f8243e2fbb-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Eingabefrist: (b26042-9) Posieux\, AGROSCOPE\, AD\, Sanierung des F
+ orschungs- und Verwaltungsgebäudes / BKP 231
+DESCRIPTION:Auftraggeber: Bundesamt für Bauten und Logistik BBL\nEingabefr
+ ist: 15.02.2027\, 23.59 Uhr\nIm Register: https://auftragsregister.ch/de/
+ auftrag/83b460db-62f4-447b-be7e-43f8243e2fbb/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/83b460db-62f4-447b-be7e-43f8243e2fbb
+URL:https://auftragsregister.ch/de/auftrag/83b460db-62f4-447b-be7e-43f8243e
+ 2fbb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: (b26042-9) Posieux\, AGROSCOPE\, AD\, Sanierung d
+ es Forschungs- und Verwaltungsgebäudes / BKP 231
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e7aa5fe-2bf9-446c-b404-1ef29f85387f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Scadenza: Buswendeplatz Monstein
+DESCRIPTION:Ente pubblico: Gemeinde Davos\, Tiefbauamt\nScadenza: 22.01.202
+ 7\, 23:59\nNel registro: https://auftragsregister.ch/it/auftrag/4e7aa5fe-2
+ bf9-446c-b404-1ef29f85387f/\nPubblicazione ufficiale: https://www.simap.ch
+ /it/project-detail/4e7aa5fe-2bf9-446c-b404-1ef29f85387f
+URL:https://auftragsregister.ch/it/auftrag/4e7aa5fe-2bf9-446c-b404-1ef29f85
+ 387f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Buswendeplatz Monstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

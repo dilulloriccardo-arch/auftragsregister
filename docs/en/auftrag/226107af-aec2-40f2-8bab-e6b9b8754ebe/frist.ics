@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:226107af-aec2-40f2-8bab-e6b9b8754ebe-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270210T140000Z
+SUMMARY:Submission deadline: Pratteln\, Sekundarschule Fröschmatt\, Erneue
+ rung Schulanlage / Unterlagsboden
+DESCRIPTION:Public buyer: Zentrale Beschaffungsstelle Kanton Basel-Landscha
+ ft\nSubmission deadline: 10 Feb 2027\, 15:00\nIn the register: https://a
+ uftragsregister.ch/en/auftrag/226107af-aec2-40f2-8bab-e6b9b8754ebe/\nOffic
+ ial publication: https://www.simap.ch/en/project-detail/226107af-aec2-40f2
+ -8bab-e6b9b8754ebe
+URL:https://auftragsregister.ch/en/auftrag/226107af-aec2-40f2-8bab-e6b9b875
+ 4ebe/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Pratteln\, Sekundarschule Fröschmatt\, Er
+ neuerung Schulanlage / Unterlagsboden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

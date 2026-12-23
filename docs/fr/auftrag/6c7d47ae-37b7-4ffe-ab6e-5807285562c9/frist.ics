@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c7d47ae-37b7-4ffe-ab6e-5807285562c9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270211T130000Z
+SUMMARY:Délai de remise : HS-Betonmastinstandhaltung 50kV GOL-ING/MOR
+DESCRIPTION:Acheteur public : CKW AG\nDélai de remise : 11.02.2027\, 1
+ 4 h 00\nDans le registre : https://auftragsregister.ch/fr/auftrag/6c
+ 7d47ae-37b7-4ffe-ab6e-5807285562c9/\nPublication officielle : https://ww
+ w.simap.ch/fr/project-detail/6c7d47ae-37b7-4ffe-ab6e-5807285562c9
+URL:https://auftragsregister.ch/fr/auftrag/6c7d47ae-37b7-4ffe-ab6e-58072855
+ 62c9/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : HS-Betonmastinstandhaltung 50kV GOL-ING/MO
+ R
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

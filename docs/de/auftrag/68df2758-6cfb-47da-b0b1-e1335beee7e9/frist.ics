@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68df2758-6cfb-47da-b0b1-e1335beee7e9-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270208T225900Z
+SUMMARY:Eingabefrist: Beschaffung von Windows Notebooks und Monitoren sowie
+  Zubehör
+DESCRIPTION:Auftraggeber: commIT\nEingabefrist: 08.02.2027\, 23.59 Uhr\nIm
+  Register: https://auftragsregister.ch/de/auftrag/68df2758-6cfb-47da-b0b1-
+ e1335beee7e9/\nAmtliche Publikation: https://www.simap.ch/de/project-detai
+ l/68df2758-6cfb-47da-b0b1-e1335beee7e9
+URL:https://auftragsregister.ch/de/auftrag/68df2758-6cfb-47da-b0b1-e1335bee
+ e7e9/
+LOCATION:Aarau
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Beschaffung von Windows Notebooks und Monitoren s
+ owie Zubehör
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

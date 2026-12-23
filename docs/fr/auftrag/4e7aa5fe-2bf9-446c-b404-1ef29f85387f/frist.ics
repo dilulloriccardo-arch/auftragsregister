@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e7aa5fe-2bf9-446c-b404-1ef29f85387f-frist@auftragsregister.ch
+DTSTAMP:20261223T000000Z
+SEQUENCE:0
+DTSTART:20270122T225900Z
+SUMMARY:Délai de remise : Buswendeplatz Monstein
+DESCRIPTION:Acheteur public : Gemeinde Davos\, Tiefbauamt\nDélai de remi
+ se : 22.01.2027\, 23 h 59\nDans le registre : https://auftragsregi
+ ster.ch/fr/auftrag/4e7aa5fe-2bf9-446c-b404-1ef29f85387f/\nPublication offi
+ cielle : https://www.simap.ch/fr/project-detail/4e7aa5fe-2bf9-446c-b404-
+ 1ef29f85387f
+URL:https://auftragsregister.ch/fr/auftrag/4e7aa5fe-2bf9-446c-b404-1ef29f85
+ 387f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Buswendeplatz Monstein
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
