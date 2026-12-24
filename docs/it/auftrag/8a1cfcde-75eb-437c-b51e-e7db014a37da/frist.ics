@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a1cfcde-75eb-437c-b51e-e7db014a37da-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270129T100000Z
+SUMMARY:Scadenza: Langfurren- / Ackerstrasse. Tiefbauarbeiten
+DESCRIPTION:Ente pubblico: EFP AG\nScadenza: 29.01.2027\, 11:00\nNel regist
+ ro: https://auftragsregister.ch/it/auftrag/8a1cfcde-75eb-437c-b51e-e7db014
+ a37da/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/8a
+ 1cfcde-75eb-437c-b51e-e7db014a37da
+URL:https://auftragsregister.ch/it/auftrag/8a1cfcde-75eb-437c-b51e-e7db014a
+ 37da/
+LOCATION:Regensdorf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Langfurren- / Ackerstrasse. Tiefbauarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

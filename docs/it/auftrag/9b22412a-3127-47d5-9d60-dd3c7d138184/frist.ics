@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b22412a-3127-47d5-9d60-dd3c7d138184-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270202T110000Z
+SUMMARY:Scadenza: PBL Haus I BKP 214 Montagebau in Holz und Fassadenbekleid
+ ungen
+DESCRIPTION:Ente pubblico: Psychiatrie Baselland\nScadenza: 02.02.2027\, 12
+ :00\nNel registro: https://auftragsregister.ch/it/auftrag/9b22412a-3127-47
+ d5-9d60-dd3c7d138184/\nPubblicazione ufficiale: https://www.simap.ch/it/pr
+ oject-detail/9b22412a-3127-47d5-9d60-dd3c7d138184
+URL:https://auftragsregister.ch/it/auftrag/9b22412a-3127-47d5-9d60-dd3c7d13
+ 8184/
+LOCATION:Liestal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: PBL Haus I BKP 214 Montagebau in Holz und Fassadenbek
+ leidungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

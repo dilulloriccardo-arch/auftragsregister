@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38ee3f16-a988-4c6a-945d-81f9693e8b5f-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Scadenza: Assainissement et agrandissement de la caserne des pompie
+ rs d’Estavayer - CFC 213.5 Revêtements de façade
+DESCRIPTION:Ente pubblico: Commune d'Estavayer - Service des bâtiments ( O
+ CSA o charrière architectes SA)\nScadenza: 05.02.2027\, 12:00\nNel regist
+ ro: https://auftragsregister.ch/it/auftrag/38ee3f16-a988-4c6a-945d-81f9693
+ e8b5f/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/38
+ ee3f16-a988-4c6a-945d-81f9693e8b5f
+URL:https://auftragsregister.ch/it/auftrag/38ee3f16-a988-4c6a-945d-81f9693e
+ 8b5f/
+LOCATION:Estavayer-le-Lac
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Assainissement et agrandissement de la caserne des po
+ mpiers d’Estavayer - CFC 213.5 Revêtements de façade
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

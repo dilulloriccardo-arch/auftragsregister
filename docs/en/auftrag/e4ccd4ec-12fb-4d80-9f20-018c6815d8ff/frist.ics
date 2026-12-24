@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4ccd4ec-12fb-4d80-9f20-018c6815d8ff-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270202T090000Z
+SUMMARY:Submission deadline: Revitalisierung Beugenbach – Tiefbauarbeiten
+DESCRIPTION:Public buyer: Gemeinde Meilen\nSubmission deadline: 2 Feb 202
+ 7\, 10:00\nIn the register: https://auftragsregister.ch/en/auftrag/e4ccd4e
+ c-12fb-4d80-9f20-018c6815d8ff/\nOfficial publication: https://www.simap.ch
+ /en/project-detail/e4ccd4ec-12fb-4d80-9f20-018c6815d8ff
+URL:https://auftragsregister.ch/en/auftrag/e4ccd4ec-12fb-4d80-9f20-018c6815
+ d8ff/
+LOCATION:Meilen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Revitalisierung Beugenbach – Tiefbauarbe
+ iten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e0a8818-b8d5-4017-ab1b-ccf842d74b00-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270212T170000Z
+SUMMARY:Scadenza: 6109_Valbirse_Rue Clos Vélez
+DESCRIPTION:Ente pubblico: Commune de Valbirse / Services techniques\nScade
+ nza: 12.02.2027\, 18:00\nNel registro: https://auftragsregister.ch/it/auft
+ rag/5e0a8818-b8d5-4017-ab1b-ccf842d74b00/\nPubblicazione ufficiale: https:
+ //www.simap.ch/it/project-detail/5e0a8818-b8d5-4017-ab1b-ccf842d74b00
+URL:https://auftragsregister.ch/it/auftrag/5e0a8818-b8d5-4017-ab1b-ccf842d7
+ 4b00/
+LOCATION:Malleray
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: 6109_Valbirse_Rue Clos Vélez
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

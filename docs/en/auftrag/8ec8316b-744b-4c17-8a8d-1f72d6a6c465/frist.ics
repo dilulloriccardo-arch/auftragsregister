@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ec8316b-744b-4c17-8a8d-1f72d6a6c465-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Submission deadline: Neubau Plazza da sport Roseg\, Pontresina Baum
+ eisterarbeiten
+DESCRIPTION:Public buyer: Gemeinde Pontresina\nSubmission deadline: 29 Jan
+  2027\, 10:00\nIn the register: https://auftragsregister.ch/en/auftrag/8e
+ c8316b-744b-4c17-8a8d-1f72d6a6c465/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/8ec8316b-744b-4c17-8a8d-1f72d6a6c465
+URL:https://auftragsregister.ch/en/auftrag/8ec8316b-744b-4c17-8a8d-1f72d6a6
+ c465/
+LOCATION:Pontresina
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Neubau Plazza da sport Roseg\, Pontresina 
+ Baumeisterarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

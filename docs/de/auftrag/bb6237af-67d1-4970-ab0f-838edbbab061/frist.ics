@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb6237af-67d1-4970-ab0f-838edbbab061-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270205T110000Z
+SUMMARY:Eingabefrist: Assainissement et agrandissement de la caserne des po
+ mpiers d’Estavayer - CFC 224.1 Etanchéité
+DESCRIPTION:Auftraggeber: Commune d'Estavayer - Service des bâtiments ( OC
+ SA o charrière architectes SA)\nEingabefrist: 05.02.2027\, 12.00 Uhr\nIm
+  Register: https://auftragsregister.ch/de/auftrag/bb6237af-67d1-4970-ab0f-
+ 838edbbab061/\nAmtliche Publikation: https://www.simap.ch/de/project-detai
+ l/bb6237af-67d1-4970-ab0f-838edbbab061
+URL:https://auftragsregister.ch/de/auftrag/bb6237af-67d1-4970-ab0f-838edbba
+ b061/
+LOCATION:Estavayer-le-Lac
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Assainissement et agrandissement de la caserne de
+ s pompiers d’Estavayer - CFC 224.1 Etanchéité
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

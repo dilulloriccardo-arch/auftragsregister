@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:163f8b13-787c-4568-aa54-da8628ba4b0c-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270129T090000Z
+SUMMARY:Scadenza: Werkleitungen und Deckschichtersatz Mühlewiesenstrasse
+DESCRIPTION:Ente pubblico: Thurplus\nScadenza: 29.01.2027\, 10:00\nNel regi
+ stro: https://auftragsregister.ch/it/auftrag/163f8b13-787c-4568-aa54-da862
+ 8ba4b0c/\nPubblicazione ufficiale: https://www.simap.ch/it/project-detail/
+ 163f8b13-787c-4568-aa54-da8628ba4b0c
+URL:https://auftragsregister.ch/it/auftrag/163f8b13-787c-4568-aa54-da8628ba
+ 4b0c/
+LOCATION:Frauenfeld
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Werkleitungen und Deckschichtersatz Mühlewiesenstras
+ se
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

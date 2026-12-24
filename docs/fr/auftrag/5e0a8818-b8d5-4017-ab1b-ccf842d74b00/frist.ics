@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e0a8818-b8d5-4017-ab1b-ccf842d74b00-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270212T170000Z
+SUMMARY:Délai de remise : 6109_Valbirse_Rue Clos Vélez
+DESCRIPTION:Acheteur public : Commune de Valbirse / Services techniques\n
+ Délai de remise : 12.02.2027\, 18 h 00\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/5e0a8818-b8d5-4017-ab1b-ccf842d74b00/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/5e0a8818-b
+ 8d5-4017-ab1b-ccf842d74b00
+URL:https://auftragsregister.ch/fr/auftrag/5e0a8818-b8d5-4017-ab1b-ccf842d7
+ 4b00/
+LOCATION:Malleray
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : 6109_Valbirse_Rue Clos Vélez
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

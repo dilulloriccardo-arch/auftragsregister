@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f29c979-b3c3-45dd-8572-12df333e1e4f-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270214T225900Z
+SUMMARY:Eingabefrist: FTTH Walenstadt KOPA Ausbau 2027 "Inhouse"
+DESCRIPTION:Auftraggeber: Wasser- und Elektrizitätswerk Walenstadt (Axians
+  Schweiz AG)\nEingabefrist: 14.02.2027\, 23.59 Uhr\nIm Register: https://
+ auftragsregister.ch/de/auftrag/2f29c979-b3c3-45dd-8572-12df333e1e4f/\nAmtl
+ iche Publikation: https://www.simap.ch/de/project-detail/2f29c979-b3c3-45d
+ d-8572-12df333e1e4f
+URL:https://auftragsregister.ch/de/auftrag/2f29c979-b3c3-45dd-8572-12df333e
+ 1e4f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: FTTH Walenstadt KOPA Ausbau 2027 "Inhouse"
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

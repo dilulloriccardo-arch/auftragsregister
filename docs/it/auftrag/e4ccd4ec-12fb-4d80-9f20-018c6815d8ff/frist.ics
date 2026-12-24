@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4ccd4ec-12fb-4d80-9f20-018c6815d8ff-frist@auftragsregister.ch
+DTSTAMP:20261224T000000Z
+SEQUENCE:0
+DTSTART:20270202T090000Z
+SUMMARY:Scadenza: Revitalisierung Beugenbach – Tiefbauarbeiten
+DESCRIPTION:Ente pubblico: Gemeinde Meilen\nScadenza: 02.02.2027\, 10:00\nN
+ el registro: https://auftragsregister.ch/it/auftrag/e4ccd4ec-12fb-4d80-9f2
+ 0-018c6815d8ff/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/e4ccd4ec-12fb-4d80-9f20-018c6815d8ff
+URL:https://auftragsregister.ch/it/auftrag/e4ccd4ec-12fb-4d80-9f20-018c6815
+ d8ff/
+LOCATION:Meilen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Revitalisierung Beugenbach – Tiefbauarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
