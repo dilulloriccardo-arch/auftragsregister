@@ -2139,8 +2139,10 @@ html:not(.j) .flt{display:none}
 .flt .chks .chk{min-height:1.75rem}
 .flt .fl2{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.75rem}
 .flt .fl2 .cnt{flex:1 1 18rem;margin:0}
-.flt .fl2 .fa,.flt .fl2 .clr{min-height:2.25rem;padding-block:.25rem}
-.flt .fl2 .fa{margin-left:auto}
+.flt .fl2 .clr{min-height:2.25rem;padding-block:.25rem}
+.flt .fl2 .fa{margin-left:auto;max-width:min(100%,30rem);overflow-wrap:anywhere;border-color:var(--brass)}
+.flt .fa strong{display:block;color:var(--gold-hi)}
+.flt .fa span{font-size:.875rem}
 .flt .fan{margin:.5rem 0 0;font-size:.875rem;color:var(--muted)}
 .zs{margin:.75rem 0 0;font-size:.9375rem;color:var(--ink)}
 table.tl tr.ab{display:none}
@@ -2155,6 +2157,8 @@ table.tl.ls tr.ab>td::before{content:none}
 tr.ab .glass.alert{margin:0}
 /* the RSS link comes after the subscribe button: do not stretch it over both (24.12.2026) */
 tr.ab .alert a.tag::after{content:none}
+tr.ab .alert .act,.ab-out .alert .act{min-width:0;overflow-wrap:anywhere}
+@media(min-width:53.8125rem){.ab-out .alert .act{max-width:24rem}}
 table.ls tbody tr.cut{display:none}
 .title.lst{padding:1.5rem 0 1rem}
 /* a list's heading on one line where it can, a long one a size smaller (genera.lst_h1), a short lead: the first
@@ -2165,6 +2169,7 @@ table.ls tbody tr.cut{display:none}
 @media(min-width:53.8125rem){.title.lst{grid-template-columns:minmax(0,1fr) auto}}
 @media(max-width:37.5rem){
   .flt{padding:.625rem .875rem .75rem}
+  .flt .fl2 .fa{width:100%;max-width:none;text-align:center}
   .flt .fd>summary{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;cursor:pointer;list-style:none;
     font:700 .8125rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-hi)}
   .flt .fd>summary::-webkit-details-marker{display:none}
@@ -2188,7 +2193,6 @@ table.ls tbody tr.cut{display:none}
   font:700 .8125rem/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background-color .2s,color .2s}
 .flt button:hover,button.all:hover{background:var(--brass);border-color:var(--brass);color:var(--on-brass)}
 button.all{margin:.875rem 0 0}
-.flt .fa{min-height:2.75rem;display:inline-flex;align-items:center}
 .flt .cnt{margin:.75rem 0 0;min-height:1.45em;font-size:.9375rem;font-weight:700;color:var(--ink)}
 .flt .cnt:focus{outline:none}
 .flt .cnt.hl{animation:hl 1.8s ease-out}
@@ -5652,6 +5656,8 @@ def flt_bar(scope: str) -> str:
 
     def j(k: str) -> str:
         return e(lingue.JS[k][LANG])
+    area = e(canton_name_or(sk, sk)) if sk else j("all_ch")
+    sector = e(div_name(sb)) if sb else j("all_b")
     day = LATEST_TENDER_DAY[0]
     return (f'<div class="flt" role="group" aria-label="{j("f_label")}"><details class="fd" open>'
             f'<summary>{j("f_toggle")}<span class="fn0"></span></summary><div class="fc">'
@@ -5668,8 +5674,9 @@ def flt_bar(scope: str) -> str:
             # the count, and beside it the reset (while a filter is set) and the alert for the selection
             f'<div class="fl2"><p class="cnt" role="status" aria-live="polite" tabindex="-1"></p>'
             f'<button type="button" class="clr" hidden>{j("f_clear")}</button>'
-            f'<a class="tag fa" href="{e(alert_href(sk, sb))}" rel="nofollow">{j("f_abo")}</a></div>'
-            f'<p class="fan" hidden>{j("f_abo_kw")}</p></div>')
+            f'<a class="tag fa" href="{e(alert_href(sk, sb))}" rel="nofollow" aria-describedby="mail-scope">'
+            f'<strong>{e(_m("abo_cta"))}</strong> <span>{area} · {sector}</span></a></div>'
+            f'<p class="fan" id="mail-scope" hidden></p></div>')
 
 
 def tender_table(rows: list, ab: str = "") -> str:
@@ -7201,7 +7208,8 @@ JS_WORDS = {
     "suche": ("g_t", "g_u", "g_b", "g_s", "g_k", "g_p", "all_t", "all_r", "none", "none_hint", "n_res",
               "n_res_1", "n_sug", "more", "open_1", "open_n", "to_award", "k_canton", "k_div", "k_sec", "until",
               "loading"),
-    "liste": ("f_count", "f_first", "f_none", "f_active", "f_active_1", "multi", "z_near", "f_abo_kwb"),
+    "liste": ("f_count", "f_first", "f_none", "f_active", "f_active_1", "multi", "z_near",
+              "f_mail_scope", "f_mail_kw", "f_mail_guess", "f_mail_box", "all_ch", "all_b", "feed_link"),
     "abo": ("email_missing", "email_bad", "sel", "pv", "pv_lt", "sum_sel", "all_ch", "all_b", "bf_none", "no_b"),
     "kb": ("kb_close", "kb_h", "kb_lead", "kb_f1", "kb_fn", "kb_top", "company", "awards", "sum_l",
            "unit_k", "unit_m", "amount", "kb_recent", "date", "contract", "winner", "kb_all", "kb_csv",

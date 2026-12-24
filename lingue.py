@@ -3274,9 +3274,6 @@ JS: dict[str, dict[str, str]] = {
                "it": "Scadenza entro 7 giorni", "en": "Deadline within 7 days"},
     "f_clear": {"de": "Filter zurücksetzen", "fr": "Réinitialiser les filtres", "it": "Azzera i filtri",
                 "en": "Clear filters"},
-    # the e-mail service, prefilled with the selection: what one gets (owner, 22.10.2026)
-    "f_abo": {"de": "Diese Auswahl per E-Mail", "fr": "Cette sélection par e-mail",
-              "it": "Questa selezione via e-mail", "en": "This selection by email"},
     "f_count": {"de": "{n} von {m} offenen Ausschreibungen", "fr": "{n} sur {m} appels d’offres en cours",
                 "it": "{n} di {m} bandi aperti", "en": "{n} of {m} open tenders"},
     "f_none": {"de": "Für diese Auswahl gibt es keine offene Ausschreibung.",
@@ -3520,26 +3517,41 @@ JS["f_sort_new"] = {"de": "Neueste zuerst", "fr": "Les plus récents d’abord",
                     "en": "Newest first"}
 JS["f_new"] = {"de": "Nur neue vom {d}", "fr": "Seulement les nouveaux du {d}", "it": "Solo i nuovi del {d}",
                "en": "Only new on {d}"}
-JS["f_abo_kw"] = {"de": "Per E-Mail schicken wir Ausschreibungen nach Kanton und Branche – Stichwörter gelten nur hier.",
-                  "fr": "Par e-mail, nous envoyons les appels d’offres par canton et par secteur : les mots-clés ne "
-                        "servent qu’ici.",
-                  "it": "Via e-mail ti mandiamo i bandi per cantone e settore: le parole chiave valgono solo qui.",
-                  "en": "By email we send tenders by canton and sector – keywords only work here."}
+JS["f_mail_scope"] = {
+    "de": "Für E-Mails zählen nur Kanton und Branche.",
+    "fr": "Pour les alertes par e-mail, seuls le canton et le secteur comptent.",
+    "it": "Per gli avvisi via e-mail contano solo il cantone e il settore.",
+    "en": "Email alerts filter by canton and sector only.",
+}
+JS["f_mail_kw"] = {
+    "de": "Suchbegriffe gelten nur für diese Liste.",
+    "fr": "Les mots recherchés ne filtrent que cette liste.",
+    "it": "Le parole cercate valgono solo per questa lista.",
+    "en": "Your search terms only filter this list.",
+}
+JS["f_mail_guess"] = {
+    "de": "Statt der Suchbegriffe verwenden wir für E-Mails die ganze Branche «{b}».",
+    "fr": "Les alertes par e-mail couvrent tout le secteur « {b} », sans tenir compte des mots recherchés.",
+    "it": "Per le e-mail usiamo l’intero settore «{b}» al posto delle parole cercate.",
+    "en": "Email alerts cover the entire “{b}” sector. Your search terms only filter this list.",
+}
+JS["f_mail_box"] = {
+    "de": "Wir schicken Ihnen neue Ausschreibungen zu Ihrer Auswahl per E-Mail ({s}).",
+    "fr": "Nous vous envoyons par e-mail les nouveaux appels d’offres qui correspondent à votre choix ({s}).",
+    "it": "Ti mandiamo via e-mail i nuovi bandi che corrispondono alla tua scelta ({s}).",
+    "en": "We email you new tenders that match your selection ({s}).",
+}
 JS["f_first"] = {"de": "Die {k}, deren Frist zuerst abläuft, von {m} offenen Ausschreibungen",
                  "fr": "Les {k} qui expirent en premier, sur {m} appels d’offres en cours",
                  "it": "I {k} che scadono prima, su {m} bandi aperti",
                  "en": "The {k} that close first, of {m} open tenders"}
 JS["z_h"] = {"de": "Vorschläge:", "fr": "Suggestions :", "it": "Suggerimenti:", "en": "Suggestions:"}
-# fix round 3: the divider before the matches of a part of a word, and the alert link's note when a keyword names a Branche
+# fix round 3: the divider before the matches of a part of a word
 JS["tier_w"] = {"de": "Weitere Treffer (Wortteil)", "fr": "Autres résultats (partie de mot)",
                 "it": "Altri risultati (parte di parola)", "en": "More matches (part of a word)"}
 # fix round 5: the same divider when no match is whole ('Weitere' with nothing above it), in the lists and the search
 JS["tier_a"] = {"de": "Treffer als Wortteil", "fr": "Résultats par partie de mot", "it": "Risultati per parte di parola",
                 "en": "Matches on part of a word"}
-JS["f_abo_kwb"] = {"de": "Per E-Mail: die Branche «{b}», ohne Stichwörter.",
-                   "fr": "Par e-mail : le secteur « {b} », sans mots-clés.",
-                   "it": "Via e-mail ricevi tutto il settore «{b}»: le parole chiave valgono solo qui.",
-                   "en": "By email: the “{b}” sector, without keywords."}
 JS["z_drop"] = {"de": "ohne «{t}»: {n}", "fr": "sans « {t} » : {n}", "it": "senza «{t}»: {n}",
                 "en": "without “{t}”: {n}"}
 JS["z_near"] = {"de": "{c}: {n}", "fr": "{c} : {n}", "it": "{c}: {n}", "en": "{c}: {n}"}

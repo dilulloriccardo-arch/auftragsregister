@@ -42,7 +42,8 @@
   var fq = bar.querySelector('input[name=q]'), fk = bar.querySelector('select[name=k]'), fb = bar.querySelector('select[name=b]'),
     fo = bar.querySelector('select[name=sort]'), fn = bar.querySelector('input[name=neu]'), fs = bar.querySelector('input[name=soon]'),
     cnt = bar.querySelector('.cnt'), abo = bar.querySelector('a.fa'), fan = bar.querySelector('.fan'), fd = bar.querySelector('details'),
-    act = bar.querySelector('.fn0'), clr = bar.querySelector('button.clr'), fan0 = fan ? fan.textContent : '';
+    act = bar.querySelector('.fn0'), clr = bar.querySelector('button.clr'),
+    label = abo.querySelector('span'), intro = abRow ? abRow.querySelector('.pad>p').textContent : '';
   // the neighbours of each canton, for 'nothing here — in Bern 3'
   var NB = { AG: 'ZH LU ZG SO BL BE', AI: 'AR SG', AR: 'AI SG', BE: 'JU SO AG LU OW NW UR VS VD FR NE', BL: 'BS AG SO JU', BS: 'BL',
     FR: 'BE VD NE', GE: 'VD', GL: 'SZ UR GR SG', GR: 'TI UR GL SG', JU: 'BE SO BL', LU: 'AG BE OW NW SZ ZG', NE: 'VD FR BE',
@@ -117,7 +118,8 @@
       var n = sc.filter(function (r) { return cants(r).indexOf(c) >= 0 && pass(r, qp, 'k'); }).length;
       if (n && out.length < 6) out.push('<a href="#" data-k="' + c + '">' + esc(fmt(L.z_near, { c: O.k[c][LI], n: A.count(n) })) + '</a>');
     });
-    out.push('<a href="' + esc(abo.href) + '">' + esc(S.z_abo) + '</a>');
+    var mail = abo.querySelector('strong').textContent + ' – ' + label.textContent;
+    out.push('<a rel="nofollow" href="' + esc(abo.href) + '">' + esc(mail) + '</a>');
     zs.innerHTML = '<strong>' + esc(S.z_h) + '</strong> ' + out.join(' · ');
   }
   // the alert with the list's canton and Branche; a keyword's Branche (the alert itself filters by canton and Branche
@@ -140,9 +142,27 @@
       // no tender: the Branche of the query's synonym ('Übersetzung' -> 79)
       qp.t.forEach(function (q) { x = (A.syn[q] || '').slice(0, 2); if (!v && O.d[x]) v = x; });
     }
-    if (k) a.push('k=' + k); if (b || v) a.push('b=' + (b || v));
-    abo.href = B + '/' + l + '/ausschreibungen/abo/' + (a.length ? '?' + a.join('&') : '');
-    if (fan) { fan.hidden = !qp.q; fan.textContent = v ? fmt(L.f_abo_kwb, { b: O.d[v][LI] }) : fan0; }
+    b = b || v;
+    if (k) a.push('k=' + k); if (b) a.push('b=' + b);
+    var href = B + '/' + l + '/ausschreibungen/abo/' + (a.length ? '?' + a.join('&') : ''),
+      changed = k !== sk || b !== sb, note = !!(qp.q || st.n || st.s),
+      sel = (k ? O.k[k][LI] : L.all_ch) + ' · ' + (b ? O.d[b][LI] : L.all_b),
+      feed = sk ? O.k[sk][LI] : sb ? O.d[sb][LI] : L.all_ch;
+    abo.href = href;
+    label.textContent = sel;
+    fan.hidden = !note;
+    fan.textContent = (v ? fmt(L.f_mail_guess, { b: O.d[v][LI] }) : qp.q ? L.f_mail_kw : '') +
+      (st.n || st.s ? ' ' + L.f_mail_scope : '');
+    // render() replaces the phone row on reset. Update the live boxes, including the
+    // desktop one outside the section. RSS stays tied to the original list.
+    [].forEach.call(d.querySelectorAll('tr.ab .alert,.ab-out .alert'), function (box) {
+      var btn = box.querySelector('a.btn'), rss = box.querySelector('a.tag');
+      box.dataset.k = k; box.dataset.b = b;
+      btn.href = href;
+      if (a.length) btn.rel = 'nofollow'; else btn.removeAttribute('rel');
+      box.querySelector('.pad>p').textContent = changed ? fmt(L.f_mail_box, { s: sel }) : intro;
+      if (rss) rss.textContent = L.feed_link + (changed ? ' · ' + feed : '');
+    });
   }
   function render() {
     var qp = query(), sc = scoped(), n, k = ek(qp), on = active() || st.all, rows = [];
@@ -230,7 +250,7 @@
     fq.value = st.q; fs.checked = st.s; if (fn) fn.checked = st.n; if (fo) fo.value = st.o;
     if (sk) st.k = ''; if (sb) st.b = '';
     if (st.k && !O.k[st.k]) st.k = '';
-    if (st.b && !O.d[st.b]) st.b = '';
+    if (st.b && (!/^[0-9]{2}$/.test(st.b) || !O.d[st.b])) st.b = '';
     fq.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(function () { st.q = fq.value; render(); }, 200); });
     if (fk) fk.addEventListener('change', function () { st.k = fk.value; var p = A.qparse(st.q, O.k); if (p.k) { st.q = p.q; fq.value = p.q; } render(); });
     if (fb) fb.addEventListener('change', function () { st.b = fb.value; render(); });

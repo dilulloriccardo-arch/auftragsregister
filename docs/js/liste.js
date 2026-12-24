@@ -1,6 +1,6 @@
 (function () {
 var A = window.AR; if (!A || A.liste) return; A.liste = 1;
-var d = document, LL = {"de":{"f_count":"{n} von {m} offenen Ausschreibungen","f_first":"Die {k}, deren Frist zuerst abläuft, von {m} offenen Ausschreibungen","f_none":"Für diese Auswahl gibt es keine offene Ausschreibung.","f_active":"({n} aktiv)","f_active_1":"(1 aktiv)","multi":"mehrere Kantone","z_near":"{c}: {n}","f_abo_kwb":"Per E-Mail: die Branche «{b}», ohne Stichwörter."},"fr":{"f_count":"{n} sur {m} appels d’offres en cours","f_first":"Les {k} qui expirent en premier, sur {m} appels d’offres en cours","f_none":"Aucun appel d’offres en cours pour cette sélection.","f_active":"({n} actifs)","f_active_1":"(1 actif)","multi":"plusieurs cantons","z_near":"{c} : {n}","f_abo_kwb":"Par e-mail : le secteur « {b} », sans mots-clés."},"it":{"f_count":"{n} di {m} bandi aperti","f_first":"I {k} che scadono prima, su {m} bandi aperti","f_none":"Nessun bando aperto per questa selezione.","f_active":"({n} attivi)","f_active_1":"(1 attivo)","multi":"più cantoni","z_near":"{c}: {n}","f_abo_kwb":"Via e-mail ricevi tutto il settore «{b}»: le parole chiave valgono solo qui."},"en":{"f_count":"{n} of {m} open tenders","f_first":"The {k} that close first, of {m} open tenders","f_none":"No open tenders for this selection.","f_active":"({n} active)","f_active_1":"(1 active)","multi":"several cantons","z_near":"{c}: {n}","f_abo_kwb":"By email: the “{b}” sector, without keywords."}}, L = LL[A.l] || LL.de, S = A.L, l = A.l, B = A.B, fmt = A.fmt, esc = A.esc, fold = A.fold;
+var d = document, LL = {"de":{"f_count":"{n} von {m} offenen Ausschreibungen","f_first":"Die {k}, deren Frist zuerst abläuft, von {m} offenen Ausschreibungen","f_none":"Für diese Auswahl gibt es keine offene Ausschreibung.","f_active":"({n} aktiv)","f_active_1":"(1 aktiv)","multi":"mehrere Kantone","z_near":"{c}: {n}","f_mail_scope":"Für E-Mails zählen nur Kanton und Branche.","f_mail_kw":"Suchbegriffe gelten nur für diese Liste.","f_mail_guess":"Statt der Suchbegriffe verwenden wir für E-Mails die ganze Branche «{b}».","f_mail_box":"Wir schicken Ihnen neue Ausschreibungen zu Ihrer Auswahl per E-Mail ({s}).","all_ch":"ganze Schweiz","all_b":"alle Branchen","feed_link":"RSS-Feed"},"fr":{"f_count":"{n} sur {m} appels d’offres en cours","f_first":"Les {k} qui expirent en premier, sur {m} appels d’offres en cours","f_none":"Aucun appel d’offres en cours pour cette sélection.","f_active":"({n} actifs)","f_active_1":"(1 actif)","multi":"plusieurs cantons","z_near":"{c} : {n}","f_mail_scope":"Pour les alertes par e-mail, seuls le canton et le secteur comptent.","f_mail_kw":"Les mots recherchés ne filtrent que cette liste.","f_mail_guess":"Les alertes par e-mail couvrent tout le secteur « {b} », sans tenir compte des mots recherchés.","f_mail_box":"Nous vous envoyons par e-mail les nouveaux appels d’offres qui correspondent à votre choix ({s}).","all_ch":"toute la Suisse","all_b":"tous les secteurs","feed_link":"Flux RSS"},"it":{"f_count":"{n} di {m} bandi aperti","f_first":"I {k} che scadono prima, su {m} bandi aperti","f_none":"Nessun bando aperto per questa selezione.","f_active":"({n} attivi)","f_active_1":"(1 attivo)","multi":"più cantoni","z_near":"{c}: {n}","f_mail_scope":"Per gli avvisi via e-mail contano solo il cantone e il settore.","f_mail_kw":"Le parole cercate valgono solo per questa lista.","f_mail_guess":"Per le e-mail usiamo l’intero settore «{b}» al posto delle parole cercate.","f_mail_box":"Ti mandiamo via e-mail i nuovi bandi che corrispondono alla tua scelta ({s}).","all_ch":"tutta la Svizzera","all_b":"tutti i settori","feed_link":"Feed RSS"},"en":{"f_count":"{n} of {m} open tenders","f_first":"The {k} that close first, of {m} open tenders","f_none":"No open tenders for this selection.","f_active":"({n} active)","f_active_1":"(1 active)","multi":"several cantons","z_near":"{c}: {n}","f_mail_scope":"Email alerts filter by canton and sector only.","f_mail_kw":"Your search terms only filter this list.","f_mail_guess":"Email alerts cover the entire “{b}” sector. Your search terms only filter this list.","f_mail_box":"We email you new tenders that match your selection ({s}).","all_ch":"all of Switzerland","all_b":"all sectors","feed_link":"RSS feed"}}, L = LL[A.l] || LL.de, S = A.L, l = A.l, B = A.B, fmt = A.fmt, esc = A.esc, fold = A.fold;
 var LI = A.li, title = A.title;
 var sec = d.querySelector('[data-liste]'); if (!sec) return;
 var scope = sec.getAttribute('data-liste') || '', sk = scope.indexOf('k:') === 0 ? scope.slice(2) : '',
@@ -16,7 +16,8 @@ var O = null, none, zs, tm = 0, wait = null, first = true;
 var fq = bar.querySelector('input[name=q]'), fk = bar.querySelector('select[name=k]'), fb = bar.querySelector('select[name=b]'),
 fo = bar.querySelector('select[name=sort]'), fn = bar.querySelector('input[name=neu]'), fs = bar.querySelector('input[name=soon]'),
 cnt = bar.querySelector('.cnt'), abo = bar.querySelector('a.fa'), fan = bar.querySelector('.fan'), fd = bar.querySelector('details'),
-act = bar.querySelector('.fn0'), clr = bar.querySelector('button.clr'), fan0 = fan ? fan.textContent : '';
+act = bar.querySelector('.fn0'), clr = bar.querySelector('button.clr'),
+label = abo.querySelector('span'), intro = abRow ? abRow.querySelector('.pad>p').textContent : '';
 var NB = { AG: 'ZH LU ZG SO BL BE', AI: 'AR SG', AR: 'AI SG', BE: 'JU SO AG LU OW NW UR VS VD FR NE', BL: 'BS AG SO JU', BS: 'BL',
 FR: 'BE VD NE', GE: 'VD', GL: 'SZ UR GR SG', GR: 'TI UR GL SG', JU: 'BE SO BL', LU: 'AG BE OW NW SZ ZG', NE: 'VD FR BE',
 NW: 'OW LU BE UR', OW: 'NW LU BE UR', SG: 'AR AI TG ZH SZ GL GR', SH: 'ZH TG', SO: 'BE JU BL AG', SZ: 'ZG LU UR GL SG ZH',
@@ -82,7 +83,8 @@ if (k && !sk && NB[k]) NB[k].split(' ').forEach(function (c) {
 var n = sc.filter(function (r) { return cants(r).indexOf(c) >= 0 && pass(r, qp, 'k'); }).length;
 if (n && out.length < 6) out.push('<a href="#" data-k="' + c + '">' + esc(fmt(L.z_near, { c: O.k[c][LI], n: A.count(n) })) + '</a>');
 });
-out.push('<a href="' + esc(abo.href) + '">' + esc(S.z_abo) + '</a>');
+var mail = abo.querySelector('strong').textContent + ' – ' + label.textContent;
+out.push('<a rel="nofollow" href="' + esc(abo.href) + '">' + esc(mail) + '</a>');
 zs.innerHTML = '<strong>' + esc(S.z_h) + '</strong> ' + out.join(' · ');
 }
 function aboLink(k, b, qp, rows) {
@@ -99,9 +101,25 @@ if (!b && qp.q) {
 most(rows); if (!v) most(scoped());
 qp.t.forEach(function (q) { x = (A.syn[q] || '').slice(0, 2); if (!v && O.d[x]) v = x; });
 }
-if (k) a.push('k=' + k); if (b || v) a.push('b=' + (b || v));
-abo.href = B + '/' + l + '/ausschreibungen/abo/' + (a.length ? '?' + a.join('&') : '');
-if (fan) { fan.hidden = !qp.q; fan.textContent = v ? fmt(L.f_abo_kwb, { b: O.d[v][LI] }) : fan0; }
+b = b || v;
+if (k) a.push('k=' + k); if (b) a.push('b=' + b);
+var href = B + '/' + l + '/ausschreibungen/abo/' + (a.length ? '?' + a.join('&') : ''),
+changed = k !== sk || b !== sb, note = !!(qp.q || st.n || st.s),
+sel = (k ? O.k[k][LI] : L.all_ch) + ' · ' + (b ? O.d[b][LI] : L.all_b),
+feed = sk ? O.k[sk][LI] : sb ? O.d[sb][LI] : L.all_ch;
+abo.href = href;
+label.textContent = sel;
+fan.hidden = !note;
+fan.textContent = (v ? fmt(L.f_mail_guess, { b: O.d[v][LI] }) : qp.q ? L.f_mail_kw : '') +
+(st.n || st.s ? ' ' + L.f_mail_scope : '');
+[].forEach.call(d.querySelectorAll('tr.ab .alert,.ab-out .alert'), function (box) {
+var btn = box.querySelector('a.btn'), rss = box.querySelector('a.tag');
+box.dataset.k = k; box.dataset.b = b;
+btn.href = href;
+if (a.length) btn.rel = 'nofollow'; else btn.removeAttribute('rel');
+box.querySelector('.pad>p').textContent = changed ? fmt(L.f_mail_box, { s: sel }) : intro;
+if (rss) rss.textContent = L.feed_link + (changed ? ' · ' + feed : '');
+});
 }
 function render() {
 var qp = query(), sc = scoped(), n, k = ek(qp), on = active() || st.all, rows = [];
@@ -178,7 +196,7 @@ if (!sk && qp.k) { st.q = qp.q; st.k = qp.k; }
 fq.value = st.q; fs.checked = st.s; if (fn) fn.checked = st.n; if (fo) fo.value = st.o;
 if (sk) st.k = ''; if (sb) st.b = '';
 if (st.k && !O.k[st.k]) st.k = '';
-if (st.b && !O.d[st.b]) st.b = '';
+if (st.b && (!/^[0-9]{2}$/.test(st.b) || !O.d[st.b])) st.b = '';
 fq.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(function () { st.q = fq.value; render(); }, 200); });
 if (fk) fk.addEventListener('change', function () { st.k = fk.value; var p = A.qparse(st.q, O.k); if (p.k) { st.q = p.q; fq.value = p.q; } render(); });
 if (fb) fb.addEventListener('change', function () { st.b = fb.value; render(); });
