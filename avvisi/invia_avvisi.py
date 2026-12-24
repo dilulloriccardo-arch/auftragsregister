@@ -85,6 +85,7 @@ BOUNCED = {"softBounces", "hardBounces", "blocked", "invalid", "error"}   # even
 MSG_KEEP_DAYS = 3    # senza notizie di consegna ne' di rifiuto, un'e-mail si dimentica dopo 3 giorni
 MSG_MAX = 10         # e-mail in attesa di esito ricordate per iscritto (le piu' recenti)
 EVENTS_DOWN = [False]  # gli eventi Brevo non rispondono: in questo giro non si riprova (22 attese da 60 s = invio perso)
+EVENTS_PAUSE = 0.6    # secondi fra due letture degli eventi
 PROBLEMS: list = []  # (chiave, titolo, dettaglio) raccolti nel giro; notify_owner() li manda al proprietario
 _DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _PID = re.compile(r"^[A-Za-z0-9-]{1,80}$")
@@ -519,6 +520,7 @@ def _requeue(email: str, st: dict, oggi: str) -> int:
         try:
             if EVENTS_DOWN[0]:
                 raise OSError("eventi Brevo gia' giu' in questo giro")
+            time.sleep(EVENTS_PAUSE)    # Brevo: 2 richieste al secondo; dalla terza rispondeva 429 (17-23/12)
             d = api("GET", "/smtp/statistics/events?limit=100&messageId=" + urllib.parse.quote(str(m["id"]), safe=""),
                     timeout=10)
             kinds = {str(e.get("event") or "") for e in (d.get("events") or []) if isinstance(e, dict)}

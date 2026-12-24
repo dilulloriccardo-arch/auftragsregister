@@ -2153,6 +2153,8 @@ table.tl.ls tr.tier>td{grid-column:1/-1;grid-row:1;text-align:left}
 table.tl.ls tr.ab>td{grid-column:1/-1;grid-row:1;text-align:left}
 table.tl.ls tr.ab>td::before{content:none}
 tr.ab .glass.alert{margin:0}
+/* the RSS link comes after the subscribe button: do not stretch it over both (24.12.2026) */
+tr.ab .alert a.tag::after{content:none}
 table.ls tbody tr.cut{display:none}
 .title.lst{padding:1.5rem 0 1rem}
 /* a list's heading on one line where it can, a long one a size smaller (genera.lst_h1), a short lead: the first
@@ -6692,7 +6694,7 @@ def build_abo_status() -> None:
         def body(l: str) -> str:
             frm = e(lingue.m("abo_from", l, mail=NUL)).replace(NUL, f'<a href="mailto:{mail}">{mail}</a>')
             if slug_ == "pro":
-                # the page behind «Mi interessa» in the alert e-mails (20.12.2026): only the thank-you, Brevo has the click
+                # the page behind «Mi interessa» in the alert e-mails (20.12.2026): only the thank-you
                 return f"<p>{e(lingue.m(key, l))}</p>"
             if slug_ == "check":
                 # (no 'So geht es weiter' list since 23.10.2026: its first step was the line above, the other two the
@@ -6724,6 +6726,9 @@ def build_abo_status() -> None:
                 '<meta name="robots" content="noindex,nofollow">\n'
                 + re.search(r'<link rel="icon"[^>]*>\n', HEAD).group(0).replace("{base}", BASE)
                 + PRELOAD.replace("{base}", BASE)
+                # 24.12.2026: the page behind «Mi interessa» is counted by its views (no cookie, no profile). Brevo
+                # keeps our clicks anonymous (contactPixelTrackingConsent False): no address and no link to count by.
+                + (POSTHOG if slug_ == "pro" else "")
                 + f'<link rel="stylesheet" href="{BASE}/style.css">\n<style>{ABO_STATUS_CSS}</style>\n</head><body>\n'
                 f'<a class="skip" href="#inhalt">{e(lingue.t("skip", "de"))}</a>\n'
                 f'<header class="masthead"><a class="name" href="{BASE}/de/">{e(lingue.t("site", "de"))}</a>\n'
