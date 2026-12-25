@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9125a5a6-54c6-4c3f-9c3b-63e584e0c46d-frist@auftragsregister.ch
+DTSTAMP:20261225T000000Z
+SEQUENCE:0
+DTSTART:20270219T170000Z
+SUMMARY:Submission deadline: Ville d'Onex - Déploiement multi-bâtiments d
+ 'une solution de fermeture électronique et de contrôle d'accès physique
+DESCRIPTION:Public buyer: Ville d'Onex - Service exploitation\nSubmission d
+ eadline: 19 Feb 2027\, 18:00\nIn the register: https://auftragsregister.
+ ch/en/auftrag/9125a5a6-54c6-4c3f-9c3b-63e584e0c46d/\nOfficial publication:
+  https://www.simap.ch/en/project-detail/9125a5a6-54c6-4c3f-9c3b-63e584e0c4
+ 6d
+URL:https://auftragsregister.ch/en/auftrag/9125a5a6-54c6-4c3f-9c3b-63e584e0
+ c46d/
+LOCATION:Onex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Ville d'Onex - Déploiement multi-bâtimen
+ ts d'une solution de fermeture électronique et de contrôle d'accès phys
+ ique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

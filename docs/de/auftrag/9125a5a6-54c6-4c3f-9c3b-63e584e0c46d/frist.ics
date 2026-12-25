@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9125a5a6-54c6-4c3f-9c3b-63e584e0c46d-frist@auftragsregister.ch
+DTSTAMP:20261225T000000Z
+SEQUENCE:0
+DTSTART:20270219T170000Z
+SUMMARY:Eingabefrist: Ville d'Onex - Déploiement multi-bâtiments d'une so
+ lution de fermeture électronique et de contrôle d'accès physique
+DESCRIPTION:Auftraggeber: Ville d'Onex - Service exploitation\nEingabefrist
+ : 19.02.2027\, 18.00 Uhr\nIm Register: https://auftragsregister.ch/de/auf
+ trag/9125a5a6-54c6-4c3f-9c3b-63e584e0c46d/\nAmtliche Publikation: https://
+ www.simap.ch/de/project-detail/9125a5a6-54c6-4c3f-9c3b-63e584e0c46d
+URL:https://auftragsregister.ch/de/auftrag/9125a5a6-54c6-4c3f-9c3b-63e584e0
+ c46d/
+LOCATION:Onex
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Ville d'Onex - Déploiement multi-bâtiments d'un
+ e solution de fermeture électronique et de contrôle d'accès physique
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
