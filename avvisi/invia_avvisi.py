@@ -388,33 +388,19 @@ def localized(rows: list, lang: str) -> list:
     return out
 
 
-def first_of_week(mailed, oggi: str) -> bool:
-    """L'invito alla lista d'attesa di Bandi Pro (senza prezzi) va solo nella prima e-mail della settimana di
-    ciascun iscritto, mai tutti i giorni: vero se l'ultima e-mail ("mailed") e' di un'altra settimana ISO."""
-    if not mailed:
-        return True
-    try:
-        a = datetime.date.fromisoformat(str(mailed)[:10]).isocalendar()[:2]
-        b = datetime.date.fromisoformat(str(oggi)[:10]).isocalendar()[:2]
-    except ValueError:
-        return False
-    return tuple(a) != tuple(b)
-
-
-def message(email: str, contact: dict, lang: str, rows: list, since: str, today: str, pro: bool = False) -> dict:
+def message(email: str, contact: dict, lang: str, rows: list, since: str, today: str) -> dict:
     """L'UNICA e-mail del giorno per un iscritto, pronta per Brevo: modello v3 (mail_v3.py), i primi MAX_PER_MAIL
     bandi in ordine di urgenza come schede, gli altri contati in una riga col pulsante verso la lista del sito.
     Mai divisa: se 40 schede portassero l'HTML oltre i 100 KB (titoli lunghissimi) ne mostra meno e conta il
-    resto. Pro: l'invito alla lista d'attesa (un clic su /abo/pro/, Brevo registra il clic) solo con pro=True.
+    resto.
     Pura: non invia nulla, non tocca lo stato."""
-    slot = {"url": f"{SITE}/abo/pro/?lang={lang}"} if pro else False
     rows = order(rows)
     rows = localized(rows[:MAX_PER_MAIL], lang) + rows[MAX_PER_MAIL:]   # le schede: titolo come sul sito
     n = mail_v3.fit(lang, rows, since, contact, today, cap=MAX_PER_MAIL)
-    subject, body = mail_v3.render(lang, rows, since, contact, today, cap=n, pro=slot)
+    subject, body = mail_v3.render(lang, rows, since, contact, today, cap=n)
     return {"sender": SENDER, "to": [{"email": email, "contactPixelTrackingConsent": False}],
             "subject": subject, "htmlContent": body,
-            "textContent": mail_v3.render_text(lang, rows, since, contact, today, cap=n, pro=slot)}
+            "textContent": mail_v3.render_text(lang, rows, since, contact, today, cap=n)}
 
 
 def pub_day(t) -> str:
@@ -650,8 +636,7 @@ def deliver(plan: list, work: dict, hw: str, today: str, oggi: str) -> tuple:
             else:
                 if rows:
                     since = st["last"] or day(st["floor"], -1)
-                    r = api("POST", "/smtp/email", message(email, c, lang, rows, since, today,   # una sola e-mail
-                                                           pro=first_of_week(st.get("mailed"), oggi)))
+                    r = api("POST", "/smtp/email", message(email, c, lang, rows, since, today))   # una sola e-mail
                     for t in rows:   # segnato solo cio' che e' davvero partito: le schede E i bandi contati nel "+ N"
                         for k in keys_of(t):   # (annunciati e sul sito: domani non tornano come "nuovi")
                             st["sent"][k] = pub_day(t)

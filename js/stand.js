@@ -19,17 +19,17 @@
    - the stacked tables keep their table roles for screen readers (VoiceOver drops them with the CSS display);
    - Escape closes the open menu; the month under the pointer or the keyboard in a chart's unit line.
    Its helpers are window.AR, for the page type's own script (liste.js, suche.js, abo.js, kb.js, alle.js). */
-(function () {
+(() => {
   var D = __DATA__, d = document, h = d.documentElement, l = D.L[h.lang] ? h.lang : 'de', L = D.L[l], B = D.B, A = null;
   // Italian elides an article before a day read with a vowel: 'entro l’11.11.2026', 'all’08.11.' (as lingue.it_dates)
   var IE = { al: 'all’', dal: 'dall’', del: 'dell’', nel: 'nell’', il: 'l’' };
   function fmt(s, o) {
     s = String(s);
-    if (l == 'it') s = s.replace(/(^|[^\w’'])(al|dal|del|nel|il) \{(\w+)\}/gi, function (m, a, w, k) {
+    if (l == 'it') s = s.replace(/(^|[^\w’'])(al|dal|del|nel|il) \{(\w+)\}/gi, (m, a, w, k) => {
       var x = IE[w.toLowerCase()];
       return /^(0?8|11)\.\d/.test(o[k]) ? a + (w[0] == w[0].toLowerCase() ? x : x[0].toUpperCase() + x.slice(1)) + '{' + k + '}' : m;
     });
-    return s.replace(/\{(\w+)\}/g, function (m, k) { return k in o ? o[k] : m; });
+    return s.replace(/\{(\w+)\}/g, (m, k) => k in o ? o[k] : m);
   }
   function p2(n) { n = +n; return (n < 10 ? '0' : '') + n; }
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -39,6 +39,12 @@
     var y = iso.slice(0, 4), m = +iso.slice(5, 7), x = +iso.slice(8, 10);
     return l === 'en' ? x + ' ' + D.mo[m - 1] + ' ' + y : p2(x) + '.' + p2(m) + '.' + y;
   }
+  function midnight(s) { return s.slice(10, 16) === 'T00:00'; }
+  function dueTime(s, text) {
+    var m = midnight(s);
+    return '<time datetime="' + esc(m ? s : s.slice(0, 10)) + '">' + (text || date(s)) + (m ? ', 00:00' : '') + '</time>';
+  }
+  function hint(past) { return (past ? L.mid_late : L.mid_start) + ' · ' + L.mid_check; }
   var MK; try { MK = new RegExp('\\p{M}', 'gu'); } catch (e) { MK = /[̀-ͯ]/g; }
   // the search's and the filters' folding, the same as genera.sfold(): case, accents, ß/ss, ä/ae
   function fold(s) {
@@ -46,7 +52,7 @@
     if (s.normalize) s = s.normalize('NFD');
     return s.replace(MK, '').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u');
   }
-  function words(s) { return fold(s).split(/[^0-9a-z]+/).filter(function (x) { return x; }); }
+  function words(s) { return fold(s).split(/[^0-9a-z]+/).filter(Boolean); }
   // a name's page, as genera.slug() (fix round 5: one copy for the search, the canton's panel and the buyer's table);
   // a company [name, 0 | 1 (its page is slug(name)) | its page's slug], linked when it has a page
   function slug(s) {
@@ -61,7 +67,7 @@
 
   // the footer's data line
   var sd = D[l], sp = (D.t[l] || '').split('{d}');
-  if (sd && sp.length === 2) [].forEach.call(d.querySelectorAll('[data-stand]'), function (e) {
+  if (sd && sp.length === 2) d.querySelectorAll('[data-stand]').forEach(e => {
     var t = d.createElement('time'); t.setAttribute('datetime', D.iso); t.textContent = sd;
     e.textContent = sp[0]; e.appendChild(t); e.appendChild(d.createTextNode(sp[1] + (e.nextElementSibling ? ' · ' : '')));
     e.removeAttribute('data-stand');
@@ -72,53 +78,55 @@
   try { ZF = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zurich', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }); } catch (e) { ZF = null; }
   function parts(t) {
     var o = {};
-    if (ZF && ZF.formatToParts) { ZF.formatToParts(new Date(t)).forEach(function (x) { o[x.type] = x.value; }); return o; }
+    if (ZF && ZF.formatToParts) { ZF.formatToParts(new Date(t)).forEach(x => { o[x.type] = x.value; }); return o; }
     var x = new Date(t);
     return { year: '' + x.getFullYear(), month: p2(x.getMonth() + 1), day: p2(x.getDate()), hour: p2(x.getHours()), minute: p2(x.getMinutes()) };
   }
   function zday(t) { var o = parts(t); return o.year + '-' + o.month + '-' + o.day; }
-  function dnum(s) { return Math.round(Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10)) / 864e5); }
+  function dnum(s) { return Date.parse(s.slice(0, 10)) / 864e5; }
   var now = Date.now(), today = dnum(zday(now));
   function when(iso) { if (!iso) return null; var t = Date.parse(iso.length <= 10 ? iso + 'T23:59:59' : iso); return isNaN(t) ? null : t; }
   // the published local time, as formato.clock() writes it
   function clock(t) {
     var o = parts(t), hh = +o.hour, mm = o.minute;
-    if (!hh && mm === '00') return '';
     return l === 'de' ? hh + '.' + mm + '\u00a0Uhr' : l === 'fr' ? hh + '\u202fh\u202f' + mm : p2(hh) + ':' + mm;
   }
   // {c: '' | 'soon' | 'today' | 'over', x: the label, n: days to go}
   function rel(iso) {
     var t = when(iso);
     if (t === null) return null;
-    if (t <= now) return { c: 'over', x: L.due_over, n: -1 };
-    var n = dnum(zday(t)) - today, c;
-    if (n <= 0) { c = clock(t); return { c: 'today', x: c ? fmt(L.due_today, { t: c }) : L.due_today_bare, n: 0 }; }
-    if (n === 1) return { c: 'soon', x: L.due_tomorrow, n: 1 };
-    if (n <= 7) return { c: 'soon', x: fmt(L.due_days, { n: n }), n: n };
-    return { c: '', x: '', n: n };
+    if (t <= now) return { c: 'over', x: midnight(iso) ? L.mid_passed : L.due_over, n: -1 };
+    var n = dnum(zday(t)) - today;
+    // At 00:00 the last day to act is today. Keep n for the seven-day filter.
+    if (n === 1 && midnight(iso)) return { c: 'today', x: L.mid_today, n };
+    if (n <= 0) return { c: 'today', x: fmt(L.due_today, { t: clock(t) }), n: 0 };
+    if (n <= 7) return { c: 'soon', x: n === 1 ? L.due_tomorrow : fmt(L.due_days, { n }), n };
+    return { c: '', x: '', n };
   }
   // a label that turns 'abgelaufen' keeps its height, and a list row's date its width (fix round 4: 'läuft heute ab,
   // 9.00 Uhr' took two lines; narrower, the date gave the title a line less and the rows under it moved up)
-  function over(x) {
+  function over(x, text) {
     var w = x.parentNode;
     if (w.tagName === 'SPAN') w.style.minWidth = w.getBoundingClientRect().width + 'px';
-    x.style.minHeight = x.getBoundingClientRect().height + 'px'; x.textContent = L.due_over;
+    x.style.minHeight = x.getBoundingClientRect().height + 'px'; x.textContent = text;
   }
   // live: the deadline passed while the page is open (fix round 4: the lead appeared under the title and the page
   // moved by 0.53): nothing comes or goes, the calendar link keeps its place unseen; at load the expired state
-  function expire(e, live) {
+  function expire(e, live, text) {
     e.classList.add('off');
-    var x = e.querySelector('.rel');
-    if (!x) { x = d.createElement('em'); x.className = 'rel'; e.appendChild(x); }
-    over(x);
-    var st = d.querySelector('.title .state'), h1 = d.querySelector('.title h1'), b = e.querySelector('b');
-    if (st && !st.classList.contains('off')) { st.className = 'state off'; st.lastChild.textContent = L.tender_expired; }
-    if (!live) h.classList.add('xp');
-    if (!live && h1 && b && !h1.parentNode.querySelector('.sum')) {
-      var p = d.createElement('p'); p.className = 'sum'; p.textContent = fmt(L.expired_lead, { when: b.textContent });
-      h1.parentNode.insertBefore(p, h1.nextSibling);
+    var st = d.querySelector('.title .state'), x = e.querySelector('.rel');
+    if (midnight(e.dataset.deadline)) {
+      // The note and the countdown have separate jobs, even at expiry.
+      if (x) over(x, L.mid_late);
+      over(e.querySelector('.mid-note'), fmt(L.mid_after, { day: date(e.dataset.deadline) }));
+    } else if (x) {
+      over(x, text);
+      text = L.tender_expired;
+      if (!live) d.querySelector('.title .xl').textContent = fmt(L.expired_lead, { when: e.querySelector('b').textContent });
     }
-    [].forEach.call(d.querySelectorAll('.acts a[href$="frist.ics"]'), function (a) { if (live) a.style.visibility = 'hidden'; else a.hidden = true; });
+    if (st) { st.className = 'state off'; st.lastChild.textContent = text; }
+    if (!live) h.classList.add('xp');
+    d.querySelectorAll('.acts a[href$="frist.ics"]').forEach(a => { if (live) a.style.visibility = 'hidden'; else a.hidden = true; });
   }
   // one element with a deadline: its label and class once; a list row whose deadline has passed hidden, or muted in its
   // place with 'abgelaufen' as its label: live, and at load once the page is painted (pt; fix round 5: a slow load hid
@@ -127,29 +135,30 @@
   // Painted: the document's timeline has run a frame (Chrome reports the paint itself some 50 ms after it, too late
   // for a script that comes right after it), or the paint is reported
   function one(e, hid, live, pt) {
-    var r = rel(e.getAttribute('data-deadline')), x;
+    var iso = e.dataset.deadline, r = rel(iso), tile = e.tagName === 'DIV', x;
     if (!r) return;
     if (r.c === 'over') {
-      if (e.tagName !== 'TR' && e.tagName !== 'LI') { if (!e.classList.contains('off')) expire(e, live); return; }
+      if (tile) { if (!e.classList.contains('off')) expire(e, live, r.x); return; }
       if (!live && !(pt && e.tagName === 'LI' && !e.closest('[data-show]'))) {
-        if (!e.hasAttribute('data-gone')) { e.hidden = true; e.setAttribute('data-gone', ''); hid.push(e); }
+        if (e.dataset.gone == null) { e.hidden = true; e.dataset.gone = ''; hid.push(e); }
         return;
       }
       if (e.classList.contains('off')) return;
       e.classList.add('off'); hid.push(e);
-      if ((x = e.querySelector('.rel'))) return over(x);
+      if ((x = e.querySelector('.rel'))) return over(x, midnight(iso) ? hint(1) : r.x);
       r.c = '';
-    }
-    if (e.getAttribute('data-r')) return;
-    e.setAttribute('data-r', '1');
-    var w = e.classList.contains('when') ? e : (e.querySelector('.when') || e);
+    } else if (+e.dataset.r === today) return;
+    e.dataset.r = today;
+    var w = e.querySelector('.when') || e;
+    e.classList.remove('today', 'soon'); w.classList.remove('today', 'soon');
     if (r.c) { w.classList.add(r.c); e.classList.add(r.c); }
+    if (!tile && midnight(iso)) r.x = (r.x ? r.x + ' · ' : '') + hint();
     if (r.x) {
       var s = w.querySelector('.rel');
-      if (!s) { s = d.createElement(e.tagName === 'DIV' ? 'em' : 'span'); s.className = 'rel'; w.appendChild(s); }
+      if (!s) { s = d.createElement('span'); s.className = 'rel'; w.appendChild(s); }
       s.textContent = r.x;
     }
-    if (r.c === 'today' && e.tagName === 'DIV') {
+    if (r.c === 'today' && tile) {
       var st = d.querySelector('.title .state');
       if (st && !st.classList.contains('off')) { st.className = 'state today'; st.lastChild.textContent = r.x; }
     }
@@ -158,32 +167,31 @@
   // the rows hidden or muted.
   function deco(root, live) {
     var hid = [], pt = !live && (d.timeline && d.timeline.currentTime || performance.getEntriesByType('paint').length);
-    [].forEach.call((root || d).querySelectorAll('[data-deadline]'), function (e) { one(e, hid, live, pt); });
-    var lists = [];
-    hid.forEach(function (e) { var c = e.closest('table') || e.parentNode; if (lists.indexOf(c) < 0) lists.push(c); });
-    lists.forEach(function (c) {
+    (root || d).querySelectorAll('[data-deadline]').forEach(e => { one(e, hid, live, pt); });
+    new Set(hid.map(e => e.closest('table') || e.parentNode)).forEach(c => {
       var sec = c.closest('.sec'), k = sec && sec.querySelector('.runhead>span');
       if (k && /^[\d’ ,]+$/.test(k.textContent)) {
-        if (!k.hasAttribute('data-n0')) k.setAttribute('data-n0', k.textContent.replace(/\D/g, ''));
-        k.textContent = count(Math.max(0, +k.getAttribute('data-n0') - sec.querySelectorAll('[data-gone],[data-deadline].off').length));
+        if (k.dataset.n0 == null) k.dataset.n0 = k.textContent.replace(/\D/g, '');
+        k.textContent = count(Math.max(0, +k.dataset.n0 - sec.querySelectorAll('[data-gone],[data-deadline].off').length));
       }
       var n = c.querySelectorAll('[data-gone]').length;
       if (live || !n) return;
       var a = c.tagName === 'TABLE' ? (c.closest('.scroll') || c) : c, nx = a.nextElementSibling, note;
       if (nx && nx.classList.contains('xh')) note = nx;
       else { note = d.createElement('p'); note.className = 'xh'; a.parentNode.insertBefore(note, a.nextSibling); }
-      note.textContent = n === 1 ? L.hidden_1 : fmt(L.hidden_n, { n: count(n) });
+      note.textContent = c.querySelector('[data-gone][data-deadline*="T00:00"]') ? L.mid_hidden + ' (' + count(n) + ')' :
+        n === 1 ? L.hidden_1 : fmt(L.hidden_n, { n: count(n) });
       // a list that keeps a reserve (the home's next deadlines, data-show="8"): its next rows step in
-      var want = +c.getAttribute('data-show') || 0;
-      if (want) [].forEach.call(c.querySelectorAll('[data-more]:not([data-gone])'), function (x) {
+      var want = +c.dataset.show || 0;
+      if (want) c.querySelectorAll('[data-more]:not([data-gone])').forEach(x => {
         if (c.querySelectorAll('[data-deadline]:not([hidden])').length < want) x.hidden = false;
       });
     });
-    if (!live) [].forEach.call((root || d).querySelectorAll('table.tl tr.ab'), function (ab) {
-      var rs = [].filter.call(ab.parentNode.rows, function (r) { return !r.hidden && r.hasAttribute('data-deadline'); }),
+    if (!live) (root || d).querySelectorAll('table.tl tr.ab').forEach(ab => {
+      var rs = ab.parentNode.querySelectorAll('tr[data-deadline]:not([hidden])'),
         at = rs[Math.min(10, rs.length) - 1];
       if (at && at.nextElementSibling !== ab) at.parentNode.insertBefore(ab, at.nextSibling);
-      ab.setAttribute('data-p', '');
+      ab.dataset.p = '';
     });
     return hid;
   }
@@ -196,42 +204,42 @@
     var s = d.createElement('script'); s.src = B + '/js/' + n + '.js?v=' + D.v; d.head.appendChild(s);
   }
   function json(u) {
-    if (!J[u]) J[u] = fetch(B + u + '?d=' + D.iso).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .catch(function (e) { delete J[u]; throw e; });
+    if (!J[u]) J[u] = fetch(B + u + (u.indexOf('?') < 0 ? '?' : '&') + 'd=' + D.iso).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(e => { delete J[u]; throw e; });
     return J[u];
   }
 
   // the open tenders now, by canton and Branche: null while no deadline has passed since the build (the page's
   // counts are still true), else counted from /daten/offen-dl.json [deadline in minutes, cantons, Branche]
+  var list = d.querySelector('[data-liste]'), build = Math.round(D.nx * 6e4);
   function oc() {
-    var t = Date.now();
-    if (!D.nx || t < D.nx * 6e4) return Promise.resolve(null);
-    return json('/daten/offen-dl.json').then(function (o) {
-      var c = { a: 0, k: {}, b: {} };
-      o.t.forEach(function (r) {
-        if (r[0] * 6e4 <= t) return;
+    if (!build || now < build) return Promise.resolve(null);
+    return json('/daten/offen-dl.json').then(o => {
+      var c = { a: 0, k: {}, b: {}, nx: 0 };
+      o.t.forEach(r => {
+        var w = Math.round(r[0] * 6e4);
+        if (w <= now) return;
+        if (!c.nx) c.nx = w;
         c.a++;
-        r[1].split(' ').forEach(function (k) { if (k) c.k[k] = (c.k[k] || 0) + 1; });
+        r[1].split(' ').forEach(k => { if (k) c.k[k] = (c.k[k] || 0) + 1; });
         if (r[2]) c.b[r[2]] = (c.b[r[2]] || 0) + 1;
       });
       return c;
-    }, function () { return null; });
+    }, () => null);
   }
   function ocv(c, k) {
     if (k === '*') return c.a;
-    var o, n = 0, x;
-    if (k === 'nk' || k === 'nb') { o = c[k.charAt(1)]; for (x in o) if (o[x]) n++; return n; }
-    if (k === 'mx') { for (x in c.k) n = Math.max(n, c.k[x]); return n; }
-    return (c[k.charAt(0)] || {})[k.slice(2)] || 0;
+    if (k === 'nk' || k === 'nb') return Object.keys(c[k[1]]).length;
+    if (k === 'mx') return Math.max(0, ...Object.values(c.k));
+    return (c[k[0]] || {})[k.slice(2)] || 0;
   }
   function counts() {
     var oe = d.querySelectorAll('[data-oc]'), op = d.querySelectorAll('[data-open]');
-    if (!oe.length && !op.length) return null;
-    var pr = oc();
-    pr.then(function (c) {
+    if (!oe.length && !op.length && !list) return null;
+    return oc().then(c => {
       var tt = 0;
-      if (c) [].forEach.call(oe, function (e) {
-        var s = count(ocv(c, e.getAttribute('data-oc'))), old = e.textContent;
+      if (c) oe.forEach(e => {
+        var s = count(ocv(c, e.dataset.oc)), old = e.textContent;
         if (s === old) return;
         e.textContent = s;
         // the tab's title says the page's count too ('… : 344 offen'): the first one on the page, as a whole
@@ -240,42 +248,60 @@
           '(?![\\d’\']|[\\u00a0\\u202f]\\d)').exec(d.title);
         if (m) { tt = 1; d.title = d.title.slice(0, m.index + m[1].length) + s + d.title.slice(m.index + m[0].length); }
       });
-      if (op.length) (c ? Promise.resolve(c) : json('/daten/offen-n.json')).then(function (n) {
-        [].forEach.call(op, function (e) {
-          var s = e.getAttribute('data-open').split(':'), v = (n[s[0]] || {})[s[1]], x = e.querySelector('.ocn');
+      if (op.length) (c ? Promise.resolve(c) : json('/daten/offen-n.json')).then(n => {
+        op.forEach(e => {
+          var s = e.dataset.open.split(':'), v = (n[s[0]] || {})[s[1]], x = e.querySelector('.ocn');
           if (!x) { x = d.createElement('span'); x.className = 'ocn'; e.appendChild(x); }
           // a badge on the chip's corner, out of the line (fix round 3: appended to the text it wrapped the chip to a second
           // line and moved the page); the colon for screen readers only
           x.innerHTML = v ? '<span class="sr">' + esc(L.colon) + ' </span>' + count(v) : '';
         });
-      }, function () { });
+      }, () => { });
+      return c;
     });
-    return pr;
   }
 
   // the next deadline on the page that is still ahead: when it passes while the page is open, its row is muted in its
-  // place, its calendar link unseen, and the counts follow in place (the list's own line too: A.lx)
-  function later() {
-    var t = Date.now(), nx = 0;
-    [].forEach.call(d.querySelectorAll('[data-deadline]:not([data-gone]):not(.off)'), function (e) {
-      var w = when(e.getAttribute('data-deadline')); if (w > t && (!nx || w < nx)) nx = w;
+  // place, its calendar link unseen, and the counts follow in place (the list's own line too: A.lx).
+  // Lists also wake for deadlines outside the table and for the next Swiss calendar day.
+  var timer;
+  function refresh() {
+    A.oc = counts();
+    if (A.lx) A.lx();
+    // Arm the page immediately. The index can bring the wake-up forward, never postpone it.
+    var nx = Infinity;
+    d.querySelectorAll('[data-deadline]').forEach(e => {
+      var w = when(e.dataset.deadline); if (w > now) nx = Math.min(nx, w);
     });
-    if (nx && nx - t < 864e5) setTimeout(function () {
-      now = Date.now(); A.now = now; today = dnum(zday(now)); A.today = today;
-      deco(d, 1); A.oc = counts(); if (A.lx) A.lx(); later();
-    }, nx - t + 1000);
+    if (list || isFinite(nx)) {
+      var midnight = (today + 1) * 864e5;
+      nx = Math.min(nx, midnight - parts(midnight).hour * 36e5);
+    }
+    if (list) {
+      if (build > now) nx = Math.min(nx, build);
+      var pending = A.oc;
+      pending.then(c => { if (pending === A.oc && c && c.nx && c.nx < nx) later(c.nx); });
+    }
+    if (isFinite(nx)) later(nx);
+  }
+  function later(nx) {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      A.now = now = Date.now(); A.today = today = dnum(zday(now));
+      deco(d, 1); refresh();
+    }, Math.min(864e5, nx - Date.now()));
   }
 
   // the stacked tables keep their table semantics (fix round 1): VoiceOver on iOS drops them with display:grid
   function roles(t) {
     if (!t) return;
     t.setAttribute('role', 'table');
-    [].forEach.call(t.querySelectorAll('thead,tbody'), function (g) { g.setAttribute('role', 'rowgroup'); });
-    [].forEach.call(t.querySelectorAll('tr'), function (r) { r.setAttribute('role', 'row'); });
-    [].forEach.call(t.querySelectorAll('th'), function (c) { c.setAttribute('role', c.closest('thead') ? 'columnheader' : 'rowheader'); });
-    [].forEach.call(t.querySelectorAll('td'), function (c) { c.setAttribute('role', 'cell'); });
+    t.querySelectorAll('thead,tbody').forEach(g => { g.setAttribute('role', 'rowgroup'); });
+    t.querySelectorAll('tr').forEach(r => { r.setAttribute('role', 'row'); });
+    t.querySelectorAll('th').forEach(c => { c.setAttribute('role', c.closest('thead') ? 'columnheader' : 'rowheader'); });
+    t.querySelectorAll('td').forEach(c => { c.setAttribute('role', 'cell'); });
   }
-  [].forEach.call(d.querySelectorAll('table.ls,table.top,table.kv'), roles);
+  d.querySelectorAll('table.ls,table.top,table.kv').forEach(roles);
 
   // on a phone a long table shows its first 25 rows and 'Alle N anzeigen' (fix round 1); more: what the button
   // does instead of showing the rows already there (liste.js: the whole list)
@@ -283,33 +309,34 @@
   function cut(t, total, more) {
     var tb = t && t.tBodies[0]; if (!tb) return;
     // the table keeps its button (t._cb): liste.js puts its own 'Alle N' after the table too
-    var wrap = t.closest('.scroll') || t, b = t._cb || null;
-    var rows = [].filter.call(tb.rows, function (r) { return !r.hidden && !r.classList.contains('ab'); });
-    [].forEach.call(tb.querySelectorAll('tr.cut'), function (r) { r.classList.remove('cut'); });
-    if (!PH.matches || t.hasAttribute('data-all') || rows.length <= 30) { if (b) b.remove(); t._cb = null; return; }
-    rows.slice(25).forEach(function (r) { r.classList.add('cut'); });
+    var wrap = t.closest('.scroll') || t, b = t._cb;
+    var all = [...tb.rows].filter(r => !r.classList.contains('ab')), rows = all.filter(r => !r.hidden);
+    function expand() { all.forEach(r => r.classList.remove('cut')); }
+    expand();
+    if (!PH.matches || t.dataset.all != null || rows.length <= 30) { if (b) b.remove(); t._cb = null; return; }
+    // Keep this boundary even for rows entering the seven-day window later.
+    all.slice(all.indexOf(rows[25])).forEach(r => r.classList.add('cut'));
     if (!b) {
       b = t._cb = d.createElement('p'); b.className = 'cutb';
       b.innerHTML = '<button type="button" class="all"></button>';
-      wrap.parentNode.insertBefore(b, wrap.nextSibling);
+      wrap.after(b);
     }
     var btn = b.firstChild;
     // the divider of a list's word parts is no row (fix round 5: 'Alle 135 anzeigen' for 134)
-    btn.textContent = fmt(L.all_n, { n: count(Math.max(total || 0, rows.length - !!tb.querySelector('tr.tier'))) });
-    btn.onclick = function () {
+    btn.textContent = fmt(L.all_n, { n: count(Math.max(total || 0, rows.length - !!tb.querySelector('tr.tier:not([hidden])'))) });
+    btn.onclick = () => {
       var r26 = rows[25];
-      t.setAttribute('data-all', '1');
-      [].forEach.call(tb.querySelectorAll('tr.cut'), function (r) { r.classList.remove('cut'); });
+      t.dataset.all = '1';
+      expand();
       b.remove(); t._cb = null;
       if (more) more();
       var a = r26 && r26.querySelector('a'); if (a) a.focus();
     };
   }
-  [].forEach.call(d.querySelectorAll('table.ls:not(.tl)'), function (t) { cut(t); });
-  [].forEach.call(d.querySelectorAll('table.tl'), function (t) { cut(t); });
+  d.querySelectorAll('table.ls,table.tl').forEach(t => cut(t));
 
   // Escape closes the open menu (the header's <details>), and any other open <details> around the focus
-  d.addEventListener('keydown', function (ev) {
+  d.addEventListener('keydown', ev => {
     if (ev.key !== 'Escape' || ev.defaultPrevented) return;
     var m = d.querySelector('.masthead details[open]') || (ev.target.closest && ev.target.closest('details[open]'));
     if (!m) return;
@@ -319,7 +346,7 @@
 
   // a monthly chart: the month under the pointer (a tap too) or the keyboard (the chart takes the focus, the arrow
   // keys move) in its unit line; the table itself stays the screen readers' (fix round 1: no native title)
-  [].forEach.call(d.querySelectorAll('figure.mc'), function (f) {
+  d.querySelectorAll('figure.mc').forEach(f => {
     var t = f.querySelector('.cc table'), rd = f.querySelector('.rd');
     if (!t || !rd) return;
     var rows = [].slice.call(t.tBodies[0] ? t.tBodies[0].rows : []), cur = -1, lv = d.createElement('span');
@@ -334,11 +361,11 @@
       if (say) lv.textContent = x;
     }
     t.tabIndex = 0;
-    t.addEventListener('pointerover', function (ev) { var r = ev.target.closest('tr'); if (r) show(rows.indexOf(r)); });
-    t.addEventListener('pointerleave', function (ev) { if (ev.pointerType !== 'touch' && d.activeElement !== t) show(-1); });
-    t.addEventListener('focus', function () { if (cur < 0) show(rows.length - 1); });
-    t.addEventListener('blur', function () { show(-1); });
-    t.addEventListener('keydown', function (ev) {
+    t.addEventListener('pointerover', ev => { var r = ev.target.closest('tr'); if (r) show(rows.indexOf(r)); });
+    t.addEventListener('pointerleave', ev => { if (ev.pointerType !== 'touch' && d.activeElement !== t) show(-1); });
+    t.addEventListener('focus', () => { if (cur < 0) show(rows.length - 1); });
+    t.addEventListener('blur', () => { show(-1); });
+    t.addEventListener('keydown', ev => {
       var k = ev.key, i = cur < 0 ? rows.length - 1 : cur;
       if (k === 'ArrowLeft' || k === 'ArrowRight') i += k === 'ArrowRight' ? 1 : -1;
       else if (k === 'Home') i = 0;
@@ -354,13 +381,13 @@
   function fitph() {
     var o = L.ph.split('|');
     cvx = cvx || d.createElement('canvas').getContext('2d');
-    phs.forEach(function (i) {
+    phs.forEach(i => {
       var cs = getComputedStyle(i), w = i.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
       cvx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
       for (var k = 0; k < o.length; k++) if (k === o.length - 1 || cvx.measureText(o[k]).width <= w) { i.placeholder = o[k]; break; }
     });
   }
-  [].forEach.call(d.querySelectorAll('form[role=search]'), function (f) {
+  d.querySelectorAll('form[role=search]').forEach(f => {
     var i = f.querySelector('input[name=q]');
     if (!i) return;
     i.type = 'search'; i.setAttribute('autocomplete', 'off'); i.setAttribute('spellcheck', 'false');
@@ -372,7 +399,7 @@
     fitph();
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitph);
     var phq = 0;
-    addEventListener('resize', function () { if (!phq) phq = requestAnimationFrame(function () { phq = 0; fitph(); }); });
+    addEventListener('resize', () => { if (!phq) phq = requestAnimationFrame(() => { phq = 0; fitph(); }); });
   }
 
   // 'Nach oben' on a page longer than three screens
@@ -383,14 +410,14 @@
     tp.innerHTML = '<span aria-hidden="true">↑ </span>' + esc(L.top);
     d.body.appendChild(tp);
     var ly = scrollY;
-    addEventListener('scroll', function () {
-      if (!tq) tq = setTimeout(function () {
+    addEventListener('scroll', () => {
+      if (!tq) tq = setTimeout(() => {
         tq = 0; var y = scrollY;
         if (y < 1.5 * innerHeight || y > ly + 2) tp.hidden = true; else if (y < ly - 2) tp.hidden = false;
         ly = y;
       }, 120);
     }, { passive: true });
-    tp.addEventListener('click', function (ev) {
+    tp.addEventListener('click', ev => {
       ev.preventDefault(); scrollTo(0, 0);
       var n = d.querySelector('.masthead a.name'); if (n) n.focus();
     });
@@ -402,23 +429,34 @@
   // Not a town's or a commune's name (fix round 5: 'Stadt Zürich' found Winterthur and Adliswil, and the alert took the
   // Branche of 'Stadtreinigung'): 'Stadt Zürich', 'Ville de Genève' stay the phrase; PW, the words that say so
   var PW = /(^| )(stadt|ville|citta|city|gemeinde|commune|comune)( de| di| of)?$/;
-  function qparse(q, names) {
-    var ow = String(q || '').trim().split(/[\s\-]+/).filter(function (x) { return x; }), t = ow.map(function (w) { return words(w).join(''); }), best = null;
-    Object.keys(names || {}).forEach(function (k) {
+  function qparse(q, op, before) {
+    q = q.trim();
+    var names = op.k;
+    var ow = q.split(/[\s\-]+/).filter(Boolean), t = ow.map(w => words(w).join('')), best = null;
+    // A spelling correction can introduce a canton, while unchanged keywords keep their literal meaning.
+    var old = before && ' ' + words(before).join(' ') + ' ';
+    Object.keys(names || {}).forEach(k => {
       var ns = (names[k] || []).slice();
       if (k !== 'AG' && new RegExp('(^|[^A-Za-z])' + k + '([^A-Za-z]|$)').test(q)) ns.push(k);
-      ns.forEach(function (n) {
-        var nt = String(n).split(/[\s\-]+/).map(function (w) { return words(w).join(''); }).filter(function (x) { return x; });
-        if (!nt.length) return;
+      ns.forEach(n => {
+        var nt = String(n).split(/[\s\-]+/).map(w => words(w).join('')).filter(Boolean);
+        if (!nt.length || (old && old.indexOf(' ' + nt.join(' ') + ' ') >= 0)) return;
         for (var i = 0; i + nt.length <= t.length; i++) {
           var ok = true;
           for (var x = 0; x < nt.length; x++) if (t[i + x] !== nt[x]) { ok = false; break; }
-          if (ok && !PW.test(t.slice(i < 2 ? 0 : i - 2, i).join(' ')) && (!best || nt.length > best.n)) best = { k: k, i: i, n: nt.length };
+          if (ok && !PW.test(t.slice(i < 2 ? 0 : i - 2, i).join(' ')) && (!best || nt.length > best.n)) best = { k, i, n: nt.length };
         }
       });
     });
-    if (!best) return { q: String(q || '').trim(), k: '' };
-    var rest = ow.filter(function (w, i) {
+    // A copied title may name a town outside the listed canton (Agroscope in Zürich, buyer in BE).
+    // Only an exact title overrides an inferred canton. An explicit selection still applies.
+    if (!best) return { q, k: '' };
+    if (ow.length > best.n) {
+      var key = words(q).join(' '), time = Date.now();
+      if (op.t.some(r => when(r[6]) > time && r[1].some(v => words(v.slice(3)).join(' ') === key)))
+        return { q, k: '', title: true };
+    }
+    var rest = ow.filter((w, i) => {
       return (i < best.i || i >= best.i + best.n) && !/^(kanton|canton|cantone|kt|ct)\.?$/i.test(w);
     }).join(' ');
     // what is left only articles: the canton alone (fix round 6: 'Canton de Vaud' searched 'de', 132 of 138)
@@ -439,12 +477,12 @@
     strassenreinigung: '906 3414443', gartenpflege: '773', strada: '45233', strade: '45233', 'übersetzung': '7953',
     traduction: '7953', traduzione: '7953', translation: '7953', 'déneigement': '9062' }, s0;
   for (s0 in S0) SYN[fold(s0)] = S0[s0];
-  function syn(q, v) { return v && (SYN[q] || '').split(' ').some(function (p) { return p && !v.indexOf(p); }); }
+  function syn(q, v) { return v && (SYN[q] || '').split(' ').some(p => p && !v.indexOf(p)); }
   // the words a query drops while another one remains (fix round 4: 'Reinigung an Schulen' found nothing): the four
   // languages' articles and prepositions and the legal forms (genera.QUERY_STOP); liste.js and suche.js
-  var SW = ' ' + D.sw + ' ';
-  function stop(x) { return SW.indexOf(' ' + x + ' ') >= 0; }
-  function sw(t) { var u = t.filter(function (x) { return !stop(x); }); return u.length ? u : t; }
+  var SW = new Set(D.sw.split(' '));
+  function stop(x) { return SW.has(x); }
+  function sw(t) { var u = t.filter(x => !stop(x)); return u.length ? u : t; }
   // a town's word in any language is the German one for the tenders (fix round 6: 'City of Zurich' as 'Stadt Zürich')
   function cw(x) { return /^(city|ville|citta)$/.test(x) ? 'stadt' : x; }
   function wscore(ws, q, top) {
@@ -509,12 +547,11 @@
   }
   // a word of the query in the tender's topic, its CPV labels or a synonym, neither an article nor a town's word ('Stadt'
   // is in 'städtisch') (fix round 6: the alert's Branche, liste.js)
-  function topic(f, qt) { return qt.some(function (q) { q = cw(q); return !stop(q) && !PW.test(q) && (syn(q, f.v) || wscore(f.c, q, 5) > 4); }); }
+  function topic(f, qt) { return qt.some(q => { q = cw(q); return !stop(q) && !PW.test(q) && (syn(q, f.v) || wscore(f.c, q, 5) > 4); }); }
   // 1 when a word of the query is found only inside a word or as a word part, after the whole matches (fix round 3, the
   // tender lists; fix round 5, the search too)
   function tier(f, qt) {
-    for (var i = 0; i < qt.length; i++) if (tscore(f, [qt[i]]) < 2) return 1;
-    return 0;
+    return +qt.some(q => tscore(f, [q]) < 2);
   }
   // no result: for a word of the query found nowhere, the word of the open tenders' titles and CPV labels one letter
   // away (one more, one less, another one, two neighbours swapped), the most frequent, as written there; the query with
@@ -524,29 +561,29 @@
   // a and b one letter apart; never the same word (dym() asks for a word that is not in the vocabulary)
   function ed1(a, b) {
     var i = 0, m = a.length, n = b.length;
-    if (m - n > 1 || n - m > 1) return 0;
+    if (Math.abs(m - n) > 1) return 0;
     while (i < m && a[i] === b[i]) i++;
     return m < n ? a.slice(i) === b.slice(i + 1) : m > n ? a.slice(i + 1) === b.slice(i) :
       a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
   }
   function dym(q, o) {
-    var hit = 0, c, add = function (s) {
-      s.split(/[^A-Za-zÀ-ÿ]+/).forEach(function (w) {
+    var hit = 0, c, add = s => {
+      s.split(/[^A-Za-zÀ-ÿ]+/).forEach(w => {
         var f = fold(w), e;
         if (f.length < 4) return;
-        e = VO[f] || (VO[f] = { n: 0, w: w });
+        e = VO[f] || (VO[f] = { n: 0, w });
         // a title in capitals: the word's other form
         e.n++; if (e.w === e.w.toUpperCase()) e.w = w;
       });
     };
     if (!VO) {
       VO = Object.create(null);
-      o.t.forEach(function (r) { r[1].forEach(function (v) { add(v.slice(3)); }); });
+      o.t.forEach(r => { r[1].forEach(v => { add(v.slice(3)); }); });
       // the CPV labels, and the cantons' names ('Grisons' is no 'prisons')
       for (c in o.c) add(o.c[c].join(' '));
       for (c in o.k) add(o.k[c].join(' '));
     }
-    q = String(q).trim().split(/\s+/).map(function (w) {
+    q = String(q).trim().split(/\s+/).map(w => {
       var f = words(w).join(''), b = null, x;
       if (f.length > 3 && !VO[f]) for (x in VO) if (ed1(f, x) && (!b || VO[x].n > b.n)) b = VO[x];
       // a word found nowhere and nothing near it: no suggestion ('Gipsergeschäft Marchese' is no 'marchés')
@@ -560,18 +597,14 @@
   function title(r) { var v = r[1][r[2] ? +r[2].charAt(LI) : 0] || r[1][0]; return { t: v.slice(3), l: v.slice(0, 2) }; }
   // the words of an open tender of /daten/offen.json for tscore(): its titles, its CPV labels, its authority
   function twords(r, o) {
-    if (!r.fw) r.fw = { t: words(r[1].map(function (v) { return v.slice(3); }).join(' ')).map(cw), c: words((o.c[r[4]] || []).join(' ')), b: words(o.b[r[5]]).map(cw), v: r[4] || '' };
+    if (!r.fw) r.fw = { t: words(r[1].map(v => v.slice(3)).join(' ')).map(cw), c: words((o.c[r[4]] || []).join(' ')), b: words(o.b[r[5]]).map(cw), v: r[4] || '' };
     return r.fw;
   }
 
-  window.AR = { l: l, B: B, v: D.v, iso: D.iso, L: L, fmt: fmt, esc: esc, count: count, date: date, fold: fold, words: words, slug: slug, firm: firm,
-    deco: deco, rel: rel, when: when, now: now, today: today, dnum: dnum, zday: zday, load: load, json: json, totop: totop,
-    roles: roles, cut: cut, ph: PH, qparse: qparse, tscore: tscore, tier: tier, twords: twords, syn: SYN, sw: sw, oc: null,
-    cw: cw, dym: dym, li: LI, title: title, topic: topic };
+  window.AR = { l, B, v: D.v, iso: D.iso, L, fmt, esc, count, date, midnight, dueTime, hint, fold, words, slug, firm,
+    deco, rel, when, now, today, dnum, zday, load, json, totop,
+    roles, cut, ph: PH, qparse, tscore, tier, twords, syn: SYN, sw, oc: null, ocv,
+    cw, dym, li: LI, title, topic };
   A = window.AR;
-  A.oc = counts();
-  later();
-  // the waitlist of the paid plans (15.12.2026): a company page and the alert page only, and only once
-  // genera.PIANI is on (D.pz)
-  if (D.pz && /\/(unternehmen\/[^/]+|ausschreibungen\/abo)\/$/.test(location.pathname)) load('piani');
+  refresh();
 })();

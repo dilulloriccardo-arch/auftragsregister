@@ -3,7 +3,7 @@
 
 Template only. Nothing here sends, calls Brevo or touches the network.
 
-    render(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=False) -> (subject, html)
+    render(lang, rows, since, contact=None, today=None, *, cap=CAP) -> (subject, html)
     render_text(...same arguments...) -> the plain-text part (Brevo's "textContent")
     fit(lang, rows, since, contact=None, today=None, *, cap=CAP) -> how many cards the e-mail shows
 
@@ -12,7 +12,7 @@ subscriber's new tenders, most urgent first (invia_avvisi.message() orders them)
 first cap of them (40) as cards and counts the others in a line above the button to the site's list
 ("+ 23 weitere neue Ausschreibungen auf der Website"). Subject and band count them all.
 contact (the Brevo contact, for its KANTON / BRANCHE) and today (ISO date, for "noch 3 Tage") are
-optional; pro=True shows the slot for a future paid plan, off unless asked (the sender keeps it off).
+optional.
 It reads the site's own modules, which invia_avvisi.py already puts on sys.path: kantone.cantons_of
 (the cantons a tender is listed and matched under) and lingue (site name, canton names, the short
 names of the CPV divisions, the deadline words of the pages), so the e-mail names things as the pages do.
@@ -50,6 +50,7 @@ import re
 import urllib.parse
 
 import lingue as L                    # the site's words (repo root on sys.path, as for kantone)
+from formato import midnight
 from kantone import cantons_of
 
 SITE = "https://auftragsregister.ch"
@@ -113,11 +114,6 @@ S = {
         "unsub": "Abmelden", "privacy": "Datenschutz", "imprint": "Impressum",
         "source": "Quelle: simap.ch (amtliche Publikationen von Bund, Kantonen und Gemeinden)",
         "titles": "Titel erscheinen in der Sprache, in der sie publiziert wurden.", "asof": "Aktualisiert am {d}",
-        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
-        "pro_tag": "Demnächst · Warteliste kostenlos", "pro_h": "Ausschreibungen Pro: nur, was Sie brauchen",
-        "pro_1": "Filter nach Stichwort und CPV-Code, nicht nur nach Branche",
-        "pro_2": "Hinweis, wenn eine Ausschreibung berichtigt wird oder bald abläuft",
-        "pro_cta": "Interessiert mich",
     },
     "fr": {
         "alert": "Appels d’offres par e-mail", "since": "Depuis le {d}",
@@ -141,11 +137,6 @@ S = {
         "unsub": "Se désabonner", "privacy": "Protection des données", "imprint": "Mentions légales",
         "source": "Source\u202f: simap.ch (publications officielles de la Confédération, des cantons et des communes)",
         "titles": "Les titres apparaissent dans la langue de publication.", "asof": "Mis à jour le {d}",
-        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
-        "pro_tag": "Bientôt · liste d’attente gratuite", "pro_h": "Appels d’offres Pro\u202f: seulement ceux qui vous concernent",
-        "pro_1": "Filtres par mot-clé et code CPV, pas seulement par secteur",
-        "pro_2": "Alerte quand un appel d’offres est rectifié ou arrive à échéance",
-        "pro_cta": "Ça m’intéresse",
     },
     "it": {
         "alert": "Bandi via e-mail", "since": "Dal {d}", "since_v": "Dall’{d}",
@@ -165,11 +156,6 @@ S = {
         "unsub": "Annulla l’iscrizione", "privacy": "Protezione dei dati", "imprint": "Note legali",
         "source": "Fonte: simap.ch (pubblicazioni ufficiali della Confederazione, dei Cantoni e dei Comuni)",
         "titles": "I titoli compaiono nella lingua in cui sono stati pubblicati.", "asof": "Aggiornato al {d}",
-        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
-        "pro_tag": "In arrivo · lista d’attesa gratuita", "pro_h": "Bandi Pro: solo quelli che ti servono",
-        "pro_1": "Filtri per parola chiave e codice CPV, non solo per settore",
-        "pro_2": "Avviso quando un bando viene rettificato o sta per scadere",
-        "pro_cta": "Mi interessa",
     },
     "en": {
         "alert": "Tenders by email", "since": "Since {d}",
@@ -189,11 +175,6 @@ S = {
         "unsub": "Unsubscribe", "privacy": "Privacy", "imprint": "Legal notice",
         "source": "Source: simap.ch (official publications of the Confederation, cantons and communes)",
         "titles": "Titles are shown in the language in which they were published.", "asof": "Updated {d}",
-        # waitlist invitation, no prices (the first e-mail of each week; 20.12.2026)
-        "pro_tag": "Coming soon · free waitlist", "pro_h": "Tenders Pro: only the ones you need",
-        "pro_1": "Filters by keyword and CPV code, not just by sector",
-        "pro_2": "An alert when a tender is corrected or about to close",
-        "pro_cta": "I’m interested",
     },
 }
 # simap's API terms (§5) require this sentence, verbatim and in German, wherever its data is passed on: the
@@ -238,11 +219,13 @@ def fdate(raw, lang: str) -> str:
 
 
 def fclock(raw, lang: str) -> str:
-    """'12.00 Uhr' / '12 h 00' / '12:00', as formato.clock(); '' without a time or at 00:00."""
+    """As formato.clock(): keep the published 00:00 distinct from a missing time."""
     s = str(raw or "")
     t = s[11:16] if len(s) >= 16 and s[10] == "T" else ""
-    if len(t) != 5 or t[2] != ":" or t == "00:00":
+    if len(t) != 5 or t[2] != ":":
         return ""
+    if midnight(s):
+        return t
     if lang == "de":
         return f"{int(t[:2])}.{t[3:]}{NBSP}Uhr"
     if lang == "fr":
@@ -268,10 +251,12 @@ def due(raw, today: str, lang: str):
     n = days_left(raw, today)
     if n is None or n > URGENT_DAYS or n < 0:
         return None
+    if n == 0 and midnight(raw):
+        return L.T["mid_passed"][lang]
     if n == 0:
         return L.META["due_today_bare"][lang]
     if n == 1:
-        return L.JS["due_tomorrow"][lang]
+        return L.JS["mid_today" if midnight(raw) else "due_tomorrow"][lang]
     return L.JS["due_days"][lang].format(n=n)
 
 
@@ -442,6 +427,31 @@ def _ghost(inner: str) -> str:
             '<!--[if mso]></td></tr></table><![endif]-->')
 
 
+def _deadline_summary(lang, s, rows, today):
+    """One message for the inbox preview and the band. Keep the time of the
+    earliest deadline and avoid counting a past midnight as still ahead."""
+    deadlines = [t.get("offerDeadline") for t in rows if iso_day(t.get("offerDeadline"))]
+    if not deadlines:
+        return False, ""
+    first = min(deadlines, key=lambda d: (iso_day(d), not midnight(d)))
+    # Count the whole alert, even when only the first few cards fit. At
+    # 00:00 on the sending day the published time has already passed.
+    u = sum(1 for raw in deadlines if due(raw, today, lang)
+            and not (midnight(raw) and iso_day(raw) <= today))
+    count = s["urgent"].format(u=u) if u else ""
+    if midnight(first):
+        label = fdeadline(first, lang)
+        if today and iso_day(first) <= today:
+            label += " · " + L.T["mid_passed"][lang]
+        else:
+            if days_left(first, today) == 1:
+                label = L.JS["mid_today"][lang] + " · " + label
+            label = s["next"].format(d=label) + " · " + L.T["mid_start"][lang]
+        warning = label + " · " + L.T["mid_check"][lang]
+        return bool(u), (count + " · " if count else "") + warning
+    return bool(u), count or s["next"].format(d=fdate(first, lang))
+
+
 def _band(lang, s, total, since, ks, bs, rows, today, web) -> str:
     home = esc(f"{SITE}/{lang}/")
     eyebrow = [s["alert"]] + ([since_label(s, since, lang)] if fdate(since, lang) else [])
@@ -456,14 +466,13 @@ def _band(lang, s, total, since, ks, bs, rows, today, web) -> str:
                f'<tr>{lab}{s["k1"] if len(ks) == 1 else s["kn"]}</td>{val}{esc(_list(kn, max(0, len(ks) - 4)))}</td></tr>'
                f'<tr>{lab}{s["b1"] if len(bs) == 1 else s["bn"]}</td>{val}{esc(_list(bn, max(0, len(bs) - 3)))}</td></tr>'
                '</table>')
-    u = sum(1 for t in rows if due(t.get("offerDeadline"), today, lang))
-    if u:
+    urgent, summary = _deadline_summary(lang, s, rows, today)
+    if urgent:
         alert = (f'<p style="margin:0 0 10px;{FT};font-size:14px;line-height:20px;font-weight:700;color:{HOT}">'
-                 f'▲{NBSP}{esc(s["urgent"].format(u=u))}</p>')
+                 f'▲{NBSP}{esc(summary)}</p>')
     else:
-        nxt = min((iso_day(t.get("offerDeadline")) for t in rows if iso_day(t.get("offerDeadline"))), default="")
         alert = (f'<p style="margin:0 0 10px;{FT};font-size:14px;line-height:20px;color:{MUTED_D}">'
-                 f'{esc(s["next"].format(d=fdate(nxt, lang)))}</p>') if nxt else ""
+                 f'{esc(summary)}</p>') if summary else ""
     inner = (
         f'<tr><td class="px" style="padding:24px 32px 26px;{FT};color:{BODY}">'
         f'<table {TABLE}><tr>'
@@ -515,6 +524,9 @@ def _card(lang, s, t, today) -> str:
         eyebrow += (f'{NBSP} <span class="rk tx" style="background-color:{LINE};color:{INK};padding:1px 5px">'
                     f'{esc(s["corr"])}</span>')
     buyer = esc(clip(t.get("buyerName"), 140))
+    raw = t.get("offerDeadline")
+    note = (f'<p class="tx" style="margin:0 0 12px;font-size:14px;line-height:20px;color:{INK}">'
+            f'{esc(L.midnight_note(raw, lang, iso_day(raw) <= today))}</p>') if midnight(raw) else ""
     who = (f'<p class="tm" style="margin:0 0 14px;font-size:14px;line-height:20px;color:{MUTED}"><span class="e tb" '
            f'style="font-size:10px;color:{BRASS_TX}">{esc(s["buyer"])}</span>{NBSP} {buyer}</p>') if buyer else ""
     return (
@@ -523,7 +535,7 @@ def _card(lang, s, t, today) -> str:
         f'<p class="e tb" style="margin:0 0 6px;font-size:11px;line-height:16px;color:{BRASS_TX}">{eyebrow}</p>'
         f'<h2 style="margin:0 0 {6 if who else 14}px;{FT};font-size:17px;line-height:23px"><a class="tx" href="{url}" '
         f'style="color:{INK};text-decoration:none">{esc(clip(t.get("title"), 220))}</a></h2>{who}'
-        f'{_chip(lang, s, t, today)}'
+        f'{note}{_chip(lang, s, t, today)}'
         f'<p class="e go" style="margin:26px 0 0;font-size:11px;line-height:16px;text-align:right"><a class="tb" '
         f'href="{url}" style="color:{BRASS_TX};text-decoration:none">{esc(s["open"])}{NBSP}→</a></p>'
         '</td></tr></table>')
@@ -549,28 +561,6 @@ def _more(s, more: int) -> str:
     pre, post = s["more1" if more == 1 else "moren"].split("{p}")
     return (f'<p class="fd tx" style="margin:0 0 16px;{FD};font-size:24px;line-height:28px;text-transform:uppercase;'
             f'color:{INK}">{esc(pre)}<span class="tb" style="color:{BRASS_TX}">+{NBSP}{more}</span>{esc(post)}</p>')
-
-
-def _pro(lang, s, pro) -> str:
-    url = pro.get("url") if isinstance(pro, dict) else None
-    url = url or f"{SITE}/{lang}/pro/"
-    dot = f'<span style="color:{BRASS}">◆</span>{NBSP}{NBSP}'
-    return (
-        f'<tr><td class="px bp" bgcolor="{PAPER}" style="padding:0 32px 30px;background-color:{PAPER}">'
-        f'<table {TABLE} width="100%" class="bk" bgcolor="{CARD}" style="border:1px solid {BRASS}"><tr>'
-        f'<td class="cp tx" style="padding:20px 22px 22px;{FT};color:{INK}">'
-        f'<p style="margin:0 0 10px;font-size:11px;line-height:18px;font-weight:700;letter-spacing:1.4px;'
-        f'text-transform:uppercase"><span class="pt" style="background-color:{BLACK};color:{GOLD};padding:2px 7px">Pro</span>'
-        f'{NBSP} <span class="tb" style="color:{BRASS_TX}">{esc(s["pro_tag"])}</span></p>'
-        f'<p class="fd tx" style="margin:0 0 12px;{FD};font-size:24px;line-height:28px;text-transform:uppercase;'
-        f'color:{INK}">{esc(s["pro_h"])}</p>'
-        f'<p style="margin:0 0 6px 18px;text-indent:-18px;font-size:14px;line-height:20px">{dot}{esc(s["pro_1"])}</p>'
-        f'<p style="margin:0 0 16px 18px;text-indent:-18px;font-size:14px;line-height:20px">{dot}{esc(s["pro_2"])}</p>'
-        f'<table {TABLE}><tr><td class="ob" style="border:1px solid {INK};mso-padding-alt:10px 16px"><a class="tx" '
-        f'href="{esc(url)}" '
-        f'style="display:block;padding:10px 16px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:1.4px;'
-        f'text-transform:uppercase;color:{INK};text-decoration:none">{esc(s["pro_cta"])}{NBSP}→</a></td></tr></table>'
-        '</td></tr></table></td></tr>')
 
 
 def _footer(lang, s, ks, bs, today) -> str:
@@ -608,12 +598,7 @@ def _footer(lang, s, ks, bs, today) -> str:
 
 
 def _preheader(lang, s, rows, today) -> str:
-    u = sum(1 for t in rows if due(t.get("offerDeadline"), today, lang))
-    if u:
-        head = s["urgent"].format(u=u)
-    else:
-        nxt = min((iso_day(t.get("offerDeadline")) for t in rows if iso_day(t.get("offerDeadline"))), default="")
-        head = s["next"].format(d=fdate(nxt, lang)) if nxt else ""
+    _, head = _deadline_summary(lang, s, rows, today)
     titles = [clip(t.get("title"), 70) for t in rows[:2] if t.get("title")]
     return " · ".join([x for x in [head] if x] + titles)
 
@@ -639,20 +624,20 @@ def fits(doc: str, budget: int = BUDGET, per_link: int = PER_LINK) -> bool:
     return len(doc.encode("utf-8")) + per_link * doc.count('href="') <= budget
 
 
-def fit(lang, rows, since, contact=None, today=None, *, cap=CAP, budget=BUDGET, per_link=PER_LINK, pro=False) -> int:
+def fit(lang, rows, since, contact=None, today=None, *, cap=CAP, budget=BUDGET, per_link=PER_LINK) -> int:
     """How many cards the one e-mail of the day shows: cap, or fewer when cap cards would not fit() (very long
     titles). Never a second e-mail: the tenders left out are counted above the button to the site's list."""
     rows = [t for t in (rows or []) if isinstance(t, dict)]
     n = min(cap, len(rows))
     while n > 1:
-        _s, doc = render(lang, rows, since, contact, today, cap=n, pro=pro)
+        _s, doc = render(lang, rows, since, contact, today, cap=n)
         if fits(doc, budget, per_link):
             break
         n -= 1
     return n
 
 
-def render(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=False):
+def render(lang, rows, since, contact=None, today=None, *, cap=CAP):
     """(subject, html) of the one e-mail of the day. rows: ALL the subscriber's new tenders, most urgent first;
     the first cap are shown as cards, the others counted above the button (fit() gives the cap that fits)."""
     lang = lang if lang in S else "de"
@@ -671,7 +656,6 @@ def render(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=False):
         f'<tr><td class="px bp" bgcolor="{PAPER}" style="padding:22px 32px 6px;background-color:{PAPER}">{cards}</td></tr>'
         f'<tr><td class="px bp" bgcolor="{PAPER}" style="padding:20px 32px 30px;background-color:{PAPER}">'
         f'{_more(s, total - len(shown))}{_button(s["web"], web)}</td></tr>'
-        + (_pro(lang, s, pro) if pro else "")
         + _footer(lang, s, ks, bs, today))
     doc = (
         '<!DOCTYPE html>'
@@ -695,7 +679,7 @@ def render(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=False):
     return subject, doc
 
 
-def render_text(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=False) -> str:
+def render_text(lang, rows, since, contact=None, today=None, *, cap=CAP) -> str:
     """The plain-text part: what Outlook's "read as plain text" and the text-only readers show. Same rows and
     cap as render(); nothing from the data can be read as a Brevo tag, only {{ unsubscribe }} is one."""
     lang = lang if lang in S else "de"
@@ -710,6 +694,9 @@ def render_text(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=Fal
     if ks is not None:
         out.append(f'{s["k1"] if len(ks) == 1 else s["kn"]}: ' + (", ".join(kname(k, lang) for k in ks) or s["all_k"]))
         out.append(f'{s["b1"] if len(bs) == 1 else s["bn"]}: ' + ("; ".join(dname(b, lang) for b in bs) or s["all_b0"]))
+    _, summary = _deadline_summary(lang, s, rows, today)
+    if summary:
+        out.append(summary)
     out.append("")
     for t in shown:
         ks_t = row_cantons(t)
@@ -720,15 +707,15 @@ def render_text(lang, rows, since, contact=None, today=None, *, cap=CAP, pro=Fal
                 f'{s["buyer"]}: {clip(t.get("buyerName"), 140)}',
                 " · ".join(x for x in (place, dname(str(t.get("cpvCode") or "")[:2], lang, t.get("cpvLabel")),
                                        s["corr"] if t.get("corrected") else "") if x),
-                (f"▲ {rel} – " if rel else "") + f'{s["dl"]}: {dl}',
-                tender_url(lang, t), ""]
+                (f"▲ {rel} – " if rel else "") + f'{s["dl"]}: {dl}']
+        if midnight(t.get("offerDeadline")):
+            raw = t["offerDeadline"]
+            out.append(L.midnight_note(raw, lang, iso_day(raw) <= today))
+        out += [tender_url(lang, t), ""]
     more = len(rows) - len(shown)
     if more > 0:
         out.append(s["more1" if more == 1 else "moren"].replace("{p}", f"+ {more}"))
     out += [f'{s["web"]}: {list_url(lang, ks, bs)}', ""]
-    if pro:
-        url = (pro.get("url") if isinstance(pro, dict) else None) or f"{SITE}/{lang}/pro/"
-        out += [f'PRO · {s["pro_tag"]}', s["pro_h"], f'- {s["pro_1"]}', f'- {s["pro_2"]}', f'{s["pro_cta"]} → {url}', ""]
     sel = ((", ".join(kname(k, lang) for k in ks) or s["all_k"]) + " · " + (
         ", ".join(dname(b, lang) for b in bs) or s["all_b"])) if ks is not None else None
     out += ["—", s["why"].format(sel=sel) if sel else s["why0"],

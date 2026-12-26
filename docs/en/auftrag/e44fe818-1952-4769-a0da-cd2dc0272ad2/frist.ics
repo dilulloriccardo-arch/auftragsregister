@@ -7,21 +7,26 @@ BEGIN:VEVENT
 UID:e44fe818-1952-4769-a0da-cd2dc0272ad2-frist@auftragsregister.ch
 DTSTAMP:20261218T000000Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Submission deadline: Rupperswil\, Sanierung Pilatusstrasse
+DTSTART:20270131T230000Z
+SUMMARY:1 Feb 2027\, 00:00 · Start of day · Check simap.ch · Submissio
+ n deadline: Rupperswil\, Sanierung Pilatusstrasse
 DESCRIPTION:Public buyer: Gemeinde Rupperswil (Bodmer Bauingenieure AG)\nSu
- bmission deadline: 1 Feb 2027\nIn the register: https://auftragsregister
- .ch/en/auftrag/e44fe818-1952-4769-a0da-cd2dc0272ad2/\nOfficial publication
- : https://www.simap.ch/en/project-detail/e44fe818-1952-4769-a0da-cd2dc0272
- ad2
+ bmission deadline: 1 Feb 2027\, 00:00\nIn the register: https://auftrags
+ register.ch/en/auftrag/e44fe818-1952-4769-a0da-cd2dc0272ad2/\n00:00 is the
+  start of 1 Feb 2027. To be safe\, submit your bid by 31 Jan 2027. Plan ah
+ ead for any signatures or deliveries. Choose a working day and check local
+  holidays. Check simap.ch and the tender documents for the required submis
+ sion method and what the authority must receive by the deadline.\nOfficial
+  publication: https://www.simap.ch/en/project-detail/e44fe818-1952-4769-a0
+ da-cd2dc0272ad2
 URL:https://auftragsregister.ch/en/auftrag/e44fe818-1952-4769-a0da-cd2dc027
  2ad2/
 LOCATION:Rupperswil
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Submission deadline: Rupperswil\, Sanierung Pilatusstrasse
+DESCRIPTION:1 Feb 2027\, 00:00 · Start of day · Check simap.ch · Submi
+ ssion deadline: Rupperswil\, Sanierung Pilatusstrasse
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

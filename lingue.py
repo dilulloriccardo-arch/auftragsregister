@@ -9,6 +9,8 @@ not paraphrased — so where the language asked for is missing, the original sta
 """
 from __future__ import annotations
 
+from datetime import date, timedelta
+
 LANGS = ("de", "fr", "it", "en")
 
 NAMES = {"de": "Deutsch", "fr": "Français", "it": "Italiano", "en": "English"}
@@ -62,6 +64,8 @@ T: dict[str, dict[str, str]] = {
     # d'inoltro» is explained once on the about page (natural-voice pass, 23.10.2026)
     "deadline": {"de": "Eingabefrist", "fr": "Délai de remise", "it": "Scadenza",
                  "en": "Submission deadline"},
+    "tender_correction": {"de": "Berichtigung der Ausschreibung", "fr": "Rectificatif de l’appel d’offres",
+                          "it": "Rettifica del bando", "en": "Tender correction"},
     "procedure": {"de": "Verfahren", "fr": "Procédure", "it": "Procedura",
                   "en": "Procedure"},
     "publication": {"de": "Publikationsnummer", "fr": "N° de publication", "it": "N. di pubblicazione",
@@ -561,6 +565,10 @@ META: dict[str, dict[str, str]] = {
                      "fr": "L’inscription n’a pas fonctionné. Vérifiez l’adresse e-mail ou écrivez-nous à {mail}.",
                      "it": "L’iscrizione non è riuscita. Controlla l’indirizzo e-mail o scrivici ad {mail}.",
                      "en": "That didn’t work. Please check the email address or write to us at {mail}."},
+    "abo_form_uncertain": {"de": "Wir konnten den Versand nicht bestätigen. Schauen Sie bitte nach, ob die Bestätigungs-E-Mail angekommen ist, bevor Sie es erneut versuchen.",
+                           "fr": "Nous n’avons pas pu vérifier l’envoi. Avant de réessayer, regardez si vous avez reçu l’e-mail de confirmation.",
+                           "it": "Non abbiamo potuto verificare l’invio. Prima di riprovare, controlla se hai ricevuto l’e-mail di conferma.",
+                           "en": "We couldn’t verify the submission. Check whether you received a confirmation email before trying again."},
     "open_kpi_open": {"de": "offene Ausschreibungen", "fr": "appels d’offres en cours",
                       "it": "bandi aperti", "en": "open tenders"},
     "open_kpi_cantons": {"de": "Kantone mit offenen Ausschreibungen", "fr": "cantons avec des appels d’offres en cours",
@@ -1266,8 +1274,7 @@ PRIV: dict[str, dict] = {
             ("Daten über Besucherinnen und Besucher",
              "Diese Website setzt keine Cookies und bindet keine Schriften von Dritten ein. Um Besuche anonym zu "
              "zählen, nutzen wir PostHog mit Servern in der EU: ohne Cookies, ohne Speicherung der IP-Adresse, "
-             "ohne Aufzeichnung von Sitzungen. Auch Klicks auf «Interessiert» zählen wir, ohne Personendaten. "
-             "Es gibt keine Benutzerkonten. Das einzige Formular ist "
+             "ohne Aufzeichnung von Sitzungen. Es gibt keine Benutzerkonten. Das einzige Formular ist "
              "die freiwillige Anmeldung für «Ausschreibungen per E-Mail» (siehe unten). Die Website wird über "
              "GitHub Pages ausgeliefert. Der Hosting-Anbieter kann im Betrieb technische Verbindungsdaten wie "
              "IP-Adressen in eigenen Server-Logs erfassen."),
@@ -1326,8 +1333,7 @@ PRIV: dict[str, dict] = {
             ("Données sur les visiteurs",
              "Ce site ne dépose aucun cookie et n’intègre aucune police de caractères de tiers. Pour compter "
              "les visites de façon anonyme, nous utilisons PostHog, avec des serveurs dans l’UE : sans cookie, "
-             "sans enregistrer l’adresse IP ni les sessions. Nous comptons aussi les clics sur « Ça "
-             "m’intéresse », sans données personnelles. Il n’y a pas de compte utilisateur. Le seul "
+             "sans enregistrer l’adresse IP ni les sessions. Il n’y a pas de compte utilisateur. Le seul "
              "formulaire est l’inscription facultative à « Appels d’offres par e-mail » (voir ci-dessous). Le "
              "site est diffusé via GitHub Pages ; l’hébergeur peut enregistrer dans ses propres journaux des "
              "données techniques de connexion, comme les adresses IP."),
@@ -1386,8 +1392,7 @@ PRIV: dict[str, dict] = {
             ("Dati di chi visita il sito",
              "Questo sito non usa cookie e non incorpora font di terzi. Per contare le visite in forma anonima "
              "usiamo PostHog, con server nell’Unione europea: niente cookie, nessun indirizzo IP salvato, nessuna "
-             "registrazione delle sessioni. Contiamo anche i clic su «Mi interessa», senza dati personali. "
-             "Non ci sono account utente. L'unico modulo è l'iscrizione facoltativa a «Bandi via "
+             "registrazione delle sessioni. Non ci sono account utente. L'unico modulo è l'iscrizione facoltativa a «Bandi via "
              "e-mail» (vedi sotto). Il sito è distribuito tramite GitHub Pages: il fornitore di hosting può "
              "registrare nei suoi log dati tecnici di connessione, come gli indirizzi IP."),
             ("Bandi via e-mail e feed RSS",
@@ -1439,8 +1444,7 @@ PRIV: dict[str, dict] = {
              "the transparency of public procurement."),
             ("Data about visitors",
              "This site sets no cookies and embeds no third-party fonts. To count visits anonymously we use "
-             "PostHog, with servers in the EU: no cookies, no IP addresses stored, no session recordings. We "
-             "also count clicks on “I’m interested”, without personal data. There are no user accounts. The "
+             "PostHog, with servers in the EU: no cookies, no IP addresses stored, no session recordings. There are no user accounts. The "
              "only form is the optional subscription to "
              "Tenders by email (see below). The site is served through GitHub Pages; the hosting provider may "
              "record technical connection data such as IP addresses in its own server logs."),
@@ -1882,6 +1886,49 @@ IDX["sum_no_joint_one"] = {
 # led to a missing page the day after (08.10.2026). The status says so, with the date and time.
 T["tender_expired"] = {"de": "Eingabefrist abgelaufen", "fr": "Délai de remise expiré",
                        "it": "Termine scaduto", "en": "Deadline passed"}
+T["mid_check"] = {"de": "Auf simap.ch prüfen", "fr": "Vérifiez sur simap.ch",
+                  "it": "Verifica su simap.ch", "en": "Check simap.ch"}
+T["mid_start"] = {"de": "Tagesbeginn", "fr": "Début du jour",
+                  "it": "Inizio giornata", "en": "Start of day"}
+T["mid_passed"] = {"de": "Uhrzeit überschritten", "fr": "Heure dépassée",
+                   "it": "Ora indicata superata", "en": "Time shown has passed"}
+T["mid_late"] = {"de": "Nach 00:00", "fr": "Après 00:00", "it": "Dopo le 00:00", "en": "Past 00:00"}
+# The time alone tells us neither the permitted channel nor what must arrive.
+META["mid_note"] = {
+    "de": "00:00 ist der Beginn des {day}. Reichen Sie Ihr Angebot vorsichtshalber bis zum {prev} ein. "
+          "Planen Sie für Unterschriften oder Zustellungen frühzeitig einen Arbeitstag ein. Berücksichtigen Sie lokale Feiertage. "
+          "Prüfen Sie auf simap.ch und in den Ausschreibungsunterlagen, wie Sie einreichen müssen und was fristgerecht eintreffen muss.",
+    "fr": "00:00 marque le début du {day}. Par prudence, déposez votre offre au plus tard le {prev}. "
+          "Organisez les éventuelles signatures ou livraisons assez tôt, un jour ouvré, en tenant compte des jours fériés locaux. "
+          "Vérifiez sur simap.ch et dans le dossier d’appel d’offres le mode de dépôt exigé et les pièces qui doivent parvenir à temps à l’adjudicateur.",
+    "it": "Le 00:00 segnano l’inizio del {day}. Per prudenza presenta l’offerta entro il {prev}. "
+          "Se servono firme o consegne, organizzale per tempo in un giorno lavorativo, tenendo conto delle festività locali. "
+          "Verifica su simap.ch e nei documenti di gara come presentarla e cosa deve arrivare all’ente entro il termine.",
+    "en": "00:00 is the start of {day}. To be safe, submit your bid by {prev}. "
+          "Plan ahead for any signatures or deliveries. Choose a working day and check local holidays. "
+          "Check simap.ch and the tender documents for the required submission method and what the authority must receive by the deadline.",
+}
+
+META["mid_after"] = {
+    "de": "00:00 war der Beginn des {day}. Prüfen Sie sofort auf simap.ch und in den Ausschreibungsunterlagen, ob und wie Sie noch einreichen können.",
+    "fr": "00:00 marque le début du {day}. Vérifiez immédiatement sur simap.ch et dans le dossier d’appel d’offres si vous pouvez encore déposer votre offre et comment.",
+    "it": "Le 00:00 segnano l’inizio del {day}. Verifica subito su simap.ch e nei documenti di gara se puoi ancora presentare l’offerta e come.",
+    "en": "00:00 is the start of {day}. Check simap.ch and the tender documents now to see whether you can still submit a bid and how.",
+}
+
+
+def midnight_note(iso: str, lang: str, passed: bool = False) -> str:
+    """Advice, separate from the published deadline. Use calendar days even across DST."""
+    day = date.fromisoformat(iso[:10])
+
+    def label(d):
+        if lang == "en":
+            return f"{d.day} {MONTHS['en'][0][d.month - 1]} {d.year}"
+        return d.strftime("%d.%m.%Y")
+
+    return m("mid_after" if passed else "mid_note", lang, day=label(day), prev=label(day - timedelta(days=1)))
+
+
 # {when}: formato.deadline(); Italian without an article before the date ("il 08.10.2026" needs
 # "l’8"), as in mc_note_end
 META["expired_lead"] = {
@@ -3194,11 +3241,17 @@ IDX["open_in_x"] = {"de": "Offene Ausschreibungen im Kanton {c}", "fr": "Appels 
 # dates only (the static HTML must not say 'heute', 'morgen', 'noch 5 Tage' or 'seit gestern').
 JS: dict[str, dict[str, str]] = {
     # the deadlines, from the reader's clock (stand.js)
+    "mid_today": {"de": "heute vor Mitternacht", "fr": "aujourd’hui avant minuit",
+                  "it": "oggi prima di mezzanotte", "en": "today before midnight"},
     "due_tomorrow": {"de": "läuft morgen ab", "fr": "expire demain", "it": "scade domani",
                      "en": "closes tomorrow"},
     "due_days": {"de": "noch {n} Tage", "fr": "encore {n} jours", "it": "ancora {n} giorni",
                  "en": "{n} days left"},
     "due_over": {"de": "abgelaufen", "fr": "expiré", "it": "scaduto", "en": "closed"},
+    "mid_hidden": {"de": "Nach der angegebenen Uhrzeit ausgeblendet",
+                   "fr": "Masqués après l’heure indiquée",
+                   "it": "Bandi nascosti dopo l’ora indicata",
+                   "en": "Tenders hidden after the time shown"},
     "hidden_1": {"de": "1 Ausschreibung ist inzwischen abgelaufen und ausgeblendet",
                  "fr": "1 appel d’offres expiré entre-temps n’est plus affiché",
                  "it": "1 bando scaduto nel frattempo è nascosto",
@@ -3935,55 +3988,16 @@ for _l, _v in UEBER.items():
             if _l == "fr":
                 assert not _re.search(r" [:;?!]", _x), (_id, _x)
 
-# The waitlist test of the two paid plans (js/piani.js, 15.12.2026): nothing is sold, the box says so.
-JS["pz_soon"] = {"de": "Bald", "fr": "Bientôt", "it": "In arrivo", "en": "Coming soon"}
-JS["pz_b_h"] = {"de": "Ausschreibungen Pro", "fr": "Appels d’offres Pro", "it": "Bandi Pro", "en": "Tenders Pro"}
-JS["pz_b_t"] = {"de": "Feinere Auswahl nach CPV-Code und Stichwörtern, Hinweise auf Berichtigungen und nahe Fristen, "
-                      "beliebig viele Ausschreibungen pro E-Mail, Export als CSV.",
-                "fr": "Sélection plus fine par code CPV et mots-clés, alertes sur les rectificatifs et les délais proches, "
-                      "nombre illimité d’appels d’offres par e-mail, export CSV.",
-                "it": "Scelta più fine per codice CPV e parole chiave, avvisi su rettifiche e scadenze vicine, "
-                      "bandi senza limite in ogni e-mail, export CSV.",
-                "en": "Finer choice by CPV code and keywords, alerts on corrections and near deadlines, "
-                      "any number of tenders per e-mail, CSV export."}
-# 16.12.2026: no figures for now (the CHF prices sit in git history, to restore then)
-JS["pz_b_p"] = {"de": "Kostenpflichtiger Dienst – Preis zum Start", "fr": "Service payant – prix au lancement",
-                "it": "Servizio a pagamento – prezzo al lancio", "en": "Paid service – price at launch"}
-JS["pz_b_s"] = {"de": "Warteliste Ausschreibungen Pro", "fr": "Liste d’attente Appels d’offres Pro",
-                "it": "Lista d’attesa Bandi Pro", "en": "Waitlist Tenders Pro"}
-JS["pz_v_h"] = {"de": "Neue Zuschläge jede Woche", "fr": "Nouvelles adjudications chaque semaine",
-                "it": "Nuovi vincitori ogni settimana", "en": "New winners every week"}
-JS["pz_v_t"] = {"de": "Jeden Montag die Firmen, die neu einen öffentlichen Auftrag gewonnen haben, nach Kanton, Branche "
-                      "und Betrag, als E-Mail und CSV. Für alle, die diesen Firmen verkaufen.",
-                "fr": "Chaque lundi, les entreprises qui viennent de remporter un marché public, par canton, secteur "
-                      "et montant, par e-mail et en CSV. Pour ceux qui vendent à ces entreprises.",
-                "it": "Ogni lunedì le aziende che hanno appena vinto un appalto pubblico, per cantone, settore "
-                      "e importo, via e-mail e in CSV. Per chi vende a queste aziende.",
-                "en": "Every Monday the companies that have just won a public contract, by canton, sector "
-                      "and amount, by e-mail and as CSV. For anyone who sells to them."}
-JS["pz_v_p"] = {"de": "Kostenpflichtiger Dienst – Preis zum Start", "fr": "Service payant – prix au lancement",
-                "it": "Servizio a pagamento – prezzo al lancio", "en": "Paid service – price at launch"}
-JS["pz_v_s"] = {"de": "Warteliste Neue Zuschläge", "fr": "Liste d’attente Nouvelles adjudications",
-                "it": "Lista d’attesa Nuovi vincitori", "en": "Waitlist New winners"}
-JS["pz_btn"] = {"de": "Interessiert", "fr": "Ça m’intéresse", "it": "Mi interessa", "en": "I’m interested"}
-JS["pz_ok"] = {"de": "Danke. Für die Warteliste:", "fr": "Merci. Pour la liste d’attente :",
-               "it": "Grazie. Per la lista d’attesa:", "en": "Thank you. To join the waitlist:"}
-JS["pz_mail"] = {"de": "E-Mail an abo@auftragsregister.ch", "fr": "e-mail à abo@auftragsregister.ch",
-                 "it": "scrivi ad abo@auftragsregister.ch", "en": "e-mail abo@auftragsregister.ch"}
-JS["pz_note"] = {"de": "Noch nichts zu bezahlen: Wir melden uns, wenn es startet.",
-                 "fr": "Rien à payer pour l’instant : nous vous écrirons au lancement.",
-                 "it": "Per ora non si paga nulla: ti scriviamo quando parte.",
-                 "en": "Nothing to pay yet: we will write when it starts."}
-
-# The page behind «Mi interessa» in the alert e-mails (/abo/pro/, 20.12.2026): Brevo logs the click, this page
-# only says thank you. Defined after the typography pass, so written already typeset (’, U+202F in French).
-META["pro_ok_title"] = {"de": "Danke für Ihr Interesse", "fr": "Merci de votre intérêt",
-                        "it": "Grazie per l’interesse", "en": "Thank you for your interest"}
-META["pro_ok"] = {"de": "Wir haben Ihr Interesse an «Ausschreibungen Pro» notiert und melden uns zum Start. Sie "
-                        "müssen nichts weiter tun und vorerst nichts bezahlen.",
-                  "fr": "Nous avons noté votre intérêt pour « Appels d’offres Pro » et vous écrirons au "
-                        "lancement. Vous n’avez rien d’autre à faire, et rien à payer pour l’instant.",
-                  "it": "Abbiamo segnato il tuo interesse per «Bandi Pro» e ti scriviamo quando parte. Non devi fare "
-                        "nient’altro e per ora non paghi niente.",
-                  "en": "We have noted your interest in “Tenders Pro” and will write to you when it starts. There is "
-                        "nothing else to do, and nothing to pay for now."}
+# The old waitlist page: earlier e-mails still link to it.
+META["pro_ok_title"] = {
+    "it": "Bandi Pro è sospeso",
+    "de": "«Ausschreibungen Pro» ist gestoppt",
+    "fr": "«\u202fAppels d’offres Pro\u202f» est à l’arrêt",
+    "en": "We’ve stopped work on Tenders Pro",
+}
+META["pro_ok"] = {
+    "it": "Questo link non ti iscrive e non ti ricontatteremo.",
+    "de": "Sie werden weder angemeldet noch kontaktiert.",
+    "fr": "Ce lien ne vous inscrit pas. Nous ne vous recontacterons pas.",
+    "en": "This link won’t sign you up and we won’t contact you.",
+}

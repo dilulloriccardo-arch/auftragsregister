@@ -329,13 +329,17 @@ def date_short(iso: str) -> str:
     return f"{d}{NBSP}{MONTHS['en'][0][m-1]}" if LANG == "en" else f"{d:02d}.{m:02d}."
 
 
+def midnight(iso: str) -> bool:
+    """Only an explicit local 00:00, never a bare date or the UTC offset."""
+    return (iso or "")[10:16] == "T00:00"
+
+
 def clock(iso: str) -> str:
     """The published local time of a deadline, as each language writes a time in Switzerland:
-    '12.00 Uhr', '12 h 00', '12:00'; '' when there is none or it is 00:00. Split out of deadline()
-    for 'läuft heute ab, 12.00 Uhr' in the tender lists (08.10.2026)."""
+    At midnight retain simap's literal 00:00 in all four languages."""
     t = iso[11:16] if len(iso or "") >= 16 and iso[10] == "T" else ""
     if not t or t == "00:00":
-        return ""
+        return t
     h, m = t[:2], t[3:5]
     if LANG == "de":
         return f"{int(h)}.{m}{NBSP}Uhr"

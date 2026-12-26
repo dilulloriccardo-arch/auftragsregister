@@ -7,20 +7,26 @@ BEGIN:VEVENT
 UID:4bae3666-0af2-49fb-b0c1-86fe0accf87e-frist@auftragsregister.ch
 DTSTAMP:20261218T000000Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Submission deadline: Anergienetz Zeughausstrasse
+DTSTART:20270121T230000Z
+SUMMARY:22 Jan 2027\, 00:00 · Start of day · Check simap.ch · Submissi
+ on deadline: Anergienetz Zeughausstrasse
 DESCRIPTION:Public buyer: Stadtgemeinde Brig Glis (Elimes AG)\nSubmission d
- eadline: 22 Jan 2027\nIn the register: https://auftragsregister.ch/en/au
- ftrag/4bae3666-0af2-49fb-b0c1-86fe0accf87e/\nOfficial publication: https:/
- /www.simap.ch/en/project-detail/4bae3666-0af2-49fb-b0c1-86fe0accf87e
+ eadline: 22 Jan 2027\, 00:00\nIn the register: https://auftragsregister.
+ ch/en/auftrag/4bae3666-0af2-49fb-b0c1-86fe0accf87e/\n00:00 is the start of
+  22 Jan 2027. To be safe\, submit your bid by 21 Jan 2027. Plan ahead for 
+ any signatures or deliveries. Choose a working day and check local holiday
+ s. Check simap.ch and the tender documents for the required submission met
+ hod and what the authority must receive by the deadline.\nOfficial publica
+ tion: https://www.simap.ch/en/project-detail/4bae3666-0af2-49fb-b0c1-86fe0
+ accf87e
 URL:https://auftragsregister.ch/en/auftrag/4bae3666-0af2-49fb-b0c1-86fe0acc
  f87e/
 LOCATION:Brig
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Submission deadline: Anergienetz Zeughausstrasse
+DESCRIPTION:22 Jan 2027\, 00:00 · Start of day · Check simap.ch · Subm
+ ission deadline: Anergienetz Zeughausstrasse
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

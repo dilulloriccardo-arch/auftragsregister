@@ -62,8 +62,7 @@ VERIFY = (f'<meta name="google-site-verification" content="{_SC.read_text().stri
           if _SC.exists() and _SC.read_text().strip() else "")
 # PostHog (13.12.2026, sì di Riccardo): visite senza cookie (persistence memory), IP anonimi, niente profili.
 # Since 15.12.2026 the loader is one cached file, /ph.js, not 1.2 KB inline on each of the ~107,000 pages:
-# inline it cost ~130 MB of the 1 GB GitHub Pages limit. defer keeps it ahead of /stand.js (document order),
-# so js/piani.js still finds window.posthog.
+# inline it cost ~130 MB of the 1 GB GitHub Pages limit. defer keeps it ahead of /stand.js (document order).
 POSTHOG_JS = ('!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){'
            'var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}'
            '(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,'
@@ -74,7 +73,6 @@ POSTHOG_JS = ('!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.in
            'posthog.init("phc_Cosc98wE9WvZ5znw4Q95y3LARrgAh2vCaZJVvEx23PEX",{api_host:"https://eu.i.posthog.com",'
            'persistence:"memory",person_profiles:"identified_only",disable_session_recording:true,autocapture:false});'
            '\n')
-PIANI = True  # 16.12.2026: waitlist ON in the no-price variant (owner's call); the prices come back later
 BASE = (_lines[1].strip().rstrip("/") if len(_lines) > 1 else "")
 # Every absolute URL the site declares about itself — canonical, hreflang, breadcrumb
 # item, sitemap <loc> — has to carry the base path too. Using SITE alone published
@@ -283,12 +281,22 @@ def deadline_at(t: dict) -> datetime | None:
     return d if d.tzinfo else d.astimezone()
 
 
+def deadline_label(iso: str) -> str:
+    """Short form for feeds and previews that normally show just the date."""
+    if formato.midnight(iso):
+        return f"{formato.deadline(iso)} · {_.mid_start} · {_.mid_check}"
+    return formato.date(iso)
+
+
 def due_cell(iso: str, text: str, until: bool = False, soon: bool = False) -> tuple[str, str]:
     """(extra class, content) of a deadline in a tender list: the date, absolute ('bis 25.09.2026').
     Step 3b (15.10.2026): no 'läuft heute ab, 16.00 Uhr' and no .today/.soon in the page any more: they
     changed with the build's date, rewrote thousands of pages every night for no new fact, and were wrong
     by the evening. /stand.js reads data-deadline on the row and writes them from the reader's clock;
     without JavaScript the date stands, which is always true. The class slot stays for the callers."""
+    if formato.midnight(iso):
+        return "", (f'<time datetime="{e(iso)}">{e(text)}, 00:00</time>'
+                    f'<span class="rel">{e(_.mid_start)} · {e(_.mid_check)}</span>')
     s = (f"{_.until} " if until else "") + tt(iso, text)
     # Italian elides before a day read with a vowel: 'entro l’11.11.2026' (review of 23.10.2026)
     return "", lingue.it_dates(s) if LANG == "it" else s
@@ -617,7 +625,8 @@ def lot_groups(tenders: list) -> list:
     groups: list = []
     for t in tenders:
         title = _ws(de(t, "title"))
-        key = (norm_buyer(t.get("buyerName") or ""), (t.get("offerDeadline") or "")[:10])
+        dl = t.get("offerDeadline") or ""
+        key = (norm_buyer(t.get("buyerName") or ""), dl[:10], formato.midnight(dl))
         for g in groups:
             if g[0] == key and (st := _stem(g[1], title)):
                 g[1] = st
@@ -1787,9 +1796,10 @@ main>*{grid-column:2;min-width:0}
 .state i{width:.4375rem;height:.4375rem;background:currentColor;transform:rotate(45deg);display:block;flex:none}
 .state.today{color:var(--hot);border-color:var(--hot)}
 .state.off{color:var(--muted);border-color:var(--line2);background:var(--off-bg)}
-/* fix round 3 (item 31): a tender page near its deadline (genera.XP_JS): the expired lead shown by html.xp before the first
-   paint, the deadline muted and the calendar link gone with it; the line of 'noch 5 Tage' kept free (html.s7) */
-html:not(.xp) .title p.xl{display:none}
+/* Reserve space before paint on a stale page (XP_JS). Only stand.js supplies the expired text. */
+.title p.xl:empty{display:none}
+.xp .title p.xl:empty{display:block;min-height:4.8em}
+@media(max-width:37.5rem){.xp .title p.xl:empty{min-height:8em}}
 .fig .rel:empty{display:none}
 .s7 .fig.wide .rel:empty,.xp .fig.wide .rel:empty{display:block}
 .fig.wide .rel:empty::before{content:"\a0"}
@@ -1948,6 +1958,10 @@ ul.plain.cols2 li{break-inside:avoid}
 .row>.when.today{flex:none;max-width:45%;text-align:right}
 .when time{white-space:nowrap}
 .when .rel{display:block;font-weight:400;font-size:.875rem;white-space:normal;overflow-wrap:normal}
+[data-deadline*="T00:00"] .when .rel{overflow-wrap:anywhere}
+[data-deadline*="T00:00"] .row>.when{max-width:45%;white-space:normal}
+[data-deadline*="T00:00"] .when time{white-space:normal}
+.mid-note{margin:.75rem 0 0;font:400 1rem/1.45 var(--sans);color:var(--text)}
 td.when.today,td.when.soon{white-space:normal}
 p.xh{margin:.625rem 0 0;font-size:.875rem;color:var(--muted)}
 /* fix round 4: a row whose deadline passes while the page is open stays in its place (it went, and the list moved by
@@ -2260,6 +2274,7 @@ footer a{color:var(--gold-hi)}
      the card grew a line under the reader; its 'läuft heute ab' line below is kept free by the list's head script) */
   table.ls td.when,table.ls td.when.today,table.ls td.when.soon{white-space:nowrap}
   table.ls td:first-child::before{display:inline;margin-right:.5rem}
+  table.ls tr[data-deadline*="T00:00"] td.when::before{display:block}
   table.ls tbody tr:hover>:first-child{box-shadow:none}
   /* the note under an amount ('vermutlich Einheitspreis', 'Preise je Unternehmen') runs the card's whole width */
   table.awb td:last-child .sub,table.awc td:last-child .sub{width:238.1%;margin-left:-138.1%}
@@ -2531,6 +2546,7 @@ form.finder.door .dh{font-size:2.875rem;line-height:.95;margin:.25rem 0 .875rem}
 .tl .when.today{color:var(--hot)}
 .tl .when.today::before{background:currentColor}
 .tl .when .rel{display:inline;margin-left:.25rem;font-size:.8125rem}
+.tl [data-deadline*="T00:00"] .row>.when{flex-wrap:wrap;max-width:100%;gap:.25rem .5rem}
 .ber{list-style:none;margin:0;padding:0;columns:2;column-gap:3.5rem}
 .ber li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.375rem 1.125rem;padding:.8125rem 0;border-bottom:1px solid var(--line);break-inside:avoid;position:relative}
 .ber a{font-size:1rem}
@@ -4171,8 +4187,9 @@ def award_desc_parts(rec: dict) -> tuple[str, str, str]:
     rows = rec.get("awards") or []
     tail = ""
     if "tender" in rec and src.get("offerDeadline"):
-        tail = _m("desc_deadline_passed" if rec.get("expired") else "desc_deadline",
-                  date=formato.date(src["offerDeadline"]))
+        dl = src["offerDeadline"]
+        passed = rec.get("expired") and not (formato.midnight(dl) and dl[:10] == TODAY)
+        tail = _m("desc_deadline_passed" if passed else "desc_deadline", date=deadline_label(dl))
     elif len(rows) > 1:
         # the lots of a project: how many, never a sum of them — none was published
         tail = (_m("desc_lots", n=formato.count(len(rows))) if any(a.get("_lot") is not None for a in rows)
@@ -4391,8 +4408,8 @@ def _ics_fold(line: str) -> str:
 
 def ics_file(t: dict) -> str:
     """The deadline of an open tender as a calendar event (audit 13.10.2026, 'scadenza da aggiungere
-    al calendario'). At the published time, in UTC; a deadline without a time (or at 00:00, which
-    the page shows as the date alone) as an all-day event on that date. A reminder the day before.
+    al calendario'). At the published time, in UTC. Only bare dates are all-day events.
+    A reminder the day before.
     Nothing in it changes unless the tender does: the stamp is its publication day, the sequence
     its correction number, so the file stays the same from one night to the next."""
     raw = str(t.get("offerDeadline") or "")
@@ -4409,13 +4426,16 @@ def ics_file(t: dict) -> str:
         f"{_.deadline}{colon} {formato.deadline(raw)}",
         f"{_i.ics_page}{colon} {url}",
         f"{_i.ics_official}{colon} {simap_href(t)}" if t.get("simapUrl") else "") if x]
-    if len(raw) <= 10 or raw[11:16] == "00:00":
+    if formato.midnight(raw):
+        summary = f"{deadline_label(raw)} · {summary}"
+        desc.insert(-1, lingue.midnight_note(raw, LANG))
+    if len(raw) <= 10:
         day = date.fromisoformat(raw[:10])
         when = [f"DTSTART;VALUE=DATE:{day:%Y%m%d}", f"DTEND;VALUE=DATE:{day + timedelta(days=1):%Y%m%d}"]
         trigger = "-PT15H"          # 09:00 the day before
     else:
         when = [f"DTSTART:{deadline_at(t).astimezone(timezone.utc):%Y%m%dT%H%M%SZ}"]
-        trigger = "-P1D"
+        trigger = "-PT15H" if formato.midnight(raw) else "-P1D"
     lines = (["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:-//auftragsregister.ch//{LANG.upper()}",
               "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
               f"UID:{pid}-frist@auftragsregister.ch", f"DTSTAMP:{stamp}", f"SEQUENCE:{seq}"] + when
@@ -4578,6 +4598,10 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         is_tender = "tender" in rec        # a tender's page: open, or past its deadline
         gone = bool(rec.get("expired"))
         dl = (src.get("offerDeadline") or "") if is_tender else ""
+        midnight = formato.midnight(dl)
+        # Stop counting it as open at the timestamp. Only the tender terms
+        # determine whether a submission is admissible.
+        check = midnight and (not gone or dl[:10] == TODAY)
         # fix round 3 (item 31): open, and its deadline within NEAR_DAYS of the build
         dl_at = deadline_at(src) if dl and not gone else None
         near = bool(dl_at) and (dl_at - NOW).total_seconds() < NEAR_DAYS * 86400
@@ -4588,7 +4612,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
 
         # the status: open, past its deadline, or awarded. 'Läuft heute ab, 16.00 Uhr' and a deadline
         # passed since the build are the script's (stand.js, from the reader's clock; step 3b)
-        state = (f'<span class="state off"><i></i>{_.tender_expired}</span>' if gone
+        state = (f'<span class="state off"><i></i>{_.mid_passed if check else _.tender_expired}</span>' if gone
                  else f'<span class="state"><i></i>{_.tender_open if is_tender else _.award_granted}</span>')
         # the title's language: the tender's or the award's own, the first lot's for a project
         tl = la(src) if (is_tender or len(rows) == 1) else (la(rows[0]) if rows else "")
@@ -4608,10 +4632,14 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         # 'Strictly necessary' (owner, 23.10.2026): the first screen says what, who and by when, and offers simap.ch.
         # The rail beside the title names the contracting authority alone; the publication's number, its date, the lot
         # and the procedure went to the details, the facts one looks up rather than reads first.
+        # An open page has no expired text, even when read without styles or scripts.
+        lead = ""
+        if dl and not check:
+            lead = (f'<p class="sum">{e(_m("expired_lead", when=formato.deadline(dl)))}</p>'
+                    if gone else '<p class="sum xl"></p>')
         b = [f'<div class="title"><div>{state}'
              + rec_h1(title, tl)
-             + (f'<p class="sum">{e(_m("expired_lead", when=formato.deadline(dl)))}</p>' if gone and dl else "")
-             + (f'<p class="sum xl">{e(_m("expired_lead", when=formato.deadline(dl)))}</p>' if near else "")
+             + lead
              + "</div>"
              + (f'<dl class="rail"><dt>{_.buyer}</dt><dd>{buyer_cell}</dd></dl>'
                 if src.get("buyerName") or src.get("_buyer_nn") else "")
@@ -4674,8 +4702,20 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
 
         figs = []
         if dl:
-            figs.append(f'<div class="fig wide{" off" if gone else ""}" data-deadline="{e(dl)}"><b>{tt(dl, formato.deadline(dl))}</b>'
-                        f"<span>{_.deadline}</span>" + ('<em class="rel"></em>' if near else "") + "</div>")
+            correction = ""
+            if src.get("corrected") is True:
+                pd = src.get("publicationDate") or ""
+                correction_date = tt(pd, formato.date(pd))
+                correction = (f'<p class="tender-correction sub m10"><strong>{e(_.tender_correction)}</strong>'
+                              + (f' · {correction_date}' if correction_date else "") + '</p>')
+            value = (f'<time datetime="{e(dl)}">{e(formato.deadline(dl))}</time>' if midnight
+                     else tt(dl, formato.deadline(dl)))
+            note = ""
+            if check:
+                note = f'<p class="mid-note">{e(lingue.midnight_note(dl, LANG, passed=gone))}</p>'
+            figs.append(f'<div class="fig wide{" off" if gone else ""}" data-deadline="{e(dl)}"><b>{value}</b>'
+                        f"<span>{_.deadline}</span>" + correction
+                        + ('<em class="rel"></em>' if not gone else "") + note + "</div>")
         # The award page is the official record: the amount exactly as published, Rappen
         # included, with a rounded reading under it from one million up. Only for an award to
         # one firm: several firms have a price each, shown beside their names, and the award
@@ -4724,7 +4764,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         acts.append(f'<a class="rep" href="mailto:{ABO_MAIL}?subject={urllib.parse.quote(f"{_.report_subj} {ref}")}">'
                     f'{e(_.report_error)}</a>')
         b.append('<div class="acts">' + "".join(acts) + "</div>")
-        if is_tender and gone:
+        if is_tender and gone and not check:
             b.append(alert_box(cant, div, lead=_m("alert_missed"), missed=True, ghost=bool(src.get("simapUrl"))))
         if many:
             b.append(lot_table(rows, pages, title))
@@ -4784,7 +4824,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         if links:
             b.append('<div class="tags">' + "".join(links) + "</div>")
         b.append("</div></div>")
-        if not gone:
+        if not gone or check:
             b.append(alert_box(cant, div, ghost=bool(src.get("simapUrl"))))
         if is_tender:
             b.append(bid_context(src, ctx, pages, buyer_slugs,
@@ -5402,10 +5442,13 @@ def feed_xml(scope: str, self_path: str, rows: list) -> str:
     for t in rows:
         d = (t.get("publicationDate") or DATA_DATE)[:10]
         label = cpv_label(t.get("cpvCode"), de(t, "cpvLabel") or t.get("cpvLabel") or "")
-        dl = formato.date(t.get("offerDeadline") or "")
+        dl = deadline_label(t.get("offerDeadline") or "")
+        cantons = ", ".join(canton_name_or(k, k) for k in (t.get("_cants") or []))
+        if cantons and t.get("_ksrc") == "auftraggeber":
+            cantons = f"{cantons} ({_.fb_note})"
         summary = " · ".join(x for x in (_ws(t.get("buyerName")),
                                          f"{_.deadline}{lingue.COLON[LANG]} {dl}" if dl else "",
-                                         canton_name_or(t.get("canton"), t.get("canton") or ""), label) if x)
+                                         cantons, label) if x)
         out.append("<entry>"
                    f"<title>{e(_ws(de(t, 'title')))}</title>"
                    f'<link href="{ORIGIN}/{LANG}/auftrag/{e(t.get("projectId"))}/"/>'
@@ -5431,9 +5474,8 @@ BREVO_FORM = ("https://127f7d6f.sibforms.com/serve/MUIFAMYhHZXtCOd46O8Uq0H9DqIvb
 # text attributes the daily sender reads (KANTON, BRANCHE: codes joined by commas, or ALLE).
 # The form's script is js/abo.js since step 3b (it was inline here).
 # The prefill (js/abo.js) reads ?k=ZH&b=45 (the links on the company pages): only the 26
-# canton codes and two-digit CPV divisions are accepted, at most five of each. A value
-# without a pill gets one, labelled from the build-time name map, never from the URL, in the
-# group of its division; the group holding a prefilled choice is opened (14.10.2026).
+# canton codes and two-digit CPV divisions are accepted, at most five of each.
+# The complete set of checkboxes below also supplies the allowed values for prefill.
 
 # The industries of the form in groups (14.10.2026): forty pills one under the other put the button
 # 1,600 px below the e-mail field on a phone. Every CPV division of lingue.CPV_SHORT is in one group;
@@ -5474,8 +5516,7 @@ def build_abo(by_cant: dict, by_sect: dict, sect_name) -> None:
     sect_groups = "".join(
         f'<details class="grp"{f" data-c={chr(34)}{dc}{chr(34)}" if dc else ""}><summary>{e(_m("abo_grp_" + g))}</summary>'
         f'<div class="pills" data-g="b">{pills(cs)}</div></details>' for g, dc, cs in groups if cs)
-    # Names for pills the prefill may have to create: every canton, every CPV division,
-    # in the page's language. Escaped so no label can close the script element.
+    # Keep the prefilled-link check in controlla.py in sync with the choices rendered above.
     names = {"k": {c: canton_name_or(c, c) for c in sorted(CANTONS)},
              "b": {k[:2]: lingue.CPV_SHORT[LANG].get(k[:2]) or short_sector(cpv_label(k, ""), 40)
                    for k in sorted(_CPV) if re.fullmatch(r"\d{2}000000", k) and cpv_label(k, "")}}
@@ -5491,7 +5532,8 @@ def build_abo(by_cant: dict, by_sect: dict, sect_name) -> None:
     # page's heading; the lead one line and a link; the RSS feeds behind a 'more' under the form.
     form = (f'<div class="sec" id="formular">'
             f'<form id="abo" class="form" method="post" action="{BREVO_FORM}" data-sending="{e(_m("abo_form_sending"))}" '
-            f'data-ok="{e(_m("abo_form_ok"))}" data-err="{e(_m("abo_form_err", mail=mail))}">'
+            f'data-ok="{e(_m("abo_form_ok"))}" data-err="{e(_m("abo_form_err", mail=mail))}" '
+            f'data-uncertain="{e(_m("abo_form_uncertain"))}">'
             f'<div class="fe"><label class="f" for="abo-email">{e(_m("abo_form_email"))}</label>'
             f'<input id="abo-email" type="email" name="EMAIL" required autocomplete="email" '
             f'placeholder="{e(_m("abo_form_placeholder"))}" aria-describedby="abo-email-err">'
@@ -5626,19 +5668,20 @@ J_HEAD = '<script>document.documentElement.classList.add("j")</script>\n'
 # the list jumped (CLS 0.17-0.36 on a phone for most of the day). Its head now writes, before anything is painted, a
 # rule that hides every row whose deadline the reader's clock (Swiss time) has passed: the rows' data-deadline is
 # local Swiss time, so 'before now' is a lexical comparison, written as the prefixes of every string below now
-# ('2026-10-2' + 0, '2026-10-21T0' …, '2026-10-21T14:3' + 0-6, and now's own minute). The phone's alert row stays
-# hidden while expired rows stand before it, until /stand.js puts it after the tenth visible row (data-p); the rows
+# ('2026-10-2' + 0, '2026-10-21T0' …). At the current second, let /stand.js check any fractional seconds.
+# The phone's alert row stays hidden while expired rows stand before it, until /stand.js puts it after the tenth
+# visible row (data-p); the rows
 # due within 7 days keep the line /stand.js writes their 'noch 5 Tage' on. 0.6 KB on the ~400 list pages only. The rule is
 # !important: the phone's cards (table.ls tbody tr, display:grid) outrank an attribute selector.
 J_LIST = ('<script>(function(h,D){h.classList.add("j");try{var z=function(t){return new D(t).toLocaleString("sv",'
-          '{timeZone:"Europe/Zurich"}).replace(" ","T")},v=z(D.now()).slice(0,16),w=new D(D.parse(v.slice(0,10))+6912e5)'
+          '{timeZone:"Europe/Zurich"}).replace(" ","T")},v=z(D.now()),w=new D(D.parse(v.slice(0,10))+6912e5)'
           '.toISOString().slice(0,10),c=function(v,q){for(var s=[],i=0,k;i<v.length;i++)for(k=0;k<+v[i];k++)'
-          's.push(\'tr[data-deadline^="\'+v.slice(0,i)+k+\'"]\'+q);return s.join()},x=c(v,"")+\',tr[data-deadline^="\'+v+\'"]\','
+          's.push(\'tr[data-deadline^="\'+v.slice(0,i)+k+\'"]\'+q);return s.join()},x=c(v,"")+\',tr[data-deadline^="\'+v+\'"]:not([data-deadline*="."])\','
           'e=document.createElement("style");if(v[10]!="T")return;e.textContent=x+"{display:none!important}:is("+x+")~tr.ab:not('
           '[data-p],:last-child){display:none!important}@media(max-width:53.75rem){"+c(w," td.when")+"{min-height:3em}}";document.head.appendChild(e)}'
           'catch(e){}})(document.documentElement,Date)</script>\n')
 # Fix round 3 (item 31): an open tender's page whose deadline falls within 8 days of the build: its head sets, before the
-# first paint, html.xp once the deadline has passed (the expired state: its lead under the title, already in the page,
+# first paint, html.xp once the deadline has passed (space for the expired lead under the title,
 # the deadline muted, no calendar link) and html.s7 within the last 8 days (the line of 'noch 5 Tage' kept free).
 # Opened after its deadline, the page moved by 0.28-0.31; 0.1 KB on those pages only (the nightly rebuilds the rest).
 XP_JS = '<script>{{let t={t}-Date.now(),c=document.documentElement.classList;t>0||c.add("xp");t<6912e5&&c.add("s7")}}</script>\n'
@@ -6698,10 +6741,12 @@ def build_abo_status() -> None:
         spans = "".join(f'<span data-nf lang="{l}">{e(titles[l])}</span>' for l in LANGS)
         brows = "".join(f'<span data-nf lang="{l}">{e(lingue.t("nav_alert", l))}</span>' for l in LANGS)
 
+        def lang_link(l: str) -> str:
+            return f"{BASE}/abo/pro/?lang={l}" if slug_ == "pro" else f"{BASE}/{l}/ausschreibungen/abo/"
+
         def body(l: str) -> str:
             frm = e(lingue.m("abo_from", l, mail=NUL)).replace(NUL, f'<a href="mailto:{mail}">{mail}</a>')
             if slug_ == "pro":
-                # the page behind «Mi interessa» in the alert e-mails (20.12.2026): only the thank-you
                 return f"<p>{e(lingue.m(key, l))}</p>"
             if slug_ == "check":
                 # (no 'So geht es weiter' list since 23.10.2026: its first step was the line above, the other two the
@@ -6715,6 +6760,8 @@ def build_abo_status() -> None:
             # the next step is in the mailbox, so both links are plain (23.10.2026)
             back = f'href="{BASE}/{l}/ausschreibungen/abo/">{e(lingue.m("abo_back", l))}</a>'
             tenders = f'href="{BASE}/{l}/ausschreibungen/">{e(lingue.i("all_open", l))}</a>'
+            if slug_ == "pro":
+                return f'<a class="btn" {tenders}'
             if slug_ == "check":
                 return f'<a class="tag" {back}<a class="tag" {tenders}'
             return f'<a class="btn" {tenders}<a class="tag" {back}'
@@ -6725,6 +6772,9 @@ def build_abo_status() -> None:
         js = ABO_STATUS_JS % (json.dumps(titles, ensure_ascii=False).replace("<", "\\u003c"),
                               json.dumps(skips, ensure_ascii=False).replace("<", "\\u003c"), json.dumps(BASE),
                               json.dumps(SEARCH_WORDS, ensure_ascii=False))
+        extra_css = (".eyebrow{text-transform:none;letter-spacing:normal;font-size:.9375rem}"
+                     "@media(max-width:40rem){.crumbs,.eyebrow::before{display:none}.title{padding:.5rem 0}"
+                     ".title h1{font-size:1.75rem;margin-top:.5rem}.blk{margin-top:.5rem}}" if slug_ == "pro" else "")
         html = ('<!doctype html>\n<html lang="de"><head><meta charset="utf-8">\n'
                 '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
                 # German until the script names the reader's language (the four did not fit 65 characters)
@@ -6733,10 +6783,7 @@ def build_abo_status() -> None:
                 '<meta name="robots" content="noindex,nofollow">\n'
                 + re.search(r'<link rel="icon"[^>]*>\n', HEAD).group(0).replace("{base}", BASE)
                 + PRELOAD.replace("{base}", BASE)
-                # 24.12.2026: the page behind «Mi interessa» is counted by its views (no cookie, no profile). Brevo
-                # keeps our clicks anonymous (contactPixelTrackingConsent False): no address and no link to count by.
-                + (POSTHOG if slug_ == "pro" else "")
-                + f'<link rel="stylesheet" href="{BASE}/style.css">\n<style>{ABO_STATUS_CSS}</style>\n</head><body>\n'
+                + f'<link rel="stylesheet" href="{BASE}/style.css">\n<style>{ABO_STATUS_CSS}{extra_css}</style>\n</head><body>\n'
                 f'<a class="skip" href="#inhalt">{e(lingue.t("skip", "de"))}</a>\n'
                 f'<header class="masthead"><a class="name" href="{BASE}/de/">{e(lingue.t("site", "de"))}</a>\n'
                 f'<details><summary>{e(lingue.t("menu", "de"))}</summary></details>' + search_form("de", BASE) + "\n"
@@ -6745,7 +6792,7 @@ def build_abo_status() -> None:
                           + "".join(f'<li><a href="{BASE}/{l}/{h}">{e(lingue.t(k, l))}</a></li>' for k, h in NAV)
                           + "</ul></nav>" for l in LANGS)
                 + f'<nav class="langs" aria-label="{e(" · ".join(lingue.t("language", l) for l in LANGS))}">'
-                + "".join(f'<a href="{BASE}/{l}/ausschreibungen/abo/" lang="{l}" hreflang="{l}">{e(NAMES[l])}</a>'
+                + "".join(f'<a href="{lang_link(l)}" lang="{l}" hreflang="{l}">{e(NAMES[l])}</a>'
                           for l in LANGS) + "</nav>"
                 + f'</header>\n<nav class="crumbs" aria-label="{e(lingue.t("crumbs_label", "de"))}"><ol>'
                 f'<li><a href="{BASE}/de/">{e(lingue.t("home", "de"))}</a></li>'
@@ -6753,7 +6800,8 @@ def build_abo_status() -> None:
                 '<main id="inhalt">\n'
                 f'<div class="title"><div><p class="eyebrow">{brows}</p><h1>{spans}</h1></div></div>\n'
                 + blocks + f"\n<script>{js}</script>\n</main><footer>"
-                '<p class="stand"><span data-stand></span></p><p>'
+                + (f'<p lang="de">{e(DISCLAIMER)}</p>' if slug_ == "pro" else "")
+                + '<p class="stand"><span data-stand></span></p><p>'
                 + " · ".join(f'<a href="{BASE}/{l}/datenschutz/" lang="{l}">{e(lingue.t("privacy", l))}</a>' for l in LANGS)
                 + "</p><p>"
                 + " · ".join(f'<a href="{BASE}/{l}/impressum/" lang="{l}">{e(lingue.t("imprint", l))}</a>' for l in LANGS)
@@ -6952,10 +7000,14 @@ def open_data(opens: list) -> dict:
             "c": cpv, "b": buyers, "t": out}
 
 
-def deadline_min(t: dict) -> int:
-    """A tender's deadline in minutes since 1970 (UTC), 0 when it has none."""
+def deadline_min(t: dict) -> int | float:
+    """A tender's deadline in minutes since 1970 (UTC), with millisecond precision, or 0."""
     d = deadline_at(t)
-    return int(d.timestamp() // 60) if d else 0
+    if d is None:
+        return 0
+    ms = int(d.replace(microsecond=0).timestamp()) * 1000 + d.microsecond // 1000
+    minutes, rest = divmod(ms, 60_000)
+    return ms / 60_000 if rest else minutes
 
 
 def offen_dl(opens: list) -> dict:
@@ -7154,23 +7206,16 @@ def kb_data(awards: list, comp: dict, pages: dict) -> dict:
 
 
 def abo_rate() -> dict:
-    """/daten/abo-rate.json: tenders first published in the last 8 weeks of the data, by canton and Branche
-    ('*' = all), each canton a tender is listed under; the alert form divides by 8 for 'new a week'."""
+    """/daten/abo-rate.json: group first publications by their full set of cantons and CPV division,
+    so each matching tender counts once in the alert form's eight-week preview."""
     end = LATEST_TENDER_DAY[0] or DATA_DATE
     start = (date.fromisoformat(end) - timedelta(days=55)).isoformat()
-    r: dict = collections.defaultdict(collections.Counter)
+    counts = collections.Counter()
     for day, ks, d in FIRSTS:
-        if not start <= day <= end:
-            continue
-        d = d if re.fullmatch(r"\d{2}", d) else ""
-        for k in ks or ():
-            r[k]["*"] += 1
-            if d:
-                r[k][d] += 1
-        r["*"]["*"] += 1
-        if d:
-            r["*"][d] += 1
-    return {"from": start, "to": end, **{k: dict(sorted(v.items())) for k, v in sorted(r.items())}}
+        if start <= day <= end:
+            division = d if re.fullmatch(r"\d{2}", d) else ""
+            counts[tuple(sorted(ks)), division] += 1
+    return {"from": start, "to": end, "rows": [[ks, d, n] for (ks, d), n in sorted(counts.items())]}
 
 
 def write_script_data(awards: list, opens: list) -> None:
@@ -7201,8 +7246,9 @@ JS_DIR = ROOT / "js"
 JS_WORDS = {
     # fix round 6: with the words two scripts share (the search's and the tender lists' suggestions and dividers, the
     # awards' count, the failure), read as A.L: one copy instead of two, for the room the search's fixes needed
-    "stand": ("due_today", "due_today_bare", "due_tomorrow", "due_days", "due_over", "hidden_1", "hidden_n",
-              "tender_expired", "expired_lead", "top", "ph", "colon", "all_n", "z_h", "z_drop", "z_abo", "z_dym",
+    "stand": ("due_today", "due_tomorrow", "due_days", "due_over", "hidden_1", "hidden_n", "mid_hidden", "mid_today",
+              "tender_expired", "expired_lead", "mid_start", "mid_check", "mid_passed", "mid_late", "mid_after",
+              "top", "ph", "colon", "all_n", "z_h", "z_drop", "z_abo", "z_dym",
               "tier_w", "tier_a", "aw_1", "aw_n", "failed"),
     # fix round 4: the words no script reads any more out (suche res_h, liste k_canton and k_div, kb rate_flag, alle all_n)
     "suche": ("g_t", "g_u", "g_b", "g_s", "g_k", "g_p", "all_t", "all_r", "none", "none_hint", "n_res",
@@ -7218,9 +7264,6 @@ JS_WORDS = {
     "alle": ("rate_flag", "per_firm", "fx_amount", "not_published"),
     # the home's map read-out (step 4); dec: the decimal sign of the language; the 'neu' badge's words (fix round 6:
     # from /stand.js, the home is the only page that has the badge)
-    # the waitlist test of the paid plans (js/piani.js, 15.12.2026)
-    "piani": ("pz_soon", "pz_b_h", "pz_b_t", "pz_b_p", "pz_b_s", "pz_v_h", "pz_v_t", "pz_v_p", "pz_v_s", "pz_btn",
-              "pz_ok", "pz_mail", "pz_note"),
     "home": ("map_rank", "map_share", "map_lit", "open_1", "open_n", "dec", "map_go", "new_today", "new_today_1",
              "new_yday", "new_yday_1"),
 }
@@ -7247,23 +7290,28 @@ def _word(mod: str, key: str, l: str) -> str:
     raise KeyError(key)
 
 
-def js_min(src: str) -> str:
+def js_min(src: str, compact: bool = True) -> str:
     """A script as shipped: block comments, comment lines and indentation out (js/ keeps them); the scripts
     are written so that this is safe (no '/*' or a line starting '//' inside a string)."""
     src = re.sub(r"/\*.*?\*/", "", src, flags=re.S)
-    return "\n".join(x for x in (y.strip() for y in src.splitlines()) if x and not x.startswith("//")) + "\n"
+    src = "\n".join(x for x in (y.strip() for y in src.splitlines()) if x and not x.startswith("//")) + "\n"
+    if not compact:
+        return src
+    # Make room for the four translations used only after expiry. Keep line breaks,
+    # quoted strings and the data marker read by controlla.py. Stop at an unquoted
+    # slash (possible regexp) and leave spaces around + and - alone (++ and --).
+    return re.sub(r"""('(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"|/.*|var D = )| *([(){}=,:;?\[\]<>|&!*]) *""",
+                  lambda m: m[1] or m[2], src)
 
 
 def js_module(name: str) -> str:
-    src = js_min((JS_DIR / f"{name}.js").read_text(encoding="utf-8"))
+    src = js_min((JS_DIR / f"{name}.js").read_text(encoding="utf-8"), compact=name != "home")
     assert src.count("__L__") == 1, name
     words = {l: {k: _word(name, k, l) for k in JS_WORDS[name]} for l in LANGS}
     return src.replace("__L__", json.dumps(words, ensure_ascii=False, separators=(",", ":")), 1)
 
 
-# js/piani.js is written only while PIANI is on: off, it would count in controlla.py's 30 KB script budget
-# (15.12.2026: 31,761 bytes gzip with it, 29,556 without) without ever being loaded
-JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle") + (("piani",) if PIANI else ())
+JS_MODULES = ("suche", "liste", "abo", "kb", "home", "alle")
 JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
                        + (JS_DIR / "stand.js").read_bytes()).hexdigest()[:8]
           if (JS_DIR / "stand.js").exists() else "0"]
@@ -7271,7 +7319,7 @@ JS_VER = [hashlib.sha1("".join(js_module(m) for m in JS_MODULES).encode("utf-8")
 
 def write_scripts() -> None:
     """/stand.js (the day's data and the core) and /js/<module>.js."""
-    data = {"iso": DATA_DATE, "t": {}, "B": BASE, "v": JS_VER[0], "pz": 1 if PIANI else 0,
+    data = {"iso": DATA_DATE, "t": {}, "B": BASE, "v": JS_VER[0],
             "mo": list(lingue.MONTHS["en"][0]),
             # the nearest deadline of the open tenders (minutes since 1970): until it passes, every count of open
             # tenders on a page is still the build's and /stand.js recounts nothing (fix round 1)

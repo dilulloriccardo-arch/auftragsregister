@@ -468,8 +468,8 @@
           var v = r[1][r[2] ? +r[2].charAt(LI) : 0] || r[1][0], t = v.slice(3), tl = v.slice(0, 2), m = r[6];
           if (t.length > 66) t = t.slice(0, 66).replace(/\s+\S*$/, "") + "…";
           html += '<li data-deadline="' + A.esc(m) + '"><div class="row"><a href="' + A.B + "/" + A.l + "/auftrag/" + r[0] + '/"' +
-            (tl !== A.l && tl !== "--" ? ' lang="' + tl + '"' : "") + ">" + A.esc(t) + '</a><span class="when"><time datetime="' + m.slice(0, 10) + '">' +
-            (A.l === "en" ? +m.slice(8, 10) + "\u00a0" + A.date(m).split(" ")[1] : m.slice(8, 10) + "." + m.slice(5, 7) + ".") + "</time></span></div></li>";
+            (tl !== A.l && tl !== "--" ? ' lang="' + tl + '"' : "") + ">" + A.esc(t) + '</a><span class="when">' +
+            A.dueTime(m, A.l === "en" ? +m.slice(8, 10) + "\u00a0" + A.date(m).split(" ")[1] : m.slice(8, 10) + "." + m.slice(5, 7) + ".") + "</span></div></li>";
         });
       if (html) { ul.insertAdjacentHTML("beforeend", html); A.deco(ul); }
     }, function () { });
