@@ -143,6 +143,9 @@ TODAY = NOW.date().isoformat()
 # A tender keeps its page this many days after its deadline: the links in alert e-mails and feeds
 # pointed at a page deleted the next morning (08.10.2026). The 404 page states the same figure.
 EXPIRED_DAYS = 90
+# Sospensioni verificate nelle rettifiche su simap.ch. Confrontare solo la
+# pubblicazione in vigore, mai il numero di progetto o le versioni precedenti.
+SUSPENDED_PUBLICATIONS = frozenset({"40354-03", "42839-02", "45274-03"})
 # Data mostrata nelle pagine = data dell'ultimo dato pubblicato (non del giorno di build): cosi'
 # le pagine i cui dati non cambiano restano identiche da una notte all'altra (git, IndexNow, Google).
 DATA_DATE = TODAY
@@ -1242,8 +1245,8 @@ def sig(code) -> str:
     return str(code).rstrip("0") or str(code)[:2]
 
 
-def load() -> tuple[list, list, list]:
-    """Awards, open tenders, and the tenders whose deadline passed in the last EXPIRED_DAYS days.
+def load() -> tuple[list, list, list, list]:
+    """Awards, open tenders, recently expired tenders and suspension notices.
 
     `abandonment` publications ride in the same feed: a procurement the authority
     called off. Presenting one as an award says a contract was granted that was not,
@@ -1359,8 +1362,13 @@ def load() -> tuple[list, list, list]:
     # once the project has an award, the award's page holds that address instead.
     no_page = {a["projectId"] for a in awards if a.get("projectId")} | {None, ""}
     floor = (date.fromisoformat(TODAY) - timedelta(days=EXPIRED_DAYS)).isoformat()
-    opens, expired = [], []
+    opens, expired, suspended = [], [], []
     for t in newest.values():
+        # The date on a suspension notice is not a submission deadline.
+        if t.get("publicationNumber") in SUSPENDED_PUBLICATIONS:
+            if t.get("projectId") not in no_page:
+                suspended.append(t)
+            continue
         dl = deadline_at(t)
         if dl is None:
             # not listed as open: the hub says how many (nodl_note)
@@ -1370,7 +1378,7 @@ def load() -> tuple[list, list, list]:
             opens.append(t)
         elif (t.get("offerDeadline") or "")[:10] >= floor and t.get("projectId") not in no_page:
             expired.append(t)
-    return awards, opens, expired
+    return awards, opens, expired, suspended
 
 
 # A name that is an e-mail address (fix round 1: a person's work address as the contracting authority of
@@ -4145,8 +4153,7 @@ def award_desc(title: str, buyer: str, tail: str, limit: int = 155) -> str:
 
 
 def rec_src(rec: dict) -> dict:
-    """The publication a project's page is headed by: the tender (open, or past its deadline
-    with rec['expired']), else its first award."""
+    """The publication heading a project page: its tender, including a suspension, or its first award."""
     rows = rec.get("awards") or []
     return rec.get("tender") or (rows[0] if rows else {})
 
@@ -4186,7 +4193,9 @@ def award_desc_parts(rec: dict) -> tuple[str, str, str]:
     src = rec_src(rec)
     rows = rec.get("awards") or []
     tail = ""
-    if "tender" in rec and src.get("offerDeadline"):
+    if rec.get("suspended"):
+        tail = " · " + _.tender_suspended
+    elif "tender" in rec and src.get("offerDeadline"):
         dl = src["offerDeadline"]
         passed = rec.get("expired") and not (formato.midnight(dl) and dl[:10] == TODAY)
         tail = _m("desc_deadline_passed" if passed else "desc_deadline", date=deadline_label(dl))
@@ -4562,13 +4571,15 @@ def canton_detail(t: dict | None, rows: list) -> str:
 
 def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors: set[str],
                  buyer_slugs: dict, lot_sib: dict | None = None, ctx: dict | None = None,
-                 award_cants: set = frozenset()) -> int:
+                 award_cants: set = frozenset(), suspended=()) -> int:
     ctx = ctx or {"open_by_buyer": {}, "awards_by_buyer": {}, "awards_by_dc": {}}
     # every award of a project on its page, the lots in order: keyed by project, the last award
     # read used to overwrite the others (08.10.2026)
     by_project = {pid: {"awards": rows} for pid, rows in project_awards(awards).items()}
     for t in opens:
         by_project.setdefault(t.get("projectId"), {})["tender"] = t
+    for t in suspended:
+        by_project[t["projectId"]] = {"tender": t, "suspended": True}
     # a tender past its deadline keeps its page, marked as such (load() leaves out the projects
     # with an award: their award page holds the address)
     for t in expired:
@@ -4595,25 +4606,31 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         title = rec_title(rec)
         if not title:
             continue
-        is_tender = "tender" in rec        # a tender's page: open, or past its deadline
+        is_tender = "tender" in rec
         gone = bool(rec.get("expired"))
+        paused = bool(rec.get("suspended"))
+        is_open = is_tender and not gone and not paused
         dl = (src.get("offerDeadline") or "") if is_tender else ""
         midnight = formato.midnight(dl)
         # Stop counting it as open at the timestamp. Only the tender terms
         # determine whether a submission is admissible.
-        check = midnight and (not gone or dl[:10] == TODAY)
+        check = midnight and not paused and (not gone or dl[:10] == TODAY)
         # fix round 3 (item 31): open, and its deadline within NEAR_DAYS of the build
-        dl_at = deadline_at(src) if dl and not gone else None
+        dl_at = deadline_at(src) if dl and is_open else None
         near = bool(dl_at) and (dl_at - NOW).total_seconds() < NEAR_DAYS * 86400
         # one award: its own record, as before; several (a project's lots): a line each
         aw = rows[0] if len(rows) == 1 else None
         many = len(rows) > 1
         award = (aw or {}).get("award") or {}
 
-        # the status: open, past its deadline, or awarded. 'Läuft heute ab, 16.00 Uhr' and a deadline
-        # passed since the build are the script's (stand.js, from the reader's clock; step 3b)
-        state = (f'<span class="state off"><i></i>{_.mid_passed if check else _.tender_expired}</span>' if gone
-                 else f'<span class="state"><i></i>{_.tender_open if is_tender else _.award_granted}</span>')
+        # Only an open tender can change state with the reader's clock (stand.js).
+        if paused:
+            status = _.tender_suspended
+        elif gone:
+            status = _.mid_passed if check else _.tender_expired
+        else:
+            status = _.tender_open if is_tender else _.award_granted
+        state = f'<span class="state{" off" if gone or paused else ""}"><i></i>{status}</span>'
         # the title's language: the tender's or the award's own, the first lot's for a project
         tl = la(src) if (is_tender or len(rows) == 1) else (la(rows[0]) if rows else "")
         cant = src.get("canton") if src.get("canton") in CANTONS else ""
@@ -4634,7 +4651,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         # and the procedure went to the details, the facts one looks up rather than reads first.
         # An open page has no expired text, even when read without styles or scripts.
         lead = ""
-        if dl and not check:
+        if dl and not check and not paused:
             lead = (f'<p class="sum">{e(_m("expired_lead", when=formato.deadline(dl)))}</p>'
                     if gone else '<p class="sum xl"></p>')
         b = [f'<div class="title"><div>{state}'
@@ -4713,9 +4730,10 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
             note = ""
             if check:
                 note = f'<p class="mid-note">{e(lingue.midnight_note(dl, LANG, passed=gone))}</p>'
-            figs.append(f'<div class="fig wide{" off" if gone else ""}" data-deadline="{e(dl)}"><b>{value}</b>'
-                        f"<span>{_.deadline}</span>" + correction
-                        + ('<em class="rel"></em>' if not gone else "") + note + "</div>")
+            attr = "" if paused else f' data-deadline="{e(dl)}"'
+            figs.append(f'<div class="fig wide{" off" if gone else ""}"{attr}><b>{value}</b>'
+                        f"<span>{_.notice_date if paused else _.deadline}</span>" + correction
+                        + ('<em class="rel"></em>' if is_open else "") + note + "</div>")
         # The award page is the official record: the amount exactly as published, Rappen
         # included, with a rounded reading under it from one million up. Only for an award to
         # one firm: several firms have a price each, shown beside their names, and the award
@@ -4757,7 +4775,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         acts = []
         if src.get("simapUrl"):
             acts.append(f'<a class="btn" href="{e(simap_href(src))}">{e(_.simap_btn)}</a>')
-        if is_tender and not gone:
+        if is_open:
             acts.append(f'<a class="tag" href="{BASE}/{LANG}/auftrag/{e(pid)}/frist.ics" type="text/calendar" rel="nofollow">'
                         f'{e(_i.ics_link)}</a>')
         ref = (src.get("projectNumber") if many and not is_tender else src.get("publicationNumber")) or pid[:8]
@@ -4829,7 +4847,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         if is_tender:
             b.append(bid_context(src, ctx, pages, buyer_slugs,
                                  {pid} | {x.get("projectId") for x in (sib or [])}, history=not gone))
-            if not gone:
+            if is_open:
                 write(f"/{LANG}/auftrag/{pid}/frist.ics", ics_file(src))
         # the breadcrumbs: a tender under its canton's open tenders, an award under its authority (or
         # its canton); the menu marks that section
@@ -4862,7 +4880,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
                    # pagine azienda e sugli indici, che hanno contenuto proprio.
                    # An open tender's page is the one link people pass on: it carries the share
                    # card (og:*), the award pages do not (14.10.2026).
-                   robots="noindex", og=is_tender and not gone,
+                   robots="noindex", og=is_open,
                    head_extra=(BOLD_PRELOAD.format(base=BASE) if is_tender else "")
                    + (XP_JS.format(t=int(dl_at.timestamp() * 1000)) if near else "")))
         n += 1
@@ -4966,12 +4984,16 @@ def main_div(rows: list) -> str:
 
 
 def build_buyers(awards: list, comp: dict, pages: dict, sectors: set[str],
-                 bmap: dict, open_by_buyer: dict, floor: int = 3) -> list:
+                 bmap: dict, open_by_buyer: dict, floor: int = 3, suspended=()) -> list:
     """A page per contracting authority. "Welche Aufträge hat die Gemeinde X
     vergeben" is a proper-name search with a real reader behind it — a resident, a
     journalist, a competitor — and no site answers it today. Since 14.10.2026 it opens with
     what the authority has open now, offers its tenders by e-mail and its awards as CSV."""
     by = collections.defaultdict(list)
+    notices = collections.defaultdict(list)
+    for t in suspended:
+        if t.get("buyerName"):
+            notices[norm_buyer(t["buyerName"])].append(t)
     for a in awards:
         if a.get("buyerName"):
             by[norm_buyer(a["buyerName"])].append(a)
@@ -5030,6 +5052,10 @@ def build_buyers(awards: list, comp: dict, pages: dict, sectors: set[str],
             b.append(f'<div class="sec" id="offen"><div class="runhead"><h2>{e(_i.buyer_open_h)}</h2>'
                      f'<span>{formato.count(len(now))}</span></div>{open_items(now if not more else now[:8])}'
                      f'{more}</div>')
+        for t in notices[key]:
+            b.append(f'<div class="sec"><div class="runhead"><h2>{e(_.tender_suspended)}</h2>'
+                     f'<span>{e(t["publicationNumber"])}</span></div>'
+                     f'<a href="{BASE}/{LANG}/auftrag/{e(t["projectId"])}/"{la(t)}>{e(de(t, "title"))}</a></div>')
         b.append(alert_box(cant, main_div(rows), lead="" if now else _m("empty_buyer")))
         b += ['<div class="figures">',
               f'<div class="fig"><b>{formato.count(len(rows))}</b><span>{lab_n(len(rows), "awards")}</span></div>',
@@ -5090,7 +5116,7 @@ def build_buyers(awards: list, comp: dict, pages: dict, sectors: set[str],
                              _m("buyer_desc_short", name=name_cut(name, 100), n=zuschlag(len(rows)),
                                 f=firms(nfirms))),
                    "\n".join(b), f"/{LANG}/auftraggeber/{sl}/", _.buyers,
-                   leaf=fit_title(name, "", tail_share=0), lastmod=newest(rows, now),
+                   leaf=fit_title(name, "", tail_share=0), lastmod=newest(rows, now, notices[key]),
                    scripts=("alle",) if cut else ()))
         out.append((sl, name, len(rows)))
     return out
@@ -7396,7 +7422,7 @@ def nocant_section(rows: list, total: int) -> str:
 _OPEN_FOR: dict = {}
 
 
-def build_language(awards: list, opens: list, expired: list) -> tuple[int, int, int, int, int, int]:
+def build_language(awards: list, opens: list, expired: list, suspended: list) -> tuple[int, int, int, int, int, int]:
     comp = profile(awards)
     if not _OPEN_FOR:
         _OPEN_FOR.update(matches(comp, opens))
@@ -7434,8 +7460,9 @@ def build_language(awards: list, opens: list, expired: list) -> tuple[int, int, 
         if d.isdigit() and a.get("canton"):
             ctx["awards_by_dc"][(d, a["canton"])].append(a)
     award_cants = {a["canton"] for a in awards if a.get("canton")}
-    n_aw = build_awards(awards, opens, expired, pages, sectors, buyer_slugs, lot_sib, ctx, award_cants)
-    buyers = build_buyers(awards, comp, pages, sectors, buyer_slugs, ctx["open_by_buyer"])
+    n_aw = build_awards(awards, opens, expired, pages, sectors, buyer_slugs, lot_sib, ctx, award_cants,
+                        suspended=suspended)
+    buyers = build_buyers(awards, comp, pages, sectors, buyer_slugs, ctx["open_by_buyer"], suspended=suspended)
     # every canton a tender is listed under (kantone.cantons_of), as on the tender lists
     open_cants = collections.Counter(k for t in opens for k in (t.get("_cants") or []))
     open_divs = collections.Counter(str(t.get("cpvCode") or "")[:2] for t in opens
@@ -7485,12 +7512,13 @@ def main() -> None:
     keyfile = ROOT / "indexnow.key"
     if OUT.exists():
         shutil.rmtree(OUT)
-    awards, opens, expired = load()
+    awards, opens, expired, suspended = load()
     OPENS[:] = opens
-    _SHARED.update(find_shared(awards + opens + expired))
+    _SHARED.update(find_shared(awards + opens + expired + suspended))
     global DATA_DATE
     DATA_DATE = max(((a.get("publicationDate") or "")[:10] for a in awards), default=TODAY) or TODAY
     print(f"  dati    : {len(awards)} aggiudicazioni · {len(opens)} bandi aperti · "
+          f"{len(suspended)} {'sospeso' if len(suspended) == 1 else 'sospesi'} · "
           f"{len(expired)} scaduti con pagina (fino a {EXPIRED_DAYS} giorni) · dati al {DATA_DATE}")
     print(f"  esclusi : {len(INCOMPLETE)} aggiudicazioni senza titolo né vincitore · "
           f"{NO_DEADLINE[0]} bandi senza scadenza leggibile · "
@@ -7520,7 +7548,7 @@ def main() -> None:
     for lang in LANGS:
         LANG = lang
         formato.LANG = lang
-        n = build_language(awards, opens, expired)
+        n = build_language(awards, opens, expired, suspended)
         print(f"  {lang}      : {n[0]} imprese · {n[1]} appalti · {n[2]} committenti "
               f"· {n[3]} cantoni · {n[4]} settori · {n[5]} bandi")
     LANG = "de"
