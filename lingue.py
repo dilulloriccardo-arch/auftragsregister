@@ -15,6 +15,27 @@ LANGS = ("de", "fr", "it", "en")
 
 NAMES = {"de": "Deutsch", "fr": "Français", "it": "Italiano", "en": "English"}
 
+# Nomi usati per riconoscere persone nelle pagine e nelle descrizioni degli avvisi.
+FIRST_NAMES = frozenset("""
+adelheid adrian adriana agata agnes alain alessandra alessandro alessia alexander alexandra alfred alice alina
+andrea andreas andré andrin angela angelika anita anna anne annette antoine antonio arnaud astrid audrey barbara
+beat beatrice beatrix benjamin benoît bernard bernhard bettina bruno camille carla carlo carmen caroline catherine
+cécile chantal charlotte christian christiane christina christine christoph christophe claudia claudio claude
+concetta corina cornelia damien daniel daniela daniele david denis didier dominik dominique doris edith elena
+elisabeth emanuel emma eric erich erika erwin esther eva fabian fabienne fabio federica federico felix florian
+francesca francesco franz françoise frédéric gabriel gabriela gabriele georg george gérard gianluca giorgio
+giovanni giulia giuseppe gregor guido hans hanspeter heidi heinz helen hélène helena helmut hugo isabel isabelle
+jacqueline jacques jakob jan jana janine jean jeanne jérôme johann johanna johannes jonas josef judith julia
+julien jürg jürgen karin karl katharina katrin kevin klaus lara laura laurence laurent lea lena leonardo lisa
+lorenzo luca lucas lucia luigi lukas luzia manuel manuela marc marcel marco margrit maria marianne marie mario
+marion marius markus marta martin martina mathias matteo matthias maurice max michael michel michèle michela
+monika nadia nadine natalie nathalie nicolas nicole nina noah olivier oliver pascal pascale patricia patrick
+paul paola paolo peter petra philipp philippe pierre pietro raffaele ralph raphael regina regula reto robert
+roberto rodolfo roger roland roman rosa ruth sabine sabrina samuel sandra sara sarah sebastian sébastien silvia
+simon simone sonja sophie stefan stefanie stefano stephan stéphane susanne sylvie tatjana thomas tobias ueli urs
+ursula valentina valérie valerie verena véronique viviana walter werner yann yves yvonne
+""".split())
+
 T: dict[str, dict[str, str]] = {
     "site": {
         "de": "Öffentliche Aufträge Schweiz", "fr": "Marchés publics suisses",
@@ -549,10 +570,10 @@ META: dict[str, dict[str, str]] = {
     "abo_form_email": {"de": "E-Mail-Adresse", "fr": "Adresse e-mail", "it": "Indirizzo e-mail",
                        "en": "Email address"},
     # what an empty choice means, said as one would say it
-    "abo_form_cantons": {"de": "Kantone (ohne Auswahl: ganze Schweiz)", "fr": "Cantons (sans choix : toute la Suisse)",
+    "abo_form_cantons": {"de": "Kantone (ohne Auswahl: ganze Schweiz)", "fr": "Cantons (aucune sélection : toute la Suisse)",
                          "it": "Cantoni (se non ne scegli nessuno: tutta la Svizzera)",
                          "en": "Cantons (none chosen: all of Switzerland)"},
-    "abo_form_sectors": {"de": "Branchen (ohne Auswahl: alle)", "fr": "Secteurs (sans choix : tous)",
+    "abo_form_sectors": {"de": "Branchen (ohne Auswahl: alle)", "fr": "Secteurs (aucune sélection : tous)",
                          "it": "Settori (se non ne scegli nessuno: tutti)", "en": "Sectors (none chosen: all)"},
     "abo_form_submit": {"de": "Gratis abonnieren", "fr": "S'abonner gratuitement", "it": "Iscriviti gratis",
                         "en": "Subscribe free"},
@@ -1252,6 +1273,47 @@ IMP: dict[str, dict] = {
 }
 
 
+# Invii accettati dalla data svizzera indicata, comprese le variazioni. Vale anche per il mittente.
+RICORDA_DAL = "2026-12-28"
+_cambio = date.fromisoformat(RICORDA_DAL)
+_data_cambio = _cambio.strftime("%d.%m.%Y")
+_month = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[_cambio.month - 1]
+_data_cambio_en = f"{_cambio.day} {_month} {_cambio.year}"
+ALERT_RETENTION = {
+    "de": "Damit wir Sie über neue Fristen informieren können, speichern wir für jede gemeldete Ausschreibung "
+          "die letzte bekannte Frist für Angebote oder Teilnahmeanträge. Der Eintrag verhindert auch, dass wir "
+          "Ihnen dieselbe Ausschreibung erneut als neu senden. Wir löschen den Eintrag zwei Tage nach Ablauf "
+          "der Frist, frühestens aber 45 Tage nach der letzten Publikation. Für Ausschreibungen, die wir Ihnen nur vor dem "
+          f"{_data_cambio} geschickt haben, löschen wir den Eintrag 45 Tage nach der letzten Publikation. "
+          "Danach melden wir Ihnen auch bei noch offenen Ausschreibungen keine neuen Fristen mehr. "
+          "Verfolgen Sie diese Ausschreibungen selbst auf simap.ch. "
+          "Prüfen Sie vor der Eingabe immer alle Fristen auf simap.ch.",
+    "fr": "Pour chaque appel d’offres envoyé, nous notons le dernier délai connu de remise des offres ou des "
+          "demandes de participation pour vous avertir s’il change. Tant que nous conservons cette note, elle "
+          "nous évite aussi de vous envoyer deux fois le même appel d’offres comme nouveau. Nous l’effaçons "
+          "deux jours après ce délai, mais au plus tôt 45 jours après la dernière publication. "
+          "Pour les appels d’offres envoyés uniquement avant le "
+          f"{_data_cambio}, nous ne signalons plus les changements après 45 jours à compter de la dernière "
+          "publication : suivez-les vous-même sur simap.ch. "
+          "Vérifiez toujours les délais sur simap.ch avant de déposer votre offre ou votre demande.",
+    "it": "Per ogni bando che ti mandiamo annotiamo l’ultima scadenza nota per l’offerta o per la domanda di "
+          "partecipazione, così possiamo avvisarti se cambia. La nota serve anche a non mandarti di nuovo lo stesso "
+          "bando come nuovo. La cancelliamo due giorni dopo la scadenza, ma non prima di 45 giorni dall’ultima pubblicazione. "
+          f"Per i bandi che ti abbiamo mandato solo prima del {_data_cambio}, cancelliamo la nota 45 giorni dopo "
+          "l’ultima pubblicazione. Per questi bandi, da quel momento non ti avvisiamo più, anche se sono ancora aperti: "
+          "seguili su simap.ch. "
+          "Prima di presentare l’offerta o la domanda, controlla sempre le scadenze su simap.ch e nei documenti di gara.",
+    "en": "For each tender we send you, we record the latest known deadline for a bid or a request to participate "
+          "so we can tell you if it changes. This record also stops us from sending you the same tender again as new. "
+          "We delete it two days after the deadline, but no earlier than 45 days after that tender’s latest publication. "
+          f"For tenders we sent you only before {_data_cambio_en}, we delete the record 45 days after that tender’s latest "
+          "publication. After that, we won’t tell you about a new deadline, even if the tender is still open. "
+          "Follow these tenders yourself on simap.ch. Always check the deadlines on simap.ch before you submit.",
+}
+
+ALERT_RETENTION["it"] = it_dates(ALERT_RETENTION["it"])
+
+
 # The site reproduces official award publications. Most awardees are companies, but a
 # measured 3.3% of the 10,547 names are natural persons (sole traders), so the site
 # does process personal data and owes a notice under the revised Swiss DSG.
@@ -1282,27 +1344,29 @@ PRIV: dict[str, dict] = {
              "die freiwillige Anmeldung für «Ausschreibungen per E-Mail» (siehe unten). Die Website wird über "
              "GitHub Pages ausgeliefert. Der Hosting-Anbieter kann im Betrieb technische Verbindungsdaten wie "
              "IP-Adressen in eigenen Server-Logs erfassen."),
-            ("Ausschreibungen per E-Mail und RSS-Feeds",
-             "Wer neue Ausschreibungen per E-Mail erhalten möchte, abonniert sie über das Formular auf der "
-             "Seite «Ausschreibungen per E-Mail». Das Abo wird erst aktiv, wenn Sie auf den Bestätigungslink in "
-             "der E-Mail klicken, die wir Ihnen schicken (Double-Opt-in). Wir bearbeiten Ihre E-Mail-Adresse, "
-             "die gewählten Kantone und Branchen, die Sprache, Zeitpunkt und IP-Adresse der Bestätigung sowie "
-             "während höchstens 45 Tagen die Liste der bereits zugestellten Ausschreibungen, damit keine "
-             "Ausschreibung doppelt verschickt wird. Alle diese Daten bearbeiten wir ausschliesslich für den "
-             "Versand der Abo-E-Mails; Grundlage ist Ihre eigene Anmeldung. Die E-Mails enthalten ein "
-             "Zählpixel und Links, die über einen Server von Brevo laufen; Brevo kann so Öffnungen und Klicks "
-             "erfassen. Das können Sie verhindern, indem Sie das automatische Laden von Bildern ausschalten und "
-             "die Ausschreibungen direkt auf auftragsregister.ch aufrufen. Abmelden können Sie sich jederzeit "
-             "über den Link in jeder E-Mail oder per E-Mail mit dem Betreff «Stop». Danach entfernen wir Sie "
-             "innert 30 Tagen aus der Verteilerliste und löschen die Liste der zugestellten Ausschreibungen. "
-             "Bei Brevo bleiben Ihr Kontakteintrag (unter anderem E-Mail-Adresse und Zeitpunkt von Anmeldung "
-             "und Bestätigung), der Vermerk der Abmeldung und die Versandprotokolle der bereits zugestellten "
-             "E-Mails bestehen, damit Sie sicher keine weiteren E-Mails erhalten. Wir verkaufen die Daten "
-             "nicht, geben sie nicht an Dritte zu deren eigenen Zwecken weiter und verwenden sie nicht für "
-             "andere Zwecke. In unserem Auftrag bearbeiten sie: Brevo (Sendinblue SAS, Paris, EU) für Anmeldung "
-             "und Versand sowie, für E-Mails an abo@auftragsregister.ch (auch Fehlermeldungen), ImprovMX Inc. "
-             "(USA), das sie weiterleitet, und Google LLC, bei dem das Postfach liegt (Gmail). Die RSS-Feeds "
-             "erfordern keine Anmeldung und übermitteln uns keine Personendaten."),
+            ("Ausschreibungen per E-Mail",
+             "Füllen Sie das Formular «Ausschreibungen per E-Mail» aus. Das Abo beginnt erst, wenn Sie auf den "
+             "Bestätigungslink in der E-Mail klicken (Double-Opt-in). Für den Versand bearbeiten wir aufgrund Ihrer "
+             "Anmeldung Ihre E-Mail-Adresse, die gewählten Kantone und Branchen, die Sprache sowie Zeitpunkt und "
+             "IP-Adresse der Bestätigung.\n\n" + ALERT_RETENTION["de"]),
+            ("Öffnungen und Klicks",
+             "Brevo kann über ein Zählpixel Öffnungen erfassen. Die Links führen über einen Server von Brevo. So kann "
+             "Brevo auch Klicks zählen. Bei den E-Mails werten wir nur die Gesamtzahlen aus, nie, wer was öffnet oder "
+             "anklickt. Den Klick zur Bestätigung des Abos erfassen wir. Um die Erfassung einzuschränken, laden Sie "
+             "Bilder nicht automatisch und rufen Sie auftragsregister.ch direkt auf. Brevo kann auch Klicks auf andere Links "
+             "in der Bestätigungs-E-Mail erfassen."),
+            ("Abmelden",
+             "Nutzen Sie jederzeit den Abmeldelink in jeder E-Mail oder schreiben Sie an abo@auftragsregister.ch mit dem "
+             "Betreff «Stop». Nach der Abmeldung erhalten Sie keine Ausschreibungen mehr. Innert 30 Tagen nehmen wir "
+             "Ihre Adresse aus dem Verteiler und löschen Ihre Auswahl sowie unsere Liste der gemeldeten Ausschreibungen samt Fristen. Brevo behält die Versandsperre, Ihren Kontakteintrag "
+             "(E-Mail-Adresse, Zeitpunkt von Anmeldung und Bestätigung) und die bisherigen Versandprotokolle."),
+            ("Wer bearbeitet die Daten in unserem Auftrag?",
+             "Brevo (Sendinblue SAS, Paris, EU) verwaltet die Anmeldungen und verschickt die E-Mails. ImprovMX Inc. (USA) "
+             "leitet Nachrichten an abo@auftragsregister.ch weiter, auch Fehlermeldungen. Google LLC betreibt unser "
+             "Postfach (Gmail). Wir verkaufen die Daten nicht, geben sie nicht an Dritte für deren eigene Zwecke weiter "
+             "und nutzen sie nicht für andere Zwecke."),
+            ("RSS-Feeds",
+             "RSS-Feeds können Sie ohne Anmeldung lesen. Beim Abruf kann der Hosting-Anbieter Ihre IP-Adresse speichern."),
             ("Archiv und Aufbewahrung",
              "Wir aktualisieren den Datenbestand in der Regel werktags mit den Daten von simap.ch. Ältere "
              "Publikationen bleiben im Archiv erhalten, auch wenn man sie über die Schnittstelle von simap.ch "
@@ -1341,28 +1405,30 @@ PRIV: dict[str, dict] = {
              "formulaire est l’inscription facultative à « Appels d’offres par e-mail » (voir ci-dessous). Le "
              "site est diffusé via GitHub Pages ; l’hébergeur peut enregistrer dans ses propres journaux des "
              "données techniques de connexion, comme les adresses IP."),
-            ("Appels d’offres par e-mail et flux RSS",
-             "Pour recevoir les nouveaux appels d'offres par e-mail, il suffit de remplir le formulaire de la "
-             "page « Appels d’offres par e-mail ». L'inscription n'est active qu'après un clic sur le lien de "
-             "confirmation que nous vous envoyons par e-mail (double opt-in). Nous traitons votre adresse "
-             "e-mail, les cantons et secteurs choisis, la langue, la date et l'adresse IP de la confirmation "
-             "ainsi que, pendant 45 jours au plus, la liste des appels d'offres déjà envoyés, afin qu’aucun ne "
-             "soit envoyé deux fois. Nous utilisons ces données uniquement pour l'envoi de ces e-mails, sur la "
-             "base de votre propre inscription. Les e-mails contiennent un pixel de suivi et des liens qui "
-             "passent par un serveur de Brevo ; Brevo peut ainsi enregistrer les ouvertures et les clics. Vous "
-             "pouvez l'empêcher en désactivant le chargement automatique des images et en consultant les appels "
-             "d'offres directement sur auftragsregister.ch. Vous pouvez vous désabonner à tout moment par le "
-             "lien présent dans chaque e-mail ou par un e-mail avec l'objet « Stop ». Nous vous retirons alors "
-             "de la liste de diffusion dans les 30 jours et effaçons la liste des appels d'offres envoyés. "
-             "Brevo conserve votre fiche de contact (notamment l'adresse e-mail et la date de l'inscription et "
-             "de la confirmation), la mention de votre désabonnement et les journaux des e-mails déjà envoyés, "
-             "afin que vous ne receviez plus aucun e-mail. Nous ne vendons pas les données, ne les cédons pas à "
-             "des tiers pour leurs propres fins et ne les utilisons pas à d'autres fins. Elles sont traitées "
-             "pour notre compte par Brevo (Sendinblue SAS, Paris, UE) pour l’inscription et l’envoi et, pour "
-             "les e-mails adressés à abo@auftragsregister.ch (y compris les signalements d’erreur), par "
-             "ImprovMX Inc. (États-Unis), qui les redirige, et par Google LLC, qui héberge la boîte aux lettres "
-             "(Gmail). Les flux RSS ne demandent aucune inscription et ne nous transmettent aucune donnée "
-             "personnelle."),
+            ("Appels d’offres par e-mail",
+             "Remplissez le formulaire « Appels d’offres par e-mail ». Seul un clic sur le lien de confirmation reçu "
+             "par e-mail active votre abonnement (double opt-in). Pour vous envoyer les e-mails demandés, nous traitons "
+             "votre adresse e-mail, les cantons et secteurs choisis, la langue ainsi que la "
+             "date, l’heure et l’adresse IP de la confirmation.\n\n" + ALERT_RETENTION["fr"]),
+            ("Ouvertures et clics",
+             "Brevo peut enregistrer les ouvertures grâce à un pixel de suivi et les clics grâce aux liens qui passent "
+             "par son serveur. Pour ces e-mails, nous consultons les totaux sans vérifier qui les ouvre ou qui clique sur un "
+             "lien. Nous enregistrons le clic qui confirme l’abonnement. Pour limiter le suivi, désactivez le chargement "
+             "automatique des images et allez directement sur auftragsregister.ch. Brevo peut aussi enregistrer les clics "
+             "sur les autres liens de l’e-mail de confirmation."),
+            ("Désabonnement",
+             "Vous pouvez vous désabonner à tout moment via le lien dans chaque e-mail ou en écrivant à "
+             "abo@auftragsregister.ch avec pour objet « Stop ». Après le désabonnement, vous ne recevez plus d’appels d’offres. Dans les 30 jours, nous vous retirons de la liste de "
+             "diffusion et effaçons vos choix et notre liste des appels d’offres signalés avec leurs délais. Brevo "
+             "conserve la mention que vous ne souhaitez plus recevoir d’e-mails, votre fiche de contact (adresse e-mail, "
+             "date et heure de l’inscription et de la confirmation) et les journaux des envois précédents."),
+            ("Qui traite les données pour notre compte ?",
+             "Brevo (Sendinblue SAS, Paris, UE) gère les inscriptions et envoie les e-mails. ImprovMX Inc. (États-Unis) "
+             "nous transmet les messages adressés à abo@auftragsregister.ch, y compris les signalements d’erreur. Google "
+             "LLC héberge notre boîte aux lettres (Gmail). Nous ne vendons pas les données, ne les cédons pas à des tiers "
+             "pour leurs propres fins et ne les utilisons pas à d’autres fins."),
+            ("Flux RSS",
+             "Les flux RSS sont accessibles sans inscription. L’hébergeur peut enregistrer votre adresse IP à chaque accès."),
             ("Archive et conservation",
              "Nous mettons les données à jour depuis simap.ch, en règle générale les jours ouvrables. Les "
              "publications plus anciennes restent dans les archives, même lorsqu'on ne peut plus les interroger "
@@ -1399,25 +1465,28 @@ PRIV: dict[str, dict] = {
              "registrazione delle sessioni. Non ci sono account utente. L'unico modulo è l'iscrizione facoltativa a «Bandi via "
              "e-mail» (vedi sotto). Il sito è distribuito tramite GitHub Pages: il fornitore di hosting può "
              "registrare nei suoi log dati tecnici di connessione, come gli indirizzi IP."),
-            ("Bandi via e-mail e feed RSS",
-             "Per ricevere i nuovi bandi via e-mail ti iscrivi con il modulo della pagina «Bandi via e-mail». "
-             "L’iscrizione diventa attiva solo dopo il clic sul link di conferma che ti mandiamo via e-mail "
-             "(double opt-in). Trattiamo il tuo indirizzo e-mail, i cantoni e i settori che scegli, la lingua, "
-             "la data, l’ora e l’indirizzo IP della conferma e, per 45 giorni al massimo, l’elenco dei bandi "
-             "già inviati, così nessun bando ti arriva due volte. Usiamo tutti questi dati solo per inviarti "
-             "queste e-mail, sulla base della tua iscrizione. Le e-mail contengono un pixel di tracciamento e "
-             "link che passano da un server di Brevo: Brevo può così registrare aperture e clic. Puoi evitarlo "
-             "disattivando il caricamento automatico delle immagini e aprendo i bandi direttamente su "
-             "auftragsregister.ch. Puoi annullare l’iscrizione in qualsiasi momento con il link presente in "
-             "ogni e-mail o mandando un’e-mail con oggetto «Stop». Entro 30 giorni ti togliamo dalla lista "
-             "d’invio e cancelliamo l’elenco dei bandi inviati. Presso Brevo restano la tua scheda di contatto "
-             "(tra l’altro l’indirizzo e-mail, la data e l’ora dell’iscrizione e della conferma), l’annotazione "
-             "della disiscrizione e i registri delle e-mail già inviate, perché tu non riceva più nessuna "
-             "e-mail. Non vendiamo i dati, non li cediamo a terzi per i loro scopi e non li usiamo per altri "
-             "scopi. Trattano i dati per nostro conto: Brevo (Sendinblue SAS, Parigi, UE), per iscrizione e invio; "
-             "ImprovMX Inc. (USA), che inoltra le e-mail inviate ad abo@auftragsregister.ch (anche le segnalazioni "
-             "di errori); Google LLC, che ospita la casella di posta (Gmail). I feed RSS "
-             "non richiedono iscrizione e non ci trasmettono dati personali."),
+            ("Bandi via e-mail",
+             "Compila il modulo «Bandi via e-mail». L’iscrizione si attiva solo quando clicchi sul link di conferma che "
+             "ricevi via e-mail (double opt-in). Per inviarti le e-mail a cui ti iscrivi trattiamo il tuo indirizzo "
+             "e-mail, i cantoni e i settori scelti, la lingua, la data, l’ora e l’indirizzo IP della conferma.\n\n" + ALERT_RETENTION["it"]),
+            ("Aperture e clic",
+             "Le e-mail contengono un pixel di tracciamento e link che passano da un server di Brevo. Brevo può così "
+             "registrare aperture e clic. Per queste e-mail guardiamo solo i totali, mai chi le apre o clicca sui link. "
+             "Registriamo il clic che conferma l’iscrizione. Per limitare il tracciamento disattiva il caricamento "
+             "automatico delle immagini e vai direttamente su auftragsregister.ch. Brevo può registrare anche i clic "
+             "sugli altri link dell’e-mail di conferma."),
+            ("Annullare l’iscrizione",
+             "Puoi annullare l’iscrizione in qualsiasi momento con il link in ogni e-mail o scrivendo ad abo@auftragsregister.ch "
+             "con oggetto «Stop». Dopo l’annullamento non ricevi più bandi. Entro 30 giorni ti togliamo dalla lista d’invio e cancelliamo le tue preferenze e il "
+             "nostro elenco dei bandi inviati con le scadenze. Brevo blocca altri invii e conserva la tua scheda di "
+             "contatto (e-mail, data e ora di iscrizione e conferma) e i registri delle e-mail già inviate."),
+            ("Chi tratta i dati per nostro conto?",
+             "Brevo (Sendinblue SAS, Parigi, UE) gestisce le iscrizioni e invia le e-mail. ImprovMX Inc. (USA) ci inoltra "
+             "i messaggi inviati ad abo@auftragsregister.ch, comprese le segnalazioni di errori. Google LLC ospita la "
+             "nostra casella di posta (Gmail). Non vendiamo i dati, non li cediamo a terzi per i loro scopi e non li "
+             "usiamo per altri scopi."),
+            ("Feed RSS",
+             "Per leggere i feed RSS non serve iscriversi. Quando li consulti, chi ospita il sito può registrare il tuo indirizzo IP."),
             ("Archivio e conservazione",
              "Riprendiamo i dati da simap.ch, di norma nei giorni feriali. Le pubblicazioni più vecchie restano "
              "nell’archivio, anche quando non si possono più consultare tramite l'interfaccia di simap.ch."),
@@ -1452,25 +1521,26 @@ PRIV: dict[str, dict] = {
              "only form is the optional subscription to "
              "Tenders by email (see below). The site is served through GitHub Pages; the hosting provider may "
              "record technical connection data such as IP addresses in its own server logs."),
-            ("Tenders by email and RSS feeds",
-             "To receive new tenders by email, subscribe with the form on the Tenders by email page. Your "
-             "subscription only becomes active once you click the confirmation link we email you (double "
-             "opt-in). We process your email address, the cantons and sectors you choose, your language, the "
-             "time and IP address of your confirmation and, for no more than 45 days, the list of tenders "
-             "already sent to you, so that none is sent twice. We use all of this solely to send these emails, "
-             "on the basis of your own subscription. The emails contain a tracking pixel and links that pass "
-             "through a Brevo server, so Brevo may record opens and clicks. You can prevent this by turning off "
-             "automatic image loading and opening the tenders directly on auftragsregister.ch. You can "
-             "unsubscribe at any time via the link in every email or by sending an email with the subject "
-             "“Stop”. We then remove you from the mailing list within 30 days and delete the list of tenders "
-             "sent. Brevo keeps your contact record (including your email address and the time of subscription "
-             "and confirmation), a record that you unsubscribed and the logs of the emails already sent, to "
-             "make sure you receive no further emails. We do not sell the data, pass it on to third parties for "
-             "their own use, or use it for any other purpose. It is processed on our behalf by Brevo "
-             "(Sendinblue SAS, Paris, EU) for subscriptions and sending and, for emails sent to "
-             "abo@auftragsregister.ch (error reports included), by ImprovMX Inc. (USA), which forwards them, "
-             "and Google LLC, which hosts the mailbox (Gmail). The RSS feeds require no registration and send "
-             "us no personal data."),
+            ("Tenders by email",
+             "Fill in the Tenders by email form. Your subscription starts only when you click the confirmation link we "
+             "email you (double opt-in). To send the emails you sign up for, we process your email address, chosen "
+             "cantons and sectors, language and the date, time and IP address of your confirmation.\n\n" + ALERT_RETENTION["en"]),
+            ("Opens and clicks",
+             "Brevo may record opens and clicks using a tracking pixel and links that go through its server. For all our "
+             "tender emails, we only look at totals, never at who opens an email or clicks a link in it. We record the click that confirms "
+             "your subscription. To limit tracking, turn off automatic image loading and go directly to "
+             "auftragsregister.ch. Brevo may also record clicks on other links in the confirmation email."),
+            ("Unsubscribing",
+             "You can unsubscribe at any time using the link in each email or by writing to abo@auftragsregister.ch with "
+             "“Stop” in the subject line. After that you won’t receive any more tenders. Within 30 days we remove you from the mailing list and delete your choices and "
+             "our record of tenders and deadlines sent to you. Brevo blocks further emails and keeps your contact record "
+             "(email address, sign-up and confirmation dates and times) and past email logs."),
+            ("Who processes data on our behalf?",
+             "Brevo (Sendinblue SAS, Paris, EU) manages subscriptions and sends the emails. ImprovMX Inc. (USA) forwards "
+             "messages sent to abo@auftragsregister.ch, including error reports. Google LLC hosts our mailbox (Gmail). We "
+             "do not sell the data, pass it on to third parties for their own use or use it for any other purpose."),
+            ("RSS feeds",
+             "RSS feeds need no sign-up. The site host may log your IP address when your reader fetches a feed."),
             ("Archive and retention",
              "We refresh the data from simap.ch, usually Monday to Saturday. Older publications stay in the "
              "archive, even once they can no longer be queried through the simap.ch interface."),
@@ -3505,7 +3575,7 @@ META["abo_step3"] = {"de": "Abmelden können Sie sich jederzeit über den Link a
 META["abo_form_nojs"] = {
     "de": "Die Auswahl nach Kanton und Branche braucht JavaScript. Ohne JavaScript gilt das Abo für die ganze "
           "Schweiz und alle Branchen.",
-    "fr": "Pour choisir des cantons et des secteurs, il faut JavaScript. Sans lui, l’abonnement couvre toute la "
+    "fr": "Pour choisir des cantons et des secteurs, JavaScript doit être activé. Sinon, l’abonnement couvre toute la "
           "Suisse et tous les secteurs.",
     "it": "Per scegliere cantoni e settori serve JavaScript. Senza, ricevi i bandi di tutta la Svizzera e di tutti "
           "i settori.",
@@ -3834,26 +3904,61 @@ META["search_lead"] = {
     "it": "Aziende, enti pubblici, bandi, settori e cantoni: se scrivi «pulizia», trovi anche «Reinigung».",
     "en": "Companies, public buyers, tenders, sectors and cantons: type “cleaning” and you also find “Reinigung”.",
 }
-# the e-mail service: one line and a link over the form, two short lines of consent under the button. The Italian
-# is the natural-voice line agreed in the review of 23.10.2026: «Scegli cantoni e settori: ti mandiamo i nuovi bandi
-# via e-mail.»
 META["abo_lead"] = {
     "de": "Wählen Sie Kantone und Branchen: Wir schicken Ihnen die neuen Ausschreibungen per E-Mail. Gratis und ohne "
           "Konto.",
     "fr": "Choisissez vos cantons et vos secteurs : nous vous envoyons les nouveaux appels d'offres par e-mail. C'est "
           "gratuit, sans compte.",
-    "it": "Scegli cantoni e settori: ti mandiamo i nuovi bandi via e-mail. È gratis e non serve registrarsi.",
+    "it": "Scegli cantoni e settori: ti mandiamo i nuovi bandi via e-mail. È gratis e non serve creare un account.",
     "en": "Choose your cantons and sectors, and we’ll email you the new tenders. Free, no account needed.",
 }
+META["abo_seat"] = {
+    "de": "Bei manchen Ausschreibungen richtet sich der Kanton nach dem Sitz des Auftraggebers, nicht nach dem Ausführungsort.",
+    "it": "Se manca il luogo dei lavori, conta il cantone della sede del committente.",
+    "fr": "Si le lieu d’exécution n’est pas indiqué, c’est le canton du siège de l’adjudicateur qui compte.",
+    "en": "If no work location is given, we use the canton where the contracting authority is based.",
+}
+META["abo_first"] = {
+    "de": "Nach der Bestätigung beginnen wir mit den Ausschreibungen des jüngsten Publikationstags. Früher publizierte, noch offene Ausschreibungen finden Sie "
+          "auf der Website. Die erste E-Mail erhalten Sie, sobald eine Ausschreibung zu Ihrer Auswahl passt.",
+    "fr": "Une fois votre inscription confirmée, nous commençons par les appels d’offres du dernier jour de publication. "
+          "Les plus anciens se trouvent sur le site. Le premier e-mail part dès qu’un appel d’offres correspond à votre choix.",
+    "it": "Dopo la conferma partiamo dai bandi dell’ultimo giorno di pubblicazione. Quelli più vecchi li trovi sul sito. "
+          "La prima e-mail arriva quando c’è un bando adatto alla tua scelta.",
+    "en": "Once you confirm, we start with tenders from the latest publication day. You’ll find older ones on the website. "
+          "Your first email goes out once a tender matches your selection.",
+}
+META["abo_deadlines"] = {
+    "de": "Prüfen Sie die Fristen auf simap.ch und in den Ausschreibungsunterlagen. Bei manchen Ausschreibungen endet "
+          "die Frist für den Bezug der Unterlagen früh oder die Pflichtbesichtigung findet schon bald statt. "
+          "Sehen Sie sich die Ausschreibung gleich an.",
+    "fr": "Vérifiez les délais sur simap.ch et dans le dossier d’appel d’offres. Pour certains appels d’offres, "
+          "le délai pour demander les documents expire vite ou la visite obligatoire a lieu très tôt. "
+          "Consultez tout de suite la page de l’appel d’offres.",
+    "it": "Controlla le scadenze su simap.ch e nei documenti di gara. Per alcuni bandi il termine per richiedere i documenti "
+          "scade presto, o il sopralluogo obbligatorio è a breve: guarda subito la pagina del bando.",
+    "en": "Check the deadlines on simap.ch and in the tender documents. Some tenders have an early deadline for "
+          "requesting documents, or an early mandatory site visit: check the tender page straight away.",
+}
+META["abo_works"] = {
+    "de": "«Bauarbeiten» umfasst auch Ausschreibungen, die der Auftraggeber als Bauarbeiten einstuft, selbst wenn "
+          "der CPV-Code zu einer anderen Branche gehört.",
+    "fr": "Le secteur « Travaux de construction » comprend aussi les marchés que l’adjudicateur classe ainsi, "
+          "même si leur code CPV relève d’un autre secteur.",
+    "it": "«Lavori di costruzione» include anche i bandi che il committente classifica come lavori di costruzione, "
+          "pur con un codice CPV di un altro settore.",
+    "en": "“Construction work” includes tenders the contracting authority lists as construction work even if the "
+          "CPV code points to another sector.",
+}
 META["abo_form_consent"] = {
-    "de": "Zuerst schicken wir Ihnen eine E-Mail mit einem Bestätigungslink. Jede E-Mail enthält einen Link zum Abmelden. "
-          "Der Versand läuft über Brevo (EU).",
-    "fr": "Nous vous envoyons d'abord un e-mail avec un lien de confirmation. Chaque e-mail contient un lien pour vous "
-          "désabonner. L'envoi passe par Brevo (UE).",
-    "it": "Prima ti mandiamo un'e-mail con un link di conferma. In ogni e-mail trovi il link per annullare l'iscrizione. "
-          "L'invio passa da Brevo (UE).",
-    "en": "First we send you an email with a confirmation link. Every email has an unsubscribe link. We send through "
-          "Brevo (EU).",
+    "de": "Danach erhalten Sie eine E-Mail. Bestätigen Sie über den Link darin. Schon abonniert? Ihre neue Auswahl ersetzt die bisherige. "
+          "Jede E-Mail hat einen Abmeldelink. Brevo (EU) versendet die E-Mails und kann Öffnungen und Klicks erfassen.",
+    "fr": "Confirmez via le lien reçu par e-mail. Déjà abonné ? Votre nouveau choix remplace le précédent. Chaque e-mail contient un lien "
+          "de désabonnement. Brevo (UE) envoie les e-mails et peut enregistrer les ouvertures et les clics.",
+    "it": "Conferma con il link che ricevi via e-mail. Già iscritto? La nuova scelta sostituisce la precedente. Ogni e-mail ha un "
+          "link per annullare l’iscrizione. Brevo (UE) invia le e-mail e può registrare aperture e clic.",
+    "en": "Confirm via the link we email you. Already subscribed? Your new selection replaces your old one. Each email has an "
+          "unsubscribe link. Brevo (EU) sends the emails and may record opens and clicks.",
 }
 META["abo_rss_h2"] = {"de": "RSS-Feeds (ohne Anmeldung)", "fr": "Flux RSS (sans inscription)",
                       "it": "Feed RSS (senza iscrizione)", "en": "RSS feeds (no sign-up)"}
@@ -3861,6 +3966,16 @@ JS["pv"] = {"de": "≈ {w} neue Ausschreibungen pro Woche", "fr": "≈ {w} nouve
             "it": "≈ {w} nuovi bandi alla settimana", "en": "≈ {w} new tenders a week"}
 JS["pv_lt"] = {"de": "weniger als eine neue Ausschreibung pro Woche", "fr": "moins d'un nouvel appel d'offres par semaine",
                "it": "meno di un nuovo bando alla settimana", "en": "fewer than one new tender a week"}
+META["abo_frequency"] = {
+    "de": "Höchstens eine E-Mail pro Tag.", "fr": "Un e-mail par jour au maximum.",
+    "it": "Al massimo un’e-mail al giorno.", "en": "At most one email a day.",
+}
+META["abo_titles"] = {
+    "it": "I titoli restano nella lingua del committente.",
+    "de": "Die Titel bleiben in der Sprache des Auftraggebers.",
+    "fr": "Les titres restent dans la langue de l’adjudicateur.",
+    "en": "Titles stay in the contracting authority’s language.",
+}
 # the two pages Brevo sends people to
 META["abo_resend"] = {
     "de": "Keine E-Mail nach 15 Minuten? Prüfen Sie den Spam-Ordner oder melden Sie sich noch einmal an.",

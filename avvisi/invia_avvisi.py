@@ -4,7 +4,7 @@ al suo cantone e settore. Iscrizione, conferma (double opt-in) e disiscrizione s
 la lista iscritti (API), si inviano le e-mail (API transazionale) e si cancellano i dati di chi se ne va.
 
 Quando gira: chiamato da aggiorna.py subito dopo una pubblicazione verificata, piu' un giro di riserva via
-launchd (ch.auftragsregister.avvisi, 12:30). Legge SOLO dati/gare_pubblicate.json, la copia che aggiorna.py
+launchd (ch.auftragsregister.avvisi, 12:30). Sceglie i bandi da dati/gare_pubblicate.json, la copia che aggiorna.py
 scrive quando le pagine sono davvero su GitHub, e prima di inviare aspetta che GitHub Pages le serva: un link
 in una e-mail non punta mai a una pagina che non esiste ancora. Due giri lo stesso giorno sono innocui: ogni
 iscritto riceve al massimo UNA e-mail al giorno (giorno svizzero, 21.10.2026); i bandi trovati dopo la sua e-mail
@@ -20,6 +20,11 @@ se ne' la pubblicazione ne' il progetto sono gia' stati inviati a quel contatto,
 LOOKBACK_DAYS rispetto al dato piu' recente, non e' scaduto, ha la sua pagina sul sito e corrisponde ai
 filtri. Giorni saltati, nightly falliti, bandi indicizzati in ritardo e invii falliti non fanno perdere nulla,
 e nulla parte due volte (una rettifica di simap con un nuovo id pubblicazione non viene riannunciata).
+
+Con RETTIFICHE_ATTIVE si confrontano a parte i termini dei progetti già annunciati. "watch" conserva
+la situazione per progetto, "before" in msgs permette di annullare le sole rettifiche respinte.
+"open" contiene solo i progetti annunciati con la nuova regola, con pubblicazione e scadenza note.
+Per questi progetti la data in sent è la base dei 45 giorni leggibile anche dal mittente precedente.
 
 Disiscrizioni: chi usa il link {{ unsubscribe }} finisce nella lista dei bloccati di Brevo. Qui lo si toglie
 dalla lista 3 e se ne svuotano le scelte, ma il contatto e il blocco RESTANO: Brevo sconsiglia di cancellare i
@@ -47,16 +52,19 @@ iscritto vero.
 """
 from __future__ import annotations
 import datetime, fcntl, json, os, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
-import hashlib, subprocess
+import hashlib, http.client, subprocess
 import html as _html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # i cantoni di un bando: lo stesso modulo che usa il sito per le sue liste (kantone.py, nella radice)
 sys.path.insert(0, str(ROOT))
 from kantone import cantons_of  # noqa: E402
+from lingue import RICORDA_DAL  # noqa: E402
 # il modello dell'e-mail (v3, design A2 "Brass", 20.10.2026), accanto a questo file; legge lingue e kantone
-sys.path.insert(0, str(ROOT / "avvisi"))
-import mail_v3  # noqa: E402
+from avvisi import mail_v3, rettifiche  # noqa: E402
+
+# L'interruttore riguarda solo le rettifiche dei bandi già inviati.
+RETTIFICHE_ATTIVE = True
 KEYFILE = pathlib.Path.home() / ".brevo_api_key"
 STATE = ROOT / "avvisi" / "stato.json"
 LOG = ROOT / "avvisi" / "avvisi.log"
@@ -68,7 +76,8 @@ SENDER = {"name": "auftragsregister.ch", "email": "abo@auftragsregister.ch"}
 MAX_PER_MAIL = 40    # UNA e-mail al giorno per iscritto, mai piu' (21.10.2026): al massimo 40 bandi in schede, i piu'
                      # urgenti; gli altri contati ("+ 23 weitere ...") col pulsante verso la lista del sito. ~81 KB
 LOOKBACK_DAYS = 14   # un bando pubblicato fino a 14 giorni prima del dato piu' recente conta ancora come nuovo
-KEEP_SENT_DAYS = 45  # gli id inviati si ricordano 45 giorni
+KEEP_SENT_DAYS = 45  # minimo dalla pubblicazione, unica regola per gli invii precedenti
+DEADLINE_GRACE_DAYS = 2  # i dati simap arrivano il giorno successivo
 LIVE_WAIT_S = 480    # attesa massima perche' GitHub Pages serva le pagine appena pubblicate
 LOCK_WAIT_S = 900    # se un altro giro sta inviando, aspettarlo invece di saltare il giorno
 GONE_GRACE_DAYS = 7 # chi sparisce dalla lista senza blocco (intoppo di Brevo?) viene purgato dopo 7 giorni
@@ -86,6 +95,10 @@ MSG_KEEP_DAYS = 3    # senza notizie di consegna ne' di rifiuto, un'e-mail si di
 MSG_MAX = 10         # e-mail in attesa di esito ricordate per iscritto (le piu' recenti)
 EVENTS_DOWN = [False]  # gli eventi Brevo non rispondono: in questo giro non si riprova (22 attese da 60 s = invio perso)
 EVENTS_PAUSE = 0.6    # secondi fra due letture degli eventi
+EVENTS_LIMIT = 100    # una pagina piena può omettere l'avviso cercato
+EVENT_GRACE = 3600    # attesa minima prima di escludere un invio
+EVENT_SKEW = 120      # scarto ammesso fra i due orologi, in secondi
+DOUBT_DAYS = 2        # dopo due giorni di incertezza avvisare il proprietario
 PROBLEMS: list = []  # (chiave, titolo, dettaglio) raccolti nel giro; notify_owner() li manda al proprietario
 _DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _PID = re.compile(r"^[A-Za-z0-9-]{1,80}$")
@@ -225,7 +238,7 @@ def notify_owner() -> None:
             os.replace(tmp, ALARM)
         say("allarme inviato al proprietario: " + ", ".join(k.split(":")[0] for k, _t, _d in fresh), echo=False)
     except Exception as e:
-        say(f"ATTENZIONE allarme al proprietario non inviato: {type(e).__name__} {str(e)[:120]}", echo=False)
+        say(f"ATTENZIONE allarme al proprietario non inviato: {type(e).__name__}", echo=False)
 
 
 def api(method: str, path: str, body=None, timeout: int = 60):
@@ -335,9 +348,10 @@ def matches(kantone_scelti: set, branche_scelte: set, tender: dict) -> bool:
     """Pura: il bando corrisponde alle scelte? Cantone: uno qualsiasi dei cantoni sotto cui il sito elenca il
     bando (kantone.cantons_of: indirizzo dell'ordine + cantoni dei lotti, altrimenti la sede del committente),
     cosi' l'e-mail e le liste del sito usano lo stesso insieme (passo 3a, 14.10.2026: un bando con i lotti in
-    GE, NE, VD e VS arrivava solo a chi aveva scelto VD, il cantone della sede). Settore: prime due cifre CPV."""
+    GE, NE, VD e VS arrivava solo a chi aveva scelto VD, il cantone della sede). Settori: divisione CPV e, per i lavori, anche 45."""
     ok_k = bool(kantone_scelti & WILDCARD) or bool(set(cantons_of(tender)[0]) & kantone_scelti)
     ok_b = bool(branche_scelte & WILDCARD) or str(tender.get("cpvCode") or "")[:2] in branche_scelte
+    ok_b = ok_b or ("45" in branche_scelte and tender.get("orderType") == "construction")
     return ok_k and ok_b
 
 
@@ -351,7 +365,7 @@ def lang_of(contact: dict) -> str:
 
 
 def order(rows: list) -> list:
-    """L'ordine dell'e-mail (21.10.2026): prima i piu' urgenti, cioe' la Eingabefrist piu' vicina (giorno, poi ora;
+    """Ordine interno a ogni gruppo: prima i piu' urgenti, cioe' la Eingabefrist piu' vicina (giorno, poi ora;
     senza scadenza in fondo), a parita' di scadenza i piu' nuovi. Le schede sono le prime MAX_PER_MAIL."""
     def frist(t):
         raw = str(t.get("offerDeadline") or "").strip()
@@ -388,19 +402,38 @@ def localized(rows: list, lang: str) -> list:
     return out
 
 
-def message(email: str, contact: dict, lang: str, rows: list, since: str, today: str) -> dict:
+def message(email: str, contact: dict, lang: str, rows: list, since: str, today: str, *,
+            window_start=None) -> dict:
     """L'UNICA e-mail del giorno per un iscritto, pronta per Brevo: modello v3 (mail_v3.py), i primi MAX_PER_MAIL
-    bandi in ordine di urgenza come schede, gli altri contati in una riga col pulsante verso la lista del sito.
+    bandi per gruppo e urgenza come schede, gli altri contati in una riga col pulsante verso la lista del sito.
     Mai divisa: se 40 schede portassero l'HTML oltre i 100 KB (titoli lunghissimi) ne mostra meno e conta il
     resto.
     Pura: non invia nulla, non tocca lo stato."""
-    rows = order(rows)
+    return prepare(email, contact, lang, rows, since, today, window_start=window_start)[0]
+
+
+def prepare(email, contact, lang, rows, since, today, cutoff=None, *, window_start=None):
+    """La busta, i nuovi (compreso il +N) e le sole rettifiche effettivamente mostrate."""
+    news, changes = [], []
+    for t in rows:
+        if isinstance(t.get("_change"), rettifiche.Change):
+            changes.append(t)
+        else:
+            news.append(t)
+    changes.sort(key=rettifiche.priority)
+    rows = mail_v3.grouped(order(news), mail_v3.iso_day(since if cutoff is None else cutoff))
     rows = localized(rows[:MAX_PER_MAIL], lang) + rows[MAX_PER_MAIL:]   # le schede: titolo come sul sito
-    n = mail_v3.fit(lang, rows, since, contact, today, cap=MAX_PER_MAIL)
-    subject, body = mail_v3.render(lang, rows, since, contact, today, cap=n)
-    return {"sender": SENDER, "to": [{"email": email, "contactPixelTrackingConsent": False}],
-            "subject": subject, "htmlContent": body,
-            "textContent": mail_v3.render_text(lang, rows, since, contact, today, cap=n)}
+    changes = localized(changes[:MAX_PER_MAIL], lang)
+    args = (lang, rows, since, contact, today)
+    n = mail_v3.fit(*args, cap=MAX_PER_MAIL, changes=changes, cutoff=cutoff, window_start=window_start)
+    changes = changes[:n]
+    subject, body = mail_v3.render(*args, cap=n, changes=changes, cutoff=cutoff, window_start=window_start)
+    if changes and not mail_v3.fits(body):
+        raise ValueError("rettifica oltre il limite dell'e-mail")
+    payload = {"sender": SENDER, "to": [{"email": email, "contactPixelTrackingConsent": False}],
+               "subject": subject, "htmlContent": body,
+               "textContent": mail_v3.render_text(*args, cap=n, changes=changes, cutoff=cutoff, window_start=window_start)}
+    return payload, news, changes
 
 
 def pub_day(t) -> str:
@@ -458,9 +491,24 @@ def contact_state(raw, hw: str) -> dict:
             last = str(raw.get("last"))[:10] if raw.get("last") else None
             mailed = str(raw.get("mailed") or "")[:10]
             msgs = [m for m in raw.get("msgs") if valid_msg(m)] if isinstance(raw.get("msgs"), list) else []
-            return {"floor": floor, "last": last if last and _DAY.match(last) else None,
-                    "sent": sent, "gone": raw.get("gone"), "mailed": mailed if _DAY.match(mailed) else None,
-                    "msgs": msgs[-MSG_MAX:]}
+            st = {"floor": floor, "last": last if last and _DAY.match(last) else None,
+                  "sent": sent, "gone": raw.get("gone"), "mailed": mailed if _DAY.match(mailed) else None,
+                  "msgs": msgs[-MSG_MAX:]}
+            if isinstance(raw.get("open"), dict):
+                st["open"] = {k: v for k, v in raw["open"].items()
+                              if k in sent and k.startswith("P:") and isinstance(v, dict)
+                              and isinstance(v.get("number"), str)
+                              and isinstance(v.get("day"), str) and len(v["day"]) == 10
+                              and rettifiche.deadline(v["day"]) == v["day"]
+                              and isinstance(v.get("due"), str) and len(v["due"]) in (0, 10)
+                              and rettifiche.deadline(v["due"]) == v["due"]}
+            if "watch" in raw:
+                st["watch"] = raw["watch"]
+                rettifiche.prune(st)
+            for field in ("pending", "retry"):
+                if isinstance(raw.get(field), dict) and raw[field]:
+                    st[field] = raw[field]
+            return st
         if isinstance(raw, str) and _DAY.match(raw[:10]):
             d = day(raw[:10], -1)   # il vecchio formato salvava "oggi" su dati di ieri
             return {"floor": d, "last": d, "sent": {}, "gone": None, "mailed": None, "msgs": []}
@@ -483,6 +531,23 @@ def valid_msg(m) -> bool:
     return True
 
 
+def events(**filters):
+    """None se Brevo non risponde o gli eventi sono illeggibili."""
+    if EVENTS_DOWN[0]:
+        return None
+    try:
+        time.sleep(EVENTS_PAUSE)  # Brevo: 2 richieste al secondo
+        query = urllib.parse.urlencode(dict(limit=EVENTS_LIMIT, **filters))
+        rows = api("GET", "/smtp/statistics/events?" + query, timeout=10)["events"]
+        if not isinstance(rows, list) or not all(isinstance(e, dict) and e.get("event") for e in rows):
+            raise ValueError("eventi illeggibili")
+        return rows
+    except Exception as e:
+        EVENTS_DOWN[0] = True
+        say(f"ATTENZIONE eventi Brevo non leggibili ({type(e).__name__}): controllo al prossimo giro")
+        return None
+
+
 def requeue(email: str, st: dict, oggi: str) -> int:
     """Le e-mail in attesa di esito di un iscritto (st["msgs"]), dal giorno dopo l'invio: respinta senza consegna ->
     i suoi bandi tornano non segnati e ripartono con l'e-mail seguente; consegnata -> dimenticata; nessuna notizia,
@@ -503,28 +568,29 @@ def _requeue(email: str, st: dict, oggi: str) -> int:
             keep.append(m)
             continue
         old = day(m["day"], MSG_KEEP_DAYS) <= oggi
-        try:
-            if EVENTS_DOWN[0]:
-                raise OSError("eventi Brevo gia' giu' in questo giro")
-            time.sleep(EVENTS_PAUSE)    # Brevo: 2 richieste al secondo; dalla terza rispondeva 429 (17-23/12)
-            d = api("GET", "/smtp/statistics/events?limit=100&messageId=" + urllib.parse.quote(str(m["id"]), safe=""),
-                    timeout=10)
-            kinds = {str(e.get("event") or "") for e in (d.get("events") or []) if isinstance(e, dict)}
-        except Exception as e:
-            if not EVENTS_DOWN[0]:
-                EVENTS_DOWN[0] = True
-                say(f"ATTENZIONE eventi Brevo non leggibili ({type(e).__name__}): e-mail respinte ricontrollate al "
-                    "prossimo giro")
+        rows = events(messageId=str(m["id"]))
+        if rows is None:
             if not old:
-                keep.append(m)          # rete o Brevo giu': si riguarda al giro dopo (ma dopo 3 giorni si dimentica)
+                keep.append(m)
             continue
+        kinds = {str(e["event"]) for e in rows}
         if "delivered" in kinds:
             continue
         if kinds & BOUNCED:
-            back = [str(k) for k in m["keys"] if str(k) in st["sent"]]
+            keys, restored = rettifiche.rollback(st, m)
+            back = [k for k in keys if k in st["sent"]]
             for k in back:
                 del st["sent"][k]
-            back_n += len([k for k in back if not k.startswith("P:")]) or len(back)
+                st.get("open", {}).pop(k, None)
+            if m["day"] == st.get("mailed") and (back or restored):
+                # L'ultimo invio non è arrivato. Per il confronto risaliamo
+                # all'ultimo avviso rimasto o, senza watch, alla pubblicazione
+                # già annunciata più recente. Le chiavi P: avanzano anche per
+                # rettifiche mai inviate. "mailed" resta il blocco giornaliero.
+                dates = [d for k, d in st["sent"].items() if not k.startswith("P:")]
+                dates.extend(v["mail"] for v in st.get("watch", {}).values() if v["mail"])
+                st["last"] = max(dates, default=st["floor"])
+            back_n += restored + (len([k for k in back if not k.startswith("P:")]) or len(back))
             whys |= kinds & BOUNCED
             continue
         if not old:
@@ -540,16 +606,145 @@ def _requeue(email: str, st: dict, oggi: str) -> int:
     return back_n
 
 
-def select(contact: dict, rows_all: list, st: dict, hw: str, today: str, lang: str) -> list:
-    floor = max(st["floor"], day(hw, -LOOKBACK_DAYS))
+def first_publication_day(st: dict, hw: str) -> str:
+    """Primo giorno incluso sia nella selezione sia nella spiegazione dei recuperi."""
+    return max(st["floor"], day(hw, -LOOKBACK_DAYS))
+
+
+def remember(st, row, *, accepted=False):
+    """Aggiorna il termine di conservazione, senza anticipare il confronto di watch.
+
+    Ogni invio accettato dal cambio di regola mette il progetto in open.
+    La sola lettura dei dati aggiorna la scadenza senza cambiare regime.
+    La v14 elimina P: dopo 45 giorni dalla data in sent. Le diamo quindi la
+    data che, sommati quei 45 giorni, porta alla fine del periodo dovuto.
+    """
+    key = "P:" + str(row["projectId"])
+    sent = st["sent"]
+    published = pub_day(row)
+    old = st.get("open", {}).get(key)
+    if not accepted and not old:
+        sent[key] = max(sent[key], published)
+        return
+    if old:
+        previous = dict(publicationNumber=old["number"], publicationDate=old["day"])
+        if rettifiche.publication_order(row) < rettifiche.publication_order(previous):
+            return
+        published = max(old["day"], published)
+    # Una lacuna non cancella il termine conosciuto. Una vera anticipazione
+    # invece lo sostituisce, anche quando la rettifica non è ancora consegnata.
+    known = old or st.get("watch", {}).get(key, {})
+    due = rettifiche.deadline(row.get("offerDeadline"))[:10] or known.get("due", "")[:10]
+    st.setdefault("open", {})[key] = dict(number=str(row.get("publicationNumber") or ""),
+                                        day=published, due=due)
+    base = day(due, DEADLINE_GRACE_DAYS - KEEP_SENT_DAYS) if due > published else published
+    sent[key] = max(published, base)
+
+
+def prune_sent(st, today):
+    """Compiuti i 45 giorni resta solo chi è ancora entro il secondo giorno dopo la scadenza."""
+    cutoff = day(today, -KEEP_SENT_DAYS)
+    grace = day(today, -DEADLINE_GRACE_DAYS)
+    active = st.get("open", {})
+    for key, published in list(st["sent"].items()):
+        if key in active:
+            published = active[key]["day"]
+            if active[key]["due"] >= grace:
+                continue
+        if published <= cutoff:
+            del st["sent"][key]
+            active.pop(key, None)
+    rettifiche.prune(st)
+    # Un contatto trattenuto non passa da requeue. Nemmeno una vecchia
+    # ricevuta in attesa deve conservare i riferimenti ormai cancellati.
+    messages = st["msgs"]
+    if "pending" in st:
+        pending = st["pending"]
+        msg, undo = pending["msg"], pending["undo"]
+        messages = messages + [msg]
+        for field in ("sent", "open"):
+            if field in undo:
+                undo[field] = {k: v for k, v in undo[field].items() if k in st["sent"]}
+        if "before" in msg:
+            msg["before"] = {k: v for k, v in msg["before"].items() if k in st["sent"]}
+    for msg in messages:
+        msg["keys"] = [k for k in msg["keys"] if isinstance(k, str) and k in st["sent"]]
+    st["msgs"] = [m for m in st["msgs"] if m["keys"] or m.get("before")]
+    prune_retry(st, cutoff)
+
+
+def prune_retry(st, cutoff=""):
+    if "retry" in st:
+        st["retry"] = {k: d for k, d in st["retry"].items()
+                       if d > cutoff and ("pending" in st or k not in st["sent"])}
+        if not st["retry"]:
+            del st["retry"]
+
+
+def missing_works(contact, st, today, rows_all):
+    """Solo il primo invio accettato dal passaggio chiude il recupero, non un giro a vuoto."""
+    if not (st["floor"] < RICORDA_DAL <= today) or (st.get("mailed") or "") >= RICORDA_DAL:
+        return
+    _, sectors = mail_v3.selection(contact)  # lista vuota per «tutti», anche insieme a 45
+    if not sectors or "45" not in sectors:
+        return
+    modified = when(contact.get("modifiedAt") or contact.get("createdAt"))
+    if modified and modified.astimezone(rettifiche.ZURICH).date().isoformat() >= RICORDA_DAL:
+        return
+    # Scegliere la versione corrente prima di controllare data e settore.
+    latest = rettifiche.latest_tenders(t for t in rows_all if st["floor"] <= pub_day(t) <= today)
+    for pid, t in latest.items():
+        if (pub_day(t) < RICORDA_DAL and t.get("pubType", "tender") == "tender"
+                and t.get("cpvCode") and mail_v3._works_only(t, sectors)):
+            due = rettifiche.deadline(t.get("offerDeadline"))
+            if due and not mail_v3._passed(due, today):
+                yield pid, t
+
+
+def select(contact: dict, rows_all: list, st: dict, hw: str, today: str, lang: str, *, before_prune=()) -> list:
+    floor = first_publication_day(st, hw)
     out, seen = [], set()
-    for t in rows_all:
-        ks = keys_of(t); d = pub_day(t)
-        if (not ks or not d or d < floor or d > today or any(k in st["sent"] or k in seen for k in ks)
-                or expired(t, today) or not has_page(t.get("projectId"), lang) or not wants(contact, t)):
+    # Una rettifica può cambiare termine, condizioni o cantone. Non ripescare
+    # la versione precedente se la corrente è scaduta o non supera i filtri.
+    # Con un archivio fermo da settimane non riproporre ciò che abbiamo
+    # dovuto cancellare nel frattempo, anche se il bando è ancora aperto.
+    oldest = day(today, -KEEP_SENT_DAYS)
+    # Un invio non accettato può essere stato preparato proprio al giorno 14.
+    # Conserva la coda già scelta senza ampliare la finestra per le altre gare.
+    retry = st.get("retry", {})
+
+    def eligible(t):
+        published = pub_day(t)
+        if not oldest < published <= today:
+            return False
+        if published >= floor:
+            return True
+        return bool(retry) and retry.get("P:" + str(t.get("projectId")), floor) <= published
+
+    current = rettifiche.latest_tenders(t for t in rows_all if eligible(t))
+    for pid, t in missing_works(contact, st, today, rows_all):
+        if pid not in current and not any(k in before_prune for k in keys_of(t)):
+            current[pid] = t
+    for t in current.values():
+        ks = keys_of(t)
+        if (not ks or any(k in st["sent"] or k in seen for k in ks)
+                or expired(t, today) or not has_page(t.get("projectId"), lang) or not wants(contact, t)
+                or rettifiche.suspension(t)):
             continue
         seen.update(ks); out.append(t)
     out.sort(key=lambda x: (str(x.get("offerDeadline") or "9999"), pub_day(x)))
+    if RETTIFICHE_ATTIVE:
+        # Per i già avvisati conta il progetto, anche oltre i 14 giorni e
+        # indipendentemente da cantone e settore della nuova pubblicazione.
+        known = rettifiche.latest_tenders(
+            t for t in rows_all if t.get("projectId") and "P:" + str(t["projectId"]) in st["sent"]
+            and "" < pub_day(t) <= today)
+        for t in known.values():
+            if t.get("pubType", "tender") != "tender" or not t.get("publicationId"):
+                continue
+            update = rettifiche.consider(st, t, today)
+            if update and has_page(t["projectId"], lang):
+                out.append(update)
     return out
 
 
@@ -571,7 +766,10 @@ def load_state() -> dict:
 def save_state(state: dict) -> None:
     tmp = STATE.with_suffix(".json.tmp")
     try:
-        tmp.write_text(json.dumps(state, indent=1, sort_keys=True))
+        with tmp.open("w") as f:
+            f.write(json.dumps(state, indent=1, sort_keys=True))
+            f.flush()
+            os.fsync(f.fileno())
         os.replace(tmp, STATE)
     except BaseException:
         try:
@@ -623,47 +821,219 @@ def only_live(plan: list) -> list:
     return out
 
 
-def deliver(plan: list, work: dict, hw: str, today: str, oggi: str) -> tuple:
+def reserve(st, news, changes, hw, oggi, subject):
+    """La v30 vede già lo stato di un invio riuscito. Per annullarlo bastano
+    le chiavi nuove e i valori sostituiti dalle sole rettifiche mostrate."""
+    out = dict(st, sent=st["sent"].copy(), last=hw, mailed=oggi)
+    if "open" in st:
+        out["open"] = st["open"].copy()
+    msg = {"day": oggi, "keys": [k for t in news for k in keys_of(t)]}
+    for t in news:  # anche i bandi contati nel +N
+        for k in keys_of(t):
+            out["sent"][k] = pub_day(t)
+    if oggi >= RICORDA_DAL:
+        for t in news + changes:
+            if t.get("projectId"):
+                remember(out, t, accepted=True)
+    if RETTIFICHE_ATTIVE:
+        watch = st.get("watch", {}).copy()
+        for t in news:
+            watch["P:" + str(t["projectId"])] = rettifiche.snapshot(t, oggi)[0]
+        for t in changes:
+            key = "P:" + str(t["projectId"])
+            msg.setdefault("before", {})[key] = t["_change"].before
+            watch[key] = dict(t["_change"].current, mail=oggi)
+        if watch:
+            out["watch"] = watch
+    undo = {"last": st["last"], "mailed": st.get("mailed")}
+    for field in ("sent", "open"):
+        if field in st:
+            undo[field] = {k: st[field][k] for k in msg.get("before", {}) if k in st[field]}
+    out["pending"] = dict(subject=subject, at=ora_ch().timestamp(), msg=msg, undo=undo)
+    return out
+
+
+def release(st, pending):
+    """Prima della selezione ordinaria sui dati aggiornati, annulla la prenotazione."""
+    undo, msg = pending["undo"], pending["msg"]
+    floor = first_publication_day(st, st["last"])
+    st.update(last=undo["last"], mailed=undo["mailed"])
+    for key in msg["keys"]:
+        if key.startswith("P:") and key in st["sent"]:
+            opened = st.get("open", {}).get(key)
+            published = opened["day"] if opened else st["sent"][key]
+            if published >= floor:  # per i lavori più vecchi decide ancora missing_works
+                st.setdefault("retry", {})[key] = published
+    if "watch" in st:
+        undo["watch"] = msg.get("before", {})
+    for field in ("sent", "watch", "open"):
+        if field not in undo:
+            st.pop(field, None)
+            continue
+        table = st.setdefault(field, {})
+        for key in msg["keys"] + list(msg.get("before", {})):
+            table.pop(key, None)
+        table.update(undo[field])
+    del st["pending"]
+
+
+def confirm(st, mid):
+    msg = st.pop("pending")["msg"]
+    prune_retry(st)
+    st["msgs"] = (st["msgs"] + [dict(msg, id=str(mid))])[-MSG_MAX:]
+
+
+def fingerprint(value):
+    return hashlib.sha256(value.encode()).hexdigest()
+
+
+def request_events(email, days, cache):
+    """Una lettura per persona nel giro. Una pagina incompleta non prova un'assenza."""
+    if email not in cache:
+        rows = events(email=email, event="requests", days=days)
+        complete = rows is not None and len(rows) < EVENTS_LIMIT
+        found = []
+        for row in rows or []:
+            stamp = str(row.get("date") or "").strip()
+            # Python 3.9 accetta +01:00 ma non +0100. Non supporre un fuso se manca.
+            stamp = re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", stamp)
+            instant = when(stamp) if re.search(r"[T ]\d\d:\d\d.*(Z|[+-]\d\d:\d\d)$", stamp) else None
+            subject, mid = row.get("subject"), row.get("messageId")
+            if (row.get("event") != "requests" or str(row.get("email")).strip().lower() != email
+                    or not instant or not isinstance(subject, str) or not subject
+                    or not isinstance(mid, str) or not mid.strip()):
+                complete = False
+                continue
+            found.append((instant, subject, mid))
+        cache[email] = found, complete
+    return cache[email]
+
+
+def reconcile(active, work, today):
+    """Prima cerca le conferme, poi verifica le assenze con un altro avviso del giorno."""
+    # Una prenotazione della v31 non contiene l'oggetto. Resta sospesa e conta nell'allarme.
+    pending = {email: work[email]["pending"] for email, _ in active
+               if work[email].get("pending", {}).get("subject")}
+    if not pending:
+        return
+    first = min(item["msg"]["day"] for item in pending.values())
+    age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(first)).days
+    days = max(5, age + 2)
+    cache, absent = {}, {}
+    for email, item in pending.items():
+        rows, complete = request_events(email, days, cache)
+        for instant, subject, mid in rows:
+            if subject == item["subject"] and instant.timestamp() >= item["at"] - EVENT_SKEW:
+                confirm(work[email], mid)
+                break
+        else:
+            if complete and ora_ch().timestamp() - item["at"] >= EVENT_GRACE:
+                absent[email] = item
+
+    people = {fingerprint(email): email for email, _ in active}
+    for email, item in absent.items():
+        for key, (at, expected) in item.get("peers", {}).items():
+            if EVENTS_DOWN[0]:
+                return
+            other = people.get(key)
+            if not other or other == email:
+                continue
+            rows, _ = request_events(other, days, cache)
+            if any(instant.timestamp() >= at - EVENT_SKEW and fingerprint(subject) == expected
+                   and instant.astimezone(rettifiche.ZURICH).date().isoformat() == item["msg"]["day"]
+                   for instant, subject, _ in rows):
+                release(work[email], item)
+                break
+
+
+def report_pending(work, today):
+    dates = [st["pending"]["msg"]["day"] for st in work.values()
+             if isinstance(st, dict) and st.get("pending")]
+    if dates:
+        first = min(dates)
+        detail = f"{len(dates)} e-mail in dubbio. Primo invio in dubbio del {first}."
+        say("ATTENZIONE " + detail)
+        if day(first, DOUBT_DAYS) <= today:
+            problem("incerti", "avvisi in attesa di conferma da Brevo",
+                    detail + " Gli invii interessati restano sospesi. Controlla gli eventi transazionali di Brevo.")
+
+
+def deliver(plan: list, work: dict, hw: str, today: str, oggi: str, previous=None) -> tuple:
     """L'invio: per ogni iscritto UNA e-mail al giorno (oggi = giorno svizzero, oggi_ch()), mai di piu'. Chi l'ha gia'
     ricevuta oggi (secondo giro, pagine arrivate tardi, nightly rilanciato) aspetta: nulla segnato, "last" fermo
     all'ultima e-mail, e domani i suoi bandi partono insieme ai nuovi (al massimo 40 schede piu' "+ N").
     Ritorna (inviati, senza novita', errori, rinviati a domani)."""
     sent = skipped = failed = later = 0
+    # Solo le prenotazioni in dubbio conservano le impronte degli altri avvisi.
+    # Il primo del giro vale anche per l'ultimo. Un giro precedente non vale mai.
+    earlier = {}
+    waiting = [st["pending"] for st in work.values() if isinstance(st, dict)
+               and st.get("pending", {}).get("subject") and st["pending"]["msg"]["day"] == oggi]
     for email, c, st, lang, rows in plan:
         try:
             if rows and st.get("mailed") == oggi:
                 later += 1
             else:
                 if rows:
-                    since = st["last"] or day(st["floor"], -1)
-                    r = api("POST", "/smtp/email", message(email, c, lang, rows, since, today))   # una sola e-mail
-                    for t in rows:   # segnato solo cio' che e' davvero partito: le schede E i bandi contati nel "+ N"
-                        for k in keys_of(t):   # (annunciati e sul sito: domani non tornano come "nuovi")
-                            st["sent"][k] = pub_day(t)
-                    st["mailed"] = oggi
-                    mid = r.get("messageId") if isinstance(r, dict) else None
-                    if mid:
-                        st["msgs"] = ([m for m in (st.get("msgs") or []) if valid_msg(m)]
-                                      + [{"id": str(mid), "day": oggi, "keys": [k for t in rows for k in keys_of(t)]}]
-                                      )[-MSG_MAX:]
+                    # "last" avanza anche nei giri senza e-mail. "mailed" può
+                    # invece cadere in un giorno senza pubblicazioni. Non
+                    # andare oltre i dati disponibili, né inventare un primo avviso.
+                    mailed = st.get("mailed") or ""
+                    cutoff = min(mailed, st["last"] or mailed)
+                    since = (previous or {}).get(email, st["last"]) or day(st["floor"], -1)
+                    payload, news, changes = prepare(
+                        email, c, lang, rows, since, today, cutoff, window_start=first_publication_day(st, hw))
+                    reserved = reserve(st, news, changes, hw, oggi, payload["subject"])
+                    item = reserved["pending"]
+                    item["peers"] = earlier.copy()
+                    key = fingerprint(email)
+                    candidate = (item["at"], fingerprint(item["subject"]))
+                    for other in waiting:
+                        other.setdefault("peers", {})[key] = candidate
+                    # La v30 legge le gare come inviate anche se ci fermiamo subito dopo il POST.
+                    save_state({**work, email: reserved})
+                    work[email] = reserved
+                    earlier[key] = candidate
+                    waiting.append(item)
+                    try:
+                        result = api("POST", "/smtp/email", payload)
+                    except urllib.error.HTTPError as exc:
+                        if exc.code in (408, 429, 502, 503, 504):
+                            continue  # risposta incerta, nessun secondo tentativo
+                        del earlier[key]
+                        waiting.pop()
+                        for other in waiting:
+                            del other["peers"][key]
+                        work[email] = st
+                        save_state(work)
+                        raise
+                    except (OSError, http.client.HTTPException, ValueError):
+                        continue  # risposta persa: niente secondo POST
+                    if not isinstance(result, dict) or not result.get("messageId"):
+                        continue  # risposta incompleta: recuperare l'id dagli eventi
+                    confirm(reserved, result["messageId"])
+                    waiting.pop()
                     save_state(work)
                     sent += 1
                 else:
                     skipped += 1
-                st["last"] = hw
+                    st["last"] = hw
         except Exception as e:
             failed += 1
-            detail = e.read().decode(errors="replace")[:160] if isinstance(e, urllib.error.HTTPError) else str(e)[:160]
-            say(f"errore invio a {mask(email)}: {type(e).__name__} {detail}")   # riprovato al prossimo giro
-        keep = day(hw, -KEEP_SENT_DAYS)
-        st["sent"] = {k: d for k, d in st["sent"].items() if d >= keep}
+            detail = f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else type(e).__name__
+            say(f"errore invio: {detail}")
     return sent, skipped, failed, later
 
 
 def main() -> int:
     if not KEYFILE.exists():
         say("nessuna API key Brevo (~/.brevo_api_key): invio saltato"); return 0
-    lock = LOCK.open("w")
+    with LOCK.open("w") as lock:
+        return _locked_main(lock)
+
+
+def _locked_main(lock) -> int:
+    EVENTS_DOWN[0] = False
     waited = time.time() + LOCK_WAIT_S
     while True:
         try:
@@ -687,7 +1057,7 @@ def main() -> int:
         problem("nodati", "i dati pubblicati sono illeggibili", "dati/gare_pubblicate.json è rovinato: nessun invio.")
         return 0
     rows_all = [t for t in (rows_all if isinstance(rows_all, list) else []) if isinstance(t, dict)]
-    today = datetime.date.today().isoformat()
+    today = oggi_ch()
     days = [d for d in (pub_day(t) for t in rows_all) if d and d <= today]
     if not days:
         say("nessun bando nei dati: invio saltato")
@@ -709,8 +1079,12 @@ def main() -> int:
         say(f"ATTENZIONE controlli per l'allarme saltati: {type(e).__name__}")
 
     state = load_state()
-    people = contacts()                # se Brevo non risponde si ferma qui, stato intatto
-    blk = blocked()
+    try:
+        people = contacts()
+        blk = blocked()
+    except Exception:
+        report_pending(state, today)
+        raise
     work = dict(state)
 
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -750,51 +1124,74 @@ def main() -> int:
                     "Di solito è un indirizzo che non esiste più. Nessuna azione urgente.")
             held.append(email)
 
-    keep_from = day(hw, -KEEP_SENT_DAYS)   # la promessa dei 45 giorni vale anche per i contatti in attesa
+    # La durata dipende dai dati pubblicati, anche senza invio o con pagine
+    # non ancora online. La stessa pulizia vale per tutti gli stati locali.
+    latest = rettifiche.latest_tenders(
+        t for t in rows_all if t.get("projectId") and t.get("pubType", "tender") == "tender"
+        and "" < pub_day(t) <= today)
+    latest = {"P:" + str(pid): row for pid, row in latest.items()}
+
+    def refresh(st):
+        for key in st["sent"]:
+            if key in latest:
+                remember(st, latest[key])
+        prune_sent(st, today)
+
     for email in held:
         if email in work:
             st = contact_state(work[email], hw)
-            st["sent"] = {k: d for k, d in st["sent"].items() if d >= keep_from}
+            refresh(st)
             work[email] = st
 
     # chi se n'e' andato: fuori dalla lista, scelte svuotate, via i nostri dati (il blocco resta a Brevo)
     gone_now = 0
     for email in leaving:
-        if leave(email):
-            work.pop(email, None); gone_now += 1
+        work.pop(email, None)
+        gone_now += 1
+        leave(email)
     # chi manca dalla lista senza blocco (disiscritto altrove, o un intoppo di Brevo): via dopo GONE_GRACE_DAYS
     present = {e for e, _c in active} | set(leaving) | set(held)
     for email in list(work):
         if email in present:
+            continue
+        if email in blk and blk[email][1] in LEAVE:
+            work.pop(email)
+            gone_now += 1
             continue
         st = contact_state(work[email], hw)
         if st.get("gone") and day(st["gone"], GONE_GRACE_DAYS) <= today:
             work.pop(email); gone_now += 1
         else:
             st["gone"] = st.get("gone") or today
+            refresh(st)
             work[email] = st
 
-    plan = []
     for email, c in active:
         st = contact_state(work.get(email), hw)
         st["gone"] = None
-        requeue(email, st, oggi_ch())
+        work[email] = st
+    reconcile(active, work, today)
+    plan, previous = [], {}
+    for email, c in active:
+        st = work[email]
+        if "pending" in st:
+            refresh(st)
+            continue
+        previous[email] = st["last"]  # la data del modello ordinario precede la ricostruzione dopo un rifiuto
+        requeue(email, st, today)
         lang = lang_of(c)
-        # una rettifica tardiva tiene viva la memoria del progetto: non si riannuncia dopo 45 giorni
-        for t in rows_all:
-            pk = "P:" + str(t.get("projectId") or "")
-            if pk in st["sent"] and pub_day(t) > st["sent"][pk]:
-                st["sent"][pk] = pub_day(t)
+        before_prune = set(st["sent"])  # anche le gare dimenticate oggi erano già state inviate
+        refresh(st)
         try:
-            rows = select(c, rows_all, st, hw, today, lang)
+            rows = select(c, rows_all, st, hw, today, lang, before_prune=before_prune)
         except Exception as e:     # una riga strana non deve fermare tutti
             say(f"ATTENZIONE selezione per {mask(email)}: {type(e).__name__}"); rows = []
             problem("selezione", "errore nella scelta dei bandi per un iscritto", f"{mask(email)}: {type(e).__name__}")
-        work[email] = st
         plan.append((email, c, st, lang, rows))
 
     if not wait_live(plan):
         save_state(work)
+        report_pending(work, today)
         say("il sito non serve ancora le pagine nuove: invio rimandato al prossimo giro")
         if ora_ch().hour >= ALARM_HOUR:
             problem("pagine", "GitHub Pages non serve le pagine nuove",
@@ -802,8 +1199,9 @@ def main() -> int:
         return 0
     plan = only_live(plan)
 
-    sent, skipped, failed, later = deliver(plan, work, hw, today, oggi_ch())
+    sent, skipped, failed, later = deliver(plan, work, hw, today, oggi_ch(), previous)
     save_state(work)
+    report_pending(work, today)
     if failed:
         problem("invio", f"{failed} e-mail di avviso non sono partite",
                 "Brevo le ha rifiutate: il dettaglio è in avvisi/avvisi.log. Ripartono al prossimo giro.")
@@ -820,9 +1218,9 @@ if __name__ == "__main__":
         raise
     except BaseException as exc:
         import traceback
-        say(f"ATTENZIONE errore imprevisto: {type(exc).__name__}: {str(exc)[:200]}")
-        say("  " + traceback.format_exc().strip().replace("\n", "\n  ")[-1500:])
-        problem("errore", "il programma degli avvisi si è fermato", f"{type(exc).__name__}: {str(exc)[:200]}")
+        say(f"ATTENZIONE errore imprevisto: {type(exc).__name__}")
+        say("  " + "".join(traceback.format_tb(exc.__traceback__)).strip().replace("\n", "\n  ")[-1500:])
+        problem("errore", "il programma degli avvisi si è fermato", type(exc).__name__)
         code = 1
     notify_owner()
     sys.exit(code)

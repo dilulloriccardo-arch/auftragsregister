@@ -21,6 +21,9 @@ Tutto automatico, gratis (Brevo piano Free: 300 e-mail/giorno). Nessun passo man
    rilanciato) restano non segnati e partono con l'e-mail del giorno dopo. Un invio fallito non conta: si riprova al giro
    dopo, anche lo stesso giorno. Stato per contatto in `avvisi/stato.json` (mai nel repo: `.gitignore`), con `mailed` =
    giorno dell'ultima e-mail (gli stati scritti prima del 21.10.2026 non ce l'hanno e valgono "nessuna e-mail oggi").
+   Solo alla prima e-mail accettata dal 28.12.2026, chi aveva già scelto il 45 e non ha cambiato scelta recupera anche oltre i 14 giorni i lavori ancora aperti nei suoi cantoni, pubblicati dall’iscrizione al 27.12 con un CPV non scelto e mai inviati.
+   Prima dell’invio si salvano gare, oggetto e ora in `stato.json`. Se manca la risposta dopo 60 secondi o il programma si interrompe, dal giro successivo si cerca tra gli eventi `requests` del destinatario lo stesso oggetto dalla prenotazione in poi (due minuti di tolleranza) e si recupera il `messageId`.
+   Se l’avviso manca, si riprova dopo almeno un’ora solo se Brevo mostra un altro avviso a un’altra persona nello stesso giorno svizzero, nello stesso giro o in uno successivo. Con un 429 l’invio resta in dubbio. Dopo due giorni il proprietario riceve il numero degli invii sospesi e la data del primo, senza indirizzi.
 4. **Disiscrizione**: link in fondo a ogni e-mail (tag Brevo `{{ unsubscribe }}` → blocco transazionale di Brevo). Al giro
    dopo lo script toglie il contatto dalla lista 3, ne svuota KANTON/BRANCHE/SPRACHE e cancella il suo stato locale.
    **Il contatto e il blocco restano a Brevo**: cancellarlo farebbe perdere il blocco, e sbloccare chi si e' disiscritto
@@ -52,11 +55,40 @@ Tutto automatico, gratis (Brevo piano Free: 300 e-mail/giorno). Nessun passo man
    genera.py la giudica sana, altrimenti il testo pubblicato. Prima l'e-mail usava sempre il testo pubblicato: dal 24.11
    al 2.12 62 bandi su 237 agli iscritti francofoni avevano il titolo francese sul sito e tedesco nell'e-mail.
 
+## Durata del ricordo di una gara
+
+La data di passaggio è `RICORDA_DAL` in `lingue.py`. La leggono sia il mittente sia le quattro informative.
+Conta il giorno svizzero in cui Brevo accetta l’e-mail per quel destinatario. Dal giorno del passaggio
+ogni gara inclusa entra in `open`, anche se era già stata inviata. Valgono anche i primi invii nel «+ N».
+Le variazioni rimaste in coda e i tentativi falliti non fanno entrare una gara in `open`.
+
+- Ogni voce di `open` è indicizzata con `P:` e l’identificativo del progetto. Contiene il numero della pubblicazione,
+  il giorno dell’ultima pubblicazione e il giorno della scadenza nota in Svizzera. Un dato mancante non cancella
+  una scadenza nota. Una nuova data può avvicinare o allontanare il termine.
+- Alla scadenza dei 45 giorni dall’ultima pubblicazione si elimina la gara, salvo che sia ancora entro il secondo
+  giorno successivo al termine dell’offerta o della domanda di partecipazione. Le gare inviate solo prima del
+  passaggio restano fuori da `open` e si eliminano dopo 45 giorni. Non serve una migrazione.
+- In `sent` restano date ISO. Per un progetto in `open`, la data di `P:` è la più recente fra l’ultima pubblicazione e
+  la scadenza meno 43 giorni. Così la versione 14, aggiungendo 45 giorni, conserva anche i progetti ancora aperti.
+  Gli identificativi delle singole pubblicazioni conservano la data originale.
+- `watch` è la base per confrontare le scadenze. In caso di rifiuto il mittente ripristina il confronto precedente
+  da `msgs.before`. La data conosciuta per la conservazione resta quella di `open`. Se viene respinto il primo invio,
+  si elimina anche la sua voce in `open`. Una disiscrizione elimina tutto lo stato locale dell’indirizzo.
+
 ## L'e-mail (modello v3, dal 21.10.2026)
 - Modello: `avvisi/mail_v3.py`, design A2 «Brass» approvato il 20.10.2026 (banda nera con il numero dei nuovi bandi e la
   scelta, schede bianche, pulsante ottone), nella lingua dell'iscritto (SPRACHE). HTML e testo semplice (`textContent`).
-- **Al massimo 40 schede**: i bandi con la Eingabefrist piu' vicina, a parita' i piu' nuovi. Oggetto e banda contano tutti
-  i nuovi bandi, anche quelli senza scheda ("63 neue Ausschreibungen im Kanton Zürich").
+- **Al massimo 40 schede**. Si scelgono le gare come prima, dando precedenza alle variazioni già seguite.
+  Seguono i primi invii, suddivisi in nuovi, rettificati di qualsiasi data e pubblicati in precedenza.
+  Oggetto e testata contano una volta ogni gara, comprese quelle nel «+ N». Se il primo termine utile
+  riguarda una scheda successiva del nuovo elenco, la testata ne indica il titolo e il collegamento.
+- Le 00:00 svizzere si leggono come le 24:00 del giorno precedente. Nella scheda la data ufficiale
+  appare sotto. Il conto dei giorni parte dall’ultimo giorno utile e il confronto usa l’istante ufficiale.
+- A parità di titolo visibile, committente e scadenza si riporta il numero di pubblicazione su ogni scheda.
+  Anche tra gruppi diversi si aggiunge il primo capoverso con una parola esclusiva di almeno cinque lettere,
+  se tutte le gare ne hanno uno entro 140 caratteri e nessuno presenta indizi di dati personali.
+- Dalla cartella del sito, `python3 -B test_avvisi_soli.py` esegue le prove locali. Con `--esempi` rigenera gli
+  esempi HTML e testo. Con `--dicembre` confronta con `partenza/` un invio per giorno e lingua sui dati locali.
 - **Oltre 40**: sotto le schede la riga «+ 23 weitere neue Ausschreibungen auf der Website» (fr «+ 23 autres nouveaux
   appels d’offres sur le site», it «+ 23 altri nuovi bandi sul sito», en «+ 23 more new tenders on the website») e il
   pulsante verso la lista del sito filtrata per la scelta: `/{lingua}/ausschreibungen/?k=ZH&b=45&sort=neu` (piu' nuovi

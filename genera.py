@@ -3689,25 +3689,7 @@ _FIRM_WORD = re.compile(
     r"restaurant|café|cafe|shop|store|center|centre|zentrum|schule|école|ecole|scuola|institut|stadt|gemeinde|"
     r"kanton|region|swiss|schweiz|suisse|svizzera|helvet|international|national|electric|nutrex|renotec|"
     r"stromag|cogifer|winterthur)")
-_FIRST_NAMES = frozenset("""
-adelheid adrian adriana agata agnes alain alessandra alessandro alessia alexander alexandra alfred alice alina
-andrea andreas andré andrin angela angelika anita anna anne annette antoine antonio arnaud astrid audrey barbara
-beat beatrice beatrix benjamin benoît bernard bernhard bettina bruno camille carla carlo carmen caroline catherine
-cécile chantal charlotte christian christiane christina christine christoph christophe claudia claudio claude
-concetta corina cornelia damien daniel daniela daniele david denis didier dominik dominique doris edith elena
-elisabeth emanuel emma eric erich erika erwin esther eva fabian fabienne fabio federica federico felix florian
-francesca francesco franz françoise frédéric gabriel gabriela gabriele georg george gérard gianluca giorgio
-giovanni giulia giuseppe gregor guido hans hanspeter heidi heinz helen hélène helena helmut hugo isabel isabelle
-jacqueline jacques jakob jan jana janine jean jeanne jérôme johann johanna johannes jonas josef judith julia
-julien jürg jürgen karin karl katharina katrin kevin klaus lara laura laurence laurent lea lena leonardo lisa
-lorenzo luca lucas lucia luigi lukas luzia manuel manuela marc marcel marco margrit maria marianne marie mario
-marion marius markus marta martin martina mathias matteo matthias maurice max michael michel michèle michela
-monika nadia nadine natalie nathalie nicolas nicole nina noah olivier oliver pascal pascale patricia patrick
-paul paola paolo peter petra philipp philippe pierre pietro raffaele ralph raphael regina regula reto robert
-roberto rodolfo roger roland roman rosa ruth sabine sabrina samuel sandra sara sarah sebastian sébastien silvia
-simon simone sonja sophie stefan stefanie stefano stephan stéphane susanne sylvie tatjana thomas tobias ueli urs
-ursula valentina valérie valerie verena véronique viviana walter werner yann yves yvonne
-""".split())
+_FIRST_NAMES = lingue.FIRST_NAMES
 NATURAL: list = []
 
 
@@ -5555,7 +5537,7 @@ def build_abo(by_cant: dict, by_sect: dict, sect_name) -> None:
     # 'Strictly necessary' (owner, 23.10.2026): the form shows what subscribing needs, in the order one fills it in,
     # in one column: the address, the cantons, the sectors, then the selection in words, what it brings a week, the
     # button and the consent in two short lines. No heading over it (the legends name each part), no eyebrow over the
-    # page's heading; the lead one line and a link; the RSS feeds behind a 'more' under the form.
+    # page's heading; the lead alone above the form; the RSS feeds behind a 'more' under the form.
     form = (f'<div class="sec" id="formular">'
             f'<form id="abo" class="form" method="post" action="{BREVO_FORM}" data-sending="{e(_m("abo_form_sending"))}" '
             f'data-ok="{e(_m("abo_form_ok"))}" data-err="{e(_m("abo_form_err", mail=mail))}" '
@@ -5567,14 +5549,17 @@ def build_abo(by_cant: dict, by_sect: dict, sect_name) -> None:
             f'<p id="abo-email-err" class="ferr" role="alert" hidden></p></div>'
             # each group of pills is a fieldset: a screen reader names the group with every checkbox
             # in it (audit 13.10.2026)
-            f'<div class="fsel"><fieldset><legend class="f">{e(_m("abo_form_cantons"))}</legend>'
+            f'<div class="fsel"><fieldset aria-describedby="abo-seat"><legend class="f">{e(_m("abo_form_cantons"))}</legend>'
+            f'<p class="sub" id="abo-seat" style="max-width:none;margin:0 0 .625rem">{e(_m("abo_seat"))}</p>'
             f'<div class="pills k" data-g="k">{cant_pills}</div></fieldset>'
             f'<fieldset><legend class="f">{e(_m("abo_form_sectors"))}</legend>'
             f'<label class="bq"><span>{e(_m("abo_bfilter"))}</span><input id="abo-bq" type="search" autocomplete="off" '
             f'spellcheck="false" placeholder="{e(_m("abo_bfilter_ph"))}"></label>'
             f'<p class="bqn" role="status" hidden></p>{sect_groups}</fieldset></div>'
             f'<div class="fside"><p class="sumry" aria-live="polite"></p>'
-            f'<p class="pv" role="status" aria-live="polite"></p>'
+            f'<p role="status" aria-live="polite" style="margin:.25rem 0 0;min-height:1.5em">'
+            f'<span class="pv"></span> <span class="pv">{e(_m("abo_frequency"))}</span> '
+            f'<span class="pv">{e(_m("abo_titles"))}</span></p>'
             # the pills reach KANTON/BRANCHE only through the script; without it both stay ALLE
             f'<noscript><p class="sub m14">{e(_m("abo_form_nojs"))}</p></noscript>'
             f'<input type="hidden" name="KANTON" value="ALLE"><input type="hidden" name="BRANCHE" value="ALLE">'
@@ -5586,8 +5571,16 @@ def build_abo(by_cant: dict, by_sect: dict, sect_name) -> None:
             f'</form><script type="application/json" id="abo-names">{names_json}</script></div>')
     # no 'Ohne Formular: per E-Mail' any more (step 3a): nobody processes those e-mails
     b = [f'<div class="title"><div><h1>{e(_m("abo_h1"))}</h1>'
-         f'<p class="sum">{e(_m("abo_lead"))} <a href="{BASE}/{LANG}/ueber/#daten">{e(_.nav_about)}</a></p></div></div>',
+         f'<p class="sum">{e(_m("abo_lead"))}</p></div></div>',
          form,
+         # Keep the period with the weekly estimate, including after a change of filters.
+         # Without an estimate the next sentence stands alone. Leave the shared scripts unchanged.
+         '<script>{const estimate=document.querySelector("#abo .pv");'
+         'new MutationObserver(()=>{if(estimate.textContent && !estimate.textContent.endsWith("."))'
+         'estimate.firstChild.appendData(".")}).observe(estimate,{childList:true})}</script>',
+         f'<details class="more" id="abo-how"><summary>{e(_.nav_about)}</summary>'
+         f'<div class="blk"><p>{e(_m("abo_first"))}</p>'
+         f'<p>{e(_m("abo_deadlines"))}</p><p>{e(_m("abo_works"))}</p></div></details>',
          f'<details class="more feeds"><summary>{e(_m("abo_rss_h2"))}</summary><p>{e(_m("abo_rss_text"))}</p>'
          f'<p><a class="tag" href="{ORIGIN}/{LANG}/ausschreibungen/feed.xml">{e(_m("abo_rss_all"))}</a></p>'
          f'<h2>{e(_m("abo_by_canton"))}</h2><div class="tags">'
@@ -6641,7 +6634,8 @@ def build_privacy() -> None:
          f'{e(OPERATOR_EMAIL)}</a></dd></dl></div>',
          '<div class="sec prose" style="padding-top:24px">']
     for h, t in pr["paras"]:
-        b.append(f"<h2 style=\"margin:22px 0 8px\">{e(h)}</h2><p>{e(t)}</p>")
+        body = "".join(f"<p>{e(paragraph)}</p>" for paragraph in t.split("\n\n"))
+        b.append(f"<h2 style=\"margin:22px 0 8px\">{e(h)}</h2>{body}")
     b.append("</div>")
     write(f"/{LANG}/datenschutz/index.html", page(
         f"{pr['title']}\u00a0– {_.site}", sentences(pr["paras"][0][1]),

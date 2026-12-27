@@ -277,7 +277,7 @@ LANGS4 = ("de", "fr", "it", "en")
 
 
 def relative_patterns(lingue) -> list:
-    """Regular expressions of the day-relative wording, in the four languages, from the scripts' templates
+    r"""Regular expressions of the day-relative wording, in the four languages, from the scripts' templates
     ('noch {n} Tage' -> 'noch \d+ Tage'); no-break spaces match any space. The unmistakable ones ('läuft
     heute ab', 'expire demain', 'neu seit gestern' …) count anywhere; the ones prose also uses ('noch 90 Tage
     abrufbar' on the about page, 'seit gestern') only as a label: the whole text of an element, give or take
@@ -540,6 +540,9 @@ def term_errors(here: str, html: str) -> list:
     if not data_page:
         parts += [x for m in _TERM_HEAD.finditer(head) for x in m.groups() if x]
     text = _term_text(_TERM_MASK.sub(" ", " ".join(parts)))
+    if here == "/it/datenschutz/":
+        # Qui «clicchi» è la seconda persona del presente, non l’imperativo di cortesia.
+        text = text.replace("quando clicchi sul link di conferma", " ", 1)
     return [(lang, c) for c in term_hits(text, lang)]
 
 
