@@ -2962,6 +2962,24 @@ T["not_chf"] = {"de": "Betrag in Fremdwährung", "fr": "montant en devise étran
 T["report_error"] = {"de": "Fehler melden", "fr": "Signaler une erreur", "it": "Segnala un errore",
                      "en": "Report an error"}
 T["report_subj"] = {"de": "Fehler", "fr": "Erreur", "it": "Errore", "en": "Error"}
+T["simap_notice_btn"] = {
+    "de": "Amtliche Publikation auf simap.ch",
+    "fr": "Publication officielle sur simap.ch",
+    "it": "Pubblicazione ufficiale su simap.ch",
+    "en": "Official notice on simap.ch",
+}
+T["docs_url"] = {
+    "de": "Die Webadresse für die Ausschreibungsunterlagen finden Sie in der Publikation.",
+    "fr": "L’avis indique l’adresse web où obtenir le dossier d’appel d’offres.",
+    "it": "Il bando indica l’indirizzo web per ottenere i documenti di gara.",
+    "en": "The notice gives the web address for the tender documents.",
+}
+T["docs_email"] = {
+    "de": "In der Publikation steht, wie Sie die Ausschreibungsunterlagen per E-Mail anfordern können.",
+    "fr": "L’avis indique comment demander le dossier d’appel d’offres par e-mail.",
+    "it": "Il bando spiega come richiedere i documenti di gara via e-mail.",
+    "en": "The notice explains how to request the tender documents by email.",
+}
 T["simap_btn"] = {"de": "Unterlagen und amtliche Publikation auf simap.ch",
                   "fr": "Documents et publication officielle sur simap.ch",
                   "it": "Documenti e pubblicazione ufficiale su simap.ch",

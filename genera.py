@@ -4757,7 +4757,12 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         # tenders went on 23.10.2026: the breadcrumbs above the title lead there.
         acts = []
         if src.get("simapUrl"):
-            acts.append(f'<a class="btn" href="{e(simap_href(src))}">{e(_.simap_btn)}</a>')
+            source = src.get("documentsSourceType") if is_tender else None
+            hint = {"documents_source_url": _.docs_url, "documents_source_email": _.docs_email}.get(source)
+            if hint:
+                b.append(f'<p class="sub m10">{e(hint)}</p>')
+            label = _.simap_notice_btn if hint else _.simap_btn
+            acts.append(f'<a class="btn" href="{e(simap_href(src))}">{e(label)}</a>')
         if is_open:
             acts.append(f'<a class="tag" href="{BASE}/{LANG}/auftrag/{e(pid)}/frist.ics" type="text/calendar" rel="nofollow">'
                         f'{e(_i.ics_link)}</a>')
