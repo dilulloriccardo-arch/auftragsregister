@@ -9,7 +9,7 @@
    text; and a preview counts what the selection would bring: the new tenders a week, from the last 8 weeks of first
    publications (/daten/abo-rate.json; the open ones now and the note went on 23.10.2026).
    The prefill reads ?k=ZH&b=45 (the links of the pages' alert boxes): only the 26 canton codes and
-   two-digit CPV divisions, at most five of each. The form already lists every canton and division.
+   two-digit CPV divisions. The form already lists every canton and division.
    Fix round 1 (20.10.2026): the selection said in words over the button ('Sie abonnieren: Zürich · Bauarbeiten'),
    a box that filters the 45 Branchen as one types, the preview's line in the page from the start (nothing moves). */
 (function () {
@@ -113,12 +113,12 @@
   // Enter in the filter box does not send the form
   if (bq) bq.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') ev.preventDefault(); });
   f.addEventListener('change', changed);
-  // The generated checkboxes are the allowlist. Keep the first five distinct valid choices in URL order.
+  // The generated checkboxes are the allowlist. Restore every distinct valid choice.
   function pre() {
     if (!location.search || !window.URLSearchParams) return;
     var q = new URLSearchParams(location.search), hit = false;
     ['k', 'b'].forEach(function (name) {
-      var boxes = new Map(), n = 0;
+      var boxes = new Map();
       f.querySelectorAll('input[name=' + name + ']').forEach(x => boxes.set(x.value, x));
       for (var code of q.getAll(name).join(',').split(',')) {
         var i = boxes.get(code.trim().toUpperCase());
@@ -127,7 +127,7 @@
         i.checked = hit = true;
         var group = i.closest('details');
         if (group) group.open = true;
-        if (++n === 5) break;
+        if (!boxes.size) break;
       }
     });
     if (hit) {

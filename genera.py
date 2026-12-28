@@ -5488,7 +5488,7 @@ BREVO_FORM = ("https://127f7d6f.sibforms.com/serve/MUIFAMYhHZXtCOd46O8Uq0H9DqIvb
 # text attributes the daily sender reads (KANTON, BRANCHE: codes joined by commas, or ALLE).
 # The form's script is js/abo.js since step 3b (it was inline here).
 # The prefill (js/abo.js) reads ?k=ZH&b=45 (the links on the company pages): only the 26
-# canton codes and two-digit CPV divisions are accepted, at most five of each.
+# canton codes and two-digit CPV divisions are accepted.
 # The complete set of checkboxes below also supplies the allowed values for prefill.
 
 # The industries of the form in groups (14.10.2026): forty pills one under the other put the button

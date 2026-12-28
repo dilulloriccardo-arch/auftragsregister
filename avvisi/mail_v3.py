@@ -487,8 +487,10 @@ def list_url(lang: str, ks, bs) -> str:
 
 
 def abo_url(lang: str, ks, bs) -> str:
-    """The alert form, prefilled with the current selection (abo.js reads ?k=&b=, five of each)."""
-    q = (["k=" + ",".join(ks[:5])] if ks else []) + (["b=" + ",".join(bs[:5])] if bs else [])
+    """Prefill every choice supported by the form, in the contact's order."""
+    ks = [k for k in (ks or []) if k in CANTONS_DE]
+    bs = [b for b in (bs or []) if b in L.CPV_SHORT[lang]]
+    q = (["k=" + ",".join(ks)] if ks else []) + (["b=" + ",".join(bs)] if bs else [])
     return f"{SITE}/{lang}/ausschreibungen/abo/" + ("?" + "&".join(q) if q else "")
 
 

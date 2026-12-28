@@ -93,7 +93,7 @@ function pre(){
 if(!location.search||!window.URLSearchParams)return;
 var q=new URLSearchParams(location.search),hit=false;
 ['k','b'].forEach(function(name){
-var boxes=new Map(),n=0;
+var boxes=new Map();
 f.querySelectorAll('input[name=' + name + ']').forEach(x=>boxes.set(x.value,x));
 for(var code of q.getAll(name).join(',').split(',')){
 var i=boxes.get(code.trim().toUpperCase());
@@ -102,7 +102,7 @@ boxes.delete(i.value);
 i.checked=hit=true;
 var group=i.closest('details');
 if(group)group.open=true;
-if(++n===5)break;
+if(!boxes.size)break;
 }
 });
 if(hit){
