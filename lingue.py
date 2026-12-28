@@ -2155,6 +2155,12 @@ IDX["ics_summary"] = {"de": "Eingabefrist: {title}", "fr": "Délai de remise : {
                       "it": "Scadenza: {title}", "en": "Submission deadline: {title}"}
 IDX["ics_official"] = {"de": "Amtliche Publikation", "fr": "Publication officielle",
                        "it": "Pubblicazione ufficiale", "en": "Official publication"}
+IDX["ics_performance"] = {
+    "de": "Ausführungsort: {city}\nPrüfen Sie auf simap.ch, wo und wie Sie einreichen müssen.",
+    "fr": "Lieu d’exécution : {city}\nVérifiez sur simap.ch où et comment effectuer le dépôt.",
+    "it": "Luogo di esecuzione: {city}\nVerifica su simap.ch dove e come consegnare.",
+    "en": "Place of performance: {city}\nCheck simap.ch for submission instructions.",
+}
 IDX["ics_page"] = {"de": "Im Register", "fr": "Dans le registre", "it": "Nel registro", "en": "In the register"}
 IDX["buyer_open_h"] = {"de": "Zurzeit offene Ausschreibungen", "fr": "Appels d’offres en cours",
                        "it": "Bandi aperti", "en": "Open tenders"}

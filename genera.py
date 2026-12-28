@@ -4415,6 +4415,8 @@ def ics_file(t: dict) -> str:
     desc = [x for x in (
         f"{_.buyer}{colon} {_ws(t.get('buyerName'))}" if t.get("buyerName") else "",
         f"{_.deadline}{colon} {formato.deadline(raw)}",
+        # The place of performance is not a confirmed submission venue.
+        _if("ics_performance", city=_ws(t["city"])) if t.get("city") else "",
         f"{_i.ics_page}{colon} {url}",
         f"{_i.ics_official}{colon} {simap_href(t)}" if t.get("simapUrl") else "") if x]
     if formato.midnight(raw):
@@ -4431,7 +4433,6 @@ def ics_file(t: dict) -> str:
               "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
               f"UID:{pid}-frist@auftragsregister.ch", f"DTSTAMP:{stamp}", f"SEQUENCE:{seq}"] + when
              + ["SUMMARY:" + _ics_text(summary), "DESCRIPTION:" + _ics_text("\n".join(desc)), "URL:" + url]
-             + (["LOCATION:" + _ics_text(_ws(t.get("city")))] if t.get("city") else [])
              + ["TRANSP:TRANSPARENT", "BEGIN:VALARM", "ACTION:DISPLAY",
                 "DESCRIPTION:" + _ics_text(summary), f"TRIGGER:{trigger}", "END:VALARM",
                 "END:VEVENT", "END:VCALENDAR"])
