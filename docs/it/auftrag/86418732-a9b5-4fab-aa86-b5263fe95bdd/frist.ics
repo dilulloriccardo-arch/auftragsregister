@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86418732-a9b5-4fab-aa86-b5263fe95bdd-frist@auftragsregister.ch
+DTSTAMP:20261228T000000Z
+SEQUENCE:0
+DTSTART:20270218T150000Z
+SUMMARY:Scadenza: Digitale Schulverwaltung und Kommunikation der Stadt Biel
+DESCRIPTION:Ente pubblico: Stadt Biel\, Abteilung Informatik und Logistik\n
+ Scadenza: 18.02.2027\, 16:00\nNel registro: https://auftragsregister.ch/it
+ /auftrag/86418732-a9b5-4fab-aa86-b5263fe95bdd/\nPubblicazione ufficiale: h
+ ttps://www.simap.ch/it/project-detail/86418732-a9b5-4fab-aa86-b5263fe95bdd
+URL:https://auftragsregister.ch/it/auftrag/86418732-a9b5-4fab-aa86-b5263fe9
+ 5bdd/
+LOCATION:Biel/Bienne
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Digitale Schulverwaltung und Kommunikation der Stadt 
+ Biel
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9db10eed-7e10-4426-a2b2-258d0097c4eb-frist@auftragsregister.ch
+DTSTAMP:20261228T000000Z
+SEQUENCE:0
+DTSTART:20270228T230000Z
+SUMMARY:01.03.2027\, 00:00 · Tagesbeginn · Auf simap.ch prüfen · Eingab
+ efrist: Beschaffung eines Kleintanklöschfahrzeug (KTLF)
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Niederbipp\nEingabefrist: 01.03
+ .2027\, 00:00\nIm Register: https://auftragsregister.ch/de/auftrag/9db10ee
+ d-7e10-4426-a2b2-258d0097c4eb/\n00:00 ist der Beginn des 01.03.2027. Reich
+ en Sie Ihr Angebot vorsichtshalber bis zum 28.02.2027 ein. Planen Sie für
+  Unterschriften oder Zustellungen frühzeitig einen Arbeitstag ein. Berüc
+ ksichtigen Sie lokale Feiertage. Prüfen Sie auf simap.ch und in den Aussc
+ hreibungsunterlagen\, wie Sie einreichen müssen und was fristgerecht eint
+ reffen muss.\nAmtliche Publikation: https://www.simap.ch/de/project-detail
+ /9db10eed-7e10-4426-a2b2-258d0097c4eb
+URL:https://auftragsregister.ch/de/auftrag/9db10eed-7e10-4426-a2b2-258d0097
+ c4eb/
+LOCATION:Niederbipp
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:01.03.2027\, 00:00 · Tagesbeginn · Auf simap.ch prüfen · Ei
+ ngabefrist: Beschaffung eines Kleintanklöschfahrzeug (KTLF)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
