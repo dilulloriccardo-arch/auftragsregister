@@ -1356,7 +1356,8 @@ def load() -> tuple[list, list, list, list]:
         t["canton"] = t["_cants"][0] if t["_cants"] else ""
         # every project's first publication, open or not by now: the alert form's 'new a week' (step 3b)
         if t["_first"]:
-            FIRSTS.append((t["_first"], tuple(t["_cants"]), str(t.get("cpvCode") or "")[:2]))
+            FIRSTS.append((t["_first"], tuple(t["_cants"]), str(t.get("cpvCode") or "")[:2],
+                           t.get("orderType") == "construction"))
     NO_DEADLINE[0] = 0
     # Open = the deadline is still ahead at the moment of the build, not merely on or after today's
     # date (08.10.2026). A tender past its deadline keeps its page for EXPIRED_DAYS, marked as such;
@@ -7251,11 +7252,13 @@ def abo_rate() -> dict:
     end = LATEST_TENDER_DAY[0] or DATA_DATE
     start = (date.fromisoformat(end) - timedelta(days=55)).isoformat()
     counts = collections.Counter()
-    for day, ks, d in FIRSTS:
+    for day, ks, d, works in FIRSTS:
         if start <= day <= end:
             division = d if re.fullmatch(r"\d{2}", d) else ""
-            counts[tuple(sorted(ks)), division] += 1
-    return {"from": start, "to": end, "rows": [[ks, d, n] for (ks, d), n in sorted(counts.items())]}
+            # As in invia_avvisi.matches, works outside CPV 45 match both sectors once.
+            counts[tuple(sorted(ks)), division, works and division != "45"] += 1
+    return {"from": start, "to": end,
+            "rows": [[ks, d, n, also45] for (ks, d, also45), n in sorted(counts.items())]}
 
 
 def write_script_data(awards: list, opens: list) -> None:

@@ -59,8 +59,8 @@ return l==='en'?s:s.replace('.',',');
 function preview(){
 if(!R)return;
 var ks=vals('k'),bs=vals('b'),n=0;
-for(var[cantons,sector,count]of R){
-if((!bs.length||bs.includes(sector))&&
+for(var[cantons,sector,count,also45]of R){
+if((!bs.length||bs.includes(sector)||(also45&&bs.includes('45')))&&
 (!ks.length||cantons.some(k=>ks.includes(k))))n +=count;
 }
 var w=n / 8;
@@ -117,7 +117,7 @@ if(window.matchMedia&&matchMedia('(pointer:fine)').matches)em.focus({preventScro
 pre();changed();
 if(A){
 var go=function(){
-A.json('/daten/abo-rate.json?v=2').then(function(x){R=x.rows;preview();},function(){});
+A.json('/daten/abo-rate.json?v=3').then(function(x){R=x.rows;preview();},function(){});
 };
 if(window.requestIdleCallback)requestIdleCallback(go,{timeout:2000});else setTimeout(go,800);
 }
