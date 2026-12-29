@@ -41,6 +41,7 @@ import grafici
 import kantone
 import lingue
 from lingue import LANGS, NAMES
+from avvisi.mail_v3 import clip as mail_clip
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DATI = ROOT / "dati"
@@ -6997,17 +6998,30 @@ def open_data(opens: list) -> dict:
     they are the authority's seat; c: CPV labels in the four languages, b: the authorities, k and d: the
     names of the cantons and the Branchen in the four languages."""
     rows = sorted(opens, key=lambda t: (t.get("offerDeadline") or "9999", str(t.get("projectId") or "")))
-    heads = {l: in_lang(l, lambda: list(zip(distinct_titles([de(t, "title") for t in rows], 120),
-                                            [de_lang(t, "title")[1] for t in rows]))) for l in LANGS}
+    def titles():
+        raw = [de_lang(t, "title") for t in rows]
+        short = distinct_titles([text for text, _ in raw], 120)
+        return [(h, lang, _ws(text)) for h, (text, lang) in zip(short, raw)]
+
+    heads = {l: in_lang(l, titles) for l in LANGS}
     buyers, bix, cpv, out = [], {}, {}, []
     for i, t in enumerate(rows):
         vs, mp = [], ""
         for l in LANGS:
-            h, tl = heads[l][i]
+            h, tl, _ = heads[l][i]
             v = f"{tl or '--'}|{h}"
             if v not in vs:
                 vs.append(v)
             mp += str(vs.index(v))
+        # The language map points only to the display titles. Index the text
+        # copied from the page or the notification too, including a cut word.
+        for l in LANGS:
+            h, tl, full = heads[l][i]
+            if full != h:
+                for text in (full, mail_clip(full, 220)):
+                    v = f"{tl or '--'}|{text}"
+                    if v not in vs:
+                        vs.append(v)
         b = _ws(t.get("buyerName") or "")
         if b not in bix:
             bix[b] = len(buyers)
