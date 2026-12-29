@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d193a6d0-2d4f-4354-861f-bd81a652a245-frist@auftragsregister.ch
+DTSTAMP:20261229T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Délai de remise : Erweiterung Hebelschule\, BKP 224.0 Spengler- 
+ und Bedachungsarbeiten
+DESCRIPTION:Acheteur public : Einwohnergemeinde Riehen\nDélai de remise
+  : 16.02.2027\, 12 h 00\nLieu d’exécution : Riehen\nVérifiez s
+ ur simap.ch où et comment effectuer le dépôt.\nDans le registre : htt
+ ps://auftragsregister.ch/fr/auftrag/d193a6d0-2d4f-4354-861f-bd81a652a245/\
+ nPublication officielle : https://www.simap.ch/fr/project-detail/d193a6d
+ 0-2d4f-4354-861f-bd81a652a245
+URL:https://auftragsregister.ch/fr/auftrag/d193a6d0-2d4f-4354-861f-bd81a652
+ a245/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Erweiterung Hebelschule\, BKP 224.0 Spengl
+ er- und Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

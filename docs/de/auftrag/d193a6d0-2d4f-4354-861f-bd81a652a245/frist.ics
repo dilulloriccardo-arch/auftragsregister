@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d193a6d0-2d4f-4354-861f-bd81a652a245-frist@auftragsregister.ch
+DTSTAMP:20261229T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Eingabefrist: Erweiterung Hebelschule\, BKP 224.0 Spengler- und Bed
+ achungsarbeiten
+DESCRIPTION:Auftraggeber: Einwohnergemeinde Riehen\nEingabefrist: 16.02.202
+ 7\, 12.00 Uhr\nAusführungsort: Riehen\nPrüfen Sie auf simap.ch\, wo und
+  wie Sie einreichen müssen.\nIm Register: https://auftragsregister.ch/de/
+ auftrag/d193a6d0-2d4f-4354-861f-bd81a652a245/\nAmtliche Publikation: https
+ ://www.simap.ch/de/project-detail/d193a6d0-2d4f-4354-861f-bd81a652a245
+URL:https://auftragsregister.ch/de/auftrag/d193a6d0-2d4f-4354-861f-bd81a652
+ a245/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: Erweiterung Hebelschule\, BKP 224.0 Spengler- und
+  Bedachungsarbeiten
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
