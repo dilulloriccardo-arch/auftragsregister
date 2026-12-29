@@ -240,7 +240,9 @@
     if (!sk && (k || (literal && qp.q && A.qparse(qp.q, O).k))) p.push('k=' + k);
     if (st.b) p.push('b=' + st.b); if (st.o) p.push('sort=' + st.o);
     if (st.n) p.push('neu=1'); if (st.s) p.push('soon=1');
-    try { history.replaceState(null, '', location.pathname + (p.length ? '?' + p.join('&') : '') + location.hash); } catch (e) { }
+    var search = p.length ? '?' + p.join('&') : '';
+    d.querySelectorAll('.langs a[hreflang]').forEach(link => { link.search = search; });
+    try { history.replaceState(null, '', location.pathname + search + location.hash); } catch (e) { }
     A.totop();
     if (first) {
       first = false;

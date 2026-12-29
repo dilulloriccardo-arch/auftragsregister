@@ -20,7 +20,12 @@
   function selected(n) { return Array.from(f.querySelectorAll('input[name=' + n + ']:checked')); }
   function vals(n) { return selected(n).map(x => x.value); }
   function j(n) { var v = vals(n); return v.length ? v.join(',') : 'ALLE'; }
-  function fill() { f.elements.KANTON.value = j('k'); f.elements.BRANCHE.value = j('b'); }
+  function fill() {
+    f.elements.KANTON.value = j('k'); f.elements.BRANCHE.value = j('b');
+    // Carry only checked codes across languages, never the e-mail address.
+    var query = ['k', 'b'].map(n => vals(n).length ? n + '=' + vals(n).join(',') : '').filter(Boolean);
+    d.querySelectorAll('.langs a[hreflang]').forEach(link => { link.search = query.join('&'); });
+  }
   // the e-mail field and its error, tied together
   f.setAttribute('novalidate', '');
   m.setAttribute('tabindex', '-1');
