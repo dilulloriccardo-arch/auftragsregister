@@ -5458,7 +5458,13 @@ def feed_xml(scope: str, self_path: str, rows: list) -> str:
     for t in rows:
         d = (t.get("publicationDate") or DATA_DATE)[:10]
         label = cpv_label(t.get("cpvCode"), de(t, "cpvLabel") or t.get("cpvLabel") or "")
-        dl = deadline_label(t.get("offerDeadline") or "")
+        raw = t.get("offerDeadline") or ""
+        # A feed reader only has the summary. Keep the published time and midnight warning.
+        precise = re.match(r"T(\d{2}:\d{2}:(\d{2}(?:\.\d+)?))", raw[10:])
+        if precise and re.search(r"[1-9]", precise[2]):
+            dl = f"{formato.date(raw)}, {precise[1]}"
+        else:
+            dl = deadline_label(raw) if formato.midnight(raw) else formato.deadline(raw)
         cantons = ", ".join(canton_name_or(k, k) for k in (t.get("_cants") or []))
         if cantons and t.get("_ksrc") == "auftraggeber":
             cantons = f"{cantons} ({_.fb_note})"
