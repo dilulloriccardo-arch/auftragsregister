@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfb01b87-38a8-4ee6-933b-7f2e16dc1276-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270223T110000Z
+SUMMARY:Scadenza: SI PDCn Lot1
+DESCRIPTION:Ente pubblico: Etat de Vaud\, DGNSI - Direction générale du n
+ umérique et des systèmes d'information\nScadenza: 23.02.2027\, 12:00\nLu
+ ogo di esecuzione: Renens\nVerifica su simap.ch dove e come consegnare.\nN
+ el registro: https://auftragsregister.ch/it/auftrag/cfb01b87-38a8-4ee6-933
+ b-7f2e16dc1276/\nPubblicazione ufficiale: https://www.simap.ch/it/project-
+ detail/cfb01b87-38a8-4ee6-933b-7f2e16dc1276
+URL:https://auftragsregister.ch/it/auftrag/cfb01b87-38a8-4ee6-933b-7f2e16dc
+ 1276/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: SI PDCn Lot1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

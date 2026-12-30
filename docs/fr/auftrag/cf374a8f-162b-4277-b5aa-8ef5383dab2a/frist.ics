@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf374a8f-162b-4277-b5aa-8ef5383dab2a-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Délai de remise : SKP 130/170/201 – Installation de chantier\,
+  soutènement de fouille\, terrassement de fouille
+DESCRIPTION:Acheteur public : Solothurner Spitäler AG - Immobilienmanage
+ ment\nDélai de remise : 08.02.2027\, 16 h 00\nLieu d’exécution
+  : Dornach\nVérifiez sur simap.ch où et comment effectuer le dépôt.\
+ nDans le registre : https://auftragsregister.ch/fr/auftrag/cf374a8f-162b
+ -4277-b5aa-8ef5383dab2a/\nPublication officielle : https://www.simap.ch/
+ fr/project-detail/cf374a8f-162b-4277-b5aa-8ef5383dab2a
+URL:https://auftragsregister.ch/fr/auftrag/cf374a8f-162b-4277-b5aa-8ef5383d
+ ab2a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : SKP 130/170/201 – Installation de chanti
+ er\, soutènement de fouille\, terrassement de fouille
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

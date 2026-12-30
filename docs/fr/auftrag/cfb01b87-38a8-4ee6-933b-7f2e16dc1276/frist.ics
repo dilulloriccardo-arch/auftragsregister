@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfb01b87-38a8-4ee6-933b-7f2e16dc1276-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270223T110000Z
+SUMMARY:Délai de remise : SI PDCn Lot1
+DESCRIPTION:Acheteur public : Etat de Vaud\, DGNSI - Direction générale
+  du numérique et des systèmes d'information\nDélai de remise : 23.02.
+ 2027\, 12 h 00\nLieu d’exécution : Renens\nVérifiez sur simap.ch
+  où et comment effectuer le dépôt.\nDans le registre : https://auftra
+ gsregister.ch/fr/auftrag/cfb01b87-38a8-4ee6-933b-7f2e16dc1276/\nPublicatio
+ n officielle : https://www.simap.ch/fr/project-detail/cfb01b87-38a8-4ee6
+ -933b-7f2e16dc1276
+URL:https://auftragsregister.ch/fr/auftrag/cfb01b87-38a8-4ee6-933b-7f2e16dc
+ 1276/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : SI PDCn Lot1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

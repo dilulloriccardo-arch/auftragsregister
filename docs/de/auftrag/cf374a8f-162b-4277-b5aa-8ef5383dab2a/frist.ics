@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf374a8f-162b-4277-b5aa-8ef5383dab2a-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Eingabefrist: SKP 130/170/201\, Baustelleneinrichtung\, Baugrubensi
+ cherung\, Baugrube
+DESCRIPTION:Auftraggeber: Solothurner Spitäler AG - Immobilienmanagement\n
+ Eingabefrist: 08.02.2027\, 16.00 Uhr\nAusführungsort: Dornach\nPrüfen S
+ ie auf simap.ch\, wo und wie Sie einreichen müssen.\nIm Register: https:/
+ /auftragsregister.ch/de/auftrag/cf374a8f-162b-4277-b5aa-8ef5383dab2a/\nAmt
+ liche Publikation: https://www.simap.ch/de/project-detail/cf374a8f-162b-42
+ 77-b5aa-8ef5383dab2a
+URL:https://auftragsregister.ch/de/auftrag/cf374a8f-162b-4277-b5aa-8ef5383d
+ ab2a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eingabefrist: SKP 130/170/201\, Baustelleneinrichtung\, Baugrub
+ ensicherung\, Baugrube
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

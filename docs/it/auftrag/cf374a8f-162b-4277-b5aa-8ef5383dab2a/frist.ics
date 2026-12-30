@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf374a8f-162b-4277-b5aa-8ef5383dab2a-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270208T150000Z
+SUMMARY:Scadenza: SKP 130/170/201\, Baustelleneinrichtung\, Baugrubensicher
+ ung\, Baugrube
+DESCRIPTION:Ente pubblico: Solothurner Spitäler AG - Immobilienmanagement\
+ nScadenza: 08.02.2027\, 16:00\nLuogo di esecuzione: Dornach\nVerifica su s
+ imap.ch dove e come consegnare.\nNel registro: https://auftragsregister.ch
+ /it/auftrag/cf374a8f-162b-4277-b5aa-8ef5383dab2a/\nPubblicazione ufficiale
+ : https://www.simap.ch/it/project-detail/cf374a8f-162b-4277-b5aa-8ef5383da
+ b2a
+URL:https://auftragsregister.ch/it/auftrag/cf374a8f-162b-4277-b5aa-8ef5383d
+ ab2a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: SKP 130/170/201\, Baustelleneinrichtung\, Baugrubensi
+ cherung\, Baugrube
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

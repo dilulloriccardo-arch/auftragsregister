@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b57a3395-105d-493d-869b-ed840684cf8f-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270201T070000Z
+SUMMARY:Submission deadline: Teilersatz Schliesssystem und Nachrüstung ZUK
+ O\, Oberstufenzentrum Flös\, Buchs SG
+DESCRIPTION:Public buyer: Stadtverwaltung Buchs\nSubmission deadline: 1 Fe
+ b 2027\, 08:00\nPlace of performance: Buchs SG\nCheck simap.ch for submis
+ sion instructions.\nIn the register: https://auftragsregister.ch/en/auftra
+ g/b57a3395-105d-493d-869b-ed840684cf8f/\nOfficial publication: https://www
+ .simap.ch/en/project-detail/b57a3395-105d-493d-869b-ed840684cf8f
+URL:https://auftragsregister.ch/en/auftrag/b57a3395-105d-493d-869b-ed840684
+ cf8f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Teilersatz Schliesssystem und Nachrüstung
+  ZUKO\, Oberstufenzentrum Flös\, Buchs SG
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

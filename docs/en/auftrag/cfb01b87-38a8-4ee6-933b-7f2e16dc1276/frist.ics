@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cfb01b87-38a8-4ee6-933b-7f2e16dc1276-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270223T110000Z
+SUMMARY:Submission deadline: SI PDCn Lot1
+DESCRIPTION:Public buyer: Etat de Vaud\, DGNSI - Direction générale du nu
+ mérique et des systèmes d'information\nSubmission deadline: 23 Feb 202
+ 7\, 12:00\nPlace of performance: Renens\nCheck simap.ch for submission ins
+ tructions.\nIn the register: https://auftragsregister.ch/en/auftrag/cfb01b
+ 87-38a8-4ee6-933b-7f2e16dc1276/\nOfficial publication: https://www.simap.c
+ h/en/project-detail/cfb01b87-38a8-4ee6-933b-7f2e16dc1276
+URL:https://auftragsregister.ch/en/auftrag/cfb01b87-38a8-4ee6-933b-7f2e16dc
+ 1276/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: SI PDCn Lot1
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b57a3395-105d-493d-869b-ed840684cf8f-frist@auftragsregister.ch
+DTSTAMP:20261230T000000Z
+SEQUENCE:0
+DTSTART:20270201T070000Z
+SUMMARY:Délai de remise : Teilersatz Schliesssystem und Nachrüstung ZUK
+ O\, Oberstufenzentrum Flös\, Buchs SG
+DESCRIPTION:Acheteur public : Stadtverwaltung Buchs\nDélai de remise :
+  01.02.2027\, 8 h 00\nLieu d’exécution : Buchs SG\nVérifiez sur 
+ simap.ch où et comment effectuer le dépôt.\nDans le registre : https:
+ //auftragsregister.ch/fr/auftrag/b57a3395-105d-493d-869b-ed840684cf8f/\nPu
+ blication officielle : https://www.simap.ch/fr/project-detail/b57a3395-1
+ 05d-493d-869b-ed840684cf8f
+URL:https://auftragsregister.ch/fr/auftrag/b57a3395-105d-493d-869b-ed840684
+ cf8f/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Teilersatz Schliesssystem und Nachrüstung
+  ZUKO\, Oberstufenzentrum Flös\, Buchs SG
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
