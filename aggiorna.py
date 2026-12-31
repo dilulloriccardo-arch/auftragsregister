@@ -201,6 +201,19 @@ def fetch_lots() -> None:
         say(f"  ATTENZIONE lotti exit {r.returncode}: {out} {r.stderr.strip()[-400:]}")
 
 
+def read_abandoned() -> None:
+    """The tenders called off in the last twelve months (annullate.py). A failure is logged and the night
+    goes on with the last complete list."""
+    try:
+        r = subprocess.run([sys.executable, str(ROOT / "annullate.py")],
+                           capture_output=True, text=True, cwd=ROOT, timeout=600)
+    except Exception as exc:
+        say(f"  ATTENZIONE gare annullate non lette: {type(exc).__name__}")
+        return
+    out = (r.stdout.strip().splitlines() or [""])[-1]
+    say(f"  {out}" if r.returncode == 0 else f"  ATTENZIONE {out} {r.stderr.strip()[-300:]}")
+
+
 def send_alerts() -> None:
     """E-mail alerts on the data just published. Never turns a good nightly red."""
     try:
@@ -254,6 +267,7 @@ def main() -> int:
     n_prev = run(["award_tender", "direct_award"], prev.isoformat(), prev_end.isoformat(),
                  DATI / f"aggiudicazioni_{prev:%Y-%m}.json")
     fetch_lots()
+    read_abandoned()
     since = (today - datetime.timedelta(days=75)).isoformat()
     n_open = run(["tender"], since, nxt.isoformat(), DATI / "gare_aperte.json")
 

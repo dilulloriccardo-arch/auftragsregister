@@ -79,6 +79,8 @@ LOOKBACK_DAYS = 14   # un bando pubblicato fino a 14 giorni prima del dato piu' 
 KEEP_SENT_DAYS = 45  # minimo dalla pubblicazione, unica regola per gli invii precedenti
 DEADLINE_GRACE_DAYS = 2  # i dati simap arrivano il giorno successivo
 LIVE_WAIT_S = 480    # attesa massima perche' GitHub Pages serva le pagine appena pubblicate
+LAST_LOOK_S = 60     # e per l'ultima occhiata a quelle non ancora viste
+SEEN_LIVE = set()    # pagine già viste online in questo giro
 LOCK_WAIT_S = 900    # se un altro giro sta inviando, aspettarlo invece di saltare il giorno
 GONE_GRACE_DAYS = 7 # chi sparisce dalla lista senza blocco (intoppo di Brevo?) viene purgato dopo 7 giorni
 HOLD_DAYS = 7       # un disiscritto modificato dopo il blocco (forse reiscritto) resta in attesa 7 giorni dalla modifica
@@ -96,6 +98,14 @@ MSG_MAX = 10         # e-mail in attesa di esito ricordate per iscritto (le piu'
 EVENTS_DOWN = [False]  # gli eventi Brevo non rispondono: in questo giro non si riprova (22 attese da 60 s = invio perso)
 EVENTS_PAUSE = 0.6    # secondi fra due letture degli eventi
 EVENTS_LIMIT = 100    # una pagina piena può omettere l'avviso cercato
+EVENTS_WAIT_S = 65    # oltre 5 letture al minuto Brevo risponde 429 e dice quanto aspettare: mai più di così
+OUTCOMES = [None]     # messageId -> eventi degli ultimi giorni: una lettura per giro, non una per e-mail
+OUTCOMES_LIMIT = 2500  # il massimo di una pagina
+OUTCOMES_PAGES = 4
+OUTCOMES_DAYS = 30
+WAITING = [None]      # giorno della più vecchia e-mail ancora in attesa: la lettura parte da lì
+SOFT = {}             # iscritto -> sue e-mail respinte per ora negli ultimi giorni
+TALLY = {}            # che fine hanno fatto le e-mail in attesa, per il registro
 EVENT_GRACE = 3600    # attesa minima prima di escludere un invio
 EVENT_SKEW = 120      # scarto ammesso fra i due orologi, in secondi
 DOUBT_DAYS = 2        # dopo due giorni di incertezza avvisare il proprietario
@@ -531,14 +541,23 @@ def valid_msg(m) -> bool:
     return True
 
 
-def events(**filters):
-    """None se Brevo non risponde o gli eventi sono illeggibili."""
+def events(empty=None, **filters):
+    """None se Brevo non risponde o gli eventi sono illeggibili. Senza eventi Brevo risponde {}: chi lo accetta passa
+    empty=[], per gli altri resta illeggibile (reconcile rispedirebbe un'e-mail già partita)."""
     if EVENTS_DOWN[0]:
         return None
     try:
-        time.sleep(EVENTS_PAUSE)  # Brevo: 2 richieste al secondo
-        query = urllib.parse.urlencode(dict(limit=EVENTS_LIMIT, **filters))
-        rows = api("GET", "/smtp/statistics/events?" + query, timeout=10)["events"]
+        query = urllib.parse.urlencode({"limit": EVENTS_LIMIT, **filters})
+        for last in (False, False, True):
+            time.sleep(EVENTS_PAUSE)  # Brevo: 2 richieste al secondo
+            try:
+                rows = api("GET", "/smtp/statistics/events?" + query, timeout=20).get("events", empty)
+                break
+            except urllib.error.HTTPError as e:
+                wait = str(e.headers.get("x-sib-ratelimit-reset") or "")
+                if last or e.code != 429 or not wait.isdigit() or int(wait) > EVENTS_WAIT_S:
+                    raise
+                time.sleep(int(wait) + 1)
         if not isinstance(rows, list) or not all(isinstance(e, dict) and e.get("event") for e in rows):
             raise ValueError("eventi illeggibili")
         return rows
@@ -546,6 +565,34 @@ def events(**filters):
         EVENTS_DOWN[0] = True
         say(f"ATTENZIONE eventi Brevo non leggibili ({type(e).__name__}): controllo al prossimo giro")
         return None
+
+
+def outcomes(oggi: str):
+    """Che fine hanno fatto le e-mail degli ultimi giorni, di tutti: messageId -> eventi. Una lettura sola per giro:
+    chiedendo una e-mail alla volta, dopo la quinta Brevo non rispondeva più e nessun rifiuto veniva mai visto.
+    None se Brevo non risponde o se non si leggono tutte."""
+    if OUTCOMES[0] is None:
+        seen, soft = {}, {}
+        first = min(WAITING[0] or oggi, day(oggi, -MSG_KEEP_DAYS - 1))
+        for page in range(OUTCOMES_PAGES):
+            rows = events([], startDate=max(first, day(oggi, -OUTCOMES_DAYS)), endDate=oggi, limit=OUTCOMES_LIMIT,
+                          offset=page * OUTCOMES_LIMIT)
+            if rows is None:
+                return None
+            for e in rows:
+                mid = str(e.get("messageId"))
+                seen.setdefault(mid, set()).add(str(e["event"]))
+                if e["event"] == "softBounces":
+                    soft.setdefault(str(e.get("email")).strip().lower(), set()).add(mid)
+            if len(rows) < OUTCOMES_LIMIT:
+                break
+        else:
+            EVENTS_DOWN[0] = True
+            say("ATTENZIONE troppe e-mail per leggerne gli esiti in un giro")
+            return None
+        OUTCOMES[0] = seen
+        SOFT.clear(); SOFT.update({email: len(mids) for email, mids in soft.items()})
+    return OUTCOMES[0]
 
 
 def requeue(email: str, st: dict, oggi: str) -> int:
@@ -568,12 +615,14 @@ def _requeue(email: str, st: dict, oggi: str) -> int:
             keep.append(m)
             continue
         old = day(m["day"], MSG_KEEP_DAYS) <= oggi
-        rows = events(messageId=str(m["id"]))
-        if rows is None:
+        known = outcomes(oggi)
+        if known is None:
             if not old:
                 keep.append(m)
             continue
-        kinds = {str(e["event"]) for e in rows}
+        kinds = known.get(str(m["id"]), set())
+        fate = "consegnate" if "delivered" in kinds else "respinte" if kinds & BOUNCED else "senza notizie"
+        TALLY[fate] = TALLY.get(fate, 0) + 1
         if "delivered" in kinds:
             continue
         if kinds & BOUNCED:
@@ -599,7 +648,9 @@ def _requeue(email: str, st: dict, oggi: str) -> int:
     if back_n:
         why = ", ".join(sorted(whys))
         say(f"e-mail a {mask(email)} respinta ({why}): {back_n} bandi di nuovo in coda")
-        if email != SENDER["email"]:   # l'indirizzo di prova del proprietario (inoltro ImprovMX) non fa allarme
+        # Un rifiuto passeggero si ripara da solo con la prossima e-mail: il proprietario lo sa solo se si ripete.
+        # L'indirizzo di prova del proprietario (inoltro ImprovMX) non fa allarme.
+        if email != SENDER["email"] and (whys != {"softBounces"} or SOFT.get(email, 0) > 1):
             problem(ckey("respinta", email), f"un avviso a {mask(email)} è stato respinto",
                     f"Il suo server l'ha rifiutato ({why}). I bandi ancora aperti di quell'e-mail ripartono con "
                     "la prossima.")
@@ -781,42 +832,55 @@ def save_state(state: dict) -> None:
         raise
 
 
-def live(url: str) -> bool:
+def live(url: str, timeout: float = 20) -> bool:
     req = urllib.request.Request(url, method="GET", headers={"User-Agent": "auftragsregister-avvisi/1.0"})
     try:
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status == 200
     except (urllib.error.URLError, OSError):
         return False
 
 
 def wait_live(plan: list) -> bool:
-    """Aspetta che GitHub Pages serva la pagina del bando piu' recente da inviare (deploy 1-3 minuti)."""
-    rows = [(pub_day(t), lang, str(t.get("projectId"))) for _e, _c, _s, lang, rs in plan for t in rs]
+    """Aspetta che GitHub Pages serva tutte le pagine da inviare (deploy 1-3 minuti). La piu' recente non basta:
+    una rettifica porta la data di oggi ma la sua pagina c'era gia', e le gare nuove slittavano a domani.
+    Se allo scadere ne manca qualcuna si parte lo stesso, purche' ci sia la piu' recente."""
+    rows = sorted({(pub_day(t), lang, str(t.get("projectId"))) for _e, _c, _s, lang, rs in plan for t in rs},
+                  reverse=True)
     if not rows:
         return True
-    _d, lang, pid = max(rows)
-    url = f"{SITE}/{lang}/auftrag/{pid}/"
+    newest, missing = rows[0], rows
     deadline = time.time() + LIVE_WAIT_S
     while True:
-        if live(url):
+        still = []
+        for r in missing:
+            url, left = f"{SITE}/{r[1]}/auftrag/{r[2]}/", deadline - time.time()
+            if left > 1 and live(url, min(20, left)):
+                SEEN_LIVE.add(url)
+            else:
+                still.append(r)
+        missing = still
+        if not missing:
             return True
-        if time.time() >= deadline:
-            return False
+        if time.time() + 20 >= deadline:
+            return newest not in missing
         time.sleep(20)
 
 
 def only_live(plan: list) -> list:
     """Una passata su ogni pagina da linkare: una riga la cui pagina non e' ancora online resta non
-    inviata e non segnata, e parte al giro successivo (un bando indicizzato tardi e' in un altro deploy)."""
-    ok = {}
+    inviata e non segnata, e parte al giro successivo (un bando indicizzato tardi e' in un altro deploy).
+    Le pagine già viste da wait_live non si richiedono; le altre hanno un minuto in tutto."""
+    ok = {url: True for url in SEEN_LIVE}
+    deadline = time.time() + LAST_LOOK_S
     out = []
     for email, c, st, lang, rows in plan:
         keep = []
         for t in rows:
             url = f"{SITE}/{lang}/auftrag/{t.get('projectId')}/"
             if url not in ok:
-                ok[url] = live(url)
+                left = deadline - time.time()
+                ok[url] = left > 1 and live(url, min(20, left))
             if ok[url]:
                 keep.append(t)
         out.append((email, c, st, lang, keep))
@@ -1036,6 +1100,9 @@ def main() -> int:
 
 def _locked_main(lock) -> int:
     EVENTS_DOWN[0] = False
+    OUTCOMES[0] = WAITING[0] = None
+    TALLY.clear()
+    SEEN_LIVE.clear()
     waited = time.time() + LOCK_WAIT_S
     while True:
         try:
@@ -1080,7 +1147,12 @@ def _locked_main(lock) -> int:
     except Exception as e:
         say(f"ATTENZIONE controlli per l'allarme saltati: {type(e).__name__}")
 
+    read_on = rettifiche.annullate()[0]
+    if read_on and day(read_on, 3) <= today:
+        say(f"ATTENZIONE gare annullate non lette dal {read_on}")
     state = load_state()
+    WAITING[0] = min((m["day"] for st in state.values() if isinstance(st, dict)
+                      for m in st.get("msgs") or [] if valid_msg(m)), default=None)
     try:
         people = contacts()
         blk = blocked()
@@ -1190,6 +1262,8 @@ def _locked_main(lock) -> int:
             say(f"ATTENZIONE selezione per {mask(email)}: {type(e).__name__}"); rows = []
             problem("selezione", "errore nella scelta dei bandi per un iscritto", f"{mask(email)}: {type(e).__name__}")
         plan.append((email, c, st, lang, rows))
+    if TALLY:
+        say("e-mail precedenti: " + ", ".join(f"{n} {fate}" for fate, n in sorted(TALLY.items())))
 
     if not wait_live(plan):
         save_state(work)
