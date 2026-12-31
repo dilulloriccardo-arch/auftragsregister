@@ -2981,6 +2981,12 @@ T["docs_url"] = {
     "it": "Il bando indica l’indirizzo web per ottenere i documenti di gara.",
     "en": "The notice gives the web address for the tender documents.",
 }
+IDX["docs_from"] = {
+    "de": "Ausschreibungsunterlagen verfügbar ab {day}.",
+    "fr": "Dossier d’appel d’offres disponible à partir du {day}.",
+    "it": "Documenti di gara disponibili dal {day}.",
+    "en": "Tender documents available from {day}.",
+}
 T["docs_email"] = {
     "de": "In der Publikation steht, wie Sie die Ausschreibungsunterlagen per E-Mail anfordern können.",
     "fr": "L’avis indique comment demander le dossier d’appel d’offres par e-mail.",

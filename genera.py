@@ -4779,8 +4779,15 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         if src.get("simapUrl"):
             source = src.get("documentsSourceType") if is_tender else None
             hint = {"documents_source_url": _.docs_url, "documents_source_email": _.docs_email}.get(source)
-            if hint:
-                b.append(f'<p class="sub m10">{e(hint)}</p>')
+            # Availability may start after publication. It is neither a
+            # deadline to request documents nor a rule for filing the bid.
+            start = rettifiche.deadline(src.get("documentsAvailableFrom"))[:10] if is_open else ""
+            published = (src.get("publicationDate") or "")[:10]
+            note = hint or ""
+            if published and published < start <= dl[:10]:
+                note = (_if("docs_from", day=formato.date(start)) + " " + note).strip()
+            if note:
+                b.append(f'<p class="sub m10">{e(note)}</p>')
             label = _.simap_notice_btn if hint or cancelled else _.simap_btn
             acts.append(f'<a class="btn" href="{e(simap_href(src))}">{e(label)}</a>')
         if is_open:
