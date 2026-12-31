@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79c51d97-d613-4426-a143-fff7fbfec7bb-frist@auftragsregister.ch
+DTSTAMP:20261231T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Scadenza: Susch Bahnhofumbau
+DESCRIPTION:Ente pubblico: Rhätische Bahn AG\nScadenza: 26.02.2027\, 23:59
+ \nLuogo di esecuzione: Susch\nVerifica su simap.ch dove e come consegnare.
+ \nNel registro: https://auftragsregister.ch/it/auftrag/79c51d97-d613-4426-
+ a143-fff7fbfec7bb/\nPubblicazione ufficiale: https://www.simap.ch/it/proje
+ ct-detail/79c51d97-d613-4426-a143-fff7fbfec7bb
+URL:https://auftragsregister.ch/it/auftrag/79c51d97-d613-4426-a143-fff7fbfe
+ c7bb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Susch Bahnhofumbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

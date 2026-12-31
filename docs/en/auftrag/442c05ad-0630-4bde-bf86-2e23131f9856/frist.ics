@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:442c05ad-0630-4bde-bf86-2e23131f9856-frist@auftragsregister.ch
+DTSTAMP:20261231T000000Z
+SEQUENCE:0
+DTSTART:20270210T230000Z
+SUMMARY:11 Feb 2027\, 00:00 · Start of day · Check simap.ch · Submissi
+ on deadline: Quartierzentrale Negropont Wärmepumpenanlage
+DESCRIPTION:Public buyer: Stadt Rorschach\nSubmission deadline: 11 Feb 20
+ 27\, 00:00\nPlace of performance: Rorschach\nCheck simap.ch for submission
+  instructions.\nIn the register: https://auftragsregister.ch/en/auftrag/44
+ 2c05ad-0630-4bde-bf86-2e23131f9856/\n00:00 is the start of 11 Feb 2027. To
+  be safe\, submit your bid by 10 Feb 2027. Plan ahead for any signatures o
+ r deliveries. Choose a working day and check local holidays. Check simap.c
+ h and the tender documents for the required submission method and what the
+  authority must receive by the deadline.\nOfficial publication: https://ww
+ w.simap.ch/en/project-detail/442c05ad-0630-4bde-bf86-2e23131f9856
+URL:https://auftragsregister.ch/en/auftrag/442c05ad-0630-4bde-bf86-2e23131f
+ 9856/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:11 Feb 2027\, 00:00 · Start of day · Check simap.ch · Subm
+ ission deadline: Quartierzentrale Negropont Wärmepumpenanlage
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

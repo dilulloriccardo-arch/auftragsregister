@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79c51d97-d613-4426-a143-fff7fbfec7bb-frist@auftragsregister.ch
+DTSTAMP:20261231T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Submission deadline: Susch Bahnhofumbau
+DESCRIPTION:Public buyer: Rhätische Bahn AG\nSubmission deadline: 26 Feb
+  2027\, 23:59\nPlace of performance: Susch\nCheck simap.ch for submission
+  instructions.\nIn the register: https://auftragsregister.ch/en/auftrag/79
+ c51d97-d613-4426-a143-fff7fbfec7bb/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/79c51d97-d613-4426-a143-fff7fbfec7bb
+URL:https://auftragsregister.ch/en/auftrag/79c51d97-d613-4426-a143-fff7fbfe
+ c7bb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Susch Bahnhofumbau
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

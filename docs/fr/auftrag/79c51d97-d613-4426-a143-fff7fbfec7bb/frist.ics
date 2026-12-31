@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79c51d97-d613-4426-a143-fff7fbfec7bb-frist@auftragsregister.ch
+DTSTAMP:20261231T000000Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Délai de remise : Susch\, transformation de la gare\, travaux de
+  génie civil
+DESCRIPTION:Acheteur public : Rhätische Bahn AG\nDélai de remise : 26
+ .02.2027\, 23 h 59\nLieu d’exécution : Susch\nVérifiez sur simap
+ .ch où et comment effectuer le dépôt.\nDans le registre : https://auf
+ tragsregister.ch/fr/auftrag/79c51d97-d613-4426-a143-fff7fbfec7bb/\nPublica
+ tion officielle : https://www.simap.ch/fr/project-detail/79c51d97-d613-4
+ 426-a143-fff7fbfec7bb
+URL:https://auftragsregister.ch/fr/auftrag/79c51d97-d613-4426-a143-fff7fbfe
+ c7bb/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Susch\, transformation de la gare\, travau
+ x de génie civil
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
