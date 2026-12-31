@@ -729,7 +729,7 @@ def select(contact: dict, rows_all: list, st: dict, hw: str, today: str, lang: s
         ks = keys_of(t)
         if (not ks or any(k in st["sent"] or k in seen for k in ks)
                 or expired(t, today) or not has_page(t.get("projectId"), lang) or not wants(contact, t)
-                or rettifiche.suspension(t)):
+                or rettifiche.abandonment(t, today) or rettifiche.suspension(t)):
             continue
         seen.update(ks); out.append(t)
     out.sort(key=lambda x: (str(x.get("offerDeadline") or "9999"), pub_day(x)))
@@ -741,6 +741,8 @@ def select(contact: dict, rows_all: list, st: dict, hw: str, today: str, lang: s
             and "" < pub_day(t) <= today)
         for t in known.values():
             if t.get("pubType", "tender") != "tender" or not t.get("publicationId"):
+                continue
+            if rettifiche.abandonment(t, today):
                 continue
             update = rettifiche.consider(st, t, today)
             if update and has_page(t["projectId"], lang):

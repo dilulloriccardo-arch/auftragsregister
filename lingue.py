@@ -64,6 +64,13 @@ T: dict[str, dict[str, str]] = {
                       "it": "Appalto aggiudicato", "en": "Contract awarded"},
     "tender_open": {"de": "Ausschreibung offen", "fr": "Appel d'offres en cours",
                     "it": "Bando aperto", "en": "Open tender"},
+    "tender_cancelled": {"de": "Verfahren abgebrochen", "fr": "Procédure interrompue",
+                         "it": "Procedura interrotta", "en": "Procedure cancelled"},
+    "tender_cancelled_info": {
+        "de": "Die Eingabefrist der Ausschreibung {ref} gilt nicht mehr.",
+        "fr": "Le délai de remise indiqué dans l’avis {ref} ne s’applique plus.",
+        "it": "La scadenza per consegnare le offerte del bando {ref} non è più valida.",
+        "en": "The submission deadline for tender {ref} no longer applies."},
     "tender_suspended": {"de": "Hinweis zur Unterbrechung", "fr": "Avis de suspension",
                          "it": "Avviso di sospensione", "en": "Suspension notice"},
     "notice_date": {"de": "Datum laut Publikation", "fr": "Date indiquée dans la publication",

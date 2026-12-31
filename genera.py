@@ -40,6 +40,7 @@ import formato
 import grafici
 import kantone
 import lingue
+from avvisi import rettifiche
 from lingue import LANGS, NAMES
 from avvisi.mail_v3 import clip as mail_clip
 
@@ -1366,6 +1367,15 @@ def load() -> tuple[list, list, list, list]:
     floor = (date.fromisoformat(TODAY) - timedelta(days=EXPIRED_DAYS)).isoformat()
     opens, expired, suspended = [], [], []
     for t in newest.values():
+        notice = rettifiche.abandonment(t, TODAY)
+        if notice:
+            # Keep old links usable, without a deadline or a calendar action.
+            number, day = notice
+            if t.get("projectId") not in no_page and max(day, (t.get("offerDeadline") or "")[:10]) >= floor:
+                expired.append(dict(t, pubType="abandonment", publicationNumber=number,
+                                    publicationDate=day, offerDeadline=None, corrected=False, processType=None,
+                                    _abandoned_from=t["publicationNumber"]))
+            continue
         # The date on a suspension notice is not a submission deadline.
         if t.get("publicationNumber") in SUSPENDED_PUBLICATIONS:
             if t.get("projectId") not in no_page:
@@ -4177,7 +4187,9 @@ def award_desc_parts(rec: dict) -> tuple[str, str, str]:
     src = rec_src(rec)
     rows = rec.get("awards") or []
     tail = ""
-    if rec.get("suspended"):
+    if src.get("_abandoned_from"):
+        tail = " · " + _.tender_cancelled
+    elif rec.get("suspended"):
         tail = " · " + _.tender_suspended
     elif "tender" in rec and src.get("offerDeadline"):
         dl = src["offerDeadline"]
@@ -4609,7 +4621,10 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         award = (aw or {}).get("award") or {}
 
         # Only an open tender can change state with the reader's clock (stand.js).
-        if paused:
+        cancelled = bool(src.get("_abandoned_from"))
+        if cancelled:
+            status = _.tender_cancelled
+        elif paused:
             status = _.tender_suspended
         elif gone:
             status = _.mid_passed if check else _.tender_expired
@@ -4636,7 +4651,10 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         # and the procedure went to the details, the facts one looks up rather than reads first.
         # An open page has no expired text, even when read without styles or scripts.
         lead = ""
-        if dl and not check and not paused:
+        if cancelled:
+            lead = (f'<p class="sum">{e(_.publication)} {e(src["publicationNumber"])} · '
+                    f'{tt(src["publicationDate"], formato.date(src["publicationDate"]))}</p>')
+        elif dl and not check and not paused:
             lead = (f'<p class="sum">{e(_m("expired_lead", when=formato.deadline(dl)))}</p>'
                     if gone else '<p class="sum xl"></p>')
         b = [f'<div class="title"><div>{state}'
@@ -4763,7 +4781,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
             hint = {"documents_source_url": _.docs_url, "documents_source_email": _.docs_email}.get(source)
             if hint:
                 b.append(f'<p class="sub m10">{e(hint)}</p>')
-            label = _.simap_notice_btn if hint else _.simap_btn
+            label = _.simap_notice_btn if hint or cancelled else _.simap_btn
             acts.append(f'<a class="btn" href="{e(simap_href(src))}">{e(label)}</a>')
         if is_open:
             acts.append(f'<a class="tag" href="{BASE}/{LANG}/auftrag/{e(pid)}/frist.ics" type="text/calendar" rel="nofollow">'
@@ -4772,7 +4790,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         acts.append(f'<a class="rep" href="mailto:{ABO_MAIL}?subject={urllib.parse.quote(f"{_.report_subj} {ref}")}">'
                     f'{e(_.report_error)}</a>')
         b.append('<div class="acts">' + "".join(acts) + "</div>")
-        if is_tender and gone and not check:
+        if is_tender and gone and not check and not cancelled:
             b.append(alert_box(cant, div, lead=_m("alert_missed"), missed=True, ghost=bool(src.get("simapUrl"))))
         if many:
             b.append(lot_table(rows, pages, title))
@@ -4789,7 +4807,9 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
             if award.get("justification"):
                 b.append(f'<h2 class="pr34">{_.reason}</h2>'
                          + lang_div(paras(award["justification"]), text_la(award["justification"])))
-            body_txt = de(src, "description")
+            if cancelled:
+                b.append(f'<p>{e(_.tender_cancelled_info.format(ref=src["_abandoned_from"]))}</p>')
+            body_txt = "" if cancelled else de(src, "description")
             if body_txt:
                 b.append(f'<h2 class="pr30">{_.description}</h2>'
                          + lang_div(paras(body_txt), la(src, "description")))
@@ -4834,7 +4854,7 @@ def build_awards(awards: list, opens: list, expired: list, pages: dict, sectors:
         b.append("</div></div>")
         if not gone or check:
             b.append(alert_box(cant, div, ghost=bool(src.get("simapUrl"))))
-        if is_tender:
+        if is_tender and not cancelled:
             b.append(bid_context(src, ctx, pages, buyer_slugs,
                                  {pid} | {x.get("projectId") for x in (sib or [])}, history=not gone))
             if is_open:
