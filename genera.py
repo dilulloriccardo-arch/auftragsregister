@@ -7061,7 +7061,14 @@ def open_data(opens: list) -> dict:
         out.append([t.get("projectId"), vs, "" if mp == "0000" else mp,
                     ("*" if ks and t.get("_ksrc") == "auftraggeber" else "") + " ".join(ks), code, bix[b],
                     t.get("offerDeadline") or "", t.get("_first") or ""])
-    return {"v": DATA_DATE, "nd": LATEST_TENDER_DAY[0],
+    # Same words on the phone, sometimes different deadlines. Keep the
+    # official reference separate from the title and the search terms.
+    refs = {}
+    for lang, titles_in_lang in heads.items():
+        twins = twin_rows([tuple(stoks(h)) for h, _, _ in titles_in_lang])
+        refs[lang] = {t["projectId"]: lingue.i("publication_no", lang, n=t["publicationNumber"])
+                      for i, t in enumerate(rows) if i in twins and t.get("publicationNumber")}
+    return {"v": DATA_DATE, "nd": LATEST_TENDER_DAY[0], "refs": refs,
             "k": {c: [in_lang(l, lambda: canton_name_or(c, c)) for l in LANGS] for c in sorted(CANTONS)},
             "d": {d: [lingue.CPV_SHORT[l][d] for l in LANGS] for d in sorted(lingue.CPV_SHORT["de"])},
             "c": cpv, "b": buyers, "t": out}

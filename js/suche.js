@@ -92,6 +92,7 @@
         // the nearest deadline first among equals (n: the minus of its time, scaled)
         add('t', s, 0, base + 'auftrag/' + r[0] + '/', t.t,
           (A.midnight(r[6]) ? A.date(r[6]) + ', 00:00 · ' + A.hint() : fmt(L.until, { d: A.date(r[6]) })) +
+          (op.refs && op.refs[l] && op.refs[l][r[0]] ? ' · ' + op.refs[l][r[0]] : '') +
           ' · ' + op.b[r[5]] + ' · ' + r[3].replace(/\*/g, ''), t.l);
         // w: a word part's match (A.tier), after the whole ones
         if (s) { x = out[out.length - 1]; x.d = A.when(r[6]); x.w = A.tier(A.twords(r, op), qr); }

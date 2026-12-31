@@ -90,6 +90,8 @@
   function row(r) {
     var t = title(r), dl = r[6], cs = cants(r), fbk = r[3].indexOf('*') >= 0, lab = (O.c[r[4]] || [])[LI] || '';
     var sub = (cs.length > 1 ? L.multi + ' · ' : '') + cut(lab, 60);
+    var ref = O.refs && O.refs[l] && O.refs[l][r[0]];
+    if (ref) sub = ref + (sub ? ' · ' + sub : '');
     return '<tr data-deadline="' + esc(dl) + '"' + (st.s && !soon(dl) ? ' hidden' : '') + '><td class="when mono d">' + A.dueTime(dl) + '</td>' +
       '<td><a href="' + B + '/' + l + '/auftrag/' + r[0] + '/"' + (t.l !== l && t.l !== '--' ? ' lang="' + t.l + '"' : '') + '>' + esc(t.t) + '</a>' +
       (sub ? '<span class="sub sb2">' + esc(sub) + '</span>' : '') + '</td><td>' + esc(O.b[r[5]]) + '</td><td>' +

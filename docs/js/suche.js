@@ -46,6 +46,7 @@ if(qp.k&&r[3].replace(/\*/g, '').split(' ').indexOf(qp.k) < 0) return;
 var s=qr.length?A.tscore(A.twords(r,op),qr):(qp.k?1:0),t=A.title(r),x;
 add('t',s,0,base + 'auftrag/' + r[0]+ '/',t.t,
 (A.midnight(r[6])?A.date(r[6])+ ', 00:00 · ' + A.hint():fmt(L.until,{d:A.date(r[6])}))+
+(op.refs&&op.refs[l]&&op.refs[l][r[0]]?' · ' + op.refs[l][r[0]]:'')+
 ' · ' + op.b[r[5]]+ ' · ' + r[3].replace(/\*/g, ''), t.l);
 if(s){x=out[out.length - 1];x.d=A.when(r[6]);x.w=A.tier(A.twords(r,op),qr);}
 });
