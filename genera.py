@@ -625,13 +625,14 @@ def _stem(a: str, b: str) -> str:
 
 def lot_groups(tenders: list) -> list:
     """Tenders in deadline order -> [(project name, [tenders])]: the lots one authority
-    published under one project name, due the same day, become one line ('… · 6 Lose')
+    published under one project name, with the same deadline, become one line ('… · 6 Lose')
     instead of six identical ones (owner, 28.09.2026)."""
     groups: list = []
     for t in tenders:
         title = _ws(de(t, "title"))
         dl = t.get("offerDeadline") or ""
-        key = (norm_buyer(t.get("buyerName") or ""), dl[:10], formato.midnight(dl))
+        # The lot heading promises the same deadline. Keep the full time and offset.
+        key = (norm_buyer(t.get("buyerName") or ""), dl)
         for g in groups:
             if g[0] == key and (st := _stem(g[1], title)):
                 g[1] = st
