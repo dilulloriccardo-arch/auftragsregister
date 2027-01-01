@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e23c4bb5-2399-41e8-8a54-38ea2e13af92-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Scadenza: Generationenprojekt Buchrain Dorf\, Neubau Dienstleistung
+ szentrum und öffentliche Räume\, Aushubarbeiten und Werkleitungen
+DESCRIPTION:Ente pubblico: Gemeinde Buchrain\nScadenza: 10.02.2027\, 16:00\
+ nLuogo di esecuzione: Buchrain\nVerifica su simap.ch dove e come consegnar
+ e.\nNel registro: https://auftragsregister.ch/it/auftrag/e23c4bb5-2399-41e
+ 8-8a54-38ea2e13af92/\nPubblicazione ufficiale: https://www.simap.ch/it/pro
+ ject-detail/e23c4bb5-2399-41e8-8a54-38ea2e13af92
+URL:https://auftragsregister.ch/it/auftrag/e23c4bb5-2399-41e8-8a54-38ea2e13
+ af92/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Generationenprojekt Buchrain Dorf\, Neubau Dienstleis
+ tungszentrum und öffentliche Räume\, Aushubarbeiten und Werkleitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

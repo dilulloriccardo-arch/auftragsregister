@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ebd94a7-ffb3-4207-a057-f75f4c4342ba-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Délai de remise : Appel d’offres public pour le nettoyage d’
+ entretien\, le nettoyage de fond\, le nettoyage des vitrages et les nettoy
+ ages spéciaux
+DESCRIPTION:Acheteur public : Stadt Mellingen\nDélai de remise : 16.02
+ .2027\, 12 h 00\nLieu d’exécution : Mellingen\nVérifiez sur sima
+ p.ch où et comment effectuer le dépôt.\nDans le registre : https://au
+ ftragsregister.ch/fr/auftrag/8ebd94a7-ffb3-4207-a057-f75f4c4342ba/\nPublic
+ ation officielle : https://www.simap.ch/fr/project-detail/8ebd94a7-ffb3-
+ 4207-a057-f75f4c4342ba
+URL:https://auftragsregister.ch/fr/auftrag/8ebd94a7-ffb3-4207-a057-f75f4c43
+ 42ba/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Appel d’offres public pour le nettoyage 
+ d’entretien\, le nettoyage de fond\, le nettoyage des vitrages et les ne
+ ttoyages spéciaux
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

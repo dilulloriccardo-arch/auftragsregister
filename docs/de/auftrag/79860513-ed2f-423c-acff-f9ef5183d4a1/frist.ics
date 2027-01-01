@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79860513-ed2f-423c-acff-f9ef5183d4a1-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270209T230000Z
+SUMMARY:10.02.2027\, 00:00 · Tagesbeginn · Auf simap.ch prüfen · Eingab
+ efrist: SKP 261 Lifte
+DESCRIPTION:Auftraggeber: Solothurner Spitäler AG - Immobilienmanagement\n
+ Eingabefrist: 10.02.2027\, 00:00\nAusführungsort: Dornach\nPrüfen Sie au
+ f simap.ch\, wo und wie Sie einreichen müssen.\nIm Register: https://auft
+ ragsregister.ch/de/auftrag/79860513-ed2f-423c-acff-f9ef5183d4a1/\n00:00 is
+ t der Beginn des 10.02.2027. Reichen Sie Ihr Angebot vorsichtshalber bis z
+ um 09.02.2027 ein. Planen Sie für Unterschriften oder Zustellungen frühz
+ eitig einen Arbeitstag ein. Berücksichtigen Sie lokale Feiertage. Prüfen
+  Sie auf simap.ch und in den Ausschreibungsunterlagen\, wie Sie einreichen
+  müssen und was fristgerecht eintreffen muss.\nAmtliche Publikation: http
+ s://www.simap.ch/de/project-detail/79860513-ed2f-423c-acff-f9ef5183d4a1
+URL:https://auftragsregister.ch/de/auftrag/79860513-ed2f-423c-acff-f9ef5183
+ d4a1/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10.02.2027\, 00:00 · Tagesbeginn · Auf simap.ch prüfen · Ei
+ ngabefrist: SKP 261 Lifte
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

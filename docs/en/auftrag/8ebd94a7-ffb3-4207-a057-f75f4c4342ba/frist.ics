@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ebd94a7-ffb3-4207-a057-f75f4c4342ba-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Submission deadline: Public tender for routine\, deep\, window and 
+ special cleaning services
+DESCRIPTION:Public buyer: Stadt Mellingen\nSubmission deadline: 16 Feb 20
+ 27\, 12:00\nPlace of performance: Mellingen\nCheck simap.ch for submission
+  instructions.\nIn the register: https://auftragsregister.ch/en/auftrag/8e
+ bd94a7-ffb3-4207-a057-f75f4c4342ba/\nOfficial publication: https://www.sim
+ ap.ch/en/project-detail/8ebd94a7-ffb3-4207-a057-f75f4c4342ba
+URL:https://auftragsregister.ch/en/auftrag/8ebd94a7-ffb3-4207-a057-f75f4c43
+ 42ba/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Public tender for routine\, deep\, window 
+ and special cleaning services
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

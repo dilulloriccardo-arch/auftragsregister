@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e23c4bb5-2399-41e8-8a54-38ea2e13af92-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Submission deadline: Generationenprojekt Buchrain Dorf\, Neubau Die
+ nstleistungszentrum und öffentliche Räume\, Aushubarbeiten und Werkleitu
+ ngen
+DESCRIPTION:Public buyer: Gemeinde Buchrain\nSubmission deadline: 10 Feb 
+ 2027\, 16:00\nPlace of performance: Buchrain\nCheck simap.ch for submissio
+ n instructions.\nIn the register: https://auftragsregister.ch/en/auftrag/e
+ 23c4bb5-2399-41e8-8a54-38ea2e13af92/\nOfficial publication: https://www.si
+ map.ch/en/project-detail/e23c4bb5-2399-41e8-8a54-38ea2e13af92
+URL:https://auftragsregister.ch/en/auftrag/e23c4bb5-2399-41e8-8a54-38ea2e13
+ af92/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Submission deadline: Generationenprojekt Buchrain Dorf\, Neubau
+  Dienstleistungszentrum und öffentliche Räume\, Aushubarbeiten und Werkl
+ eitungen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

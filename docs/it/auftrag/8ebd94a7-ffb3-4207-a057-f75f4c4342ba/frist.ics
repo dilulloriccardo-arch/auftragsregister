@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ebd94a7-ffb3-4207-a057-f75f4c4342ba-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270216T110000Z
+SUMMARY:Scadenza: Öffentliche Ausschreibung Unterhalts-\, Grund-\, Glas- u
+ nd Sonderreinigung - Schulareal Kleine Kreuzzelg - Schulareal Bahnhofstras
+ se - Kindergärten Neugrüen\, Weihermatt & Trottenstrasse - Öffentliche 
+ Toilette Bahnhof Mellingen Heitersberg
+DESCRIPTION:Ente pubblico: Stadt Mellingen\nScadenza: 16.02.2027\, 12:00\nL
+ uogo di esecuzione: Mellingen\nVerifica su simap.ch dove e come consegnare
+ .\nNel registro: https://auftragsregister.ch/it/auftrag/8ebd94a7-ffb3-4207
+ -a057-f75f4c4342ba/\nPubblicazione ufficiale: https://www.simap.ch/it/proj
+ ect-detail/8ebd94a7-ffb3-4207-a057-f75f4c4342ba
+URL:https://auftragsregister.ch/it/auftrag/8ebd94a7-ffb3-4207-a057-f75f4c43
+ 42ba/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Scadenza: Öffentliche Ausschreibung Unterhalts-\, Grund-\, Gla
+ s- und Sonderreinigung - Schulareal Kleine Kreuzzelg - Schulareal Bahnhofs
+ trasse - Kindergärten Neugrüen\, Weihermatt & Trottenstrasse - Öffentli
+ che Toilette Bahnhof Mellingen Heitersberg
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//auftragsregister.ch//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e23c4bb5-2399-41e8-8a54-38ea2e13af92-frist@auftragsregister.ch
+DTSTAMP:20270101T000000Z
+SEQUENCE:0
+DTSTART:20270210T150000Z
+SUMMARY:Délai de remise : Projet intergénérationnel Buchrain Dorf : co
+ nstruction d'un centre de services et d'espaces publics\, travaux de terra
+ ssement et réseaux techniques.
+DESCRIPTION:Acheteur public : Gemeinde Buchrain\nDélai de remise : 10.
+ 02.2027\, 16 h 00\nLieu d’exécution : Buchrain\nVérifiez sur sim
+ ap.ch où et comment effectuer le dépôt.\nDans le registre : https://a
+ uftragsregister.ch/fr/auftrag/e23c4bb5-2399-41e8-8a54-38ea2e13af92/\nPubli
+ cation officielle : https://www.simap.ch/fr/project-detail/e23c4bb5-2399
+ -41e8-8a54-38ea2e13af92
+URL:https://auftragsregister.ch/fr/auftrag/e23c4bb5-2399-41e8-8a54-38ea2e13
+ af92/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Délai de remise : Projet intergénérationnel Buchrain Dorf 
+ : construction d'un centre de services et d'espaces publics\, travaux de t
+ errassement et réseaux techniques.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
