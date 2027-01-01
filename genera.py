@@ -150,10 +150,10 @@ EXPIRED_DAYS = 90
 SUSPENDED_PUBLICATIONS = frozenset({"40354-03", "42839-02", "45274-03"})
 # Data mostrata nelle pagine = data dell'ultimo dato pubblicato (non del giorno di build): cosi'
 # le pagine i cui dati non cambiano restano identiche da una notte all'altra (git, IndexNow, Google).
-DATA_DATE = TODAY
+DATA_DATE = AWARD_DATE = TODAY
 # Monthly charts (set once in main() from the national series): FULL_FROM is the first
 # month the data covers fully, RAMP_START..RAMP_END the build-up months before it (drawn
-# striped, with a note), CUR_MONTH the month of DATA_DATE and CUR_PARTIAL whether it is
+# striped, with a note), CUR_MONTH the month of AWARD_DATE and CUR_PARTIAL whether it is
 # still running.
 FULL_FROM = RAMP_START = RAMP_END = CUR_MONTH = ""
 CUR_PARTIAL = False
@@ -3252,7 +3252,7 @@ def month_chart(rows: list, title: str, fig_id: str = "chart-months", csv: str =
                              start=formato.month(RAMP_START, full=True)))
     if CUR_PARTIAL and ser[-1][0] == CUR_MONTH:
         notes.append(_if("mc_note_end" if ser[-1][1] else "mc_note_end_zero",
-                         m=formato.month(CUR_MONTH), date=formato.date(DATA_DATE)))
+                         m=formato.month(CUR_MONTH), date=formato.date(AWARD_DATE)))
     notes += outlier_notes(rows, ser, own_buyer)
     return grafici.month_columns(ser, fig_id=fig_id, title=title, takeaway=tk,
                                  unit_label=_i.mc_unit, units=lingue.PLURALS[LANG],
@@ -6633,9 +6633,9 @@ def dataset_ld(u: dict) -> str:
         "description": _ws(u["lead"] + " " + u["sections"][0][2][0]),
         "url": f"{ORIGIN}/{LANG}/ueber/", "inLanguage": LANG, "license": SIMAP_TERMS,
         "creator": org_ld(), "isAccessibleForFree": True,
-        "temporalCoverage": f"{RAMP_START or CUR_MONTH}/{DATA_DATE}",
+        "temporalCoverage": f"{RAMP_START or CUR_MONTH}/{AWARD_DATE}",
         "spatialCoverage": {"@type": "Country", "name": lingue.COUNTRY[LANG]},
-        "isBasedOn": "https://www.simap.ch", "dateModified": DATA_DATE,
+        "isBasedOn": "https://www.simap.ch", "dateModified": AWARD_DATE,
         "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv",
                           "name": (canton_name_or(k.rsplit("/", 1)[-1][:-4], "") if not k.endswith("ohne-kanton.csv")
                                    else _.no_canton),
@@ -7573,8 +7573,11 @@ def main() -> None:
     awards, opens, expired, suspended = load()
     OPENS[:] = opens
     _SHARED.update(find_shared(awards + opens + expired + suspended))
-    global DATA_DATE
-    DATA_DATE = max(((a.get("publicationDate") or "")[:10] for a in awards), default=TODAY) or TODAY
+    global DATA_DATE, AWARD_DATE
+    # The register includes tenders. The monthly series and award CSVs do not.
+    AWARD_DATE = max(((a.get("publicationDate") or "")[:10] for a in awards), default="")
+    DATA_DATE = max(AWARD_DATE, LATEST_TENDER_DAY[0]) or TODAY
+    AWARD_DATE = AWARD_DATE or DATA_DATE
     print(f"  dati    : {len(awards)} aggiudicazioni · {len(opens)} bandi aperti · "
           f"{len(suspended)} {'sospeso' if len(suspended) == 1 else 'sospesi'} · "
           f"{len(expired)} scaduti con pagina (fino a {EXPIRED_DAYS} giorni) · dati al {DATA_DATE}")
@@ -7590,8 +7593,8 @@ def main() -> None:
     global FULL_FROM, RAMP_START, RAMP_END, CUR_MONTH, CUR_PARTIAL
     nat = per_month(awards)
     keys = sorted(nat)
-    CUR_MONTH = DATA_DATE[:7]
-    CUR_PARTIAL = int(DATA_DATE[8:10]) < calendar.monthrange(int(DATA_DATE[:4]), int(DATA_DATE[5:7]))[1]
+    CUR_MONTH = AWARD_DATE[:7]
+    CUR_PARTIAL = int(AWARD_DATE[8:10]) < calendar.monthrange(int(AWARD_DATE[:4]), int(AWARD_DATE[5:7]))[1]
     RAMP_START = FULL_FROM = keys[0] if keys else CUR_MONTH
     done = [k for k in keys if k < CUR_MONTH]
     for i, k in enumerate(done):
