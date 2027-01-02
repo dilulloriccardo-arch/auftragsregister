@@ -29,12 +29,20 @@
 
   /* the 'neu' badge: 'heute' or 'seit gestern' only while true, otherwise the date the page states (fix round 6: it was
      in /stand.js, on every page; only the home has it) */
-  var nb = D.querySelector(".dnew[data-day]");
-  if (nb) {
-    var nbm = +nb.getAttribute("data-n"), nbd = A.today - A.dnum(nb.getAttribute("data-day"));
-    if (nbd === 0) nb.textContent = nbm === 1 ? L.new_today_1 : fmt(L.new_today, { m: A.count(nbm) });
-    else if (nbd === 1) nb.textContent = nbm === 1 ? L.new_yday_1 : fmt(L.new_yday, { m: A.count(nbm) });
-  }
+  var nb = D.querySelector(".dnew[data-day]"), dated = nb && nb.textContent, updateMap;
+  // Use the Swiss day and the same recount as the canton links on each stand.js refresh.
+  A.lx = function () {
+    if (nb) {
+      var n = +nb.dataset.n, age = A.today - A.dnum(nb.dataset.day);
+      var label = age === 0 ? (n === 1 ? L.new_today_1 : L.new_today) :
+        age === 1 ? (n === 1 ? L.new_yday_1 : L.new_yday) : dated;
+      nb.textContent = fmt(label, { m: A.count(n) });
+    }
+    var pending = A.oc;
+    if (updateMap && pending) pending.then(function (c) {
+      if (c && pending === A.oc) updateMap(c);
+    });
+  };
 
   /* ticker: subscribers with a minimum interval; runs only while someone listens */
   var subs = [], raf = 0;
@@ -359,6 +367,8 @@
         cum.textContent = fmt(L.map_lit, { n: ign }); w = ign / 26 * 100;
       } else {
         c = K[ci];
+        tip.firstChild.textContent = c.k + " · " + c.name;
+        tip.lastChild.textContent = fmt(c.n === 1 ? L.open_1 : L.open_n, { n: A.count(c.n) });
         rk.textContent = fmt(L.map_rank, { r: rankOf[ci] + 1 }); nm.textContent = c.name; vl.textContent = A.count(c.n);
         cum.textContent = fmt(L.map_share, { p: pct(total ? c.n / total : 0) }); w = total ? c.n / total * 100 : 0;
       }
@@ -378,7 +388,6 @@
         hov = ci; paintBase(); draw();
         links.forEach(function (a) { a.classList.toggle("on", ci >= 0 && a.getAttribute("data-k") === K[ci].k); });
         readout(ci);
-        if (ci >= 0) { tip.firstChild.textContent = K[ci].k + " · " + K[ci].name; tip.lastChild.textContent = A.count(K[ci].n) + " " + (K[ci].n === 1 ? L.open_1 : L.open_n).replace(/^1 |\{n\} /, ""); }
       }
       tip.classList.toggle("on", ci >= 0);
       if (ci >= 0) {
@@ -447,14 +456,16 @@
     }
     readout(-1);
     // the counts of the reader's moment, once a deadline has passed since the build (/stand.js, fix round 1)
-    if (A.oc) A.oc.then(function (c) {
-      if (!c) return;
+    updateMap = function (c) {
       K.forEach(function (k) { k.n = c.k[k.k] || 0; });
-      total = c.a; r0[2] = A.count(total); ranks(); paintBase(); draw(); if (hov < 0) readout(-1);
-      var ol = sec.querySelector(".kl"), lis = ol ? [].slice.call(ol.children) : [];
-      lis.map(function (li, i) { var a = li.querySelector("a[data-k]"); return [li, a ? c.k[a.getAttribute("data-k")] || 0 : 0, i]; })
-        .sort(function (a, b) { return b[1] - a[1] || a[2] - b[2]; }).forEach(function (x) { ol.appendChild(x[0]); });
-    });
+      total = c.a; r0[2] = A.count(total); ranks(); paintBase(); draw(); readout(hov);
+      var ol = sec.querySelector(".kl");
+      if (!ol || ol.contains(D.activeElement)) return;
+      links.map(function (a, i) { return [a.parentNode, c.k[a.dataset.k] || 0, i]; })
+        .sort(function (a, b) { return b[1] - a[1] || a[2] - b[2]; }).forEach(function (x, i) {
+          if (ol.children[i] !== x[0]) ol.insertBefore(x[0], ol.children[i]);
+        });
+    };
   }
 
   function refill(ul) {
@@ -478,6 +489,7 @@
   if (nd) refill(nd);
   var mj = D.getElementById("karte"), mb = D.querySelector(".mapbox");
   if (mj && mb && W.Path2D) { try { map(mb, JSON.parse(mj.textContent)); } catch (x) { } }
+  A.lx();
   [].forEach.call(D.querySelectorAll("h2[data-split]"), reveal);
   [].forEach.call(D.querySelectorAll(".stats .fig b"), function (b) { countUp(b.querySelector(".n") || b.querySelector("#total") || b); });
   [].forEach.call(D.querySelectorAll("[data-up]"), rise);

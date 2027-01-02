@@ -211,7 +211,8 @@
 
   // the open tenders now, by canton and Branche: null while no deadline has passed since the build (the page's
   // counts are still true), else counted from /daten/offen-dl.json [deadline in minutes, cantons, Branche]
-  var list = d.querySelector('[data-liste]'), build = Math.round(D.nx * 6e4);
+  // On the home page the next deadline can also be outside the initial rows.
+  var list = d.querySelector('[data-liste],ul[data-show],.dnew[data-day],#karte'), build = Math.round(D.nx * 6e4);
   function oc() {
     if (!build || now < build) return Promise.resolve(null);
     return json('/daten/offen-dl.json').then(o => {
